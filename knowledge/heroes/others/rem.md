@@ -8,11 +8,11 @@
 - **Escape:** Jumping onto a teammate 23 metres away and staying there up to 5.5s.
 - **Dangerous when:** Your team is grouped when Naptime starts. Late games: 51% wins past minute 45, 44% before 35. (judgment, stats)
 - **Weak to:** Very low health (650 plus 30 per level). Naptime goes through walls, so only distance saves you: get about 24 metres away. (judgment)
-- **Buy against them:** Indomitable (wakes you up by itself), Reactive Barrier (barrier when you fall asleep), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Slowing Hex (for Haze, stops the jump onto a teammate) (judgment)
+- **Buy against them:** Indomitable (wakes you up by itself), Reactive Barrier (barrier when you fall asleep), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Silence Wave (for Haze, stops naps, pillow and the sleeping ult before they start) (judgment)
 - **Do not:** hide behind a wall from Naptime, it sees through walls. Do not stand grouped, and do not leave the ult for the end: spread the moment it starts.
-- **Note for Haze:** Even. Rem is an easy kill when he is not riding somebody. Follow with Smoke Bomb and wait for the hop off. Haze wins 57.8%, +0.1 vs expected (stats).
-- **Note for Wraith:** Even. Project Mind is blocked inside the gaze, so leave early. Wraith wins 49.6%, -0.2 vs expected (stats).
-- **Note for Seven:** Good for you. Storm Cloud reaches further than the gaze. Only ult when Naptime is down or he is far away. Seven wins 60.3%, +0.7 vs expected (stats).
+- **Note for Haze:** Good. Rem is an easy kill when he is not riding somebody. Follow with Smoke Bomb and wait for the hop off. Haze wins 57.8%, +0.1 vs expected (stats).
+- **Note for Wraith:** Good. Project Mind is blocked inside the gaze, so leave early. Wraith wins 49.6%, -0.2 vs expected (stats).
+- **Note for Seven:** Good. Storm Cloud reaches further than the gaze. Only ult when Naptime is down or he is far away. Seven wins 60.3%, +0.7 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Cast your gaze forward, piercing walls and floors. Enemies in the gaze are slowe
 - Around minute 8 he goes for the sacrifice machines in the middle of the map. Catch him there alone. Slowing Hex stops the jump to his friend. (source: Paz, 2026-12-11)
 - Do not chase the friend he is riding, he heals him. A stun from an ult throws him off. (judgment)
 
-**As Haze** (57.8% wins, +0.1 vs expected; same lane 57.8%, +0.1) (stats)
+**As Haze** (Good: 57.8% wins, +0.1 vs expected; same lane 57.8%, +0.1) (stats)
 
 - As expected (58%). Easy target when he walks alone.
 - Silence Wave path, thrown before Naptime. Once the gaze has started silence does not stop it: leave, or have Unstoppable on.
 - Stay with your normal guns. Late items do worse than usual against Rem (source: `knowledge/heroes/haze/matchups.md`), so end it early. (judgment)
 
-**As Wraith** (49.6% wins, -0.2 vs expected; same lane 49.7%, -0.1) (stats)
+**As Wraith** (Good: 49.6% wins, -0.2 vs expected; same lane 49.7%, -0.1) (stats)
 
 - As expected (50%). Lift him before he jumps on somebody.
 - A shorter sleep does not save you, waking up does: Indomitable late, Reactive Barrier before it. (judgment)
 
-**As Seven** (60.3% wins, +0.7 vs expected; same lane 60.4%, +0.8) (stats)
+**As Seven** (Good: 60.3% wins, +0.7 vs expected; same lane 60.4%, +0.8) (stats)
 
-- Good (+0.7), 60%. Storm Cloud reaches 30 metres, his gaze about 20.
+- Better than your usual (+0.7), 60%. Storm Cloud reaches 30 metres, his gaze about 20.
 - Cast from the edge and he has to choose: come closer or give up the ult. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

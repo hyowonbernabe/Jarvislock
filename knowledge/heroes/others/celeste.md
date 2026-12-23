@@ -8,11 +8,11 @@
 - **Escape:** 4 stamina, a 100 barrier (170 upgraded) and 3.5 metres a second extra speed while it holds.
 - **Dangerous when:** Your team stands within 15 metres of each other: the orb bounces 8 times (14 maxed). Beams stack 6% (11% maxed) more spirit damage each, up to 6 times. (judgment, stats)
 - **Weak to:** Low health (655) and short range on her cone (10 metres). Burst her through the barrier or wait 4 seconds. (judgment)
-- **Buy against them:** Spirit Resilience (all spirit damage), Enchanter's Emblem (the cheap version early), Dispel Magic (clears the silence and the mark, not the slow of her ult), Reactive Barrier (pays out when her silence lands, best on Seven), Silencer (late for Haze and Wraith, no prism and no orb) (judgment)
+- **Buy against them:** Spirit Resilience (all spirit damage; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Dispel Magic (clears the silence and the mark, not the slow of her ult), Reactive Barrier (pays out when her silence lands, best on Seven), Silencer (late for Haze and Wraith, no prism and no orb) (judgment)
 - **Do not:** break her barrier when you are close and need your abilities. Stop shooting for 4 seconds instead.
-- **Note for Haze:** Good matchup. Sleep Dagger goes through before the barrier is up. Do not start Bullet Dance into the barrier, it pops and silences you. Haze wins 56.5%, +0.6 vs expected (stats).
-- **Note for Wraith:** Poke her with cards when the barrier is down, she has less health than you. Wraith wins 47.7%, -0.2 vs expected (stats).
-- **Note for Seven:** Spread from your team when you see the orb. Her silence does not stop a cloud you already started. Seven wins 57.9%, +0.1 vs expected (stats).
+- **Note for Haze:** Good. Sleep Dagger goes through before the barrier is up. Do not start Bullet Dance into the barrier, it pops and silences you. Haze wins 56.5%, +0.6 vs expected (stats).
+- **Note for Wraith:** Normal. Poke her with cards when the barrier is down, she has less health than you. Wraith wins 47.7%, -0.2 vs expected (stats).
+- **Note for Seven:** Normal. Spread from your team when you see the orb. Her silence does not stop a cloud you already started. Seven wins 57.9%, +0.1 vs expected (stats).
 
 ## Abilities
 
@@ -65,20 +65,20 @@ Launch a deadly orb of light that deals spirit damage and applies slow and reduc
 - The orb also bounces between troopers and camps, so stand alone behind a corner, not next to a wave. If Light Eater hits you in lane, do not trade: she heals back more than you deal. (source: Paz, 2026-12-11)
 - She has 655 health and no jump away. Dive her when the prism is down (38 seconds, 18 maxed). (judgment)
 
-**As Haze** (56.5% wins, +0.6 vs expected; same lane 56.2%, +0.3) (stats)
+**As Haze** (Good: 56.5% wins, +0.6 vs expected; same lane 56.2%, +0.3) (stats)
 
-- A good matchup (+0.6). Fast bullets break the prism before you want it, so watch where you aim.
+- Better than your usual (+0.6). Fast bullets break the prism before you want it, so watch where you aim.
 - Smoke Bomb, dagger, shoot. If the prism goes up, wait. Do not dance into it: silence does not stop the dance but it blocks everything after.
 - Build choice: Silence Wave path, thrown first. (judgment)
 
-**As Wraith** (47.7% wins, -0.2 vs expected; same lane 47.8%, -0.1) (stats)
+**As Wraith** (Normal: 47.7% wins, -0.2 vs expected; same lane 47.8%, -0.1) (stats)
 
-- Even. Your range is better than all her abilities except the beams (25 metres). Keep moving.
+- As expected. Your range is better than all her abilities except the beams (25 metres). Keep moving.
 - Lift her when the prism ends. (judgment)
 
-**As Seven** (57.9% wins, +0.1 vs expected; same lane 58.2%, +0.4) (stats)
+**As Seven** (Normal: 57.9% wins, +0.1 vs expected; same lane 58.2%, +0.4) (stats)
 
-- Even. Stand apart from friends, then her orb has no second target.
+- As expected. Stand apart from friends, then her orb has no second target.
 - Her silence blocks the cast of Storm Cloud, not a running one. Do not break the prism right before you ult. (judgment)
 
 Items with a proven difference in this matchup. "Lift" is win rate points better or worse than that item usually does, so a gain on a weak item can still be a weak item (stats):

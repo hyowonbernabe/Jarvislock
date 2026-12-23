@@ -8,11 +8,11 @@
 - **Escape:** Uppercut can save an ally. After a maxed bomb he runs 5 metres a second faster. Otherwise slow.
 - **Dangerous when:** First 25 minutes, when he wins 54% of short games. Any corner you walk past alone. Spirit Snatch arrives around minute 19 and Tankbuster around minute 20. (judgment, stats)
 - **Weak to:** Standing behind somebody else (the hook grabs the first character it touches), and stuns during the 11 second beam. (judgment)
-- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit), Spirit Shielding (for Wraith and Seven, barrier when the bomb goes off), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (325 barrier when he hooks you, it does not stop the pull, best on Seven in lane) (judgment)
+- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit; for Seven only with a second spirit hero on their team), Silencer (late for Haze, silence after the hook lands stops uppercut and bomb), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (in lane for all three, 325 barrier when he hooks you, it does not stop the pull) (judgment)
 - **Do not:** peek the same corner twice. Do not stay next to a teammate who has a bomb on them, it hits 8 metres around.
-- **Note for Haze:** Even. Stay invisible until his hook is used, then he is slow and easy. Haze wins 56.5%, +0.1 vs expected (stats).
-- **Note for Wraith:** His hook out-ranges Telekinesis by far. Stay behind cover or behind someone tankier, and push him when the hook misses. Wraith wins 48.6%, +0.2 vs expected (stats).
-- **Note for Seven:** Normal fight. Cast Storm Cloud when the hook is on cooldown, then punish him while he stands in his own beam. Seven wins 58.0%, -0.2 vs expected (stats).
+- **Note for Haze:** Good. Stay invisible until his hook is used, then he is slow and easy. Haze wins 56.5%, +0.1 vs expected (stats).
+- **Note for Wraith:** Normal. His hook out-ranges Telekinesis by far. Stay behind cover or behind someone tankier, and push him when the hook misses. Wraith wins 48.6%, +0.2 vs expected (stats).
+- **Note for Seven:** Normal. Cast Storm Cloud when the hook is on cooldown, then punish him while he stands in his own beam. Seven wins 58.0%, -0.2 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Channel a powerful torrent of energy that deals spirit damage and applies slow.
 - After a hook, do not dash at once: the uppercut catches you and the stamina is gone. Wait for the uppercut, then dash. Dispel Magic makes a stuck bomb fall off. (source: Paz, 2026-12-11)
 - Survive to minute 25 without feeding stacks and he becomes ordinary. (judgment)
 
-**As Haze** (56.5% wins, +0.1 vs expected; same lane 56.5%, +0.2) (stats)
+**As Haze** (Good: 56.5% wins, +0.1 vs expected; same lane 56.5%, +0.2) (stats)
 
-- Even. Sleep Dagger does not stop the laser. Come from the side in Smoke Bomb and shoot, he has no escape.
+- As expected. Sleep Dagger does not stop the laser. Come from the side in Smoke Bomb and shoot, he has no escape.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. Silence after the hook lands stops the uppercut and bomb.
 - Do not start Bullet Dance with a bomb on you, your team will take it too. (judgment)
 
-**As Wraith** (48.6% wins, +0.2 vs expected; same lane 48.6%, +0.2) (stats)
+**As Wraith** (Normal: 48.6% wins, +0.2 vs expected; same lane 48.6%, +0.2) (stats)
 
-- Even. He out-ranges Telekinesis by far, so fight behind cover and only after the hook missed.
+- As expected. He out-ranges Telekinesis by far, so fight behind cover and only after the hook missed.
 - Bomb and laser are spirit, so Spirit Resilience, not bullet resist. Dispel Magic takes the bomb off. (judgment)
 
-**As Seven** (58.0% wins, -0.2 vs expected; same lane 58.0%, -0.2) (stats)
+**As Seven** (Normal: 58.0% wins, -0.2 vs expected; same lane 58.0%, -0.2) (stats)
 
-- Even. Reactive Barrier is in your build for the hook: it gives you its shield when he hooks you, but it does not stop the pull (source: deadlock.wiki, 2026-12-24).
+- As expected. Reactive Barrier is in your build for the hook: it gives you its shield when he hooks you, but it does not stop the pull (source: deadlock.wiki, 2026-12-24).
 - If the hook is your problem, stand behind somebody.
 - Storm Cloud from a spot he has no line to. His laser out-ranges your cloud. (judgment)
 

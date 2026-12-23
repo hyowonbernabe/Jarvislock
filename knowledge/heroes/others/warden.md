@@ -10,9 +10,9 @@
 - **Weak to:** Being kited, and leaving Last Stand. It only reaches 11 metres (15 upgraded). (judgment)
 - **Buy against them:** Dispel Magic (removes the curse and the flask debuff), Silencer (late for Haze and Wraith, no curse and no ult), Toxic Bullets (for Wraith, cuts healing by 40%), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** stay inside Last Stand hoping to kill him. It heals him 70% or more of what it does, and he takes half damage or less while he charges it. Walk out, come back after 6 to 10 seconds.
-- **Note for Haze:** His flask guts your gun damage, so wait it out (7 seconds) before Bullet Dance. When he binds you, sleep him and run. Haze wins 52.7%, -0.2 vs expected (stats).
-- **Note for Wraith:** Save Project Mind for Binding Word. If you teleport out he has nothing. Once the curse is maxed it silences you first, so then run 20 metres or use Dispel Magic. Wraith wins 45.3%, +0.4 vs expected (stats).
-- **Note for Seven:** His root does not end a running Storm Cloud, but his silence stops you from starting it. Ult from beyond 15 metres. Seven wins 54.6%, -0.2 vs expected (stats).
+- **Note for Haze:** Uphill. His flask guts your gun damage, so wait it out (7 seconds) before Bullet Dance. When he binds you, sleep him and run. Haze wins 52.7%, -0.2 vs expected (stats).
+- **Note for Wraith:** Uphill. Save Project Mind for Binding Word. If you teleport out he has nothing. Once the curse is maxed it silences you first, so then run 20 metres or use Dispel Magic. Wraith wins 45.3%, +0.4 vs expected (stats).
+- **Note for Seven:** Uphill. His root does not end a running Storm Cloud, but his silence stops you from starting it. Ult from beyond 15 metres. Seven wins 54.6%, -0.2 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ After charging for 2s, release pulses that damage enemies and heal you based on 
 - Stay above him. The flask is hard to land on high ground, and with its first upgrade it costs you the stamina you need to leave the cage. (source: Paz, 2026-12-11)
 - Go late. He does not scale as well as most. (judgment)
 
-**As Haze** (52.7% wins, -0.2 vs expected; same lane 53.5%, +0.5) (stats)
+**As Haze** (Uphill: 52.7% wins, -0.2 vs expected; same lane 53.5%, +0.5) (stats)
 
 - Normal overall, fine in lane (+0.5). His flask is the problem: half your gun damage gone is half your hero gone.
 - Fight when the flask has just been thrown at someone else, or after the 7 seconds have passed.
 - Do not start Bullet Dance into Last Stand. He heals off you, and while he charges he takes half damage or less. Sleep does not stop the charge, only a stun does, so use the 2 seconds to leave.
 - Build choice: Silence Wave path. Silence stops flask, shield and curse. (judgment)
 
-**As Wraith** (45.3% wins, +0.4 vs expected; same lane 46.0%, +1.1) (stats)
+**As Wraith** (Uphill: 45.3% wins, +0.4 vs expected; same lane 46.0%, +1.1) (stats)
 
-- Good, especially in lane (+1.1). Project Mind beats Binding Word until it is maxed. Then the curse silences you first and blocks the teleport: run 20 metres in a straight line, or use Dispel Magic.
+- Better than your usual, especially in lane (+1.1). Project Mind beats Binding Word until it is maxed. Then the curse silences you first and blocks the teleport: run 20 metres in a straight line, or use Dispel Magic.
 - Silencer is worth it here: it stops curse, shield and ult before they start and cuts his spirit damage. It also did better than usual in our matchup data (+1.4), a hint rather than proof.
 - Shoot from 20 metres or more, where his curse (15 metres) and ult cannot start. (judgment)
 
-**As Seven** (54.6% wins, -0.2 vs expected; same lane 54.9%, +0.1) (stats)
+**As Seven** (Uphill: 54.6% wins, -0.2 vs expected; same lane 54.9%, +0.1) (stats)
 
 - Normal. Reactive Barrier or Dispel Magic for the curse. Spellbreaker is an option late, it cuts the Binding Word hit.
 - Ult from beyond 15 metres. If he runs into your cloud with Last Stand, end it and walk away, he will outheal it.

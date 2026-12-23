@@ -8,11 +8,11 @@
 - **Escape:** Dust Devil, then 30% bullet evasion (60% upgraded) for 4s. Traveler goes anywhere on the map after 3s.
 - **Dangerous when:** You are pushing alone far away: he arrives with a 400 barrier. Ricochet around minute 25 spreads his marks. (judgment, stats)
 - **Weak to:** Damage during the 3 second teleport wait (until it is maxed). Burst. He is one of the weakest heroes right now. (judgment)
-- **Buy against them:** Dispel Magic (removes marks, scarabs and slow), Spirit Resilience (marks are spirit), Battle Vest (his bullets carry everything), Armor Piercer (for Haze late, 60% of shots cannot be evaded), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Dispel Magic (removes marks, scarabs and slow), Spirit Resilience (marks are spirit; for Seven only with a second spirit hero on their team), Battle Vest (his bullets carry everything), Armor Piercer (for Haze late, 60% of shots cannot be evaded), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** shoot him in the 4 seconds after the tornado. Wait it out.
-- **Note for Haze:** Even. His evasion wastes Bullet Dance, so let it end first. One bullet or a dagger stops his teleport, once the ult is maxed only the dagger. Haze wins 59.8%, -0.1 vs expected (stats).
-- **Note for Wraith:** Even. Break line of sight before the fourth mark. Marks run out and pop after 5 seconds. Wraith wins 52.2%, +0.1 vs expected (stats).
-- **Note for Seven:** About 1 point worse than your normal. His tornado lifts you out of position, so ult after it. Seven wins 60.7%, -1.0 vs expected (stats).
+- **Note for Haze:** Good. His evasion wastes Bullet Dance, so let it end first. One bullet or a dagger stops his teleport, once the ult is maxed only the dagger. Haze wins 59.8%, -0.1 vs expected (stats).
+- **Note for Wraith:** Good. Break line of sight before the fourth mark. Marks run out and pop after 5 seconds. Wraith wins 52.2%, +0.1 vs expected (stats).
+- **Note for Seven:** Good, counters you a bit. His tornado lifts you out of position, so ult after it. Seven wins 60.7%, -1.0 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Target a location on the minimap. After a brief wait, teleport to that location.
 - The marks also show you on the map for 6 seconds, so do not stop at the first hiding place. Slowing Hex blocks the tornado. (source: Paz, 2026-12-11)
 - He has 695 health and nothing after the tornado: that is the time to go in. (judgment)
 
-**As Haze** (59.8% wins, -0.1 vs expected; same lane 59.8%, -0.1) (stats)
+**As Haze** (Good: 59.8% wins, -0.1 vs expected; same lane 59.8%, -0.1) (stats)
 
 - As expected, you win 60%. Bullet Dance has a hard time against his dodge, so dance after the 4 seconds.
 - The scarabs cut your damage by a fifth. Dispel Magic or simply wait 5 seconds.
 - Build choice: Slowing Hex path if this hero is your main problem, plain otherwise. It blocks the tornado and also ends his teleport while he waits for it (source: deadlock.wiki, 2026-12-24). Armor Piercer late ignores the dodge. (judgment)
 
-**As Wraith** (52.2% wins, +0.1 vs expected; same lane 52.1%, +0.0) (stats)
+**As Wraith** (Good: 52.2% wins, +0.1 vs expected; same lane 52.1%, +0.0) (stats)
 
 - As expected (52%). You out-range him a little. Do not stand and trade while marked.
 - Telekinesis while he waits for the teleport cancels it. (judgment)
 
-**As Seven** (60.7% wins, -1.0 vs expected; same lane 60.7%, -1.0) (stats)
+**As Seven** (Good, counters you a bit: 60.7% wins, -1.0 vs expected; same lane 60.7%, -1.0) (stats)
 
-- Slightly bad (-1.0), you still win 61%. The tornado lifts you out of place and his marks do not care about your cloud.
+- Slightly worse than your usual (-1.0), you still win 61%. The tornado lifts you out of place and his marks do not care about your cloud.
 - Suppressor or Battle Vest in lane. Dispel Magic takes marks and scarabs off. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

@@ -8,11 +8,11 @@
 - **Escape:** Rain of Arrows launches him high every 13 to 25 seconds. 4 stamina. On the ground he is average.
 - **Dangerous when:** You are under 22% health: the maxed owl simply kills you. Each owl kill gives him 8 permanent Spirit Power. (judgment, stats)
 - **Weak to:** Divers who reach him between glides, and being pulled down while floating. (judgment)
-- **Buy against them:** Enchanter's Emblem (in lane, cheap spirit resist), Spirit Shielding (for Wraith and Seven, barrier after an arrow), Spirit Resilience (arrows and owl are spirit), Spellbreaker (late, 65% off a big arrow), Silence Wave (for Haze, looks better than usual here, a hint: he cannot glide or set a trap) (judgment)
+- **Buy against them:** Enchanter's Emblem (in lane, cheap spirit resist), Spirit Shielding (for Seven in lane, barrier after an arrow), Spirit Resilience (arrows and owl are spirit; for Seven only with a second spirit hero on their team), Spellbreaker (late, 65% off a big arrow), Silence Wave (for Haze, looks better than usual here, a hint: he cannot glide or set a trap) (judgment)
 - **Do not:** stand still in a long open lane. Do not sit at low health on the map while the owl is up, go back and heal.
-- **Note for Haze:** Fine for you. Smoke Bomb onto him right after he lands from a glide, and dagger him if he steers the owl: sleep ends it. Watch the ground for the trap. Haze wins 57.1%, +0.4 vs expected (stats).
-- **Note for Wraith:** Even. You win if you close to 20 metres, he wins at 50. Wraith wins 48.7%, +0.1 vs expected (stats).
-- **Note for Seven:** Slightly bad at long range. Use buildings, then ult when he is grounded. Seven wins 57.9%, -0.6 vs expected (stats).
+- **Note for Haze:** Good. Smoke Bomb onto him right after he lands from a glide, and dagger him if he steers the owl: sleep ends it. Watch the ground for the trap. Haze wins 57.1%, +0.4 vs expected (stats).
+- **Note for Wraith:** Normal. You win if you close to 20 metres, he wins at 50. Wraith wins 48.7%, +0.1 vs expected (stats).
+- **Note for Seven:** Normal. Do not trade with him at long range. Use buildings, then ult when he is grounded. Seven wins 57.9%, -0.6 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ After 1.5s cast time, launch a spirit owl that you control and which explodes on
 - Do not peek while he charges the green arrow and do not trade while he is in the air. Call out where the owl is flying: it mostly goes for a low teammate in another lane. (source: Paz, 2026-12-11)
 - Traps guard his own feet. Look before you jump on him, or let a tougher friend go first. (judgment)
 
-**As Haze** (57.1% wins, +0.4 vs expected; same lane 56.9%, +0.2) (stats)
+**As Haze** (Good: 57.1% wins, +0.4 vs expected; same lane 56.9%, +0.2) (stats)
 
-- Slightly good (+0.4). Smoke Bomb covers the 30 metres he wants to keep.
+- Slightly better than your usual (+0.4). Smoke Bomb covers the 30 metres he wants to keep.
 - Silence Wave path. It also did better than usual here (+1.9), a hint rather than proof. Sleep Dagger ends the owl while he steers it.
 - Bullet Dance after he glides is wasted if he is higher than 16 metres. (judgment)
 
-**As Wraith** (48.7% wins, +0.1 vs expected; same lane 49.3%, +0.6) (stats)
+**As Wraith** (Normal: 48.7% wins, +0.1 vs expected; same lane 49.3%, +0.6) (stats)
 
-- Even overall, good in lane (+0.6). Fight at 20 metres, not 50.
+- As expected overall, good in lane (+0.6). Fight at 20 metres, not 50.
 - Project Mind onto his perch, Telekinesis, done. He has 740 health and no way out except the glide. (judgment)
 
-**As Seven** (57.9% wins, -0.6 vs expected; same lane 57.8%, -0.7) (stats)
+**As Seven** (Normal: 57.9% wins, -0.6 vs expected; same lane 57.8%, -0.7) (stats)
 
-- Slightly bad (-0.6). He sees Storm Cloud from outside its range and simply shoots you.
+- Slightly worse than your usual (-0.6). He sees Storm Cloud from outside its range and simply shoots you.
 - The trap curses you: it ends your channel, and nothing you press works inside it. Unstoppable blocks it if it is already running. Look at the ground before you cast.
 - Spirit Shielding early, Spellbreaker later. (judgment)
 

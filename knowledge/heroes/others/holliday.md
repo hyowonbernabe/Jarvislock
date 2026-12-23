@@ -8,11 +8,11 @@
 - **Escape:** Bounce Pad every 31 to 41 seconds. Only 2 stamina.
 - **Dangerous when:** Barrels and lasso at once: a barrel at your feet, the lasso, and three teammates waiting. (judgment, stats)
 - **Weak to:** Being rushed when the pad is down. Slow firing gun: 8 shots, 2.75s reload. (judgment)
-- **Buy against them:** Battle Vest (her headshots are gun damage), Spirit Shielding (for Wraith and Seven, barrels are spirit), Reactive Barrier (for Seven, 325 barrier when the lasso catches you), Spirit Resilience (barrels and Crackshot are spirit), Unstoppable (ignores the lasso if pressed first) (judgment)
+- **Buy against them:** Battle Vest (her headshots are gun damage), Spirit Shielding (for Wraith and Seven, barrels are spirit), Reactive Barrier (325 barrier when the lasso catches you), Silence Wave (for Haze, no barrels, no bounce pad, no lasso), Unstoppable (ignores the lasso if pressed first) (judgment)
 - **Do not:** fight next to her barrels. Shoot them early yourself, or step 6 metres back.
-- **Note for Haze:** Harder in lane than later. Do not stand still to shoot, she only needs heads. Later, sleep her on the ground. Haze wins 57.1%, -0.5 vs expected (stats).
-- **Note for Wraith:** Even. Your gun empties faster than hers refills. Push when she reloads. Wraith wins 49.7%, -0.0 vs expected (stats).
-- **Note for Seven:** Even. The lasso ends Storm Cloud, so cast it when she has used it or is far off. Seven wins 59.4%, -0.1 vs expected (stats).
+- **Note for Haze:** Good. Hardest in lane. Do not stand still to shoot, she only needs heads. Later, sleep her on the ground. Haze wins 57.1%, -0.5 vs expected (stats).
+- **Note for Wraith:** Good. Your gun empties faster than hers refills. Push when she reloads. Wraith wins 49.7%, -0.0 vs expected (stats).
+- **Note for Seven:** Good. The lasso ends Storm Cloud, so cast it when she has used it or is far off. Seven wins 59.4%, -0.1 vs expected (stats).
 
 ## Abilities
 
@@ -65,21 +65,21 @@ Throw out your lasso, dealing spirit damage, pulling, and applying stun. Using a
 - Push the wave fast and take the bridge from her: she fights much better looking down. Do not crowd her Guardian while the lasso is ready. (source: Paz, 2026-12-11)
 - Move your head: strafe and jump. Without headshots she is weak. (judgment)
 
-**As Haze** (57.1% wins, -0.5 vs expected; same lane 56.5%, -1.2) (stats)
+**As Haze** (Good: 57.1% wins, -0.5 vs expected; same lane 56.5%, -1.2) (stats)
 
 - Bad lane (-1.2), fine later (-0.5). Do not trade shots standing still.
 - Your build's author names her for the Silence Wave path: silence stops pad, barrels and lasso.
 - Extra Stamina is worth keeping longer here: dodging barrels and the lasso costs dashes.
 - Late, she is a good Smoke Bomb target. (judgment)
 
-**As Wraith** (49.7% wins, -0.0 vs expected; same lane 49.7%, +0.0) (stats)
+**As Wraith** (Good: 49.7% wins, -0.0 vs expected; same lane 49.7%, +0.0) (stats)
 
-- Even. She reloads 8 shots in 2.75 seconds: push then.
+- As expected. She reloads 8 shots in 2.75 seconds: push then.
 - If she lassoes a friend, lift her with Telekinesis. That ends it. (judgment)
 
-**As Seven** (59.4% wins, -0.1 vs expected; same lane 59.2%, -0.3) (stats)
+**As Seven** (Good: 59.4% wins, -0.1 vs expected; same lane 59.2%, -0.3) (stats)
 
-- Even. Cast Storm Cloud when the lasso was just used (130 seconds, 90 maxed).
+- As expected. Cast Storm Cloud when the lasso was just used (130 seconds, 90 maxed).
 - Battle Vest covers headshots in lane, Spirit Shielding the barrels. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

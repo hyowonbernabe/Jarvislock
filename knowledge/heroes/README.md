@@ -138,8 +138,8 @@ Bebop hook: the wiki says Reactive Barrier and Indomitable react to it, the game
 |---|---|---|
 | **Mostly gun** | Haze, Vyper, Drifter, Venator, Silver, Ivy, Rat King | Battle Vest early, Bullet Resilience if fed |
 | **Gun and spirit** | Wraith, Vindicta, Warden, Baba, Bebop, Holliday, Paradox, Violet, Deadman Danny, Infernus (bullets carry a spirit burn), Mirage (bullets carry spirit marks) | Spirit Resilience, or armour against whichever half kills you |
-| **Spirit burst** | Lash, Grey Talon, Pocket, Apollo, Calico, Mina, Sinclair, The Doorman, Solomon, Billy and Yamato (with melee) | Spirit Shielding early, Spellbreaker late |
-| **Spirit, steady** | Graves, Seven, Victor, Lady Geist, McGinnis, Celeste, Kelvin, Mo & Krill, Dynamo, Viscous, Nurse Harrow, Paige, Rem, Abrams and Shiv (with melee) | Enchanter's Emblem, Spirit Resilience |
+| **Spirit burst** | Lash, Grey Talon, Pocket, Apollo, Calico, Mina, Sinclair, The Doorman, Solomon, Billy and Yamato (with melee) | Enchanter's Emblem early (Seven: Spirit Shielding), Spellbreaker late |
+| **Spirit, steady** | Graves, Seven, Victor, Lady Geist, McGinnis, Celeste, Kelvin, Mo & Krill, Dynamo, Viscous, Nurse Harrow, Paige, Rem, Abrams and Shiv (with melee) | Enchanter's Emblem, Spirit Resilience (Seven only with two spirit heroes) |
 | **Melee in the mix** | Abrams, Billy, Yamato, Calico, Silver as wolf, Drifter, Shiv | parry; Rebuttal for Wraith and Seven |
 
 (judgment from the abilities and the items they usually buy)

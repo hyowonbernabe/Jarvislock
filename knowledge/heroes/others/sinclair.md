@@ -8,11 +8,11 @@
 - **Escape:** Two swaps with the assistant, up to 20 metres.
 - **Dangerous when:** Your team has a strong ult. Audience Participation copies one every two minutes or so. Late game, with a maxed bolt. (judgment, stats)
 - **Weak to:** Divers and gun carries. 695 health. The hex takes 0.9s to go off. (judgment)
-- **Buy against them:** Spirit Resilience (bolts are spirit), Spirit Shielding (for Wraith and Seven, barrier after a bolt), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off a full-range bolt), Silencer (late for Haze and Wraith, no hex and no copied ult), Indomitable (late for Seven, stops the rabbit) (judgment)
+- **Buy against them:** Spirit Resilience (bolts are spirit, Enchanter's Emblem is the cheap start; for Seven only with a second spirit hero on their team), Spirit Shielding (for Seven, barrier after a bolt), Spellbreaker (late, 65% off a full-range bolt), Silencer (late for Haze and Wraith, no hex and no copied ult), Indomitable (late for Seven, stops the rabbit) (judgment)
 - **Do not:** walk in a straight line at them from far away, the bolt gets stronger the longer it flies.
-- **Note for Haze:** Good matchup. Smoke Bomb in, sleep, kill. Shoot the real one, not the assistant: the assistant repeats the attacks. Haze wins 59.3%, +0.8 vs expected (stats).
-- **Note for Wraith:** Slightly bad in the numbers. Rush them: at 10 metres their bolts are half strength. Wraith wins 50.1%, -0.5 vs expected (stats).
-- **Note for Seven:** Your worst matchup. They copy Storm Cloud. Use your ult first and use line of sight against theirs. Seven wins 59.0%, -1.4 vs expected (stats).
+- **Note for Haze:** Good. Smoke Bomb in, sleep, kill. Shoot the real one, not the assistant: the assistant repeats the attacks. Haze wins 59.3%, +0.8 vs expected (stats).
+- **Note for Wraith:** Good, slightly bad for you. Rush them: at 10 metres their bolts are half strength. Wraith wins 50.1%, -0.5 vs expected (stats).
+- **Note for Seven:** Good, counters you a bit. The one who counters you most. They copy Storm Cloud. Use your ult first and use line of sight against theirs. Seven wins 59.0%, -1.4 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Copy the Ultimate of an enemy hero for a limited time. Reactivating the ability 
 - Slowing Hex stops the swap with the assistant (source: deadlock.wiki, 2026-12-24). When they glow with a copied ult, silence them first. (source: Paz, 2026-12-11)
 - A rabbit is faster than you: run away, do not stand and wait. (judgment)
 
-**As Haze** (59.3% wins, +0.8 vs expected; same lane 59.3%, +0.7) (stats)
+**As Haze** (Good: 59.3% wins, +0.8 vs expected; same lane 59.3%, +0.7) (stats)
 
-- Good (+0.8), 59%. Soft, slow to react, no escape after the swaps.
+- Better than your usual (+0.8), 59%. Soft, slow to react, no escape after the swaps.
 - Your Bullet Dance is a fine thing for them to copy, but they do not have your gun items. Do not worry about it.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. (judgment)
 
-**As Wraith** (50.1% wins, -0.5 vs expected; same lane 50.0%, -0.6) (stats)
+**As Wraith** (Good, slightly bad for you: 50.1% wins, -0.5 vs expected; same lane 50.0%, -0.6) (stats)
 
-- Slightly bad (-0.5), 50%. Bolts hurt from further away than your cards.
+- Slightly worse than your usual (-0.5), 50%. Bolts hurt from further away than your cards.
 - Teleport close and lift them. Skip cooldown items here, damage ends this fight faster. (judgment)
 
-**As Seven** (59.0% wins, -1.4 vs expected; same lane 59.0%, -1.4) (stats)
+**As Seven** (Good, counters you a bit: 59.0% wins, -1.4 vs expected; same lane 59.0%, -1.4) (stats)
 
-- Your worst matchup (-1.4). A copied Storm Cloud on your grouped team is the best ult in the game for them.
+- The one who counters you most (-1.4). A copied Storm Cloud on your grouped team is the best ult in the game for them.
 - They must be within 20 metres of you to take it. Stay further away until you have used yours. The copy needs line of sight like yours: get under a roof.
 - The rabbit does not stop a running cloud, so cast before the hex. (judgment)
 

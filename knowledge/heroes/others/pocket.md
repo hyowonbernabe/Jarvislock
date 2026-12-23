@@ -8,11 +8,11 @@
 - **Escape:** Enchanter's Satchel: untouchable for 1.5s (3s). Flying Cloak teleport. Hard to catch.
 - **Dangerous when:** Tankbuster at 19 and Spirit Burn at 28. The combo cloak, barrage, satchel in the middle of your team. (judgment, stats)
 - **Weak to:** One of the three lowest win rates in the game. Silence and stuns between cloak and satchel. (judgment)
-- **Buy against them:** Spirit Shielding (for Wraith and Seven, barrier when the burst lands), Spirit Resilience (all spirit), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off the biggest hit), Slowing Hex (for Haze, blocks the cloak teleport) (judgment)
+- **Buy against them:** Spirit Shielding (for Seven in lane, barrier when the burst lands), Spirit Resilience (all spirit; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off the biggest hit), Silence Wave (for Haze, before the suitcase: no suitcase, no cloak, no ult) (judgment)
 - **Do not:** chase the suitcase. Stand 12 metres away (16 maxed) when it opens, it explodes.
-- **Note for Haze:** Slightly bad. Dagger right when they leave the case. Affliction shows you through Smoke Bomb, so do not try to hide in it. Haze wins 59.4%, -0.6 vs expected (stats).
-- **Note for Wraith:** Even, a bit better in lane. Telekinesis when the satchel is down. Wraith wins 52.0%, -0.1 vs expected (stats).
-- **Note for Seven:** Even. Pocket dodges Static Charge in the case, so stay spread and keep the ball for the exit. Seven wins 62.0%, +0.2 vs expected (stats).
+- **Note for Haze:** Good. Dagger right when they leave the case. Affliction shows you through Smoke Bomb, so do not try to hide in it. Haze wins 59.4%, -0.6 vs expected (stats).
+- **Note for Wraith:** Good. Telekinesis when the satchel is down. Wraith wins 52.0%, -0.1 vs expected (stats).
+- **Note for Seven:** Good. Pocket dodges Static Charge in the case, so stay spread and keep the ball for the exit. Seven wins 62.0%, +0.2 vs expected (stats).
 
 ## Abilities
 
@@ -66,18 +66,18 @@ Applies damage over time to enemies nearby. Affliction's damage is non-lethal an
 - Every Barrage hit makes all of Pocket's damage stronger for 15 seconds, so tell your team when you were hit. Affliction cannot kill you, it stops at 1 health. Go home, do not fight. Divine Barrier takes it off you or a friend. (source: Paz, 2026-12-11)
 - One spirit defence item early makes the combo fall short. (judgment)
 
-**As Haze** (59.4% wins, -0.6 vs expected; same lane 59.1%, -0.9) (stats)
+**As Haze** (Good: 59.4% wins, -0.6 vs expected; same lane 59.1%, -0.9) (stats)
 
-- Slightly bad (-0.6, lane -0.9), you still win 59%. They dodge your dagger in the case.
+- Slightly worse than your usual (-0.6, lane -0.9), you still win 59%. They dodge your dagger in the case.
 - Affliction shows you through Smoke Bomb. The third upgrade of Smoke Bomb may not clean it: by its text it only removes effects that are not from an ult (not tested).
 - Build choice: Silence Wave path. A silenced Pocket has no case and no cloak. (judgment)
 
-**As Wraith** (52.0% wins, -0.1 vs expected; same lane 52.6%, +0.5) (stats)
+**As Wraith** (Good: 52.0% wins, -0.1 vs expected; same lane 52.6%, +0.5) (stats)
 
 - As expected (52%), good in lane (+0.5). Fight from more than 12 metres.
 - Lift Pocket after the case. They have 740 health and nothing else. (judgment)
 
-**As Seven** (62.0% wins, +0.2 vs expected; same lane 62.1%, +0.3) (stats)
+**As Seven** (Good: 62.0% wins, +0.2 vs expected; same lane 62.1%, +0.3) (stats)
 
 - As expected (62%). Pocket is not a reason to change your build. Spellbreaker later, your build's author names Pocket for it.
 - If they appear on you in the cloud, keep channelling: they have no stun. (judgment)

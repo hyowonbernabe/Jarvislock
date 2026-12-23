@@ -8,11 +8,11 @@
 - **Escape:** Slither slide, 4 stamina (6 upgraded) and a 180 barrier on a slide every 8 seconds when maxed.
 - **Dangerous when:** Close range between minute 15 and 25 with Split Shot, Burst Fire (18) and Mercurial Magnum (25). You are low: venom hits harder. (judgment, stats)
 - **Weak to:** Range past 20 metres, stuns, and tanky targets. 740 health and no real escape once she stops sliding. (judgment)
-- **Buy against them:** Battle Vest (her damage is mostly bullets, best answer for all three), Dispel Magic (venom goes away before it pops, slow too), Bullet Resilience (if she is fed), Juggernaut (for Haze and Wraith late, slows her gun), Indomitable (late for Wraith and Seven, against the bola) (judgment)
+- **Buy against them:** Battle Vest (her damage is mostly bullets, best answer for all three), Dispel Magic (venom goes away before it pops, slow too), Bullet Resilience (if she is fed), Inhibitor (for Haze late, the one you shoot deals 30% less damage), Indomitable (late for Wraith and Seven, against the bola) (judgment)
 - **Do not:** stand next to teammates when her bola is ready, or let venom pop: it takes 3 seconds, so dispel it in that time, running does not help.
-- **Note for Haze:** Your worst matchup: 1.5 points below normal, 2 in lane. She out-damages you up close. Fight past 20 metres or while she reloads, never alone inside 15. Haze wins 55.3%, -1.5 vs expected (stats).
-- **Note for Wraith:** Even. You outrange her: keep 25 metres. Wraith wins 49.0%, +0.1 vs expected (stats).
-- **Note for Seven:** Slightly bad. Put Static Charge on her as she slides in, and wait for the stun. Seven wins 58.0%, -0.7 vs expected (stats).
+- **Note for Haze:** Normal, counters you a bit. The one who counters you most: 1.5 points below normal, 2 in lane. She out-damages you up close. Fight past 20 metres or while she reloads, never alone inside 15. Haze wins 55.3%, -1.5 vs expected (stats).
+- **Note for Wraith:** Good. You outrange her: keep 25 metres. Wraith wins 49.0%, +0.1 vs expected (stats).
+- **Note for Seven:** Normal. Put Static Charge on her as she slides in, and wait for the stun. Seven wins 58.0%, -0.7 vs expected (stats).
 
 ## Abilities
 
@@ -66,23 +66,23 @@ Throw an explosive bola. On exploding, the bola Slows and Damages all enemies in
 - Her magazine is small for how fast she shoots: go in while she reloads. Venom hits harder the lower you are, so heal before you fight on. (source: Paz, 2026-12-11)
 - 740 health and no second defence. Two people at once kill her before she can turn. (judgment)
 
-**As Haze** (55.3% wins, -1.5 vs expected; same lane 54.9%, -2.0) (stats)
+**As Haze** (Normal, counters you a bit: 55.3% wins, -1.5 vs expected; same lane 54.9%, -2.0) (stats)
 
-- Your worst matchup in the numbers (-1.5, lane -2.0). You still win 55%, but not in a duel.
+- The one who counters you most (-1.5, lane -2.0). You still win 55%, but not in a duel.
 - Lane: stay far, last-hit, ask for help. She wants you within 15 metres.
 - Battle Vest and more damage beat more armour. Glass Cannon looks better than usual here (+1.5), Plated Armor, Unstoppable and Debuff Reducer look worse: hints, not proof.
 - Sleep Dagger in the middle of a slide, then shoot. Bullet Dance second, when she has no stamina left.
 - Build choice: plain gun path, neither silence nor hex is made for her. Under hex Slither looks disabled but still works (source: deadlock.wiki, 2026-12-24). Inhibitor late: she hits 30% softer. (judgment)
 
-**As Wraith** (49.0% wins, +0.1 vs expected; same lane 49.1%, +0.2) (stats)
+**As Wraith** (Good: 49.0% wins, +0.1 vs expected; same lane 49.1%, +0.2) (stats)
 
 - As expected (49%). 25 metres is your distance, not hers.
 - Lift her in the slide: she loses speed and barrier.
 - Battle Vest early, Juggernaut late if she lives on you. (judgment)
 
-**As Seven** (58.0% wins, -0.7 vs expected; same lane 58.0%, -0.7) (stats)
+**As Seven** (Normal: 58.0% wins, -0.7 vs expected; same lane 58.0%, -0.7) (stats)
 
-- Slightly bad (-0.7), 58%. Suppressor or Battle Vest in lane, your build's author names her.
+- Slightly worse than your usual (-0.7), 58%. Suppressor or Battle Vest in lane, your build's author names her.
 - The bola ends your cloud: ult from high ground or when it is used. Dispel Magic takes the venom off. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

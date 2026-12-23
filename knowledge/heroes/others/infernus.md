@@ -8,11 +8,11 @@
 - **Escape:** Flame Dash, up to 20 metres a second for 3 seconds.
 - **Dangerous when:** The dash plus ult combo: he runs at you glowing and explodes. Long fights, where Afterburn never drops. (judgment, stats)
 - **Weak to:** Heal reduction, breaking contact so the burn ends in 3 to 6 seconds, and moving away from the fuse. (judgment)
-- **Buy against them:** Dispel Magic (puts out the burn, its spirit damage cut and Napalm), Spirit Resilience (burn, trail and ult are spirit), Debuff Reducer (shorter burn in lane), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Dispel Magic (puts out the burn, its spirit damage cut and Napalm), Spirit Resilience (burn, trail and ult are spirit; for Seven only with a second spirit hero on their team), Debuff Reducer (shorter burn in lane), Toxic Bullets (for Wraith, cuts healing by 40%), Suppressor (for Seven in lane, he stacks the burn slower) (judgment)
 - **Do not:** trade slowly. Hit hard and break line of sight. When he glows, dash away, you have more than 3 seconds.
-- **Note for Haze:** Even. Smoke Bomb early while burning shows you, so wait for the burn to end or use the maxed version that cleans it. Haze wins 55.3%, +0.0 vs expected (stats).
-- **Note for Wraith:** Teleport the moment he starts glowing. Do not waste it earlier. Wraith wins 47.4%, +0.1 vs expected (stats).
-- **Note for Seven:** One of your worst matchups. His burn cuts your spirit damage by 35%, so kill or dispel before you ult. Seven wins 56.0%, -1.2 vs expected (stats).
+- **Note for Haze:** Normal. Smoke Bomb early while burning shows you, so wait for the burn to end or use the maxed version that cleans it. Haze wins 55.3%, +0.0 vs expected (stats).
+- **Note for Wraith:** Normal. Teleport the moment he starts glowing. Do not waste it earlier. Wraith wins 47.4%, +0.1 vs expected (stats).
+- **Note for Seven:** Normal, counters you a bit. Once upgraded, his burn cuts your spirit damage by 35%, so kill or dispel before you ult. Seven wins 56.0%, -1.2 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Become a living bomb, dealing spirit damage and applying stun to all nearby enem
 - The burn only starts when the meter is full. Past half, stop the duel and let it drop. Avoid small rooms with a roof: you cannot jump over his fire there. (source: Paz, 2026-12-11)
 - Flame Dash is his only escape (38 seconds, 26 upgraded). After it he is a normal target with 785 health. (judgment)
 
-**As Haze** (55.3% wins, +0.0 vs expected; same lane 55.3%, +0.0) (stats)
+**As Haze** (Normal: 55.3% wins, +0.0 vs expected; same lane 55.3%, +0.0) (stats)
 
-- Even. Your dagger works on him, but not on the ult.
+- As expected. Your dagger works on him, but not on the ult.
 - Burning shows you in Smoke Bomb. The third upgrade of Smoke Bomb cleans it. Slowing Hex stops his dash.
 - Build choice: normal path with Dispel Magic from the anti-spirit group: it removes burn, napalm and the damage cut. (judgment)
 
-**As Wraith** (47.4% wins, +0.1 vs expected; same lane 47.5%, +0.2) (stats)
+**As Wraith** (Normal: 47.4% wins, +0.1 vs expected; same lane 47.5%, +0.2) (stats)
 
-- Even. Plated Armor does clearly better than usual here (+2.6, stats) because it stops half of the burn build-up. It starts from a very low value on you (-3.0), so it is about even at best.
+- As expected. Plated Armor does clearly better than usual here (+2.6, stats) because it stops half of the burn build-up. It starts from a very low value on you (-3.0), so it is about even at best.
 - Telekinesis on him while he glows moves the bomb away from your team. (judgment)
 
-**As Seven** (56.0% wins, -1.2 vs expected; same lane 55.8%, -1.4) (stats)
+**As Seven** (Normal, counters you a bit: 56.0% wins, -1.2 vs expected; same lane 55.8%, -1.4) (stats)
 
-- One of your worst (-1.2, lane -1.4). Burning costs you a third of all your damage.
+- One of those who counter you most (-1.2, lane -1.4). Once his burn is upgraded, burning costs you a third of your spirit damage.
 - Dispel Magic before you ult. Plated Armor does clearly better than usual here (+2.3, stats), but starts from -3.9 on you, so buy it only if his bullets are what kills you. Healbane early.
 - Win the lane by not standing in his gun range: use the ball from behind troopers. (judgment)
 

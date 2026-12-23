@@ -8,11 +8,11 @@
 - **Escape:** Slice and Dice dash 12 metres every 10 to 16 seconds, more often when it hits people.
 - **Dangerous when:** His rage bar is full: more damage, better abilities, faster. You are under a quarter health. (judgment, stats)
 - **Weak to:** Steady gunfire, heal reduction, and shutting him down before rage. Haze is his worst enemy. (judgment)
-- **Buy against them:** Dispel Magic (removes the whole bleed stack), Debuff Reducer (shorter bleed, cheap), Spirit Resilience (most of his damage is spirit), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Dispel Magic (removes the whole bleed stack, Debuff Reducer is the cheap start), Slowing Hex (for Haze, stops both of his dashes), Spirit Resilience (most of his damage is spirit; for Seven only with a second spirit hero on their team), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** sit at a quarter health in his line of sight. Back up before he gets the kill, because a kill gives him another leap for 12s.
-- **Note for Haze:** One of your two best matchups, with Kelvin. Out-damage him, he has no way to stop Bullet Dance. Haze wins 59.2%, +1.5 vs expected (stats).
-- **Note for Wraith:** Good. Kite back in a straight line, his knives are slow to stack at range. Wraith wins 50.4%, +0.7 vs expected (stats).
-- **Note for Seven:** Even. Keep distance before he is raging. His dash resist shred makes everything else hurt more. Seven wins 59.8%, +0.3 vs expected (stats).
+- **Note for Haze:** Good, you counter them. One of the two you counter most, with Kelvin. Out-damage him, he has no way to stop Bullet Dance. Haze wins 59.2%, +1.5 vs expected (stats).
+- **Note for Wraith:** Good, better than expected. Kite back in a straight line, his knives are slow to stack at range. Wraith wins 50.4%, +0.7 vs expected (stats).
+- **Note for Seven:** Good. Keep distance before he is raging. His dash resist shred makes everything else hurt more. Seven wins 59.8%, +0.3 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Active: Leap forward, dealing Spirit Damage to the first enemy hero. If they are
 - Fight him in the open, never on stairs or in small rooms. Debuff Reducer makes the bleed much shorter and is cheap. (source: Paz, 2026-12-11)
 - If he misses the leap, it costs him 30% more cooldown and he stands in your team. (judgment)
 
-**As Haze** (59.2% wins, +1.5 vs expected; same lane 59.5%, +1.8) (stats)
+**As Haze** (Good, you counter them: 59.2% wins, +1.5 vs expected; same lane 59.5%, +1.8) (stats)
 
 - With Kelvin your best matchup (+1.5, lane +1.8). Steady bullets beat a hero who only delays damage.
 - Your build's author names him for the Slowing Hex path: it stops the dash and the leap.
 - Bullet Dance when he is raging, he cannot interrupt it. Debuff Reducer cuts the bleed. (judgment)
 
-**As Wraith** (50.4% wins, +0.7 vs expected; same lane 50.7%, +1.0) (stats)
+**As Wraith** (Good, better than expected: 50.4% wins, +0.7 vs expected; same lane 50.7%, +1.0) (stats)
 
-- Good (+0.7, lane +1.0). Kite and shoot, his knives have to hit three times.
+- Better than your usual (+0.7, lane +1.0). Kite and shoot, his knives have to hit three times.
 - Telekinesis when he goes for the leap. He is held for a bit over a second and cannot dash for 2.25 seconds after it. (judgment)
 
-**As Seven** (59.8% wins, +0.3 vs expected; same lane 60.1%, +0.6) (stats)
+**As Seven** (Good: 59.8% wins, +0.3 vs expected; same lane 60.1%, +0.6) (stats)
 
-- Slightly good (+0.3, lane +0.6). He has no stun for your cloud, only the execute.
+- Slightly better than your usual (+0.3, lane +0.6). He has no stun for your cloud, only the execute.
 - Healbane early, your author names him. Then Spirit Resilience, not bullet resist: he is mostly spirit. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

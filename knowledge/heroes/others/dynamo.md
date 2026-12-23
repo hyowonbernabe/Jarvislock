@@ -8,11 +8,11 @@
 - **Escape:** Quantum Entanglement, a 10 metre blink (16 upgraded) that makes him untouchable for a moment and can bring allies.
 - **Dangerous when:** Singularity is ready (250 second cooldown) and your team stands close together. He often buys Refresher around minute 29, so expect it twice. (judgment, stats)
 - **Weak to:** Spread teams, Unstoppable, and being interrupted during Singularity. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the hole catches you), Unstoppable (late, press it before he jumps in. Indomitable does not work on the hole), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Reactive Barrier (325 barrier when the hole catches you), Unstoppable (late, press it before he jumps in. Indomitable does not work on the hole), Silence Wave (for Haze, a silenced Dynamo cannot start the hole or the knock-up), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** group up in a doorway or on an objective while Singularity is ready.
-- **Note for Haze:** Bullet Dance pulls you into his range and his hole ends it. Wait until he has used it, or press Unstoppable first. Haze wins 51.6%, -0.4 vs expected (stats).
-- **Note for Wraith:** Stay 10 metres from your teammates. You are the one outside the hole, so lift him: that ends it. Wraith wins 44.5%, +0.5 vs expected (stats).
-- **Note for Seven:** Storm Cloud from range punishes his whole clump. Static Charge on Dynamo as he walks in can break his channel. Seven wins 54.5%, +0.6 vs expected (stats).
+- **Note for Haze:** Uphill. Bullet Dance pulls you into his range and his hole ends it. Wait until he has used it, or press Unstoppable first. Haze wins 51.6%, -0.4 vs expected (stats).
+- **Note for Wraith:** Uphill, better than expected. Stay 10 metres from your teammates. You are the one outside the hole, so lift him: that ends it. Wraith wins 44.5%, +0.5 vs expected (stats).
+- **Note for Seven:** Uphill. Storm Cloud from range punishes his whole clump. Static Charge on Dynamo as he walks in can break his channel. Seven wins 54.5%, +0.6 vs expected (stats).
 
 ## Abilities
 
@@ -66,21 +66,21 @@ Create a singularity in your hands, dealing spirit damage over time, applying st
 - A double jump or wall jump makes his stomp miss. Before a big objective, throw area abilities into veils and corners, because he waits there. (source: Paz, 2026-12-11)
 - He blinks in from above or from behind a wall. Watch for Warp Stone plus Quantum Entanglement. (judgment)
 
-**As Haze** (51.6% wins, -0.4 vs expected; same lane 51.5%, -0.5) (stats)
+**As Haze** (Uphill: 51.6% wins, -0.4 vs expected; same lane 51.5%, -0.5) (stats)
 
-- Slightly bad. Bullet Dance draws you into the middle, which is where he wants you.
+- Slightly worse than your usual. Bullet Dance draws you into the middle, which is where he wants you.
 - Sleep Dagger does not end his black hole. Cursed Relic does, at once, and it is in your late options.
 - Build choice: Silence Wave path, and take Unstoppable late if you want to dance in a group before his ult is used. Use dance after his ult, not before. (judgment)
 
-**As Wraith** (44.5% wins, +0.5 vs expected; same lane 44.8%, +0.8) (stats)
+**As Wraith** (Uphill, better than expected: 44.5% wins, +0.5 vs expected; same lane 44.8%, +0.8) (stats)
 
 - Better than expected (+0.5, lane +0.8). You fight from outside his radius.
 - Telekinesis is a real stop for Singularity, since it lifts him. Stay 10 to 16 metres from the clump and hold it for that moment.
 - Toxic Bullets cut the healing of whoever he is keeping alive. (judgment)
 
-**As Seven** (54.5% wins, +0.6 vs expected; same lane 54.8%, +0.9) (stats)
+**As Seven** (Uphill: 54.5% wins, +0.6 vs expected; same lane 54.8%, +0.9) (stats)
 
-- Good (+0.6). Storm Cloud from outside 9 metres hits him and everybody he gathers.
+- Better than your usual (+0.6). Storm Cloud from outside 9 metres hits him and everybody he gathers.
 - He ends your cloud only if he gets next to you. Stand on a roof or ledge: his pulse runs on the ground.
 - Put Static Charge on him when he walks in . If he starts the hole, it goes off during it. (judgment)
 

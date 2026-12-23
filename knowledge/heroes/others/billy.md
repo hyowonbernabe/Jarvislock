@@ -10,9 +10,9 @@
 - **Weak to:** Breaking line of sight, which snaps the chain. Range. Parrying. (judgment)
 - **Buy against them:** Reactive Barrier (325 barrier when you are chained), Battle Vest (his gun is half of his damage), Rebuttal (for Wraith and Seven, parry the melee he needs for ammo and health), Indomitable (late, stops the pull at the end, not the chain), Unstoppable (if chain plus another stun kills you every fight) (judgment)
 - **Do not:** pull against the chain in the open. Run behind a wall, it snaps after half a second out of sight.
-- **Note for Haze:** Slightly bad for you. He wants you close and so does Bullet Dance, so sleep him first. Haze wins 55.2%, -0.5 vs expected (stats).
-- **Note for Wraith:** Slightly bad in the numbers, although your gun outranges his by a lot. If chained, use a corner, Project Mind is blocked. Wraith wins 47.1%, -0.6 vs expected (stats).
-- **Note for Seven:** Even. Hide Storm Cloud behind a corner: he has to be within 12 to 17 metres to chain you. Seven wins 57.6%, +0.0 vs expected (stats).
+- **Note for Haze:** Normal. He wants you close and so does Bullet Dance, so sleep him first. Haze wins 55.2%, -0.5 vs expected (stats).
+- **Note for Wraith:** Normal, slightly bad for you. Your gun outranges his by a lot. If chained, use a corner, Project Mind is blocked. Wraith wins 47.1%, -0.6 vs expected (stats).
+- **Note for Seven:** Normal. Hide Storm Cloud behind a corner: he has to be within 12 to 17 metres to chain you. Seven wins 57.6%, +0.0 vs expected (stats).
 
 ## Abilities
 
@@ -66,21 +66,21 @@ Chain nearby enemies to you. Chained enemies cannot use movement abilities and r
 - The pink and black glow with music is his strong moment. Step back, or parry the quick melees. After a ram, wait for the slam: the melee comes behind it. (source: Paz, 2026-12-11)
 - Beyond 14 metres his gun is weak and he has only the ram to close the gap. (judgment)
 
-**As Haze** (55.2% wins, -0.5 vs expected; same lane 54.9%, -0.8) (stats)
+**As Haze** (Normal: 55.2% wins, -0.5 vs expected; same lane 54.9%, -0.8) (stats)
 
-- Slightly bad (-0.5, lane -0.8). Stay at the edge of your own range and never next to two friends.
+- Slightly worse than your usual (-0.5, lane -0.8). Stay at the edge of your own range and never next to two friends.
 - Battle Vest is the early buy. Stalker did better than usual here in the numbers (+3.7), but almost nobody buys it, so treat it as a curiosity.
 - Build choice: Slowing Hex path if this hero is your main problem, plain otherwise. It stops Rising Ram. Late, Unstoppable to walk out of the chain. (judgment)
 
-**As Wraith** (47.1% wins, -0.6 vs expected; same lane 46.8%, -0.9) (stats)
+**As Wraith** (Normal, slightly bad for you: 47.1% wins, -0.6 vs expected; same lane 46.8%, -0.9) (stats)
 
-- Slightly bad (-0.6, lane -0.9). He is happy to run at someone who has to stand and shoot.
+- Slightly worse than your usual (-0.6, lane -0.9). He is happy to run at someone who has to stand and shoot.
 - Use Telekinesis when he starts the ram or right after he lands. During the chain Project Mind is blocked.
 - Battle Vest early is fine. Rebuttal is not in your list, but it is cheap and does well on Wraith (+2.3, few buyers, stats). (judgment)
 
-**As Seven** (57.6% wins, +0.0 vs expected; same lane 57.6%, +0.0) (stats)
+**As Seven** (Normal: 57.6% wins, +0.0 vs expected; same lane 57.6%, +0.0) (stats)
 
-- Even. Rebuttal is in your lane options for exactly this.
+- As expected. Rebuttal is in your lane options for exactly this.
 - If he chains you in Storm Cloud, stay calm: the chain itself is not on the list of things that stop a channel (not tested), but the yank will move you. Cast it near a corner.
 - Your build's author names Juggernaut against him. It tests badly on Seven (-2.4, stats), so only if two melee heroes live on you. (judgment)
 

@@ -8,11 +8,11 @@
 - **Escape:** None. Only 2 stamina and no movement ability. Her wall is her only defence.
 - **Dangerous when:** Many things are dying near her (deaths refill her jar), the fight is in a tight spot such as the Mid-Boss pit, or you stay in her gun range for 4 seconds. She wins 60% of games that end between 25 and 35 minutes and still 53% of very long ones. (judgment, stats)
 - **Weak to:** Range (her gun drops off after about 8 metres), being jumped first, area damage that clears skulls, and heavy melee on the gravestone (two hits break it). (judgment)
-- **Buy against them:** Spirit Resilience (30% spirit resist and more when low, most of what she summons deals spirit damage), Dispel Magic (clears the wall root, heals 250), Enchanter's Emblem (cheap spirit resist, best early for Haze and Seven), Spellbreaker (late, cuts the big Ghoul and wall hits), Silencer (late for Haze and Wraith, no wall, no gravestone) (judgment)
+- **Buy against them:** Spirit Resilience (30% spirit resist and more when low, most of what she summons deals spirit damage; for Seven only with a second spirit hero on their team), Dispel Magic (clears the wall root, heals 250), Enchanter's Emblem (cheap spirit resist, best early for Haze and Seven), Spellbreaker (late, cuts the big Ghoul and wall hits), Silencer (late for Haze and Wraith, no wall, no gravestone) (judgment)
 - **Do not:** trade slowly at close range, or stand and shoot the summons while she stands behind them. Kill her or leave the area.
-- **Note for Haze:** Go around the wall, sleep her from the side and burst her. In Bullet Dance the skulls and Ghouls can soak up your bullets, so dance on her, not on the pile. Haze wins 48.4%, +0.7 vs expected (stats).
-- **Note for Wraith:** You do better than expected, but she still wins most games, so play it patient. Poke from beyond 20 metres, then lift her with Telekinesis: she has nothing to get away with. Wraith wins 40.7%, +0.9 vs expected (stats).
-- **Note for Seven:** Lightning Ball and Power Surge chains clear skulls for free. Ult from outside her wall so that wall and Ghouls do not pin you. Seven wins 50.5%, +0.9 vs expected (stats).
+- **Note for Haze:** Hard. Go around the wall, sleep her from the side and burst her. In Bullet Dance the skulls and Ghouls can soak up your bullets, so dance on her, not on the pile. Haze wins 48.4%, +0.7 vs expected (stats).
+- **Note for Wraith:** Hard, better than expected. She still wins most games, so play it patient. Poke from beyond 20 metres, then lift her with Telekinesis: she has nothing to get away with. Wraith wins 40.7%, +0.9 vs expected (stats).
+- **Note for Seven:** Hard. Lightning Ball and Power Surge chains clear skulls for free. Ult from outside her wall so that wall and Ghouls do not pin you. Seven wins 50.5%, +0.9 vs expected (stats).
 
 ## Abilities
 
@@ -71,7 +71,7 @@ Innate: Abilities can summon Ghouls that shamble toward the enemy base, dealing 
 - Vindicta and Grey Talon can hurt her from the air, where skulls, wall and steal do not reach. A good Graves parries people who punch the gravestone. Two maxed punches from Viscous break it too, because each counts as a heavy melee. (source: Paz, 2026-12-11)
 - Heroes that beat her have range or area damage that wipes the summons: McGinnis turrets, Paige, Bebop's beam, Sinclair and Seven. (judgment)
 
-**As Haze** (48.4% wins, +0.7 vs expected; same lane 48.2%, +0.5) (stats)
+**As Haze** (Hard: 48.4% wins, +0.7 vs expected; same lane 48.2%, +0.5) (stats)
 
 - Range does not suit your gun build, so win by surprise. Smoke Bomb around the wall, Sleep Dagger, then the whole magazine. She wakes shortly after the first hit, but by then you are on top of someone with 695 health and no escape.
 - Never duel her front to front. Four seconds of her gun takes a quarter of your bullet damage, and you will be shooting skulls.
@@ -79,16 +79,16 @@ Innate: Abilities can summon Ghouls that shamble toward the enemy base, dealing 
 - Build choice: take the Silence Wave path if this hero is your main problem, plain otherwise. It stops wall, jar and gravestone for 3 seconds. Ricochet bounces go into skulls, so keep Burst Fire, Hollow Point and Lucky Shot first.
 - In lane, shoot skulls as they land and stand behind your own troopers, away from walls. Do not fight right after a big wave dies. (judgment)
 
-**As Wraith** (40.7% wins, +0.9 vs expected; same lane 40.8%, +1.0) (stats)
+**As Wraith** (Hard, better than expected: 40.7% wins, +0.9 vs expected; same lane 40.8%, +1.0) (stats)
 
 - You win only about 41% of games against her, yet that is better than your overall strength predicts. She is strong, not a counter to you.
 - Your range is the plan. Card Trick and gunfire from 20 to 30 metres costs her health while she cannot answer. Tesla Bullets and Ricochet clear skulls while you hit her.
 - Telekinesis needs 10 metres (16 upgraded), so throw it when she walks at you with skulls, then finish her in the air. Project Mind goes straight over her wall.
 - Take Dispel Magic early in the optional slot if she is your lane opponent. Take Spirit Resilience before Cheat Death. (judgment)
 
-**As Seven** (50.5% wins, +0.9 vs expected; same lane 50.7%, +1.1) (stats)
+**As Seven** (Hard: 50.5% wins, +0.9 vs expected; same lane 50.7%, +1.1) (stats)
 
-- One of the good matchups for you. Lightning Ball and Power Surge chains kill skulls for free, and every chain off a skull hits her too.
+- Better than your usual. Lightning Ball and Power Surge chains kill skulls for free, and every chain off a skull hits her too.
 - Storm Cloud kills everything she owns, but every Ghoul that blows up on you slows you by 64% for 1.25 seconds. Cast it from 20 to 30 metres away, not on top of her.
 - Her wall roots you for 1 second and ends nothing by itself, but her team follows it. Dispel Magic clears it.
 - Do not buy Counterspell for her: her damage comes from many small hits, so there is nothing big to parry. (judgment)

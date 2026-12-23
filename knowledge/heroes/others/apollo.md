@@ -8,11 +8,11 @@
 - **Escape:** Leaping back with the Sigil, three lunges, and Riposte, which blocks every ability and punch for 0.8s and sends bullets back.
 - **Dangerous when:** From minute 22, when Tankbuster and Boundless Spirit are done. You are under half health and in a line within 27 metres (35 upgraded). (judgment, stats)
 - **Weak to:** Patience. Riposte lasts 0.8s, then it is gone for 20 seconds (11 upgraded). Bullets never give him the dash, but they come back at you while the guard is up. (judgment)
-- **Buy against them:** Spirit Resilience (nearly all of his damage is spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, barrier when his lunges land together), Spellbreaker (late, 65% off the big ult hit), Dispel Magic (clears the slow and heal block that are not from his ult) (judgment)
+- **Buy against them:** Spirit Resilience (nearly all of his damage is spirit; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Reactive Barrier (325 barrier when his ult freezes you, best on Seven), Spellbreaker (late, 65% off the big ult hit), Dispel Magic (clears the slow and heal block that are not from his ult) (judgment)
 - **Do not:** throw your key ability while he stands still facing you. That is Riposte.
-- **Note for Haze:** Even. Stop shooting while he raises the guard (0.8s), it sends bullets back, and never throw Sleep Dagger into it. Unload when it is gone. Haze wins 55.3%, +0.3 vs expected (stats).
-- **Note for Wraith:** Never lift into Riposte, and do not bait it with a card inside 35 metres: he blocks it and dashes to you. Lift him once it is used. Wraith wins 46.8%, -0.2 vs expected (stats).
-- **Note for Seven:** Static Charge is hard to throw safely, but the ball rolls on by itself. Storm Cloud outside 35 metres of him is fine. Seven wins 56.5%, -0.4 vs expected (stats).
+- **Note for Haze:** Normal. Stop shooting while he raises the guard (0.8s), it sends bullets back, and never throw Sleep Dagger into it. Unload when it is gone. Haze wins 55.3%, +0.3 vs expected (stats).
+- **Note for Wraith:** Normal. Never lift into Riposte, and do not bait it with a card inside 35 metres: he blocks it and dashes to you. Lift him once it is used. Wraith wins 46.8%, -0.2 vs expected (stats).
+- **Note for Seven:** Normal. Static Charge is hard to throw safely, but the ball rolls on by itself. Storm Cloud outside 35 metres of him is fine. Seven wins 56.5%, -0.4 vs expected (stats).
 
 ## Abilities
 
@@ -65,20 +65,20 @@ Charge up and perform a long range slash. Struck enemies cannot take action or h
 - Keep your distance until the sigil was used, then trade. Slowing Hex in the middle of his lunges cancels the rest. (source: Paz, 2026-12-11)
 - He is alone after the third lunge. That is the moment to stun him. (judgment)
 
-**As Haze** (55.3% wins, +0.3 vs expected; same lane 55.3%, +0.3) (stats)
+**As Haze** (Normal: 55.3% wins, +0.3 vs expected; same lane 55.3%, +0.3) (stats)
 
-- Slightly good. Bullets are the thing he cannot turn into an attack.
+- Slightly better than your usual. Bullets are the thing he cannot turn into an attack.
 - Hold Sleep Dagger until Riposte is used. He can raise it in the middle of a lunge too. Stop shooting for that guard (0.8 seconds), it sends bullets back. Do not spend Bullet Dance on his lunges either: after his second lunge upgrade he takes 60% less bullet damage while lunging.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It cannot be parried back at you if he has just used Riposte, and silence stops all three lunges. (judgment)
 
-**As Wraith** (46.8% wins, -0.2 vs expected; same lane 46.7%, -0.3) (stats)
+**As Wraith** (Normal: 46.8% wins, -0.2 vs expected; same lane 46.7%, -0.3) (stats)
 
-- Even. Card Trick from more than 35 metres baits Riposte at no risk. Closer than that he dashes to you.
+- As expected. Card Trick from more than 35 metres baits Riposte at no risk. Closer than that he dashes to you.
 - He reaches 27 metres with the ult, so Project Mind sideways, not backwards. (judgment)
 
-**As Seven** (56.5% wins, -0.4 vs expected; same lane 56.8%, -0.1) (stats)
+**As Seven** (Normal: 56.5% wins, -0.4 vs expected; same lane 56.8%, -0.1) (stats)
 
-- Slightly bad. Never throw Static Charge at a waiting Apollo. Hold Lightning Ball too until Riposte is used: if he can parry it, he gets his dash (not tested).
+- Slightly worse than your usual. Never throw Static Charge at a waiting Apollo. Hold Lightning Ball too until Riposte is used: if he can parry it, he gets his dash (not tested).
 - Spirit Shielding or Spellbreaker are the greens to buy. Your build's author lists him under Spellbreaker. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

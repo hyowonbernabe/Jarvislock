@@ -8,11 +8,11 @@
 - **Escape:** Burrow for 5 seconds (9 upgraded) with 60% bullet and 30% spirit resist.
 - **Dangerous when:** They are missing from the map. They come out of the ground next to your softest hero. 880 health, and 50 or more extra for good per Combo kill. (judgment, stats)
 - **Weak to:** Heal reduction, percent-health damage, and catching them once Burrow is used. (judgment)
-- **Buy against them:** Reactive Barrier (soaks part of Combo), Indomitable (late, removes the hold), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Reactive Barrier (soaks part of Combo), Indomitable (late, removes the hold), Silence Wave (for Haze, stops Combo and the disarm, later Siphon Bullets for the huge health), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** waste bullets while they burrow. Shoot when they pop up. Help the person they are holding, they cannot move either.
-- **Note for Haze:** Even. Sand Blast turns off your gun, so sleep them before the spray. Sleep Dagger does not break Combo. Haze wins 56.0%, +0.0 vs expected (stats).
-- **Note for Wraith:** Even. Keep Project Mind for the moment the ground rumbles near you. Wraith wins 48.0%, -0.0 vs expected (stats).
-- **Note for Seven:** Good for you. Static Charge on them as they burrow in: it goes off about when they surface. Combo on you ends the cloud. Seven wins 58.5%, +0.6 vs expected (stats).
+- **Note for Haze:** Normal. Sand Blast turns off your gun, so sleep them before the spray. Sleep Dagger does not break Combo. Haze wins 56.0%, +0.0 vs expected (stats).
+- **Note for Wraith:** Normal. Keep Project Mind for the moment the ground rumbles near you. Wraith wins 48.0%, -0.0 vs expected (stats).
+- **Note for Seven:** Good. Static Charge on them as they burrow in: it goes off about when they surface. Combo on you ends the cloud. Seven wins 58.5%, +0.6 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Hold the target in place, stunning them and dealing damage during the channel. I
 - If you hear the burrow while you farm alone, leave: they rarely come alone. Rescue Beam on the held friend breaks the hold and drags them to your team. (source: Paz, 2026-12-11)
 - When the burrow is down (40 seconds, 20 maxed) they are a big target with no escape. (judgment)
 
-**As Haze** (56.0% wins, +0.0 vs expected; same lane 56.0%, +0.1) (stats)
+**As Haze** (Normal: 56.0% wins, +0.0 vs expected; same lane 56.0%, +0.1) (stats)
 
 - As expected. Sand Blast takes away your gun, so dagger first.
 - Sleep Dagger does not end the Combo. Cursed Relic does, at once.
 - Your build's author names Mo & Krill's ult for the Silence Wave path. Use it when they surface, before the grab. (judgment)
 
-**As Wraith** (48.0% wins, -0.0 vs expected; same lane 48.5%, +0.5) (stats)
+**As Wraith** (Normal: 48.0% wins, -0.0 vs expected; same lane 48.5%, +0.5) (stats)
 
 - As expected (48%), a bit better in lane. Your cards still work when your gun does not.
 - Telekinesis on them ends the Combo on a friend. Project Mind when the dust comes at you. (judgment)
 
-**As Seven** (58.5% wins, +0.6 vs expected; same lane 58.8%, +0.9) (stats)
+**As Seven** (Good: 58.5% wins, +0.6 vs expected; same lane 58.8%, +0.9) (stats)
 
-- Good (+0.6, lane +0.9). They must come up inside your cloud.
+- Better than your usual (+0.6, lane +0.9). They must come up inside your cloud.
 - Healbane, then Spirit Burn: they heal more than they hit.
 - Reactive Barrier, then Indomitable: Combo needs one touch to end the cloud. (judgment)
 

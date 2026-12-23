@@ -8,11 +8,11 @@
 - **Escape:** Jumpstart gives up to 6 metres a second. No jump or teleport. His second life is the real defence.
 - **Dangerous when:** Minute 23 onward with Infuser and Escalating Exposure, and any time his ult is ready. He gets better the longer the game goes. (judgment, stats)
 - **Weak to:** Heal reduction, range and patience. Only his battery reaches past 10 metres (28). (judgment)
-- **Buy against them:** Crippling Headshot (for Haze if you hit heads, cuts healing by 40%), Toxic Bullets (for Wraith, and for Haze as the cheap version, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit), Enchanter's Emblem (the cheap version early) (judgment)
+- **Buy against them:** Crippling Headshot (for Haze if you hit heads, cuts healing by 40%), Toxic Bullets (for Wraith, and for Haze as the cheap version, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early) (judgment)
 - **Do not:** stand on his body. When he dies with the ult up, move 18 metres away, reload, then kill him again at half or full health.
-- **Note for Haze:** You do slightly worse than usual here. Sleep him, back off, never dance inside his aura without heal reduction. Save half your magazine for life number two. Haze wins 51.2%, -0.5 vs expected (stats).
-- **Note for Wraith:** Kite. You outrange his aura, only the battery reaches you. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
-- **Note for Seven:** Slightly bad. Your ult outranges his aura. Do not channel it right on top of him, because the revive stun will end it. Seven wins 52.8%, -0.8 vs expected (stats).
+- **Note for Haze:** Uphill. Sleep him, back off, never dance inside his aura without heal reduction. Save half your magazine for life number two. Haze wins 51.2%, -0.5 vs expected (stats).
+- **Note for Wraith:** Uphill. Kite. You outrange his aura, only the battery reaches you. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
+- **Note for Seven:** Uphill. Your ult outranges his aura. Do not channel it right on top of him, because the revive stun will end it. Seven wins 52.8%, -0.8 vs expected (stats).
 
 ## Abilities
 
@@ -67,23 +67,23 @@ Release a wave after taking lethal damage, applying a diminishing slow. After a 
 - In lane, shoot his partner and leave him alone: he needs to be hit to charge his battery. (source: Paz, 2026-12-11)
 - End early if you are ahead, he only gets better. (judgment)
 
-**As Haze** (51.2% wins, -0.5 vs expected; same lane 51.1%, -0.6) (stats)
+**As Haze** (Uphill: 51.2% wins, -0.5 vs expected; same lane 51.1%, -0.6) (stats)
 
-- Slightly bad. He is happy to be shot, and Bullet Dance keeps you inside his aura.
+- Slightly worse than your usual. He is happy to be shot, and Bullet Dance keeps you inside his aura.
 - Shoot from 12 to 20 metres and let Fixation stack. Sleep Dagger when the aura is at full strength, walk out, start again: the aura has to climb from zero.
 - Inhibitor (-2.1), Cheat Death (-2.5) and Armor Piercer (-1.0) do clearly worse than usual against him (stats). For his healing take Crippling Headshot if you hit heads. It looks a little worse than usual here (-0.8, a hint), but still better than Toxic Bullets, the cheap 3,200 version.
 - Build choice: plain gun path. Neither silence nor hex changes this fight.
 - Keep half a magazine for the second life. Dagger him as the revive ends. (judgment)
 
-**As Wraith** (43.6% wins, -0.1 vs expected; same lane 43.9%, +0.2) (stats)
+**As Wraith** (Uphill: 43.6% wins, -0.1 vs expected; same lane 43.9%, +0.2) (stats)
 
 - As expected. You outrange his aura (8 to 9 metres). The battery reaches 28, so keep moving.
 - Toxic Bullets early. Inhibitor (-2.2) and Cheat Death (-1.4) do clearly worse than usual against him (stats), so leave them for other games.
 - Do not lift him low on health near your team. Lift him to stop him reaching your backline. (judgment)
 
-**As Seven** (52.8% wins, -0.8 vs expected; same lane 53.1%, -0.6) (stats)
+**As Seven** (Uphill: 52.8% wins, -0.8 vs expected; same lane 53.1%, -0.6) (stats)
 
-- Slightly bad. He walks through your damage, and his revive stun ends Storm Cloud.
+- Slightly worse than your usual. He walks through your damage, and his revive stun ends Storm Cloud.
 - Healbane early, Spirit Burn later, both are in your build. Skip Metal Skin and Plated Armor: his damage is spirit.
 - Ult from more than 18 metres. Static Charge him as he uses Jumpstart, so it goes off when he arrives. (judgment)
 

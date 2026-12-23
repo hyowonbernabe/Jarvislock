@@ -8,11 +8,11 @@
 - **Escape:** Sanguine Retreat: 9 metre blink, untouchable for 0.65s, castable twice (three times maxed).
 - **Dangerous when:** Late. She wins 42% of games before minute 35 and 49% after minute 45. Each Love Bite on a hero adds 2 bats to her ult forever. Tankbuster comes around minute 18. (judgment, stats)
 - **Weak to:** The lowest health of all heroes: 630 plus 29 per level. One catch kills her. (judgment)
-- **Buy against them:** Spirit Resilience (bites, bats and rake are all spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, barrier when the bite pops), Slowing Hex (for Haze, blocks her blink), Dispel Magic (clears the bite and its slow, not the silence of the bats) (judgment)
+- **Buy against them:** Spirit Resilience (bites, bats and rake are all spirit; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Seven, barrier when the bite pops), Slowing Hex (for Haze, blocks her blink), Dispel Magic (clears the bite and its slow, not the silence of the bats) (judgment)
 - **Do not:** let her farm free bites on you from range in lane. Back off when the bite meter is nearly full.
-- **Note for Haze:** Worse than your usual, by about 1 point. She pokes you out before you close. Throw the dagger after her first blink, not before. Haze wins 58.9%, -1.1 vs expected (stats).
-- **Note for Wraith:** Even. You have more health and more range damage, so trade guns with her early. Wraith wins 51.9%, -0.2 vs expected (stats).
-- **Note for Seven:** Slightly bad. The bats silence you before your ult, so cast it first or wait them out. Seven wins 61.0%, -0.8 vs expected (stats).
+- **Note for Haze:** Good, counters you a bit. She pokes you out before you close. Throw the dagger after her first blink, not before. Haze wins 58.9%, -1.1 vs expected (stats).
+- **Note for Wraith:** Good. You have more health and more range damage, so trade guns with her early. Wraith wins 51.9%, -0.2 vs expected (stats).
+- **Note for Seven:** Good. The bats silence you before your ult, so cast it first or wait them out. Seven wins 61.0%, -0.8 vs expected (stats).
 
 ## Abilities
 
@@ -64,20 +64,20 @@ Active: Unleash a cloud of bats that seek out targets, each dealing spirit damag
 - Right after Love Bites pops and the rake is used, she does almost no damage: go at her then. Nearly half of all Minas carry Dispel Magic, so use two Slowing Hexes one after the other, never together. (source: Paz, 2026-12-11)
 - When the bats come, put a wall between you or spend your barrier item. They fly out over several seconds. (judgment)
 
-**As Haze** (58.9% wins, -1.1 vs expected; same lane 59.0%, -1.0) (stats)
+**As Haze** (Good, counters you a bit: 58.9% wins, -1.1 vs expected; same lane 59.0%, -1.0) (stats)
 
-- Slightly bad (-1.1), yet you still win 59%. She wins the early trades and blinks out of Bullet Dance.
+- Slightly worse than your usual (-1.1), yet you still win 59%. She wins the early trades and blinks out of Bullet Dance.
 - Dagger after her blink, never before. While asleep she cannot blink.
 - Build choice: Slowing Hex path. It blocks her blink, and one blocked blink is a dead Mina. (judgment)
 
-**As Wraith** (51.9% wins, -0.2 vs expected; same lane 51.9%, -0.2) (stats)
+**As Wraith** (Good: 51.9% wins, -0.2 vs expected; same lane 51.9%, -0.2) (stats)
 
 - As expected (52%). More health, more range: take the lane fight.
 - Lift her after the first blink. Spirit Shielding in lane, Spirit Resilience after. (judgment)
 
-**As Seven** (61.0% wins, -0.8 vs expected; same lane 61.0%, -0.9) (stats)
+**As Seven** (Good: 61.0% wins, -0.8 vs expected; same lane 61.0%, -0.9) (stats)
 
-- Slightly bad (-0.8). Silence hits before you press the ult. It does not stop a running cloud.
+- Slightly worse than your usual (-0.8). Silence hits before you press the ult. It does not stop a running cloud.
 - Spirit Shielding from the lane options, Spellbreaker later: your build's author names her. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

@@ -8,11 +8,11 @@
 - **Escape:** None. 650 health, no dash or teleport. She survives by standing far away behind someone.
 - **Dangerous when:** She has a strong gun ally to shield (that ally also gets 25% or more weapon damage), or her ult is up and you are fighting far from her: past 250 metres it is at full strength. Strongest before minute 35. (judgment, stats)
 - **Weak to:** Being dived. She is one of the softest heroes and her root takes 1.25s to go off. (judgment)
-- **Buy against them:** Spirit Resilience (all of her real damage is spirit), Dispel Magic (removes the root and heals 250), Reactive Barrier (free 325 barrier when her root or stun lands, best on Seven), Indomitable (late, removes the first root or knight stun by itself), Silencer (late for Haze and Wraith, no shield and no ult) (judgment)
+- **Buy against them:** Spirit Resilience (all of her real damage is spirit; for Seven only with a second spirit hero on their team), Dispel Magic (removes the root and heals 250), Reactive Barrier (free 325 barrier when her root or stun lands, best on Seven), Indomitable (late, removes the first root or knight stun by itself), Silencer (late for Haze and Wraith, no shield and no ult) (judgment)
 - **Do not:** shoot the ally who is wearing the shield. Swap target or wait 5 to 7 seconds. Do not stay in the glowing circle, and do not line up down a street when you hear the horses.
-- **Note for Haze:** She is a perfect Sleep Dagger and Smoke Bomb target. Come from behind, sleep, kill, leave. Do not start Bullet Dance into a freshly shielded carry. Haze wins 48.5%, +0.4 vs expected (stats).
-- **Note for Wraith:** Your worst raw win rate of all. Teleport onto her instead of trading at range, and lift her when Plot Armor is on somebody else. Wraith wins 39.9%, -0.2 vs expected (stats).
-- **Note for Seven:** Even. Bait the root before you ult, because it holds you still for her team, and her knights will stun you out of Storm Cloud. Seven wins 49.6%, -0.4 vs expected (stats).
+- **Note for Haze:** Hard. She is a perfect Sleep Dagger and Smoke Bomb target. Come from behind, sleep, kill, leave. Do not start Bullet Dance into a freshly shielded carry. Haze wins 48.5%, +0.4 vs expected (stats).
+- **Note for Wraith:** Hard. Your worst raw win rate of all. Teleport onto her instead of trading at range, and lift her when Plot Armor is on somebody else. Wraith wins 39.9%, -0.2 vs expected (stats).
+- **Note for Seven:** Hard. Bait the root before you ult, because it holds you still for her team, and her knights will stun you out of Storm Cloud. Seven wins 49.6%, -0.4 vs expected (stats).
 
 ## Abilities
 
@@ -69,7 +69,7 @@ Release a wave of spectral knights and steeds that charge across the entire city
 - In lane, see who gets the barrier and shoot the other one. She is bad at securing souls, so deny them. (source: Paz, 2026-12-11)
 - Fights without her best ally are easy. Kill the shielded type of hero (Haze, Silver, Billy, Mirage) when Plot Armor is down. (judgment)
 
-**As Haze** (48.5% wins, +0.4 vs expected; same lane 48.5%, +0.5) (stats)
+**As Haze** (Hard: 48.5% wins, +0.4 vs expected; same lane 48.5%, +0.5) (stats)
 
 - You are the classic answer to a soft backline helper. Smoke Bomb past the front, Sleep Dagger, shoot her down, leave. Sleep ends shortly after the first hit, so be close and have a full magazine.
 - She wins 56.5% of all games, so your raw win rate is below half, but you do slightly better than expected.
@@ -77,16 +77,16 @@ Release a wave of spectral knights and steeds that charge across the entire city
 - Build choice: Silence Wave path. It stops shield, root and ult, and it hits her through her team from 40 metres.
 - Late, Unstoppable first and then Bullet Dance: the knight stun ends it. Her root does not, but it holds you out of reach. Armor Piercer does not help against her barrier. (judgment)
 
-**As Wraith** (39.9% wins, -0.2 vs expected; same lane 40.1%, -0.1) (stats)
+**As Wraith** (Hard: 39.9% wins, -0.2 vs expected; same lane 40.1%, -0.1) (stats)
 
 - Your lowest win rate (about 40%), because she is strong and her knights and roots make your slow start slower. It is not a special counter: the result is what both strengths predict.
 - Do not trade shots with someone she keeps shielding. Teleport to her with Project Mind and lift her: After the throw she cannot dash for 2.25 seconds, and she has only 650 health against Full Auto.
 - Farm on her side of the map less. If you see her walk toward a far lane, expect knights in your fight.
 - Dispel Magic in the optional slot pays off: it clears the root and heals 250. Spirit Resilience before Cheat Death. (judgment)
 
-**As Seven** (49.6% wins, -0.4 vs expected; same lane 49.6%, -0.4) (stats)
+**As Seven** (Hard: 49.6% wins, -0.4 vs expected; same lane 49.6%, -0.4) (stats)
 
-- Even to slightly bad. Both of her holds matter to you: the root lets her team aim at you in the cloud, and the knight stun ends Storm Cloud.
+- As expected or slightly worse. Both of her holds matter to you: the root lets her team aim at you in the cloud, and the knight stun ends Storm Cloud.
 - Ult after you have seen Captivating Read and when her ult has just been used. If you must go first, press Unstoppable before it. Otherwise Indomitable is the better buy.
 - Stand in the cloud's edge near cover. She cannot see you, she cannot root you.
 - Metal Skin does clearly worse than usual against her (-2.1, stats): her real damage is spirit. Spirit Resilience is the green to buy. (judgment)

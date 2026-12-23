@@ -8,11 +8,11 @@
 - **Escape:** The best mover in the game: Grapple 30 metres (50 upgraded) every 18 seconds or so, with a second charge when maxed.
 - **Dangerous when:** He is above you. Tankbuster arrives around minute 19 and Death Slam is up. Strongest at 25 to 35 minutes, and never weak. (judgment, stats)
 - **Weak to:** Being pulled out of the air, breaking line of sight while he locks on, and burst after he lands. (judgment)
-- **Buy against them:** Slowing Hex (for Haze, blocks Grapple and makes him fall), Spirit Resilience (all spirit burst), Spirit Shielding (barrier after a big stomp, for Wraith and Seven), Spellbreaker (late, 65% off the first big stomp), Unstoppable (ignores Death Slam if pressed first) (judgment)
+- **Buy against them:** Slowing Hex (for Haze, blocks Grapple and makes him fall), Spirit Resilience (all spirit burst; for Seven only with a second spirit hero on their team), Spirit Shielding (barrier after a big stomp, for Wraith and Seven), Spellbreaker (late, 65% off the first big stomp), Unstoppable (ignores Death Slam if pressed first) (judgment)
 - **Do not:** stand in the open with teammates when he hangs in the air with whips out. Get behind a wall, he loses the lock.
-- **Note for Haze:** Dagger him the moment he lands. He will slam you out of Bullet Dance, so wait for his ult or hold Unstoppable. Haze wins 52.0%, -0.3 vs expected (stats).
-- **Note for Wraith:** Step behind cover during his lock-on, or lift him: Telekinesis ends Death Slam. Right after a stomp he stands next to you, shoot him then. Wraith wins 44.5%, +0.2 vs expected (stats).
-- **Note for Seven:** He is the main reason your ult gets cancelled. Cast Storm Cloud after Death Slam is used, or from behind a corner. Seven wins 54.3%, +0.1 vs expected (stats).
+- **Note for Haze:** Uphill. Dagger him the moment he lands. He will slam you out of Bullet Dance, so wait for his ult or hold Unstoppable. Haze wins 52.0%, -0.3 vs expected (stats).
+- **Note for Wraith:** Uphill. Step behind cover during his lock-on, or lift him: Telekinesis ends Death Slam. Right after a stomp he stands next to you, shoot him then. Wraith wins 44.5%, +0.2 vs expected (stats).
+- **Note for Seven:** Uphill. He is the main reason your ult gets cancelled. Cast Storm Cloud after Death Slam is used, or from behind a corner. Seven wins 54.3%, +0.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,22 +66,22 @@ Focus on enemies to connect whips to them. After channeling, connected enemies a
 - He jumps from the same few roofs. After a lost lane, watch the replay once and remember where he came from. (source: Paz, 2026-12-11)
 - In lane, stay out of the 20 metre whip line, and do not stand at the edge of a ledge under him. (judgment)
 
-**As Haze** (52.0% wins, -0.3 vs expected; same lane 52.1%, -0.2) (stats)
+**As Haze** (Uphill: 52.0% wins, -0.3 vs expected; same lane 52.1%, -0.2) (stats)
 
 - As expected, a hair below. He wants to slam you out of Bullet Dance.
 - Build choice: Slowing Hex path. The build's author names Lash as a reason for it. It blocks Grapple and pulls him down.
 - Dance after Death Slam is used, or press Unstoppable first. In Smoke Bomb he cannot lock on to what he does not see until he is within 18 metres.
 - Sleep Dagger as he lands: he stands still for a moment after the stomp. (judgment)
 
-**As Wraith** (44.5% wins, +0.2 vs expected; same lane 45.0%, +0.7) (stats)
+**As Wraith** (Uphill: 44.5% wins, +0.2 vs expected; same lane 45.0%, +0.7) (stats)
 
-- Good in lane (+0.7), normal later. Shoot him while he hangs in the air, he moves in a straight line on the grapple.
+- Better than your usual in lane (+0.7), normal later. Shoot him while he hangs in the air, he moves in a straight line on the grapple.
 - Project Mind has a 1 second cast. Start it when he begins to rise, not when the whips are out.
 - Slowing Hex tests badly on you (-1.4 on average, stats), so buy it only if nobody else in your team can pin him. Your lift ends Death Slam if you are within 10 metres (16 maxed). (judgment)
 
-**As Seven** (54.3% wins, +0.1 vs expected; same lane 54.6%, +0.3) (stats)
+**As Seven** (Uphill: 54.3% wins, +0.1 vs expected; same lane 54.6%, +0.3) (stats)
 
-- Even. Death Slam is a clean way to end Storm Cloud, so wait for it. It has a 170 second cooldown, longer than your patience, but you will see it used in most fights.
+- As expected. Death Slam is a clean way to end Storm Cloud, so wait for it. It has a 170 second cooldown, longer than your patience, but you will see it used in most fights.
 - Channel next to a wall: he needs a clear line for 0.7 seconds.
 - Unstoppable is right if you want to ult before Death Slam is used, Indomitable otherwise. Metal Skin does clearly worse than usual here (-2.8, stats). (judgment)
 

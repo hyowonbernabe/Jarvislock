@@ -8,10 +8,10 @@
 - **Escape:** The Cube, the ball with 35% (55%) resists, and self-punching.
 - **Dangerous when:** In ball form he stuns you again and again. Cube saves the target you nearly killed. (judgment, stats)
 - **Weak to:** Cooldowns: cube 42 seconds, ball 150. Bait them. (judgment)
-- **Buy against them:** Spirit Resilience (goo and ball are spirit), Reactive Barrier (barrier on each ball stun window, best on Seven), Rebuttal (for Wraith and Seven, parry the ground fist), Dispel Magic (clears the goo slows), Unstoppable (ignore ball stuns for 5.5s, if he wins every fight with it) (judgment)
+- **Buy against them:** Spirit Resilience (goo and ball are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (barrier on each ball stun window, best on Seven), Rebuttal (for Wraith and Seven, parry the ground fist), Dispel Magic (clears the goo slows), Unstoppable (ignore ball stuns for 5.5s, if he wins every fight with it) (judgment)
 - **Do not:** shoot the cube. Look away, hit someone else, come back when it breaks after 3 to 4 seconds.
-- **Note for Haze:** Even, slightly good. Save Bullet Dance for after the cube. Haze wins 58.3%, +0.3 vs expected (stats).
-- **Note for Wraith:** Even. He bounces your target away with the punch, so Telekinesis after it. Wraith wins 49.9%, -0.2 vs expected (stats).
+- **Note for Haze:** Good. Save Bullet Dance for after the cube. Haze wins 58.3%, +0.3 vs expected (stats).
+- **Note for Wraith:** Good. He bounces your target away with the punch, so Telekinesis after it. Wraith wins 49.9%, -0.2 vs expected (stats).
 - **Note for Seven:** Good. The ball cannot be stunned easily, but it cannot reach you behind cover. Ult when it ends. Seven wins 60.5%, +0.6 vs expected (stats).
 
 ## Abilities
@@ -66,20 +66,20 @@ Morph into a large goo ball that deals damage and stuns enemies on impact. The b
 - His punch can be parried, which cancels damage and shove. Do not punch a cube: a good player drops it and parries you. Cursed Relic breaks the cube. (source: Paz, 2026-12-11)
 - He does not kill alone. Do not spend your ult on him. (judgment)
 
-**As Haze** (58.3% wins, +0.3 vs expected; same lane 58.5%, +0.4) (stats)
+**As Haze** (Good: 58.3% wins, +0.3 vs expected; same lane 58.5%, +0.4) (stats)
 
-- Slightly good (+0.3), 58%. Do not dance on somebody who can be cubed: wait until it is used.
+- Slightly better than your usual (+0.3), 58%. Do not dance on somebody who can be cubed: wait until it is used.
 - Dagger the friend he wants to save. He cannot cube himself and somebody else.
 - Build choice: Silence Wave path if he saves people every fight (no cube, no punch), plain gun path otherwise. Unstoppable against the ball. (judgment)
 
-**As Wraith** (49.9% wins, -0.2 vs expected; same lane 50.1%, +0.0) (stats)
+**As Wraith** (Good: 49.9% wins, -0.2 vs expected; same lane 50.1%, +0.0) (stats)
 
 - As expected (50%). He has the cube again long before your lift is back, so lift right after he used it.
 - Your range beats him, he needs 5 to 10 metres. (judgment)
 
-**As Seven** (60.5% wins, +0.6 vs expected; same lane 60.1%, +0.2) (stats)
+**As Seven** (Good: 60.5% wins, +0.6 vs expected; same lane 60.1%, +0.2) (stats)
 
-- Good (+0.6), 60%. The ball stuns for half a second and that is enough to end your cloud: a railing or roof keeps him away.
+- Better than your usual (+0.6), 60%. The ball stuns for half a second and that is enough to end your cloud: a railing or roof keeps him away.
 - A cubed enemy takes nothing from Storm Cloud but will come out into it. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

@@ -8,11 +8,11 @@
 - **Escape:** Flight for 13s (23s upgraded). While flying she is out of melee and shotgun range.
 - **Dangerous when:** You are under half health in an open sightline anywhere on the map. Her charges refill every 55 seconds, 40 upgraded. (judgment, stats)
 - **Weak to:** Pull her down, burst from the air, or walls between you. 715 health and only 30 more per level. (judgment)
-- **Buy against them:** Slowing Hex (for Haze, before she takes off, it does not end a flight that runs), Fortitude (for Haze and Wraith, keeps you above half health where the snipe is weak), Spirit Shielding (for Wraith and Seven, barrier after a snipe), Spirit Resilience (snipe and crow are spirit), Spellbreaker (late, 65% off the snipe) (judgment)
+- **Buy against them:** Slowing Hex (for Haze, before she takes off, it does not end a flight that runs), Fortitude (keeps you above half health where the snipe is weak), Spirit Shielding (for Wraith and Seven, barrier after a snipe), Spirit Resilience (snipe and crow are spirit; for Seven only with a second spirit hero on their team), Spellbreaker (late, 65% off the snipe) (judgment)
 - **Do not:** walk home through the open at half health while she is alive. Break line of sight first.
-- **Note for Haze:** Even. She flies above Bullet Dance, but a Sleep Dagger that hits ends her flight. Dagger, let her fall, shoot. Haze wins 55.1%, -0.4 vs expected (stats).
-- **Note for Wraith:** Even. You are one of the few who can shoot her in the sky. Do it with Full Auto. Wraith wins 47.6%, +0.1 vs expected (stats).
-- **Note for Seven:** About 1 point worse. Storm Cloud reaches her, but she outranges it. Hide after ulting. Seven wins 56.4%, -1.0 vs expected (stats).
+- **Note for Haze:** Normal. She flies above Bullet Dance, but a Sleep Dagger that hits ends her flight. Dagger, let her fall, shoot. Haze wins 55.1%, -0.4 vs expected (stats).
+- **Note for Wraith:** Normal. You are one of the few who can shoot her in the sky. Do it with Full Auto. Wraith wins 47.6%, +0.1 vs expected (stats).
+- **Note for Seven:** Normal, counters you a bit. Storm Cloud reaches her, but she outranges it. Hide after ulting. Seven wins 56.4%, -1.0 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Use your scoped rifle to fire a powerful shot over long distances. Deal only par
 - Play forward early and take her camps and boxes. Later she carries Dispel Magic or Counterspell, so one Knockdown is not enough. (source: Paz, 2026-12-11)
 - Slowing Hex before take-off keeps her on the ground, but it does not end a flight that already runs. Once she is up: Sleep Dagger, any stun, or Knockdown (it tests badly on Haze, Wraith and Seven, so leave it to a teammate). (judgment)
 
-**As Haze** (55.1% wins, -0.4 vs expected; same lane 55.3%, -0.2) (stats)
+**As Haze** (Normal: 55.1% wins, -0.4 vs expected; same lane 55.3%, -0.2) (stats)
 
-- Slightly bad (-0.4). She floats above Bullet Dance.
+- Slightly worse than your usual (-0.4). She floats above Bullet Dance.
 - High-Velocity Rounds from the aim group, and shoot at her early in the flight.
 - Build choice: Slowing Hex path. Throw it before she takes off, in the air your dagger is what ends the flight. On the ground she is a free kill in Smoke Bomb. (judgment)
 
-**As Wraith** (47.6% wins, +0.1 vs expected; same lane 48.1%, +0.6) (stats)
+**As Wraith** (Normal: 47.6% wins, +0.1 vs expected; same lane 48.1%, +0.6) (stats)
 
 - As expected (48%), good in lane (+0.6). Your gun reaches her, your cards too.
 - Telekinesis works only close, so get her when she lands. (judgment)
 
-**As Seven** (56.4% wins, -1.0 vs expected; same lane 56.1%, -1.2) (stats)
+**As Seven** (Normal, counters you a bit: 56.4% wins, -1.0 vs expected; same lane 56.1%, -1.2) (stats)
 
-- Slightly bad (-1.0, lane -1.2). She sees the cloud from far away and snipes you in it.
+- Slightly worse than your usual (-1.0, lane -1.2). She sees the cloud from far away and snipes you in it.
 - Cast with a wall between you and her. The cloud reaches her at 30 metres, not at 60.
 - Spirit Shielding then Spellbreaker: the shot is one big spirit hit. (judgment)
 

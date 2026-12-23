@@ -8,11 +8,11 @@
 - **Escape:** Granny Long Legs: 5 metres a second faster (7.5 upgraded), huge jumps, 25% debuff resist for 10 seconds.
 - **Dangerous when:** Close fights from about minute 14 to 35, once Torment Pulse and Radiant Regeneration (18) are in. Her ult needs up to 4 seconds on you to reach full damage. (judgment, stats)
 - **Weak to:** Range. Snipers and long poke beat her. Her ult is a 6.5 second channel you can walk away from or interrupt. (judgment)
-- **Buy against them:** Spirit Resilience (almost everything she adds is spirit damage), Enchanter's Emblem (the cheap version early), Dispel Magic (clears brew burn and silence, and the bread before the pigeon), Indomitable (late, stops the silence or the pigeon by itself), Reactive Barrier (325 barrier when the silence lands, best on Seven) (judgment)
+- **Buy against them:** Spirit Resilience (almost everything she adds is spirit damage; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Dispel Magic (clears brew burn and silence, and the bread before the pigeon), Indomitable (late, stops the silence or the pigeon by itself), Reactive Barrier (325 barrier when the silence lands, best on Seven) (judgment)
 - **Do not:** stand in front of her while she throws bread. Break line of sight or get 20 metres away. Do not melee her while the bench is up.
-- **Note for Haze:** Sleep Dagger does not stop her channel, so sleep her before it or kill her in it. Dodge the thread before you commit: it steals your spirit and powers her gun. Haze wins 50.8%, -0.4 vs expected (stats).
-- **Note for Wraith:** Stay just past 20 metres (25 once her ult is upgraded), where her kick, stomp and tea cannot reach. You lose a little gun damage there. Wraith wins 43.6%, +0.4 vs expected (stats).
-- **Note for Seven:** Static Charge stuns her out of Feed The Birds if you put it on early. Losing spirit to her thread hurts you most, so sidestep it. Seven wins 53.0%, -0.1 vs expected (stats).
+- **Note for Haze:** Hard. Sleep Dagger does not stop her channel, so sleep her before it or kill her in it. Dodge the thread before you commit: it steals your spirit and powers her gun. Haze wins 50.8%, -0.4 vs expected (stats).
+- **Note for Wraith:** Uphill. Stay just past 20 metres (25 once her ult is upgraded), where her kick, stomp and tea cannot reach. You lose a little gun damage there. Wraith wins 43.6%, +0.4 vs expected (stats).
+- **Note for Seven:** Uphill. Static Charge stuns her out of Feed The Birds if you put it on early. Losing spirit to her thread hurts you most, so sidestep it. Seven wins 53.0%, -0.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,22 +66,22 @@ Cover targets in front of you with bread, adding a stacking slow . When the chan
 - Her lane is her weakest time. Dodge the thread and she hardly does damage. She takes 4% more bullet damage at the start, so strong guns suit this fight. Stun her early in the ult, before the bread adds up. (source: Paz, 2026-12-11)
 - Snipers are her real counters: Vindicta, Grey Talon and Celeste do better than expected. (judgment)
 
-**As Haze** (50.8% wins, -0.4 vs expected; same lane 50.8%, -0.4) (stats)
+**As Haze** (Hard: 50.8% wins, -0.4 vs expected; same lane 50.8%, -0.4) (stats)
 
-- Slightly bad. You have to come close, and close is where she kicks, stomps and brews.
+- Slightly worse than your usual. You have to come close, and close is where she kicks, stomps and brews.
 - Sleep Dagger does not stop the bread. Sleep her before she starts, or kill her: 740 health is not much for a full magazine.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It blocks thread, bench and brew for 3 seconds, but it does not stop bread that is already flying.
 - More than half of Babas own Reactive Barrier by minute 15. Your dagger triggers it, so expect 325 extra health after the sleep. (judgment)
 
-**As Wraith** (43.6% wins, +0.4 vs expected; same lane 44.1%, +0.8) (stats)
+**As Wraith** (Uphill: 43.6% wins, +0.4 vs expected; same lane 44.1%, +0.8) (stats)
 
 - Better than expected (+0.4, lane +0.8). Your range beats hers, and she wants to walk at you.
 - Hold Telekinesis for the bench: lift her when she arrives, then teleport away. Or use it to end the bread: a lift stops her.
 - Losing spirit power to the thread weakens your cards, so move sideways right after you throw one. (judgment)
 
-**As Seven** (53.0% wins, -0.1 vs expected; same lane 53.2%, +0.1) (stats)
+**As Seven** (Uphill: 53.0% wins, -0.1 vs expected; same lane 53.2%, +0.1) (stats)
 
-- Even. The thread steals spirit, which all your damage uses. Watch for the line on the ground and step off it.
+- As expected. The thread steals spirit, which all your damage uses. Watch for the line on the ground and step off it.
 - Do not cast Storm Cloud inside 25 metres while her ult is up. The hex ends the channel.
 - Your own cloud beats her bread if you start from high ground out of her cone. (judgment)
 

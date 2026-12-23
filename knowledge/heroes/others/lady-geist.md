@@ -8,11 +8,11 @@
 - **Escape:** None. She survives by draining. 830 starting health.
 - **Dangerous when:** You are healthy, she is at 20%, and she is within 5.5 metres with Soul Exchange up. Peaks at 25 to 35 minutes with Escalating Exposure and Mystic Reverb. (judgment, stats)
 - **Weak to:** Heal reduction, breaking her line of sight during the drain, and long games. (judgment)
-- **Buy against them:** Inhibitor (for Haze, a proven gain here: 40% less healing and 30% less damage), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (all spirit damage), Silencer (late for Haze and Wraith, a silenced Geist cannot swap) (judgment)
+- **Buy against them:** Inhibitor (for Haze, a proven gain here: 40% less healing and 30% less damage), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (all spirit damage; for Seven only with a second spirit hero on their team), Silencer (late for Haze and Wraith, a silenced Geist cannot swap) (judgment)
 - **Do not:** duel her at close range while she is low. That is when she swaps. Finish from more than 6 metres away.
-- **Note for Haze:** Sleep her when she starts the drain, then shoot her down before she can start again. Burst beats her, slow trading does not. Haze wins 52.4%, +0.5 vs expected (stats).
-- **Note for Wraith:** Lift her with Telekinesis as soon as she is low, before the swap, and finish from range. Wraith wins 43.8%, -0.1 vs expected (stats).
-- **Note for Seven:** Stun her with Static Charge as she walks in for the swap. Start Storm Cloud from more than 25 metres, her upgraded silence reaches that far. It cannot end a cloud that already runs. Seven wins 53.4%, -0.4 vs expected (stats).
+- **Note for Haze:** Uphill. Sleep her when she starts the drain, then shoot her down before she can start again. Burst beats her, slow trading does not. Haze wins 52.4%, +0.5 vs expected (stats).
+- **Note for Wraith:** Uphill. Lift her with Telekinesis as soon as she is low, before the swap, and finish from range. Wraith wins 43.8%, -0.1 vs expected (stats).
+- **Note for Seven:** Uphill. Stun her with Static Charge as she walks in for the swap. Start Storm Cloud from more than 25 metres, her upgraded silence reaches that far. It cannot end a cloud that already runs. Seven wins 53.4%, -0.4 vs expected (stats).
 
 ## Abilities
 
@@ -66,21 +66,21 @@ Swaps health levels with an enemy target. There is a minimum health percentage t
 - The eye under her portrait shows that the ult is ready. A low Geist who runs at you in the open wants to swap health: shoot her on the way in, or silence her. (source: Paz, 2026-12-11)
 - Shiv, Baba, Kelvin, Paige and Haze do best against her. (judgment)
 
-**As Haze** (52.4% wins, +0.5 vs expected; same lane 52.2%, +0.3) (stats)
+**As Haze** (Uphill: 52.4% wins, +0.5 vs expected; same lane 52.2%, +0.3) (stats)
 
-- A good matchup. Sleep her during the drain, then shoot from range. She has no way to hide from Fixation.
+- Better than your usual. Sleep her during the drain, then shoot from range. She has no way to hide from Fixation.
 - Never finish her with Bullet Dance at point blank while her ult is ready: 5.5 metres is exactly where you would be standing.
 - Inhibitor does clearly better than usual here (+1.2, stats). Spellbreaker (+1.1) looks good too, a hint. The build's author also names her as a reason for the Silence Wave path. (judgment)
 
-**As Wraith** (43.8% wins, -0.1 vs expected; same lane 43.8%, -0.1) (stats)
+**As Wraith** (Uphill: 43.8% wins, -0.1 vs expected; same lane 43.8%, -0.1) (stats)
 
 - As expected. Fight at 25 metres or more: bombs and drain do not reach.
 - Lift her when she is at a third of her health and walking in. She is helpless in the air and the swap needs her on you.
 - No Metal Skin here: she does spirit damage. Toxic Bullets and Spirit Resilience instead. (judgment)
 
-**As Seven** (53.4% wins, -0.4 vs expected; same lane 53.3%, -0.5) (stats)
+**As Seven** (Uphill: 53.4% wins, -0.4 vs expected; same lane 53.3%, -0.5) (stats)
 
-- Slightly bad. She silences 25 metres around her, and that blocks casting. It does not stop a cloud that is already running.
+- Slightly worse than your usual. She silences 25 metres around her, and that blocks casting. It does not stop a cloud that is already running.
 - Healbane early: your build's author names her too. No Metal Skin and no Disarming Hex, her gun is not the problem.
 - Static Charge as she comes for the swap. If she takes your health bar anyway, back off and let Infuser and lifesteal bring you back. (judgment)
 

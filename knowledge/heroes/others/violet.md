@@ -8,11 +8,11 @@
 - **Escape:** Flow State brush ride, 20 metres a second. Ink walls block bullets.
 - **Dangerous when:** Early to mid. She wins 53% of games under 25 minutes. Each finished sketch gives permanent stats. (judgment, stats)
 - **Weak to:** Breaking line of sight for half a second kills the sketch. Ink walls break to a heavy melee. (judgment)
-- **Buy against them:** Dispel Magic (clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
+- **Buy against them:** Dispel Magic (clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
 - **Do not:** stand in her sight for 2.6 seconds. In the ult circle, either stay in and fight or leave after 6 seconds, do not run out silenced.
-- **Note for Haze:** Even. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
-- **Note for Wraith:** Even. Your bullets are blocked by ink walls, so angle around them. Wraith wins 47.4%, +0.0 vs expected (stats).
-- **Note for Seven:** Even. Hide behind a corner when she starts drawing. The stun ends your cloud. Seven wins 56.8%, -0.5 vs expected (stats).
+- **Note for Haze:** Normal. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
+- **Note for Wraith:** Normal. Your bullets are blocked by ink walls, so angle around them. Wraith wins 47.4%, +0.0 vs expected (stats).
+- **Note for Seven:** Normal. Hide behind a corner when she starts drawing. The stun ends your cloud. Seven wins 56.8%, -0.5 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Create a circular display of ink that blocks vision and grants allies Spirit. En
 - Keep one stamina bar for the sketch. She wants her ring on the Rift or the Mid-Boss, so look for her before those timers. (source: Paz, 2026-12-11)
 - The brush has a cooldown of 23 seconds (17), but any other ability makes it ready again, so do not count on it being gone. She has 675 health. (judgment)
 
-**As Haze** (54.9% wins, -0.5 vs expected; same lane 54.7%, -0.7) (stats)
+**As Haze** (Normal: 54.9% wins, -0.5 vs expected; same lane 54.7%, -0.7) (stats)
 
-- Slightly bad (-0.5, lane -0.7), 55%. Her drawing punishes you for standing and shooting.
+- Slightly worse than your usual (-0.5, lane -0.7), 55%. Her drawing punishes you for standing and shooting.
 - Smoke Bomb hides you from the pencil beyond 18 metres.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It stops pencil, brush and ring. (judgment)
 
-**As Wraith** (47.4% wins, +0.0 vs expected; same lane 47.3%, -0.1) (stats)
+**As Wraith** (Normal: 47.4% wins, +0.0 vs expected; same lane 47.3%, -0.1) (stats)
 
 - As expected (47%). Move while you shoot. Ink walls stop your cards too, so angle them.
 - Lift her during the drawing. She has to look at you to finish. (judgment)
 
-**As Seven** (56.8% wins, -0.5 vs expected; same lane 56.6%, -0.7) (stats)
+**As Seven** (Normal: 56.8% wins, -0.5 vs expected; same lane 56.6%, -0.7) (stats)
 
-- Slightly bad (-0.5, lane -0.7), 57%. You stand still in the cloud, a perfect model.
+- Slightly worse than your usual (-0.5, lane -0.7), 57%. You stand still in the cloud, a perfect model.
 - Cloud her ring from outside: they cannot see you. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

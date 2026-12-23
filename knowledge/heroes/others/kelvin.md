@@ -8,11 +8,11 @@
 - **Escape:** Ice Path for 8 seconds with 60% slow resist, and the dome itself.
 - **Dangerous when:** He domes his carry on top of you, or you two are locked in with him. Better in long games. (judgment, stats)
 - **Weak to:** Haze and other gun carries. Being shot off his ice road. (judgment)
-- **Buy against them:** Enduring Speed (25% slow resist and speed for Haze and Wraith, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Dispel Magic (clears the slow and fire rate cut) (judgment)
+- **Buy against them:** Enduring Speed (for Wraith, 25% slow resist and speed, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Dispel Magic (clears the slow and fire rate cut) (judgment)
 - **Do not:** keep hitting someone inside the dome from outside. It blocks everything. Take the free 5 seconds to fight the ones who are out.
-- **Note for Haze:** One of your two best matchups, and your best lane. Get in the dome with him and Bullet Dance, best before his second ult upgrade. Haze wins 56.8%, +1.4 vs expected (stats).
-- **Note for Wraith:** Good. Shoot him off the ice road, and never chase along it. Wraith wins 47.9%, +0.5 vs expected (stats).
-- **Note for Seven:** The dome blocks your Storm Cloud. Wait it out or catch them outside. Seven wins 57.5%, +0.2 vs expected (stats).
+- **Note for Haze:** Good, you counter them. One of the two you counter most, and your best lane. Get in the dome with him and Bullet Dance, best before his second ult upgrade. Haze wins 56.8%, +1.4 vs expected (stats).
+- **Note for Wraith:** Normal, better than expected. Shoot him off the ice road, and never chase along it. Wraith wins 47.9%, +0.5 vs expected (stats).
+- **Note for Seven:** Normal. The dome blocks your Storm Cloud. Wait it out or catch them outside. Seven wins 57.5%, +0.2 vs expected (stats).
 
 ## Abilities
 
@@ -66,21 +66,21 @@ Target yourself or a Hero to freeze the air and create an impenetrable dome arou
 - Trade with him when the beam is on cooldown. A maxed Pocket ult turns the healing in his dome off. (source: Paz, 2026-12-11)
 - Fight early. Few heroes are weaker before minute 25. (judgment)
 
-**As Haze** (56.8% wins, +1.4 vs expected; same lane 57.7%, +2.3) (stats)
+**As Haze** (Good, you counter them: 56.8% wins, +1.4 vs expected; same lane 57.7%, +2.3) (stats)
 
 - With Shiv your best matchup, and the best lane you have (+2.3). He is large, slow and close.
 - Get inside the dome and dance. Nobody can come to help him. Best before his second ult upgrade, after it you shoot 20% slower inside.
 - The beam slows your shooting by almost half when upgraded. Break sight or step out of its 25 metres. Sleep Dagger does not end the beam (source: game files, December 2026).
 - Build choice: gun path without extras. Win the lane and take his tower. (judgment)
 
-**As Wraith** (47.9% wins, +0.5 vs expected; same lane 48.5%, +1.1) (stats)
+**As Wraith** (Normal, better than expected: 47.9% wins, +0.5 vs expected; same lane 48.5%, +1.1) (stats)
 
-- Good (+0.5, lane +1.1). Out-range the beam: more than 25 metres.
+- Better than your usual (+0.5, lane +1.1). Out-range the beam: more than 25 metres.
 - Teleport does not pass the dome wall (not tested). Decide before it closes. (judgment)
 
-**As Seven** (57.5% wins, +0.2 vs expected; same lane 58.5%, +1.2) (stats)
+**As Seven** (Normal: 57.5% wins, +0.2 vs expected; same lane 58.5%, +1.2) (stats)
 
-- Even overall, very good in lane (+1.2). Storm Cloud does not go through the dome.
+- As expected overall, very good in lane (+1.2). Storm Cloud does not go through the dome.
 - Healbane first, then Spirit Burn, for the dome healing. Mystic Slow does little: he is slow already and stands still in his dome.
 - Save your ult for after the dome. (judgment)
 

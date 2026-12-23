@@ -8,11 +8,11 @@
 - **Escape:** Among the best. Cat form is 30% to 65% faster (105% upgraded) and hides her on the minimap. Return to Shadows makes her untargetable for 3s.
 - **Dangerous when:** You are alone and under 60% health. She gets 200 bonus souls per slash kill (second upgrade), so feeding her snowballs. (judgment, stats)
 - **Weak to:** Being stunned before she ults, crowds, and being hit in cat form (it resets the speed and stops it for 6s). (judgment)
-- **Buy against them:** Spirit Shielding (for Wraith and Seven, barrier when her burst lands), Slowing Hex (for Haze, stops her dash, cat form and ult), Enchanter's Emblem (for Haze and Seven early, cheap spirit resist), Spirit Resilience (bombs and ult are spirit), Spellbreaker (late, 65% off one ult hit) (judgment)
+- **Buy against them:** Spirit Shielding (for Wraith, barrier when her burst lands, then Spellbreaker), Slowing Hex (for Haze, stops her dash, cat form and ult), Enchanter's Emblem (for Haze in lane, cheap spirit resist), Spirit Resilience (bombs and ult are spirit; for Seven only with a second spirit hero on their team), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** chase the cat. Step 8 metres away from where she vanished, then hit her when she comes back after 3s.
-- **Note for Haze:** Bad matchup in the numbers (about 1 point worse than normal). She finds you when you flank. Keep Sleep Dagger for her first slash. Haze wins 54.0%, -1.0 vs expected (stats).
-- **Note for Wraith:** Fight her next to teammates. Telekinesis works only before she turns to shadow. Wraith wins 46.7%, -0.3 vs expected (stats).
-- **Note for Seven:** Slightly bad. Drop Static Charge on her as soon as she shows, and keep moving until it pops. Seven wins 56.6%, -0.3 vs expected (stats).
+- **Note for Haze:** Normal, counters you a bit. She finds you when you flank. Keep Sleep Dagger for her first slash. Haze wins 54.0%, -1.0 vs expected (stats).
+- **Note for Wraith:** Normal. Fight her next to teammates. Telekinesis works only before she turns to shadow. Wraith wins 46.7%, -0.3 vs expected (stats).
+- **Note for Seven:** Normal. Drop Static Charge on her as soon as she shows, and keep moving until it pops. Seven wins 56.6%, -0.3 vs expected (stats).
 
 ## Abilities
 
@@ -66,21 +66,21 @@ Instantly turn to shadows, becoming untargetable, gaining bonus move speed, and 
 - Listen for paws. A trail of broken boxes on your side of the map means she was there a moment ago. (source: Paz, 2026-12-11)
 - Deadman Danny, Silver, Billy and Victor beat her because they do not die in one combo. (judgment)
 
-**As Haze** (54.0% wins, -1.0 vs expected; same lane 53.8%, -1.2) (stats)
+**As Haze** (Normal, counters you a bit: 54.0% wins, -1.0 vs expected; same lane 53.8%, -1.2) (stats)
 
-- One of your worst (-1.0, lane -1.2). She finds you in the same dark corners you use.
+- One of those who counter you most (-1.0, lane -1.2). She finds you in the same dark corners you use.
 - Shoot at any cat, even far away. It breaks her speed.
 - Sleep Dagger on arrival. She is asleep before the second slash, then your team or your gun finishes.
 - Build choice: Slowing Hex path, the build's author names Calico first. It blocks slash and ult movement. (judgment)
 
-**As Wraith** (46.7% wins, -0.3 vs expected; same lane 46.3%, -0.7) (stats)
+**As Wraith** (Normal: 46.7% wins, -0.3 vs expected; same lane 46.3%, -0.7) (stats)
 
-- Slightly bad (-0.3, lane -0.7). Spirit Shielding early if she is on your lane, Spellbreaker later.
+- Slightly worse than your usual (-0.3, lane -0.7). Spirit Shielding early if she is on your lane, Spellbreaker later.
 - Telekinesis the moment she lands on you. If you save it for later she is already a shadow. (judgment)
 
-**As Seven** (56.6% wins, -0.3 vs expected; same lane 56.2%, -0.7) (stats)
+**As Seven** (Normal: 56.6% wins, -0.3 vs expected; same lane 56.2%, -0.7) (stats)
 
-- Slightly bad in lane (-0.7). Static Charge takes 3.5 seconds, and she stays about that long, so cast it at once.
+- Slightly worse than your usual in lane (-0.7). Static Charge takes 3.5 seconds, and she stays about that long, so cast it at once.
 - Storm Cloud does nothing while she is untouchable. Do not cast it only for her.
 - Spirit Shielding from the lane options, then Spirit Resilience. She has no stun, so Reactive Barrier does nothing. (judgment)
 

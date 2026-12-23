@@ -10,8 +10,8 @@
 - **Weak to:** Kiting the wolf for 15 seconds. In wolf form headshots hurt her 20% more. Then she is a slow shotgun user with 2 stamina. (judgment)
 - **Buy against them:** Battle Vest (her human form is all shotgun), Rebuttal (for Wraith and Seven, parry the wolf, she is a melee hero then), Bullet Resilience (only if she is fed), Fortitude (for Haze and Wraith, more health than one Slam Fire takes), Cheat Death (for Wraith late, outlasts part of the wolf) (judgment)
 - **Do not:** leave her at 20% health and turn away. That is when she transforms by herself and heals.
-- **Note for Haze:** Slightly bad. Do not duel the wolf, sleep it and leave, 15 seconds is short. Haze wins 56.4%, -0.7 vs expected (stats).
-- **Note for Wraith:** Even. The bola blocks Project Mind, so teleport before she throws or after 2 seconds. Wraith wins 48.7%, -0.4 vs expected (stats).
+- **Note for Haze:** Normal. Do not duel the wolf, sleep it and leave, 15 seconds is short. Haze wins 56.4%, -0.7 vs expected (stats).
+- **Note for Wraith:** Normal. The bola blocks Project Mind, so teleport before she throws or after 2 seconds. Wraith wins 48.7%, -0.4 vs expected (stats).
 - **Note for Seven:** Good. Static Charge in her face when she leaps, then walk away. Seven wins 59.4%, +0.5 vs expected (stats).
 
 ## Abilities
@@ -105,21 +105,21 @@ Leap through the air before landing, dealing melee damage and applying slow to n
 - She becomes a wolf faster by dealing damage, so Rusted Barrel and Disarming Hex slow that down. Go in when Slam Fire and her stamina are used. (source: Paz, 2026-12-11)
 - As a human she has 2 stamina and 7 bullets. Go in after a reload. (judgment)
 
-**As Haze** (56.4% wins, -0.7 vs expected; same lane 56.2%, -0.9) (stats)
+**As Haze** (Normal: 56.4% wins, -0.7 vs expected; same lane 56.2%, -0.9) (stats)
 
-- Slightly bad (-0.7, lane -0.9). Her best range is your best range.
+- Slightly worse than your usual (-0.7, lane -0.9). Her best range is your best range.
 - Dagger the wolf and leave: 2.75 of her 15 seconds are gone. Battle Vest for the shotgun.
 - Your headshots against the wolf count more, and Bullet Dance has perfect accuracy but aims at the body. Shoot by hand if you can.
 - Build choice: Slowing Hex path if this hero is your main problem, plain otherwise. It stops her kick and, as a wolf, Mauling Leap. Crushing Leap is not named, so expect that one (source: deadlock.wiki, 2026-12-24).
 
-**As Wraith** (48.7% wins, -0.4 vs expected; same lane 48.7%, -0.4) (stats)
+**As Wraith** (Normal: 48.7% wins, -0.4 vs expected; same lane 48.7%, -0.4) (stats)
 
-- Slightly bad (-0.4). Shoot from far, she falls off after 17 metres.
+- Slightly worse than your usual (-0.4). Shoot from far, she falls off after 17 metres.
 - Battle Vest for the shotgun, Telekinesis for the wolf. (judgment)
 
-**As Seven** (59.4% wins, +0.5 vs expected; same lane 59.5%, +0.5) (stats)
+**As Seven** (Good: 59.4% wins, +0.5 vs expected; same lane 59.5%, +0.5) (stats)
 
-- Good (+0.5). She has to come to you, and you win slow fights.
+- Better than your usual (+0.5). She has to come to you, and you win slow fights.
 - Battle Vest in lane. Rebuttal works against claws and kicks.
 - As a wolf she disarms and can stun with a leap: cast the cloud when she is human, or have Indomitable ready. (judgment)
 

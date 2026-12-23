@@ -8,11 +8,11 @@
 - **Escape:** Doorway every 45 seconds, links two points up to 65 metres apart.
 - **Dangerous when:** Doors next to you that open behind your team. Carts near walls. Late, when the late check-out penalty stuns you for 1.5s. (judgment, stats)
 - **Weak to:** Close pressure. The ult only reaches 7 metres with a 1 second cast, and his gun holds 8 shots. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Wraith and Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness, drops you off the cart), Indomitable (late, he cannot take you to the hotel) (judgment)
+- **Buy against them:** Reactive Barrier (325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness, drops you off the cart), Indomitable (late, he cannot take you to the hotel) (judgment)
 - **Do not:** wait in the hotel. Run straight for the elevator exit. And do not chase through a door without checking who is on the other side.
-- **Note for Haze:** Even to slightly bad. The bell spoils aim, but Bullet Dance has perfect accuracy, so use that. Haze wins 58.3%, -0.6 vs expected (stats).
-- **Note for Wraith:** Even. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).
-- **Note for Seven:** Even. The hotel ends the cloud, the cart only when it is maxed and hits a wall. Cast away from walls. Seven wins 60.3%, -0.3 vs expected (stats).
+- **Note for Haze:** Good. The bell spoils aim, but Bullet Dance has perfect accuracy, so use that. Haze wins 58.3%, -0.6 vs expected (stats).
+- **Note for Wraith:** Good. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).
+- **Note for Seven:** Good. The hotel ends the cloud, the cart only when it is maxed and hits a wall. Cast away from walls. Seven wins 60.3%, -0.3 vs expected (stats).
 
 ## Abilities
 
@@ -66,18 +66,18 @@ Send the target's physical body to be a guest at the Baroness Hotel. The guest i
 - Stay above him: the bell is harder to aim upward, and right after it he is open. If he takes a friend, silence him before the friend comes out. That works until his ult is maxed. (source: Paz, 2026-12-11)
 - A door that opens near you means a flank in two seconds. Turn around. (judgment)
 
-**As Haze** (58.3% wins, -0.6 vs expected; same lane 58.2%, -0.7) (stats)
+**As Haze** (Good: 58.3% wins, -0.6 vs expected; same lane 58.2%, -0.7) (stats)
 
-- Slightly bad (-0.6), 58%. The bell ruins aim, and Bullet Dance is the answer: perfect accuracy.
+- Slightly worse than your usual (-0.6), 58%. The bell ruins aim, and Bullet Dance is the answer: perfect accuracy.
 - If he takes you during Bullet Dance, the dance is gone. Dance when he is not within 10 metres.
 - Grit is in your lane group anyway and looks better than usual here (+1.7), a hint. Build choice: Silence Wave path if this hero is your main problem, plain otherwise. He cannot open a door when silenced. (judgment)
 
-**As Wraith** (50.7% wins, -0.2 vs expected; same lane 50.5%, -0.4) (stats)
+**As Wraith** (Good: 50.7% wins, -0.2 vs expected; same lane 50.5%, -0.4) (stats)
 
 - As expected (51%). Your range beats all he has. Do not chase through doors.
 - Lift him as he runs in for the hotel: he needs a full second. (judgment)
 
-**As Seven** (60.3% wins, -0.3 vs expected; same lane 60.3%, -0.4) (stats)
+**As Seven** (Good: 60.3% wins, -0.3 vs expected; same lane 60.3%, -0.4) (stats)
 
 - As expected (60%). The hotel ends the cloud, the cart only when it is maxed and hits a wall. Open ground, far from walls.
 - Reactive Barrier, then Indomitable. Spirit Shielding in lane. (judgment)

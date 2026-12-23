@@ -10,9 +10,9 @@
 - **Weak to:** Splitting the pair (the tether needs line of sight), and hitting her before she picks up: that locks the grab for 3.5s. In the air only a stun, sleep or root ends it. (judgment)
 - **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
 - **Do not:** shoot the statue. Keep moving for 3 seconds and save a dash, she follows you and the slam reaches 6 metres.
-- **Note for Haze:** Even. A Sleep Dagger that hits her in the air cancels Air Drop. Go for her partner, or for her after stone. Bullet Dance into stone is wasted. Haze wins 53.2%, -0.3 vs expected (stats).
-- **Note for Wraith:** Even. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).
-- **Note for Seven:** Even. Stone Form will stop Storm Cloud if she reaches you, so cast it from high ground. Seven wins 55.2%, -0.2 vs expected (stats).
+- **Note for Haze:** Uphill. A Sleep Dagger that hits her in the air cancels Air Drop. Go for her partner, or for her after stone. Bullet Dance into stone is wasted. Haze wins 53.2%, -0.3 vs expected (stats).
+- **Note for Wraith:** Uphill. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).
+- **Note for Seven:** Uphill. Stone Form will stop Storm Cloud if she reaches you, so cast it from high ground. Seven wins 55.2%, -0.2 vs expected (stats).
 
 ## Abilities
 
@@ -65,20 +65,20 @@ Grab an ally and take flight with them. Drop your ally to cause an explosion, de
 - If thorns clear a lane and you do not see her, she is already on her way somewhere else. Warn the team. Knocking her down in flight also makes her passenger late. (source: Paz, 2026-12-11)
 - Hit her with a bullet or a direct hit before she picks up (burn does not count). The grab is blocked for 3.5 seconds. In the air damage does not stop her, only a stun, sleep or root. (judgment)
 
-**As Haze** (53.2% wins, -0.3 vs expected; same lane 53.5%, -0.0) (stats)
+**As Haze** (Uphill: 53.2% wins, -0.3 vs expected; same lane 53.5%, -0.0) (stats)
 
-- Even, a hair below. Do not dance while she is stone, wait for the slam to miss.
+- As expected, a hair below. Do not dance while she is stone, wait for the slam to miss.
 - Dagger Ivy while she flies: sleep cancels Air Drop. On the ground dagger the partner and shoot her: they share healing but not sleep.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It hits both. (judgment)
 
-**As Wraith** (45.6% wins, +0.1 vs expected; same lane 45.4%, -0.1) (stats)
+**As Wraith** (Uphill: 45.6% wins, +0.1 vs expected; same lane 45.4%, -0.1) (stats)
 
-- Even. Telekinesis on the partner breaks the link by distance and height.
+- As expected. Telekinesis on the partner breaks the link by distance and height.
 - Toxic Bullets make the shared healing much smaller. (judgment)
 
-**As Seven** (55.2% wins, -0.2 vs expected; same lane 55.2%, -0.2) (stats)
+**As Seven** (Uphill: 55.2% wins, -0.2 vs expected; same lane 55.2%, -0.2) (stats)
 
-- Even. Her slam ends Storm Cloud, so take high ground where she has to fly to you.
+- As expected. Her slam ends Storm Cloud, so take high ground where she has to fly to you.
 - Healbane early. Spirit Burn on the partner later. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

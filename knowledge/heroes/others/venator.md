@@ -10,9 +10,9 @@
 - **Weak to:** Bullet resist, long range, and games that go past 25 minutes. He has no real escape. (judgment)
 - **Buy against them:** Battle Vest (he is mostly bullets, best early answer), Bullet Resilience (if he is fed), Dispel Magic (removes the trap root and burn), Reactive Barrier (barrier on trap or wall stun, best on Seven), Fortitude (for Haze and Wraith, keeps you out of stake range) (judgment)
 - **Do not:** lean on walls or dash through a dark doorway, that is where traps are.
-- **Note for Haze:** One of your bad matchups, about 1.2 worse than normal. Traps reveal you when you sneak. Take the open middle path and sleep him first. Haze wins 57.9%, -1.2 vs expected (stats).
-- **Note for Wraith:** Slightly bad. Trade at your longest range and never near a wall. Wraith wins 50.5%, -0.7 vs expected (stats).
-- **Note for Seven:** About 1 point worse than normal. Clear traps with the ball, then stun him. Seven wins 59.9%, -1.1 vs expected (stats).
+- **Note for Haze:** Good, counters you a bit. Traps reveal you when you sneak. Take the open middle path and sleep him first. Haze wins 57.9%, -1.2 vs expected (stats).
+- **Note for Wraith:** Good, slightly bad for you. Trade at your longest range and never near a wall. Wraith wins 50.5%, -0.7 vs expected (stats).
+- **Note for Seven:** Good, counters you a bit. Clear traps with the ball, then stun him. Seven wins 59.9%, -1.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Load your crossbow with 3 stakes, dealing massively increased weapon damage. The
 - His shotgun push is gone for 20 seconds after a miss. When the ult starts, run, or jump on him with a second person. Disarming Hex stops him from shooting it. (source: Paz, 2026-12-11)
 - Beyond 30 metres he is weak, and he has no jump. (judgment)
 
-**As Haze** (57.9% wins, -1.2 vs expected; same lane 57.8%, -1.3) (stats)
+**As Haze** (Good, counters you a bit: 57.9% wins, -1.2 vs expected; same lane 57.8%, -1.3) (stats)
 
-- One of your worst (-1.2, lane -1.3), you still win 58%. Traps show you in Smoke Bomb and he hits harder up close.
+- One of those who counter you most (-1.2, lane -1.3), you still win 58%. Traps show you in Smoke Bomb and he hits harder up close.
 - Lane: stand in the middle, trade only when Gutshot is on cooldown (20 seconds, 10 upgraded).
 - Build choice: normal gun path with Battle Vest from the anti-gun group. Late, Inhibitor: 30% less damage from the one you shoot. Walk away for the 15 seconds of his ult. (judgment)
 
-**As Wraith** (50.5% wins, -0.7 vs expected; same lane 50.6%, -0.6) (stats)
+**As Wraith** (Good, slightly bad for you: 50.5% wins, -0.7 vs expected; same lane 50.6%, -0.6) (stats)
 
-- Slightly bad (-0.7), 51%. Range is on your side after lane.
+- Slightly worse than your usual (-0.7), 51%. Range is on your side after lane.
 - Battle Vest first, Cheat Death late. Lift him when he loads the stakes: it costs him part of the 15 seconds. (judgment)
 
-**As Seven** (59.9% wins, -1.1 vs expected; same lane 60.2%, -0.8) (stats)
+**As Seven** (Good, counters you a bit: 59.9% wins, -1.1 vs expected; same lane 60.2%, -0.8) (stats)
 
-- Slightly bad (-1.1), 60%. Your build's author wants Debuff Reducer or Reactive Barrier for the wall stun.
+- Slightly worse than your usual (-1.1), 60%. Your build's author wants Debuff Reducer or Reactive Barrier for the wall stun.
 - Battle Vest in lane, Reactive Barrier, then Indomitable. Knockdown is wasted on someone who never leaves the ground.
 - Cast the cloud with nothing behind you for 7 metres. (judgment)
 

@@ -8,11 +8,11 @@
 - **Escape:** Grapple 23 metres to a target. Not an escape without a target.
 - **Dangerous when:** Shadow Transformation: 5 to 8 seconds immune to stuns, 60% faster abilities, 30% to 60% resist. Spirit Snatch comes around minute 15. (judgment, stats)
 - **Weak to:** Kiting the 5 seconds of ult. The 1.4 second Power Slash charge is easy to see and step away from. (judgment)
-- **Buy against them:** Spirit Resilience (slashes are spirit), Spellbreaker (late, 65% off Power Slash), Rebuttal (for Wraith and Seven, she melees after every grapple), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Spirit Resilience (slashes are spirit, Spellbreaker later; for Seven only with a second spirit hero on their team), Silence Wave (for Haze, thrown before the slash or the ult), Rebuttal (for Wraith and Seven, she melees after every grapple), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** use stuns or sleep in her ult, they do nothing. Run, then fight when she turns back.
-- **Note for Haze:** Even. Sleep her before she glows, never after. Fire rate cut ruins Bullet Dance, so wait 4s. Haze wins 56.7%, -0.2 vs expected (stats).
-- **Note for Wraith:** Even. Teleport the moment she transforms. That is 5 seconds gone. Wraith wins 48.9%, -0.0 vs expected (stats).
-- **Note for Seven:** Even. She will reach you in the cloud. Ult when her transformation has ended. Seven wins 58.9%, +0.1 vs expected (stats).
+- **Note for Haze:** Good. Sleep her before she glows, never after. Fire rate cut ruins Bullet Dance, so wait 4s. Haze wins 56.7%, -0.2 vs expected (stats).
+- **Note for Wraith:** Normal. Teleport the moment she transforms. That is 5 seconds gone. Wraith wins 48.9%, -0.0 vs expected (stats).
+- **Note for Seven:** Good. She will reach you in the cloud. Ult when her transformation has ended. Seven wins 58.9%, +0.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,18 +66,18 @@ Become infused with Yamato's shadow soul. After an initial invincible transforma
 - In lane, let the wave come to your tower and wait: many Yamatos lose patience and hook themselves in under it. Trade right after her cooldowns. She fades late. Then Cursed Relic, or Silence Wave when she is low, kills her before she can press the ult. (source: Paz, 2026-12-11)
 - Without a target in range she cannot escape. (judgment)
 
-**As Haze** (56.7% wins, -0.2 vs expected; same lane 56.4%, -0.5) (stats)
+**As Haze** (Good: 56.7% wins, -0.2 vs expected; same lane 56.4%, -0.5) (stats)
 
 - As expected (57%). Your build's author names her for the Silence Wave path: silence before the ult is worth a kill.
 - Bullets are weak against her when she charges. Dagger instead.
 - Save Bullet Dance for after her ult. During it she takes less and hits harder. (judgment)
 
-**As Wraith** (48.9% wins, -0.0 vs expected; same lane 48.5%, -0.4) (stats)
+**As Wraith** (Normal: 48.9% wins, -0.0 vs expected; same lane 48.5%, -0.4) (stats)
 
 - As expected (49%). Project Mind when she transforms, come back 5 seconds later.
 - Telekinesis before the ult, never in it. (judgment)
 
-**As Seven** (58.9% wins, +0.1 vs expected; same lane 59.0%, +0.2) (stats)
+**As Seven** (Good: 58.9% wins, +0.1 vs expected; same lane 59.0%, +0.2) (stats)
 
 - As expected (59%). She hooks to you in the cloud, and nothing in it slows her in the ult.
 - Cast after her transformation. Rebuttal is a cheap answer in lane.

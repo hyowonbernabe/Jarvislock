@@ -8,11 +8,11 @@
 - **Escape:** Vapors on herself. Otherwise soft: 695 health.
 - **Dangerous when:** Late in a fight behind a tanky ally, when she has 10 or more leeches. Leeches eat the time off your buffs. (judgment, stats)
 - **Weak to:** Heal reduction, being jumped, and turning around. She does 50% damage to people facing away. (judgment)
-- **Buy against them:** Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
+- **Buy against them:** Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit; for Seven only with a second spirit hero on their team) (judgment)
 - **Do not:** look at her during the ult. Turn your back, or step behind a wall. Do not blow your burst during vapors, hit when they end.
-- **Note for Haze:** Even. You can kill her fast. Sleep will not stop her ult, turning around will. Haze wins 53.6%, +0.0 vs expected (stats).
-- **Note for Wraith:** Even. Focus her first with Telekinesis, her team melts without her. Wraith wins 45.3%, -0.2 vs expected (stats).
-- **Note for Seven:** Even. Cast Storm Cloud with your back turned or from behind cover. Indomitable is your best late item here, it stops the fear. Seven wins 55.8%, +0.4 vs expected (stats).
+- **Note for Haze:** Uphill. You can kill her fast. Sleep will not stop her ult, turning around will. Haze wins 53.6%, +0.0 vs expected (stats).
+- **Note for Wraith:** Uphill. Focus her first with Telekinesis, her team melts without her. Wraith wins 45.3%, -0.2 vs expected (stats).
+- **Note for Seven:** Normal. Cast Storm Cloud with your back turned or from behind cover. Indomitable is your best late item here, it stops the fear. Seven wins 55.8%, +0.4 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Open your bag and reveal the horrors you carry inside, dealing spirit damage ove
 - In lane, carry a leech back behind your Guardian so that she cannot collect it. Rusted Barrel and Suppressor also cut her healing, because she heals by shooting. (source: Paz, 2026-12-11)
 - Healing reduction on her friend hurts her twice, because healing also clears the delayed damage. (judgment)
 
-**As Haze** (53.6% wins, +0.0 vs expected; same lane 53.7%, +0.2) (stats)
+**As Haze** (Uphill: 53.6% wins, +0.0 vs expected; same lane 53.7%, +0.2) (stats)
 
 - As expected (54%). She is soft and slow, one of the easier backline kills.
 - Smoke Bomb behind her is the best place there is: her ult only works in front.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It stops vapors and needles. Skip barrier items: leeches run your timed buffs out, and Reactive Barrier did worse than usual here (-1.8), a hint. (judgment)
 
-**As Wraith** (45.3% wins, -0.2 vs expected; same lane 45.4%, -0.1) (stats)
+**As Wraith** (Uphill: 45.3% wins, -0.2 vs expected; same lane 45.4%, -0.1) (stats)
 
 - As expected (45%). Lift her first: her friends lose their second health bar.
 - When she opens the bag, step behind cover until it ends. You cannot shoot her with your back turned. (judgment)
 
-**As Seven** (55.8% wins, +0.4 vs expected; same lane 55.9%, +0.4) (stats)
+**As Seven** (Normal: 55.8% wins, +0.4 vs expected; same lane 55.9%, +0.4) (stats)
 
-- Slightly good (+0.4). Your cloud keeps going while you face the other way.
+- Slightly better than your usual (+0.4). Your cloud keeps going while you face the other way.
 - Healbane early, Spirit Burn later. Indomitable lists fear, so it is the late buy. If her ult starts first, wait until it ends. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

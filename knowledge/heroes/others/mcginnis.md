@@ -8,11 +8,11 @@
 - **Escape:** The wall. 2 stamina, no movement ability.
 - **Dangerous when:** She has had 10 seconds to set up three turrets, on her own objective or in a small room. (judgment, stats)
 - **Weak to:** Fighting where she is not set up, killing turrets first, and flanking her while she channels rockets. (judgment)
-- **Buy against them:** Spirit Resilience (turrets, wall and rockets are all spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, triggers on steady turret fire), Monster Rounds (already in the Wraith build, bullets clear turrets faster), Knockdown (stops the rocket ult, only if your team has no stun) (judgment)
+- **Buy against them:** Spirit Resilience (turrets, wall and rockets are all spirit; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Toxic Bullets (for Wraith, cuts what her healing spirit gives by 40%), Monster Rounds (already in the Wraith build, bullets clear turrets faster), Knockdown (stops the rocket ult, only if your team has no stun) (judgment)
 - **Do not:** chase her into her own nest. Do not ignore her turrets: they have only 100 health plus 10 per level.
-- **Note for Haze:** Even. Smoke Bomb past the turrets and kill her: turrets are worthless without her pushing. Haze wins 53.3%, -0.2 vs expected (stats).
-- **Note for Wraith:** Even. Your range kills turrets safely. Teleport over the wall. Wraith wins 45.2%, -0.3 vs expected (stats).
-- **Note for Seven:** Best enemy for you. Lightning Ball and Power Surge wipe turrets, and Storm Cloud clears the nest. Seven wins 56.5%, +1.1 vs expected (stats).
+- **Note for Haze:** Uphill. Smoke Bomb past the turrets and kill her: turrets are worthless without her pushing. Haze wins 53.3%, -0.2 vs expected (stats).
+- **Note for Wraith:** Uphill. Your range kills turrets safely. Teleport over the wall. Wraith wins 45.2%, -0.3 vs expected (stats).
+- **Note for Seven:** Normal, you counter them. The one you counter most. Lightning Ball and Power Surge wipe turrets, and Storm Cloud clears the nest. Seven wins 56.5%, +1.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Unleashes a volley of rockets that home in on a targeted location. McGinnis is s
 - Two heavy melees break a piece of her wall. Give one person the job of killing turrets before every big fight. (source: Paz, 2026-12-11)
 - Fight somewhere else. The nest cannot move. (judgment)
 
-**As Haze** (53.3% wins, -0.2 vs expected; same lane 53.1%, -0.4) (stats)
+**As Haze** (Uphill: 53.3% wins, -0.2 vs expected; same lane 53.1%, -0.4) (stats)
 
-- Slightly below normal. Turrets shoot you as soon as they see you, so come from behind them (whether Smoke Bomb hides you from turrets is not tested).
+- Slightly worse than your usual. Turrets shoot you as soon as they see you, so come from behind them (whether Smoke Bomb hides you from turrets is not tested).
 - Go for her, not for turrets, but only when you come from behind. Bullet Dance hits turrets too, which wastes it.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It stops wall and rockets from starting. It does not end rockets already flying. (judgment)
 
-**As Wraith** (45.2% wins, -0.3 vs expected; same lane 45.2%, -0.3) (stats)
+**As Wraith** (Uphill: 45.2% wins, -0.3 vs expected; same lane 45.2%, -0.3) (stats)
 
-- Slightly below normal. Pick turrets off from far away, Ricochet jumps between them.
+- Slightly worse than your usual. Pick turrets off from far away, Ricochet jumps between them.
 - Project Mind over the wall when she thinks she is safe, then lift her. (judgment)
 
-**As Seven** (56.5% wins, +1.1 vs expected; same lane 56.7%, +1.3) (stats)
+**As Seven** (Normal, you counter them: 56.5% wins, +1.1 vs expected; same lane 56.7%, +1.3) (stats)
 
-- Your best enemy (+1.1, lane +1.3). Ball and Power Surge jump between turrets, and Storm Cloud clears a nest in seconds.
+- The one you counter most (+1.1, lane +1.3). Ball and Power Surge jump between turrets, and Storm Cloud clears a nest in seconds.
 - Push your lane hard against her and take the objective she is guarding.
 - If nobody in your team has a stun for the rockets, one Knockdown helps. It tests badly as a habit (-2.1, stats). (judgment)
 

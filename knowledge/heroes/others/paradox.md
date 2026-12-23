@@ -8,11 +8,11 @@
 - **Escape:** The swap, plus 25% speed while charging. 200 barrier from the swap once upgraded.
 - **Dangerous when:** Her team is grouped behind her and you are the soft one in front. Sharpshooter around minute 12 makes her poke hurt. (judgment, stats)
 - **Weak to:** Being rushed after the swap is used (95 seconds, 65 upgraded), and close fights. (judgment)
-- **Buy against them:** Reactive Barrier (pays out on the swap and on the silence of her upgraded wall), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
+- **Buy against them:** Reactive Barrier (pays out on the swap and on the silence of her upgraded wall), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit; for Seven only with a second spirit hero on their team), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
 - **Do not:** shoot through her Time Wall. It stops your bullets and makes hers hit harder.
-- **Note for Haze:** Slightly bad. The wall eats Bullet Dance. Flank so it is not between you. Haze wins 57.3%, -0.6 vs expected (stats).
-- **Note for Wraith:** Even. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).
-- **Note for Seven:** Even. The swap moves you, so ult after it is used. Seven wins 59.7%, -0.1 vs expected (stats).
+- **Note for Haze:** Good. The wall eats Bullet Dance. Flank so it is not between you. Haze wins 57.3%, -0.6 vs expected (stats).
+- **Note for Wraith:** Good. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).
+- **Note for Seven:** Good. The swap moves you, so ult after it is used. Seven wins 59.7%, -0.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Fire a projectile that swaps your position with the target enemy hero.
 - The ticking clock is the carbine: stay behind cover until she fires or it runs out. Later she may buy Veil Walker for swaps nobody sees coming. (source: Paz, 2026-12-11)
 - Rush her between carbine shots (28 seconds, 16 upgraded). (judgment)
 
-**As Haze** (57.3% wins, -0.6 vs expected; same lane 57.1%, -0.9) (stats)
+**As Haze** (Good: 57.3% wins, -0.6 vs expected; same lane 57.1%, -0.9) (stats)
 
-- Slightly bad (-0.6, lane -0.9). Her wall blocks both your gun and Bullet Dance.
+- Slightly worse than your usual (-0.6, lane -0.9). Her wall blocks both your gun and Bullet Dance.
 - Come from the side in Smoke Bomb. Dagger flies into the wall too, so do not throw through it.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. Silence stops the swap. (judgment)
 
-**As Wraith** (49.6% wins, -0.4 vs expected; same lane 50.0%, -0.0) (stats)
+**As Wraith** (Good: 49.6% wins, -0.4 vs expected; same lane 50.0%, -0.0) (stats)
 
-- Slightly bad (-0.4), even in lane. The two of you do the same job. Telekinesis beats her in close fights.
+- Slightly worse than your usual (-0.4), even in lane. The two of you do the same job. Telekinesis beats her in close fights.
 - Project Mind back out after a swap. (judgment)
 
-**As Seven** (59.7% wins, -0.1 vs expected; same lane 59.7%, -0.1) (stats)
+**As Seven** (Good: 59.7% wins, -0.1 vs expected; same lane 59.7%, -0.1) (stats)
 
-- Even. The swap moves you out of your cloud. Cast after it, or with Unstoppable.
+- As expected. The swap moves you out of your cloud. Cast after it, or with Unstoppable.
 - Lightning Ball rolls around her wall if you aim along it. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

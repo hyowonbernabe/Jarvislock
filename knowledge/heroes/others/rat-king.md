@@ -8,11 +8,11 @@
 - **Escape:** Tough rather than slippery: barrier, chance to bounce your bullets back, and up to 7 metres a second extra speed near his banner.
 - **Dangerous when:** Early. He wins 61% of games that end before 25 minutes. His banner makes the whole team faster, slow-proof and 15% tougher (25% maxed). (judgment, stats)
 - **Weak to:** Long games, melee divers and percent-health damage. A dash shakes a rat off. (judgment)
-- **Buy against them:** Bullet Resilience (his grenade and gun are bullet damage, and the rats strip your bullet resist), Battle Vest (the cheap version in lane), Crippling Headshot (for Haze, 16% of both resists gone on a tank), Toxic Bullets (for Wraith, percent-health bleed on a big health pool), Escalating Exposure (for Seven, already in the build, made for a target that lives long) (judgment)
+- **Buy against them:** Bullet Resilience (his grenade and gun are bullet damage, and the rats strip your bullet resist), Battle Vest (the cheap version in lane), Siphon Bullets (for Haze, your bullets steal max health from his big pool), Toxic Bullets (for Wraith, percent-health bleed on a big health pool), Escalating Exposure (for Seven, already in the build, made for a target that lives long) (judgment)
 - **Do not:** fight under his banner. Back off 12 to 17 seconds and fight when it is gone. Do not empty a magazine into Royal Pestments, some of it comes back at you.
-- **Note for Haze:** Good matchup in the numbers. Sleep him while he raises the banner: no slam and the ult is on cooldown. The banner still drops there, so leave its circle. Wait for Royal Pestments to end before Bullet Dance, reflected bullets hurt you. Haze wins 49.5%, +0.9 vs expected (stats).
-- **Note for Wraith:** Keep over 15 metres away, dash when rats land on you, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
-- **Note for Seven:** Your fast spirit hits do not care about bullet reflection. Storm Cloud beats his grouped-up banner fight if you cast it from cover. Seven wins 51.0%, +0.5 vs expected (stats).
+- **Note for Haze:** Hard. Sleep him while he raises the banner: no slam and the ult is on cooldown. The banner still drops there, so leave its circle. Wait for Royal Pestments to end before Bullet Dance, reflected bullets hurt you. Haze wins 49.5%, +0.9 vs expected (stats).
+- **Note for Wraith:** Hard. Keep over 15 metres away, dash when rats land on you, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
+- **Note for Seven:** Hard. Your fast spirit hits do not care about bullet reflection. Storm Cloud beats his grouped-up banner fight if you cast it from cover. Seven wins 51.0%, +0.5 vs expected (stats).
 
 ## Abilities
 
@@ -67,20 +67,20 @@ Charge up and summon the banner of Ratannia, granting all nearby allies increase
 - In lane, do not stand on your own wave: his bomb jumps toward you after each blast, and he wants to hit wave and hero together. Before a Rift fight, find him and stun or sleep him before the banner stands. It then goes on cooldown and drops where he was. (source: Paz, 2026-12-11)
 - Stop shooting while the scrap armour glows, or use spirit damage on it. Nothing spirit is reflected. (judgment)
 
-**As Haze** (49.5% wins, +0.9 vs expected; same lane 49.8%, +1.2) (stats)
+**As Haze** (Hard: 49.5% wins, +0.9 vs expected; same lane 49.8%, +1.2) (stats)
 
 - Better than expected for you, more so in lane (+1.2). Fixation loves a slow, big target, and he has no stun to stop you.
 - Watch the armour. Bullet Dance into Royal Pestments sends up to a third of your bullets back at you. Wait 6 seconds (10 after his first upgrade) or until the barrier breaks, then dance.
-- Build choice: normal gun path. Against his large health pool take Crippling Headshot, or Siphon Bullets from the tank group.
+- Build choice: normal gun path. Against his large health pool take Siphon Bullets from the tank group.
 - A Sleep Dagger during the 2 seconds he raises the banner stops the slam and puts the ult on cooldown (source: game files, see `knowledge/items/by-problem.md`). The banner still drops where he was, so leave its circle. Keep a dash or two for the rats. (judgment)
 
-**As Wraith** (40.5% wins, -0.2 vs expected; same lane 40.8%, +0.1) (stats)
+**As Wraith** (Hard: 40.5% wins, -0.2 vs expected; same lane 40.8%, +0.1) (stats)
 
-- Slightly below normal. He pushes early and you are weak early. Give up the tower rather than your life.
+- Slightly worse than your usual. He pushes early and you are weak early. Give up the tower rather than your life.
 - Stay beyond 15 metres. His gun fades past 20 metres and grenades are easy to sidestep from there.
 - Toxic Bullets from your core list are the right item on time: he stacks health. (judgment)
 
-**As Seven** (51.0% wins, +0.5 vs expected; same lane 51.1%, +0.6) (stats)
+**As Seven** (Hard: 51.0% wins, +0.5 vs expected; same lane 51.1%, +0.6) (stats)
 
 - Fine for you. Power Surge and Lightning Ball ignore the bullet reflection, and his grouped banner push is a perfect Storm Cloud target.
 - He cannot stun you from range. Only the banner slam knocks you up, so channel out of his reach.

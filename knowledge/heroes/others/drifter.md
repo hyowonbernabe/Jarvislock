@@ -8,11 +8,11 @@
 - **Escape:** Fast sprint during the ult (up to 12 metres a second extra when upgraded) and the teleport to his mark.
 - **Dangerous when:** You are more than 20 metres from your team. Strong at every stage, and each isolated kill adds permanent weapon damage. (judgment, stats)
 - **Weak to:** Grouping up, stuns after he teleports, and being kited past his shotgun range. (judgment)
-- **Buy against them:** Battle Vest (his damage is a shotgun, best early answer for all three), Bullet Resilience (35% bullet resist and more when low, only if he is fed), Reactive Barrier (covers the silence, best on Seven), Cheat Death (for Wraith late, survives his whole combo), Juggernaut (for Haze late, slows his gun) (judgment)
+- **Buy against them:** Battle Vest (his damage is a shotgun, best early answer for all three), Bullet Resilience (35% bullet resist and more when low, only if he is fed), Reactive Barrier (covers the silence, best on Seven), Cheat Death (for Wraith late, survives his whole combo), Inhibitor (for Haze late, the one you shoot deals 30% less damage) (judgment)
 - **Do not:** farm alone on the far side of the map when he is missing. In Eternal Night walk toward your team, not away.
-- **Note for Haze:** He finds you when you flank alone. Hold Sleep Dagger for the moment he blinks behind you. Haze wins 52.0%, -0.7 vs expected (stats).
-- **Note for Wraith:** You like to fight alone and so does he. Teleport to teammates as soon as you are bleeding, do not duel him in the dark. Wraith wins 44.9%, +0.2 vs expected (stats).
-- **Note for Seven:** Put Static Charge on him the second he marks you or shows up. The stun goes off 3.5s later, just as he is on top of you. Seven wins 54.6%, -0.1 vs expected (stats).
+- **Note for Haze:** Uphill. He finds you when you flank alone. Hold Sleep Dagger for the moment he blinks behind you. Haze wins 52.0%, -0.7 vs expected (stats).
+- **Note for Wraith:** Uphill. You like to fight alone and so does he. Teleport to teammates as soon as you are bleeding, do not duel him in the dark. Wraith wins 44.9%, +0.2 vs expected (stats).
+- **Note for Seven:** Uphill. Put Static Charge on him the second he marks you or shows up. The stun goes off 3.5s later, just as he is on top of you. Seven wins 54.6%, -0.1 vs expected (stats).
 
 ## Abilities
 
@@ -66,20 +66,20 @@ Surround nearby enemy heroes in darkness, severely limiting their vision of othe
 - Marked and alone? Run to your Guardian or Walker and face it. He appears behind you, and the objective shoots him. (source: Paz, 2026-12-11)
 - His gun does nothing past 27 metres. Kite him in the open. (judgment)
 
-**As Haze** (52.0% wins, -0.7 vs expected; same lane 51.9%, -0.8) (stats)
+**As Haze** (Uphill: 52.0% wins, -0.7 vs expected; same lane 51.9%, -0.8) (stats)
 
-- One of your worse matchups (-0.7). You hunt the same lonely targets, and he finds you first because you play alone.
+- Worse than your usual (-0.7). You hunt the same lonely targets, and he finds you first because you play alone.
 - Farm side lanes only when you can see him on the map. Minute 10 to 20, when you farm alone, is exactly when he looks for you.
 - Build choice: Slowing Hex path if this hero is your main problem, plain otherwise. Hex stops the teleport of Stalker's Mark, not the mark itself (source: deadlock.wiki, 2026-12-24).
-- Sleep Dagger behind you when the bleed starts. Battle Vest from the anti-gun group is the cheap answer, Juggernaut the late one. (judgment)
+- Sleep Dagger behind you when the bleed starts. Battle Vest from the anti-gun group is the cheap answer, Inhibitor the late one. (judgment)
 
-**As Wraith** (44.9% wins, +0.2 vs expected; same lane 44.7%, -0.1) (stats)
+**As Wraith** (Uphill: 44.9% wins, +0.2 vs expected; same lane 44.7%, -0.1) (stats)
 
 - Normal. You also like to split off, so count him before you do.
 - Telekinesis is a good answer as he appears. He has 715 health and no escape after the teleport.
 - Battle Vest early, then Cheat Death or Juggernaut. Metal Skin and Bullet Resilience both test badly on you (-3.3 and -1.4 on average, stats). (judgment)
 
-**As Seven** (54.6% wins, -0.1 vs expected; same lane 54.5%, -0.1) (stats)
+**As Seven** (Uphill: 54.6% wins, -0.1 vs expected; same lane 54.5%, -0.1) (stats)
 
 - Normal. In your cloud you are slow and alone, which is his favourite. Cast it near the team.
 - When he appears, put Static Charge on him at once. It fires 3.5 seconds after the cast.
