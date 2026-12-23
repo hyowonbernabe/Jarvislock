@@ -193,9 +193,9 @@ This is what Wraith does best: a full hand, one lift, one kill, gone. It is also
 
 ### When one lift is enough
 
-Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-build-by-souls), all 4 cards hitting, against someone who bought normal defensive items. "Good aim" means three of four bullets hit and four of ten of those are headshots. "Normal" is a bit over half and one or two of ten. Never tested in a real match, so treat it as a guide.
+Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-build-by-souls), all 4 cards hitting, against someone who bought normal defensive items. "Top aim" means three of four bullets hit and four of ten of those are headshots. That is more than the best tenth we could measure (65 of 100 hit, 19 of 100 of those are heads, on Haze), so read it as the ceiling. "Normal" is a bit over half and one or two of ten. Never tested in a real match, so treat it as a guide.
 
-| Your souls | Damage, normal aim | Damage, good aim | Soft hero dies below | Middle hero dies below | Tank dies below |
+| Your souls | Damage, normal aim | Damage, top aim | Soft hero dies below | Middle hero dies below | Tank dies below |
 |---|---|---|---|---|---|
 | 4,000, ult just unlocked | 870 | 970 | 65 to 75% health | 60 to 65% | 50 to 55% |
 | 12,800, Fortitude and Surge of Power | 1,330 | 1,480 | 70 to 80% | 55 to 65% | 45 to 50% |
@@ -207,7 +207,7 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 | 38,800, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
 | 43,600, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
 
-(worked out from `data/`, first number for normal aim, second for good aim. The rows with Spellslinger count every card as a cast, which is not tested in a match)
+(worked out from `data/`, first number for normal aim, second for top aim. The rows with Spellslinger count every card as a cast, which is not tested in a match)
 
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
 - **Between 23,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.
