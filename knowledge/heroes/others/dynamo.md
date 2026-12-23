@@ -8,7 +8,7 @@
 - **Escape:** Quantum Entanglement, a 10 metre blink (16 upgraded) that makes him untouchable for a moment and can bring allies.
 - **Dangerous when:** Singularity is ready (250 second cooldown) and your team stands close together. He often buys Refresher around minute 29, so expect it twice. (judgment, stats)
 - **Weak to:** Spread teams, Unstoppable, and being interrupted during Singularity. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the hole catches you), Unstoppable (late, press it before he jumps in. Indomitable does not work on the hole), Silence Wave (for Haze, a silenced Dynamo cannot start the hole or the knock-up), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, 325 barrier when the hole catches you), Unstoppable (late, press it before he jumps in. Indomitable does not work on the hole), Silence Wave (for Haze, a silenced Dynamo cannot start the hole or the knock-up), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** group up in a doorway or on an objective while Singularity is ready.
 - **Note for Haze:** Uphill. Bullet Dance pulls you into his range and his hole ends it. Wait until he has used it, or press Unstoppable first. Haze wins 51.6%, -0.4 vs expected (stats).
 - **Note for Wraith:** Uphill, better than expected. Stay 10 metres from your teammates. You are the one outside the hole, so lift him: that ends it. Wraith wins 44.5%, +0.5 vs expected (stats).

@@ -8,7 +8,7 @@
 - **Escape:** The Cube, the ball with 35% (55%) resists, and self-punching.
 - **Dangerous when:** In ball form he stuns you again and again. Cube saves the target you nearly killed. (judgment, stats)
 - **Weak to:** Cooldowns: cube 42 seconds, ball 150. Bait them. (judgment)
-- **Buy against them:** Spirit Resilience (goo and ball are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (barrier on each ball stun window, best on Seven), Rebuttal (for Wraith and Seven, parry the ground fist), Dispel Magic (clears the goo slows), Unstoppable (ignore ball stuns for 5.5s, if he wins every fight with it) (judgment)
+- **Buy against them:** Spirit Resilience (goo and ball are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (for Wraith and Seven, barrier on each ball stun window, best on Seven), Rebuttal (for Wraith and Seven, parry the ground fist), Dispel Magic (clears the goo slows), Unstoppable (ignore ball stuns for 5.5s, if he wins every fight with it) (judgment)
 - **Do not:** shoot the cube. Look away, hit someone else, come back when it breaks after 3 to 4 seconds.
 - **Note for Haze:** Good. Save Bullet Dance for after the cube. Haze wins 58.3%, +0.3 vs expected (stats).
 - **Note for Wraith:** Good. He bounces your target away with the punch, so Telekinesis after it. Wraith wins 49.9%, -0.2 vs expected (stats).

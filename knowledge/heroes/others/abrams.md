@@ -8,7 +8,7 @@
 - **Escape:** Shoulder Charge doubles as an exit, and the leap ult can leave a fight. 20% debuff resist when maxed.
 - **Dangerous when:** You are near a wall, or he has Crushing Fists (around minute 26). His maxed ult makes him Unstoppable for 5s. (judgment, stats)
 - **Weak to:** Kiting, heal reduction, and being parried. Almost everything he does is within 10 metres. (judgment)
-- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (325 barrier when the wall or leap stun lands), Slowing Hex (for Haze, stops his charge and his leap, then Inhibitor for his healing), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (for Wraith and Seven, 325 barrier when the wall or leap stun lands), Slowing Hex (for Haze, stops his charge and his leap, then Inhibitor for his healing), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** fight with your back to a wall, or use everything on him while his damage dealers stand free.
 - **Note for Haze:** Uphill. Sleep him after the charge, stack Fixation on his big body and strafe in the open, away from walls. Haze wins 52.3%, -0.7 vs expected (stats).
 - **Note for Wraith:** Uphill. Shoot from max range and keep Project Mind for the charge, not before it. Wraith wins 44.7%, -0.3 vs expected (stats).

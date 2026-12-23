@@ -8,7 +8,7 @@
 - **Escape:** Rising Ram, plus 40% bullet and spirit resist during the chain once upgraded.
 - **Dangerous when:** After Lifestrike (17), Spirit Snatch (19) and Crushing Fists (27). A teammate with area damage follows his chain. Weak before minute 25 (45% wins). (judgment, stats)
 - **Weak to:** Breaking line of sight, which snaps the chain. Range. Parrying. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when you are chained), Battle Vest (his gun is half of his damage), Rebuttal (for Wraith and Seven, parry the melee he needs for ammo and health), Indomitable (late, stops the pull at the end, not the chain), Unstoppable (if chain plus another stun kills you every fight) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, 325 barrier when you are chained), Battle Vest (his gun is half of his damage), Rebuttal (for Wraith and Seven, parry the melee he needs for ammo and health), Indomitable (late, stops the pull at the end, not the chain), Unstoppable (if chain plus another stun kills you every fight) (judgment)
 - **Do not:** pull against the chain in the open. Run behind a wall, it snaps after half a second out of sight.
 - **Note for Haze:** Normal. He wants you close and so does Bullet Dance, so sleep him first. Haze wins 55.2%, -0.5 vs expected (stats).
 - **Note for Wraith:** Normal, slightly bad for you. Your gun outranges his by a lot. If chained, use a corner, Project Mind is blocked. Wraith wins 47.1%, -0.6 vs expected (stats).

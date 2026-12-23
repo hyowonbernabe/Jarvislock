@@ -8,7 +8,7 @@
 - **Escape:** Gutshot recoil pushes him back. No real escape.
 - **Dangerous when:** You stand near a wall, or your team is low and he loads the stakes (15 seconds). Traps reveal you for 6s, and add 30% damage when maxed. (judgment, stats)
 - **Weak to:** Bullet resist, long range, and games that go past 25 minutes. He has no real escape. (judgment)
-- **Buy against them:** Battle Vest (he is mostly bullets, best early answer), Bullet Resilience (if he is fed), Dispel Magic (removes the trap root and burn), Reactive Barrier (barrier on trap or wall stun, best on Seven), Fortitude (for Haze and Wraith, keeps you out of stake range) (judgment)
+- **Buy against them:** Battle Vest (he is mostly bullets, best early answer), Bullet Resilience (if he is fed), Dispel Magic (removes the trap root and burn), Reactive Barrier (for Wraith and Seven, barrier on trap or wall stun, best on Seven), Fortitude (for Haze and Wraith, keeps you out of stake range) (judgment)
 - **Do not:** lean on walls or dash through a dark doorway, that is where traps are.
 - **Note for Haze:** Good, counters you a bit. Traps reveal you when you sneak. Take the open middle path and sleep him first. Haze wins 57.9%, -1.2 vs expected (stats).
 - **Note for Wraith:** Good, slightly bad for you. Trade at your longest range and never near a wall. Wraith wins 50.5%, -0.7 vs expected (stats).

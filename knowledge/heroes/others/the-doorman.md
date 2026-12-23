@@ -8,7 +8,7 @@
 - **Escape:** Doorway every 45 seconds, links two points up to 65 metres apart.
 - **Dangerous when:** Doors next to you that open behind your team. Carts near walls. Late, when the late check-out penalty stuns you for 1.5s. (judgment, stats)
 - **Weak to:** Close pressure. The ult only reaches 7 metres with a 1 second cast, and his gun holds 8 shots. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness, drops you off the cart), Indomitable (late, he cannot take you to the hotel) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, 325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness, drops you off the cart), Indomitable (late, he cannot take you to the hotel) (judgment)
 - **Do not:** wait in the hotel. Run straight for the elevator exit. And do not chase through a door without checking who is on the other side.
 - **Note for Haze:** Good. The bell spoils aim, but Bullet Dance has perfect accuracy, so use that. Haze wins 58.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Good. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).

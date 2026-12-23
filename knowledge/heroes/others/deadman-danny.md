@@ -8,7 +8,7 @@
 - **Escape:** Flies for about 5 seconds, then has to come down. Overheated, he cannot fly for about 21 seconds early, 12 at level 20.
 - **Dangerous when:** Early to mid game: 55% win rate in games under 25 minutes, 48% past 45. You are under half health (ult does 55% more). (judgment, stats)
 - **Weak to:** Range, slows (they work on him in the air), and missed dives: he stuns himself for 1.3s and loses 10% health. (judgment)
-- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack, and cuts its push while he flies), Spirit Resilience (missiles, marks and half of the dive are spirit; for Seven only with a second spirit hero on their team), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
+- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack, and cuts its push while he flies), Spirit Resilience (missiles, marks and half of the dive are spirit; for Seven only with a second spirit hero on their team), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (for Wraith and Seven, 325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
 - **Do not:** stand on the line of missiles in the ground. Walk around it, they wait 6 seconds.
 - **Note for Haze:** Uphill. He sits above Bullet Dance range, so kill him right after the dive when he is grounded. Haze wins 52.5%, -0.8 vs expected (stats).
 - **Note for Wraith:** Uphill. Your gun reaches him in the air. Shoot when he hovers. Wraith wins 45.7%, +0.4 vs expected (stats).

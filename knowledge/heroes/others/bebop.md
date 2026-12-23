@@ -8,7 +8,7 @@
 - **Escape:** Uppercut can save an ally. After a maxed bomb he runs 5 metres a second faster. Otherwise slow.
 - **Dangerous when:** First 25 minutes, when he wins 54% of short games. Any corner you walk past alone. Spirit Snatch arrives around minute 19 and Tankbuster around minute 20. (judgment, stats)
 - **Weak to:** Standing behind somebody else (the hook grabs the first character it touches), and stuns during the 11 second beam. (judgment)
-- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit; for Seven only with a second spirit hero on their team), Silencer (late for Haze, silence after the hook lands stops uppercut and bomb), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (in lane for all three, 325 barrier when he hooks you, it does not stop the pull) (judgment)
+- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit; for Seven only with a second spirit hero on their team), Silence Wave (for Haze if the hook starts every death, silence stops uppercut and bomb. From 20,000 souls Silencer instead), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (in lane for Wraith and Seven, 325 barrier when he hooks you, it does not stop the pull) (judgment)
 - **Do not:** peek the same corner twice. Do not stay next to a teammate who has a bomb on them, it hits 8 metres around.
 - **Note for Haze:** Good. Stay invisible until his hook is used, then he is slow and easy. Haze wins 56.5%, +0.1 vs expected (stats).
 - **Note for Wraith:** Normal. His hook out-ranges Telekinesis by far. Stay behind cover or behind someone tankier, and push him when the hook misses. Wraith wins 48.6%, +0.2 vs expected (stats).

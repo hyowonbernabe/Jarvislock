@@ -8,7 +8,7 @@
 - **Escape:** Bounce Pad every 31 to 41 seconds. Only 2 stamina.
 - **Dangerous when:** Barrels and lasso at once: a barrel at your feet, the lasso, and three teammates waiting. (judgment, stats)
 - **Weak to:** Being rushed when the pad is down. Slow firing gun: 8 shots, 2.75s reload. (judgment)
-- **Buy against them:** Battle Vest (her headshots are gun damage), Spirit Shielding (for Wraith and Seven, barrels are spirit), Reactive Barrier (325 barrier when the lasso catches you), Silence Wave (for Haze, no barrels, no bounce pad, no lasso), Unstoppable (ignores the lasso if pressed first) (judgment)
+- **Buy against them:** Battle Vest (her headshots are gun damage), Spirit Shielding (for Wraith and Seven, barrels are spirit), Reactive Barrier (for Wraith and Seven, 325 barrier when the lasso catches you), Silence Wave (for Haze, no barrels, no bounce pad, no lasso), Unstoppable (ignores the lasso if pressed first) (judgment)
 - **Do not:** fight next to her barrels. Shoot them early yourself, or step 6 metres back.
 - **Note for Haze:** Good. Hardest in lane. Do not stand still to shoot, she only needs heads. Later, sleep her on the ground. Haze wins 57.1%, -0.5 vs expected (stats).
 - **Note for Wraith:** Good. Your gun empties faster than hers refills. Push when she reloads. Wraith wins 49.7%, -0.0 vs expected (stats).

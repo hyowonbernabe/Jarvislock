@@ -8,7 +8,7 @@
 - **Escape:** Flow State brush ride, 20 metres a second. Ink walls block bullets.
 - **Dangerous when:** Early to mid. She wins 53% of games under 25 minutes. Each finished sketch gives permanent stats. (judgment, stats)
 - **Weak to:** Breaking line of sight for half a second kills the sketch. Ink walls break to a heavy melee. (judgment)
-- **Buy against them:** Dispel Magic (takes the sketch off you if pressed before she finishes, clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
+- **Buy against them:** Dispel Magic (takes the sketch off you if pressed before she finishes, clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (for Wraith and Seven, 325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
 - **Do not:** stand in her sight for 2.6 seconds. In the ult circle, either stay in and fight or leave after 6 seconds, do not run out silenced.
 - **Note for Haze:** Normal. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
 - **Note for Wraith:** Normal. Your bullets are blocked by ink walls, so angle around them. Wraith wins 47.4%, +0.0 vs expected (stats).

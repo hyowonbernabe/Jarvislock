@@ -8,7 +8,7 @@
 - **Escape:** Jumping onto a teammate 23 metres away and staying there up to 5.5s.
 - **Dangerous when:** Your team is grouped when Naptime starts. Late games: 51% wins past minute 45, 44% before 35. (judgment, stats)
 - **Weak to:** Very low health (650 plus 30 per level). Naptime goes through walls, so only distance saves you: get about 24 metres away. (judgment)
-- **Buy against them:** Indomitable (wakes you up by itself), Reactive Barrier (barrier when you fall asleep), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Silence Wave (for Haze, stops naps, pillow and the sleeping ult before they start) (judgment)
+- **Buy against them:** Indomitable (wakes you up by itself), Reactive Barrier (for Wraith and Seven, barrier when you fall asleep), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Silence Wave (for Haze, stops naps, pillow and the sleeping ult before they start) (judgment)
 - **Do not:** hide behind a wall from Naptime, it sees through walls. Do not stand grouped, and do not leave the ult for the end: spread the moment it starts.
 - **Note for Haze:** Good. Rem is an easy kill when he is not riding somebody. Follow with Smoke Bomb and wait for the hop off. Haze wins 57.8%, +0.1 vs expected (stats).
 - **Note for Wraith:** Good. Project Mind is blocked inside the gaze, so leave early. Wraith wins 49.6%, -0.2 vs expected (stats).

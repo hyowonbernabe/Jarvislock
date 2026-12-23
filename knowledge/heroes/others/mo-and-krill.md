@@ -8,7 +8,7 @@
 - **Escape:** Burrow for 5 seconds (9 upgraded) with 60% bullet and 30% spirit resist.
 - **Dangerous when:** They are missing from the map. They come out of the ground next to your softest hero. 880 health, and 50 or more extra for good per Combo kill. (judgment, stats)
 - **Weak to:** Heal reduction, percent-health damage, and catching them once Burrow is used. (judgment)
-- **Buy against them:** Reactive Barrier (soaks part of Combo), Indomitable (late, removes the hold), Silence Wave (for Haze, stops Combo and the disarm, later Siphon Bullets for the huge health), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, soaks part of Combo), Indomitable (late, removes the hold), Silence Wave (for Haze, stops Combo and the disarm, later Siphon Bullets for the huge health), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** waste bullets while they burrow. Shoot when they pop up. Help the person they are holding, they cannot move either.
 - **Note for Haze:** Normal. Sand Blast turns off your gun, so sleep them before the spray. Sleep Dagger does not break Combo. Haze wins 56.0%, +0.0 vs expected (stats).
 - **Note for Wraith:** Normal. Keep Project Mind for the moment the ground rumbles near you. Wraith wins 48.0%, -0.0 vs expected (stats).

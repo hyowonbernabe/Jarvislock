@@ -8,7 +8,7 @@
 - **Escape:** As king he hops 7 metres or more and cannot be hurt on the way. The hop clears debuffs when maxed.
 - **Dangerous when:** Early. 55% wins in games under 25 minutes, 48% later. You are low: the queen executes anyone under 100 health (plus 5 per level, and 150 more once upgraded). (judgment, stats)
 - **Weak to:** Moving. Most of his damage is on marked squares. His gun has 8 shots and he is easy to jump. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when a rook or the queen catches you), Spirit Resilience (all spirit; for Seven only with a second spirit hero on their team), Dispel Magic (clears roots), Indomitable (late, removes the first root or stun), Spirit Shielding (for Seven in lane, against bishops) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, 325 barrier when a rook or the queen catches you), Spirit Resilience (all spirit; for Seven only with a second spirit hero on their team), Dispel Magic (clears roots), Indomitable (late, removes the first root or stun), Spirit Shielding (for Seven in lane, against bishops) (judgment)
 - **Do not:** stand near a wall when the rooks are out, they come back. Do not stand on diagonals of the bishop.
 - **Note for Haze:** Normal. He is a very good target from Smoke Bomb. Kill him between piece moves. Haze wins 56.0%, -0.1 vs expected (stats).
 - **Note for Wraith:** Normal. Your range beats his piece range, and Telekinesis stops him from re-placing. Wraith wins 47.7%, -0.4 vs expected (stats).

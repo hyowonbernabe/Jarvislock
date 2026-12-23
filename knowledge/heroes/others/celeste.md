@@ -8,7 +8,7 @@
 - **Escape:** 4 stamina, a 100 barrier (170 upgraded) and 3.5 metres a second extra speed while it holds.
 - **Dangerous when:** Your team stands within 15 metres of each other: the orb bounces 8 times (14 maxed). Beams stack 6% (11% maxed) more spirit damage each, up to 6 times. (judgment, stats)
 - **Weak to:** Low health (655) and short range on her cone (10 metres). Burst her through the barrier or wait 4 seconds. (judgment)
-- **Buy against them:** Spirit Resilience (all spirit damage; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Dispel Magic (clears the silence and the mark, not the slow of her ult), Reactive Barrier (pays out when her silence lands, best on Seven), Silencer (late for Haze and Wraith, no prism and no orb) (judgment)
+- **Buy against them:** Spirit Resilience (all spirit damage; for Seven only with a second spirit hero on their team), Enchanter's Emblem (the cheap version early), Dispel Magic (clears the silence and the mark, not the slow of her ult), Reactive Barrier (for Wraith and Seven, pays out when her silence lands, best on Seven), Silencer (late for Haze and Wraith, no prism and no orb) (judgment)
 - **Do not:** break her barrier when you are close and need your abilities. Stop shooting for 4 seconds instead.
 - **Note for Haze:** Good. Sleep Dagger goes through before the barrier is up. Do not start Bullet Dance into the barrier, it pops and silences you. Haze wins 56.5%, +0.6 vs expected (stats).
 - **Note for Wraith:** Normal. Poke her with cards when the barrier is down, she has less health than you. Wraith wins 47.7%, -0.2 vs expected (stats).

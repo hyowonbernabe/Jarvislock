@@ -8,7 +8,7 @@
 - **Escape:** The swap, plus 25% speed while charging. 200 barrier from the swap once upgraded.
 - **Dangerous when:** Her team is grouped behind her and you are the soft one in front. Sharpshooter around minute 12 makes her poke hurt. (judgment, stats)
 - **Weak to:** Being rushed after the swap is used (95 seconds, 65 upgraded), and close fights. (judgment)
-- **Buy against them:** Reactive Barrier (pays out on the swap and on the silence of her upgraded wall), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit; for Seven only with a second spirit hero on their team), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
+- **Buy against them:** Reactive Barrier (for Wraith and Seven, pays out on the swap and on the silence of her upgraded wall), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit; for Seven only with a second spirit hero on their team), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
 - **Do not:** shoot through her Time Wall. It stops your bullets and makes hers hit harder.
 - **Note for Haze:** Good. The wall eats Bullet Dance. Flank so it is not between you. Haze wins 57.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Good. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).

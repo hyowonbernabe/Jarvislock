@@ -8,7 +8,7 @@
 - **Escape:** Fast sprint during the ult (up to 12 metres a second extra when upgraded) and the teleport to his mark.
 - **Dangerous when:** You are more than 20 metres from your team. Strong at every stage, and each isolated kill adds permanent weapon damage. (judgment, stats)
 - **Weak to:** Grouping up, stuns after he teleports, and being kited past his shotgun range. (judgment)
-- **Buy against them:** Battle Vest (his damage is a shotgun, best early answer for all three), Bullet Resilience (35% bullet resist and more when low, only if he is fed), Reactive Barrier (covers the silence, best on Seven), Cheat Death (for Wraith late, survives his whole combo), Inhibitor (for Haze late, the one you shoot deals 30% less damage) (judgment)
+- **Buy against them:** Battle Vest (his damage is a shotgun, best early answer for all three), Bullet Resilience (35% bullet resist and more when low, only if he is fed), Reactive Barrier (for Wraith and Seven, covers the silence, best on Seven), Cheat Death (for Wraith late, survives his whole combo), Inhibitor (for Haze late, the one you shoot deals 30% less damage) (judgment)
 - **Do not:** farm alone on the far side of the map when he is missing. In Eternal Night walk toward your team, not away.
 - **Note for Haze:** Uphill. He finds you when you flank alone. Hold Sleep Dagger for the moment he blinks behind you. Haze wins 52.0%, -0.7 vs expected (stats).
 - **Note for Wraith:** Uphill. You like to fight alone and so does he. Teleport to teammates as soon as you are bleeding, do not duel him in the dark. Wraith wins 44.9%, +0.2 vs expected (stats).
