@@ -64,7 +64,7 @@ Use your scoped rifle to fire a powerful shot over long distances. Deal only par
 - In the air she cannot hide. Two people shooting her kill 715 health in seconds.
 - After landing she is slow with 2 stamina. Flight has 42 seconds of cooldown.
 - Play forward early and take her camps and boxes. Later she carries Dispel Magic or Counterspell, so one Knockdown is not enough. (source: Paz, 2026-12-11)
-- Slowing Hex or Knockdown bring her down. The higher, the longer the stun. (judgment)
+- Slowing Hex or Knockdown bring her down. The higher, the longer the stun. Knockdown tests badly on Haze, Wraith and Seven, so leave it to a teammate. (judgment)
 
 **As Haze** (55.1% wins, -0.4 vs expected; same lane 55.3%, -0.2) (stats)
 

@@ -8,7 +8,7 @@
 - **Escape:** The swap, plus 25% speed while charging. 200 barrier from the swap once upgraded.
 - **Dangerous when:** Her team is grouped behind her and you are the soft one in front. Sharpshooter around minute 12 makes her poke hurt. (judgment, stats)
 - **Weak to:** Being rushed after the swap is used (95 seconds, 65 upgraded), and close fights. (judgment)
-- **Buy against them:** Reactive Barrier (pays out on her silence and stun), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit), Indomitable (late, removes the first hold after a swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
+- **Buy against them:** Reactive Barrier (pays out on her silence and stun), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
 - **Do not:** shoot through her Time Wall. It stops your bullets and makes hers hit harder.
 - **Note for Haze:** Slightly bad. The wall eats Bullet Dance. Flank so it is not between you. Haze wins 57.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Even. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).
@@ -49,7 +49,7 @@ Fire a projectile that swaps your position with the target enemy hero.
 
 - **Numbers:** cooldown 95s, cast range 25m, cast delay 0.15s, swap damage 150 (+1.1 per spirit power)
 - **Upgrades:** 1) 200 Barrier for 8s. Barrier scales with Spirit / 2) -30s Cooldown and +13m Cast Range / 3) Swaps all enemies within 7m of hit target and +10% Max Health Damage
-- A slow ball that swaps you with her, 25 metres (38 upgraded). You land where she stood, in her team. Maxed it takes everyone near you too.
+- A slow ball that swaps you with her, 25 metres (38 upgraded). You land where she stood, in her team. Maxed it takes everyone near you too. Indomitable cancels the swap, then nobody moves (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -140,4 +140,5 @@ The first number is Paradox's own win rate, the second is points above or below 
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

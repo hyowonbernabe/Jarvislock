@@ -41,7 +41,7 @@ Call down a beam of light from the sky. After a short duration, the beam will fu
 
 - **Numbers:** cooldown 33s, cast range 25m, cast delay 0.2s, charge delay 2s, beam interval 0.7s, beam form duration 1.4s, explosion radius 8m, impact damage 55 (+0.63 per spirit power), max stacks 6, buff duration 30s, spirit amp per stack 6%
 - **Upgrades:** 1) Charges +2 / 2) Impact Damage +70; Cooldown -22s; Cast Range +5m / 3) Spirit Amp per Stack +5%; Fire Rate per Stack +9%
-- Beams fall from the sky 1.4 seconds after she aims them, 8 metres wide, 55 each (125 upgraded). Each hit makes her do 6% more spirit damage, up to 6 times.
+- Beams fall from the sky 1.4 seconds after she aims them, hitting everyone within 8 metres, 55 each (125 upgraded). Each hit makes her do 6% more spirit damage, up to 6 times.
 
 ### Shining Wonder
 

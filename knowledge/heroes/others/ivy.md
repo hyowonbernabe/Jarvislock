@@ -8,7 +8,7 @@
 - **Escape:** Stone Form (3 seconds untouchable), 4 stamina, and she can fly off with a teammate.
 - **Dangerous when:** She carries a gun ally to your backline, or lands stone on a grouped fight. Her partner is always faster and heals more. (judgment, stats)
 - **Weak to:** Splitting the pair (the tether needs line of sight), and hitting her while she carries: damage locks the grab for 3.5s. (judgment)
-- **Buy against them:** Dispel Magic (clears thorns and silence), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun) (judgment)
+- **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
 - **Do not:** shoot the statue. Move 6 metres away and wait 3 seconds.
 - **Note for Haze:** Even. A Sleep Dagger that hits her in the air cancels Air Drop. Go for her partner, or for her after stone. Bullet Dance into stone is wasted. Haze wins 53.2%, -0.3 vs expected (stats).
 - **Note for Wraith:** Even. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).
@@ -49,7 +49,7 @@ Grab an ally and take flight with them. Drop your ally to cause an explosion, de
 
 - **Numbers:** cooldown 100s, duration 21s, grab range 22m, cast delay 0.1s, interrupt cooldown 3.5s, explode damage 115 (+0.7 per spirit power), explode radius 20m, buff duration 8s, outgoing damage bonus 20%
 - **Upgrades:** 1) +32% Slow for 3s on enemies hit / 2) On Fly End : 300 Barrier to Ivy and ally that scales with Spirit / 3) Silence for 3s on enemies hit. Increases damage and barrier scaling
-- Picks up a friend and flies for up to 21 seconds. Dropping them explodes in 20 metres. Both do 20% more damage for 8 seconds, plus a 300 barrier after the second upgrade. Taking damage stops her from using it for 3.5 seconds.
+- Picks up a friend and flies for up to 21 seconds. Dropping them explodes in 20 metres (maxed with a 3 second silence, which Dispel Magic does not clear (source: deadlock.wiki, 2026-12-24)). Both do 20% more damage for 8 seconds, plus a 300 barrier after the second upgrade. Taking damage stops her from using it for 3.5 seconds.
 
 ## How they win
 
@@ -140,4 +140,5 @@ The first number is Ivy's own win rate, the second is points above or below what
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

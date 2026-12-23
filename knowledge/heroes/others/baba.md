@@ -8,7 +8,7 @@
 - **Escape:** Granny Long Legs: 5 metres a second faster (7.5 upgraded), huge jumps, 25% debuff resist for 10 seconds.
 - **Dangerous when:** Close fights from about minute 14 to 35, once Torment Pulse and Radiant Regeneration (18) are in. Her ult needs up to 4 seconds on you to reach full damage. (judgment, stats)
 - **Weak to:** Range. Snipers and long poke beat her. Her ult is a 6.5 second channel you can walk away from or interrupt. (judgment)
-- **Buy against them:** Spirit Resilience (almost everything she adds is spirit damage), Enchanter's Emblem (the cheap version early), Dispel Magic (clears brew burn and silence), Indomitable (late, removes the silence by itself, and it should remove the pigeon hex (not tested)), Reactive Barrier (325 barrier when the silence lands, best on Seven) (judgment)
+- **Buy against them:** Spirit Resilience (almost everything she adds is spirit damage), Enchanter's Emblem (the cheap version early), Dispel Magic (clears brew burn and silence, and the bread before the pigeon), Indomitable (late, stops the silence or the pigeon by itself), Reactive Barrier (325 barrier when the silence lands, best on Seven) (judgment)
 - **Do not:** stand in front of her while she throws bread. Break line of sight or get 20 metres away. Do not melee her while the bench is up.
 - **Note for Haze:** Sleep Dagger does not stop her channel, so sleep her before it or kill her in it. Dodge the thread before you commit: it steals your spirit and powers her gun. Haze wins 50.8%, -0.4 vs expected (stats).
 - **Note for Wraith:** Stay at 30 metres where her kick, stomp and tea cannot reach. Wraith wins 43.6%, +0.4 vs expected (stats).
@@ -49,7 +49,7 @@ Cover targets in front of you with bread, adding a stacking slow . When the chan
 
 - **Numbers:** cooldown 150s, lock-on time per pigeon 0.7s, max pigeons per target 1, time to max stacks 4s, cast range 20m, cast delay 0.15s, max slow 32%, max damage 650 (+1.6 per spirit power), damage escalation 30%, time between hits 0.15s, max pigeon duration 2.75s
 - **Upgrades:** 1) +5m Cast Range +32% Max Slow / 2) Cooldown -55s / 3) +125 Max Damage +125 Spirit Scaling +0.5s Max Duration
-- She throws bread for up to 6.5 seconds in a 20 metre cone (25 upgraded), at full strength after about 4. More bread means a longer pigeon hex and up to 650 damage. The 0.7 second lock per person and the long cast are your warning.
+- She throws bread for up to 6.5 seconds in a 20 metre cone (25 upgraded), at full strength after about 4. More bread means a longer pigeon hex and up to 650 damage. The 0.7 second lock per person and the long cast are your warning. Indomitable and Unstoppable stop the pigeon, Dispel Magic takes the bread off before it, Reactive Barrier does nothing here (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -145,4 +145,5 @@ The first number is Baba's own win rate, the second is points above or below wha
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
 - Baba pages: https://ultimatemove.eu/en/deadlock-baba/ (2026-12-23), https://mgn.gg/deadlock/baba (2026-12-22)
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

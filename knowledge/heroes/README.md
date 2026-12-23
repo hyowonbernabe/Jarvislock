@@ -38,28 +38,28 @@ Numbers are win rate, then points against expected (stats). Wraith has no real c
 | [Billy](others/billy.md) | goat | Billie, Bili | melee and spirit | 48.9% | late (45 to 49%) |
 | [Calico](others/calico.md) | cat | Caligo, calicoes, Kaliko | spirit and melee burst | 49.6% | steady |
 | [Celeste](others/celeste.md) |  | Celest, select, the lest | spirit, area | 48.7% | steady |
-| [Deadman Danny](others/deadman-danny.md) | Danny, rocket guy | dead man Danny, Denny, Dani | spirit and gun burst | 51.3% | early (55 to 48%) |
+| [Deadman Danny](others/deadman-danny.md) | Danny, rocket guy | dead man Danny, dead man, Denny, Dani | spirit and gun burst | 51.3% | early (55 to 48%) |
 | [The Doorman](others/the-doorman.md) | Doorman | door man, the Dorman, doormen | spirit burst | 45.7% | late (44 to 48%) |
 | [Drifter](others/drifter.md) |  | drift her, the drifter | gun burst | 51.9% | steady |
 | [Dynamo](others/dynamo.md) |  | dynamite, dino mo, Dina mo | helper, spirit | 52.6% | steady |
 | [Graves](others/graves.md) |  | grave, grapes, Greaves | spirit, summons | 56.9% | early (58 to 53%) |
-| [Grey Talon](others/grey-talon.md) | Talon, bird, archer | gray talent, great talon, Talen | spirit burst | 47.9% | steady |
+| [Grey Talon](others/grey-talon.md) | Talon, bird, archer | gray talon, gray talent, great talon, Talen | spirit burst | 47.9% | steady |
 | [Haze](haze/README.md) |  | hays, hase, hey's, haste, Hayes | gun | 54.6% | late (50 to 54%) |
 | [Holliday](others/holliday.md) | Holly | holiday, Halliday, Holladay | gun and spirit | 46.9% | steady |
 | [Infernus](others/infernus.md) | Inferno, fire guy | infer nus, inferno's, in furnace | spirit burn | 49.3% | early (52 to 48%) |
 | [Ivy](others/ivy.md) |  | I.V., ivy league, Ivey | gun, helper | 51.1% | steady |
 | [Kelvin](others/kelvin.md) | ice guy | Calvin, Kevin, Kelvan | helper, spirit | 49.2% | late (43 to 51%) |
-| [Lady Geist](others/lady-geist.md) | Geist, Lady G | lady guest, ladyghost, lady heist, gas | spirit | 52.7% | early (52 to 49%) |
+| [Lady Geist](others/lady-geist.md) | Geist, Lady G | lady guest, lady guy st, gheist, ladyghost, lady heist, gas | spirit | 52.7% | early (52 to 49%) |
 | [Lash](others/lash.md) |  | last, lashes, lush, slash | spirit burst | 52.3% | steady |
 | [McGinnis](others/mcginnis.md) | Ginny, turret lady | Mc Guinness, Guinness, McGuinness, Maginnis | spirit, turrets | 51.1% | steady |
 | [Mina](others/mina.md) |  | Meena, minor, Nina, mean a | spirit burst | 44.5% | late (42 to 49%) |
 | [Mirage](others/mirage.md) |  | garage, mirrors, Mariage | spirit marks | 44.6% | steady |
-| [Mo & Krill](others/mo-and-krill.md) | Mo, Krill, mole | mow and krill, more and krill, Moe, Mo and Kyle | tank, spirit | 48.6% | steady |
+| [Mo & Krill](others/mo-and-krill.md) | Mo, Krill, mole, mole man | mow and krill, more and krill, Moe, Mo and Kyle | tank, spirit | 48.6% | steady |
 | [Nurse Harrow](others/nurse-harrow.md) | nurse, Harrow | nurse arrow, nurse Harold, nurse Harlow | helper, heals | 51.1% | steady |
 | [Paige](others/paige.md) | book girl, dragon girl | page, pages, Page | helper, spirit | 56.5% | early (58 to 54%) |
 | [Paradox](others/paradox.md) | Dox | pair of docks, parrot ox | gun and spirit | 46.6% | steady |
 | [Pocket](others/pocket.md) |  | pockets, rocket, Paquette | spirit burst | 44.5% | late (45 to 49%) |
-| [Rat King](others/rat-king.md) | Rat, King | rack king, ranking, wrecking | tank, gun | 56.0% | early (61 to 52%) |
+| [Rat King](others/rat-king.md) | Rat, King, the rat guy | rack king, ranking, wrecking | tank, gun | 56.0% | early (61 to 52%) |
 | [Rem](others/rem.md) | sleepy | REM, ram, rim, realm | helper, spirit | 46.8% | late (44 to 51%) |
 | [Seven](seven/README.md) | electric guy, lightning guy | 7, the number seven, Stephen, 11 | spirit, area | 56.5% | early (57 to 53%) |
 | [Shiv](others/shiv.md) |  | chev, shift, ship, shave, Chiv | mixed, bleed | 46.9% | steady |
@@ -121,7 +121,16 @@ Seconds are for the basic ability, then with upgrades.
 | **Heavy slow** | Graves gravestone 64%, Paradox wall 64%, Violet trail 60%, Solomon bishop 30% (55%), Baba stomp 50%, Kelvin up to 36%, Yamato hook 40%, Infernus 28% |
 | **Blind** | Drifter ult: you see 15m for 6.5s (9.25s). The Doorman bell: 40% less accurate |
 
-Items: Reactive Barrier and Indomitable answer stun, chain, root, sleep and silence. Dispel Magic answers root, silence and slow, but not stun or sleep.
+**Which item stops what** (source: deadlock.wiki, 2026-12-24, the page of each hero):
+
+| Item | How | Works on | Does nothing against |
+|---|---|---|---|
+| **Reactive Barrier** | gives a shield, you stay held | stun, chain, root, sleep, silence, Apollo freeze, Sinclair rabbit, Paradox swap | Baba pigeon, Harrow fear, plain slows |
+| **Indomitable** | removes it by itself | the same, plus Baba pigeon, Harrow fear, The Doorman hotel. It cancels the Paradox swap | **Dynamo hole, Apollo freeze.** On the Billy chain it only stops the pull at the end |
+| **Unstoppable** | press it first | all of them, also Dynamo hole, Apollo freeze, Billy chain | damage |
+| **Dispel Magic** | press it | roots, slows, silences of normal abilities, Bebop bomb, Baba bread, The Doorman cart | stun, sleep, and silences from an ult: Mina, Violet, Ivy, Lady Geist |
+
+Bebop hook: the wiki says Reactive Barrier and Indomitable react to it, the game files leave it open. Do not promise it.
 
 ## Damage type
 
@@ -166,11 +175,11 @@ Haze's Sleep Dagger ends Vindicta's flight, Ivy's flight, Grey Talon's owl, Mira
 
 | Bullet resist | Spirit resist | Both, or all damage |
 |---|---|---|
-| Deadman Danny 15% (25%), Dynamo 15%, Grey Talon 15%, Haze 10%, Vyper 8% and more per dagger, Drifter 8%, Silver wolf 8% (20%), Holliday 6%, Rat King 1% per bite (2%) | Paige 18% (maxed), Baba 15% (burn), Seven 15% (maxed), Graves steals 10%, Shiv 6% (10%) per dash, Solomon 5% per hit, five times (maxed) | Infernus 16% (33%), Nurse Harrow 30% after the vapors, Venator 30% when he sees you (maxed), Sinclair rabbit 15%, Vindicta 6% (14%), Wraith 7% per card, Lady Geist 7% per stack, Pocket 6% per hit, Paradox 4% per pulse (8%) |
+| Deadman Danny 15% (25%), Dynamo 15%, Grey Talon 15%, Haze 10%, Vyper 8% and more per dagger, Drifter 8%, Silver wolf 8% (20%), Holliday 6%, Rat King 1% per bite (2%) | Paige 18% (maxed), Baba 15% (burn), Seven 15% (maxed), Graves steals 10%, Shiv 6% (10%) per dash, Solomon 5% per hit, five times (maxed) | Infernus 16% (33%), Nurse Harrow 30% after the vapors, Venator 30% when he sees you (maxed), Sinclair rabbit 15%, Vindicta 6% (14%), Wraith 7% per card, Lady Geist 7% per stack, Pocket 6% per hit, Paradox 4% per pulse (8%), Victor 16% (maxed aura), Drifter 15% (27%) when you are alone |
 
 Many of these need the first or second upgrade, so they start to matter from about minute 8 to 10. Dispel Magic takes most of it off, not what comes from an ult. Debuff Reducer makes it shorter.
 
-**They lower your damage:** Warden (gun 30%, 55% upgraded), Graves (steals a quarter of your gun damage), Infernus (35% less spirit damage while you burn, upgraded), Silver (35%, maxed kick), Mirage (20%, 35% maxed), Kelvin (shoot up to 45% slower), Yamato and Lash (30% slower), Sinclair (25% slower), Baba (takes spirit power).
+**They lower your damage:** Warden (gun 30%, 55% upgraded), Graves (steals a quarter of your gun damage), Infernus (35% less spirit damage while you burn, upgraded), Silver (35%, maxed kick), Rem (35% slower shooting, upgraded pillow), Mirage (20%, 35% maxed), Kelvin (shoot up to 45% slower), Yamato and Lash (30% slower), Sinclair (25% slower), Baba (takes spirit power).
 
 ## Big ultimates
 
@@ -230,7 +239,7 @@ So: against Rat King, Deadman Danny, Solomon or Bebop, not losing early is half 
 
 ## Easy to kill, hard to kill
 
-- **Lowest health at the start:** Mina 630, Paige 650, Rem 650, Celeste 655, Violet 675, Calico 695, Deadman Danny 695, Graves 695, Haze 695, Mirage 695, Nurse Harrow 695, Paradox 695.
+- **Lowest health at the start:** Mina 630, Paige 650, Rem 650, Celeste 655, Violet 675, Calico 695, Deadman Danny 695, Graves 695, Haze 695, Mirage 695, Nurse Harrow 695, Paradox 695, Seven 695, Sinclair 695, Wraith 695, Yamato 695.
 - **No real escape:** Graves, Paige, Nurse Harrow, Celeste, McGinnis, Seven, Victor, Baba once the bench is used, Venator, Sinclair after the swaps. (judgment)
 - **Do not shoot first:** Victor, Abrams, Mo & Krill, Warden in his ult, Rat King while his armour glows. (judgment)
 

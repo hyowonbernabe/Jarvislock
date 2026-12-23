@@ -7,7 +7,7 @@
 - **Healing:** Heavy self healing: Jumpstart gives 100 to 170 over 4.5s, maxed battery heals 15% of missing health, plus lifesteal items.
 - **Escape:** Jumpstart gives up to 6 metres a second. No jump or teleport. His second life is the real defence.
 - **Dangerous when:** Minute 23 onward with Infuser and Escalating Exposure, and any time his ult is ready. He gets better the longer the game goes. (judgment, stats)
-- **Weak to:** Heal reduction, range and patience. Everything he does stops at about 10 metres. (judgment)
+- **Weak to:** Heal reduction, range and patience. Only his battery reaches past 10 metres (28). (judgment)
 - **Buy against them:** Toxic Bullets (for Haze and Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit), Enchanter's Emblem (the cheap version early) (judgment)
 - **Do not:** stand on his body. When he dies with the ult up, move 18 metres away, reload, then kill him again at half or full health.
 - **Note for Haze:** You do slightly worse than usual here. Sleep him, back off, never dance inside his aura without heal reduction. Save half your magazine for life number two. Haze wins 51.2%, -0.5 vs expected (stats).

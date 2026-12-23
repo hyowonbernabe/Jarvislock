@@ -8,7 +8,7 @@
 - **Escape:** Doorway every 45 seconds, links two points up to 65 metres apart.
 - **Dangerous when:** Doors next to you that open behind your team. Carts near walls. Late, when the late check-out penalty stuns you for 1.5s. (judgment, stats)
 - **Weak to:** Close pressure. The ult only reaches 7 metres with a 1 second cast, and his gun holds 8 shots. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Wraith and Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness), Indomitable (late, removes the cart stun) (judgment)
+- **Buy against them:** Reactive Barrier (325 barrier when the cart or late check-out stuns you), Grit (cheap 200 barrier for the lane, looks good on Haze here, a hint), Spirit Shielding (for Wraith and Seven, barrier from bell plus cart), Dispel Magic (clears bell blindness, drops you off the cart), Indomitable (late, he cannot take you to the hotel) (judgment)
 - **Do not:** wait in the hotel. Run straight for the elevator exit. And do not chase through a door without checking who is on the other side.
 - **Note for Haze:** Even to slightly bad. The bell spoils aim, but Bullet Dance has perfect accuracy, so use that. Haze wins 58.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Even. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).
@@ -41,7 +41,7 @@ Send out a Luggage Cart that deals spirit damage and pulls enemy heroes along it
 
 - **Numbers:** cooldown 30s, duration 6s, cast range 20m, cast delay 0.25s, cart damage 60 (+0.75 per spirit power)
 - **Upgrades:** 1) Cart Damage +80 / 2) +25m Cast Range +90 Damage on wall impact / 3) -18s Cooldown and 1.25s stun on wall impact
-- A cart that takes you with it: 60 damage (140 upgraded). Hitting a wall does 90 more after the second upgrade and stuns 1.25 seconds when maxed. It can carry his friends too.
+- A cart that takes you with it: 60 damage (140 upgraded). Hitting a wall does 90 more after the second upgrade and stuns 1.25 seconds when maxed. It can carry his friends too. Dispel Magic, Indomitable or Unstoppable drop you off the cart (source: deadlock.wiki, 2026-12-24).
 
 ### Hotel Guest
 
@@ -49,7 +49,7 @@ Send the target's physical body to be a guest at the Baroness Hotel. The guest i
 
 - **Numbers:** cooldown 140s, check-out time 6.5s, cast range 7m, damage 75 (+1 per spirit power)
 - **Upgrades:** 1) 1 Stamina Drain and -20 Cooldown / 2) +150 Damage +1.5s Stun on Failure to Check Out / 3) Unstoppable while the Baroness is occupied. 15s Cooldown on Failure to Check Out
-- 7 metres, one second. You are in a hotel corridor for up to 6.5 seconds. Reach the elevator and you come back with 75 damage. Too late costs more, 150 extra and a 1.5 second stun when upgraded.
+- 7 metres, one second. You are in a hotel corridor for up to 6.5 seconds. Reach the elevator and you come back with 75 damage. Too late costs more, 150 extra and a 1.5 second stun when upgraded. With Indomitable or Unstoppable he cannot take you at all (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -140,4 +140,5 @@ The first number is The Doorman's own win rate, the second is points above or be
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

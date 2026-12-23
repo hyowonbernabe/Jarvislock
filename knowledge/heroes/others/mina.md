@@ -8,7 +8,7 @@
 - **Escape:** Sanguine Retreat: 9 metre blink, untouchable for 0.65s, castable twice (three times maxed).
 - **Dangerous when:** Late. She wins 42% of games before minute 35 and 49% after minute 45. Each Love Bite on a hero adds 2 bats to her ult forever. Tankbuster comes around minute 18. (judgment, stats)
 - **Weak to:** The lowest health of all heroes: 630 plus 29 per level. One catch kills her. (judgment)
-- **Buy against them:** Spirit Resilience (bites, bats and rake are all spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, barrier when the bite pops), Slowing Hex (for Haze, blocks her blink), Dispel Magic (clears silence and slow) (judgment)
+- **Buy against them:** Spirit Resilience (bites, bats and rake are all spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, barrier when the bite pops), Slowing Hex (for Haze, blocks her blink), Dispel Magic (clears the bite and its slow, not the silence of the bats) (judgment)
 - **Do not:** let her farm free bites on you from range in lane. Back off when the bite meter is nearly full.
 - **Note for Haze:** Worse than your usual, by about 1 point. She pokes you out before you close. Throw the dagger after her first blink, not before. Haze wins 58.9%, -1.1 vs expected (stats).
 - **Note for Wraith:** Even. You have more health and more range damage, so trade guns with her early. Wraith wins 51.9%, -0.2 vs expected (stats).
@@ -47,7 +47,7 @@ Active: Unleash a cloud of bats that seek out targets, each dealing spirit damag
 
 - **Numbers:** cooldown 150s, cast range 40m, cast delay .5s, damage 4.6 (+0.09 per spirit power), total bats released 75, debuff duration 1.25s, max additional bats 50, additional bats per love bite 2, bats per second 30
 - **Upgrades:** 1) Damage +1.9 / 2) Cooldown -45s / 3) On Hit: Deal +0.5% Current Health as Damage
-- 75 bats over a few seconds, up to 125 late. Each does little, but they silence you for 1.25 seconds, again and again. Every bite on a hero all game makes the cloud bigger.
+- 75 bats over a few seconds, up to 125 late. Each does little, but they silence you for 1.25 seconds, again and again. Every bite on a hero all game makes the cloud bigger. Dispel Magic does not clear this silence, Indomitable and Unstoppable do (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -138,4 +138,5 @@ The first number is Mina's own win rate, the second is points above or below wha
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

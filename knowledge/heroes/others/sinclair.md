@@ -8,7 +8,7 @@
 - **Escape:** Two swaps with the assistant, up to 20 metres.
 - **Dangerous when:** Your team has a strong ult. Audience Participation copies one every 85 seconds or so. Late game, with a maxed bolt. (judgment, stats)
 - **Weak to:** Divers and gun carries. 695 health. The hex takes 0.9s to go off. (judgment)
-- **Buy against them:** Spirit Resilience (bolts are spirit), Spirit Shielding (for Wraith and Seven, barrier after a bolt), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off a full-range bolt), Silencer (late for Haze and Wraith, no hex and no copied ult) (judgment)
+- **Buy against them:** Spirit Resilience (bolts are spirit), Spirit Shielding (for Wraith and Seven, barrier after a bolt), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off a full-range bolt), Silencer (late for Haze and Wraith, no hex and no copied ult), Indomitable (late for Seven, stops the rabbit) (judgment)
 - **Do not:** walk in a straight line at them from far away, the bolt gets stronger the longer it flies.
 - **Note for Haze:** Good matchup. Smoke Bomb in, sleep, kill. Shoot the real one, not the assistant: the assistant repeats the attacks. Haze wins 59.3%, +0.8 vs expected (stats).
 - **Note for Wraith:** Slightly bad in the numbers. Rush them: at 10 metres their bolts are half strength. Wraith wins 50.1%, -0.5 vs expected (stats).
@@ -41,7 +41,7 @@ Hex a target area and transform all enemies into a Rabbit for a limited duration
 
 - **Numbers:** cooldown 26s, cast range 24m, cast delay .15s, damage amp 15% (+0.06 per spirit power), radius 6m, movement speed limit 6 m/s, move speed bonus 36%, hex duration 2s
 - **Upgrades:** 1) Cooldown -10s / 2) Hex Duration +1s / 3) +7% Damage Amp and +2m Radius
-- A circle of 6 metres (8 maxed). After a moment everyone inside is a rabbit for 2 seconds (3 upgraded): no gun, no abilities, 15% more damage. It does not stop something already running.
+- A circle of 6 metres (8 maxed). After a moment everyone inside is a rabbit for 2 seconds (3 upgraded): no gun, no abilities, 15% more damage. It does not stop something already running. Indomitable and Unstoppable stop it, Reactive Barrier gives its shield (source: deadlock.wiki, 2026-12-24).
 
 ### Audience Participation
 
@@ -141,5 +141,5 @@ The first number is Sinclair's own win rate, the second is points above or below
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
-- [deadlock.wiki, Slowing Hex](https://deadlock.wiki/Slowing_Hex), read 2026-12-24, for which abilities it turns off.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

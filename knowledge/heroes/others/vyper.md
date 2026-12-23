@@ -49,7 +49,7 @@ Throw an explosive bola. On exploding, the bola Slows and Damages all enemies in
 
 - **Numbers:** cooldown 115s, cast delay 0.1s, damage 50 (+0.74 per spirit power), petrify damage 180 (+2.05 per spirit power), radius 12m, petrify duration 2.2s, slow duration 1.5s, petrify damage block 200, move speed slow 40%
 - **Upgrades:** 1) Petrify Damage +49.5 / 2) Cooldown -20s / 3) +1.0s Petrify Duration. Petrifies all enemies in the area
-- A bola: a direct hit turns you to stone for 2.2 seconds (3.2 maxed) and 180 damage after. Everyone near gets 50 and a slow. Maxed, everyone within 12 metres turns to stone. While you are stone nothing hurts you, but you cannot act.
+- A bola: a direct hit turns you to stone for 2.2 seconds (3.2 maxed) and 180 damage after. Everyone near gets 50 and a slow. Maxed, everyone within 12 metres turns to stone. While you are stone you cannot act. The stone blocks up to 200 damage, but her poison goes through (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -144,5 +144,5 @@ The first number is Vyper's own win rate, the second is points above or below wh
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
-- [deadlock.wiki, Slowing Hex](https://deadlock.wiki/Slowing_Hex), read 2026-12-24, for which abilities it turns off.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

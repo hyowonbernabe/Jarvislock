@@ -8,7 +8,7 @@
 - **Escape:** Uppercut can save an ally. After a maxed bomb he runs 5 metres a second faster. Otherwise slow.
 - **Dangerous when:** First 25 minutes, when he wins 54% of short games. Any corner you walk past alone. Spirit Snatch arrives around minute 19 and Tankbuster around minute 20. (judgment, stats)
 - **Weak to:** Standing behind somebody else (the hook grabs the first character it touches), and stuns during the 11 second beam. (judgment)
-- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit), Spirit Shielding (for Wraith and Seven, barrier when the bomb goes off), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (for Seven in lane, pays out if something stuns you after the hook) (judgment)
+- **Buy against them:** Dispel Magic (takes the sticky bomb off), Spirit Resilience (bombs and laser are spirit), Spirit Shielding (for Wraith and Seven, barrier when the bomb goes off), Spellbreaker (late, 65% off a stacked bomb), Reactive Barrier (for Seven in lane, against the hook and what follows it) (judgment)
 - **Do not:** peek the same corner twice. Do not stay next to a teammate who has a bomb on them, it hits 8 metres around.
 - **Note for Haze:** Even. Stay invisible until his hook is used, then he is slow and easy. Haze wins 56.5%, +0.1 vs expected (stats).
 - **Note for Wraith:** He out-ranges Card Trick with the hook. Stay behind cover or behind someone tankier, and push him when the hook misses. Wraith wins 48.6%, +0.2 vs expected (stats).
@@ -79,7 +79,7 @@ Channel a powerful torrent of energy that deals spirit damage and applies slow.
 
 **As Seven** (58.0% wins, -0.2 vs expected; same lane 58.0%, -0.2) (stats)
 
-- Even. Reactive Barrier is in your build for the hook, but the hook itself is not on its trigger list. It only pays out if something stuns you after.
+- Even. Reactive Barrier is in your build for the hook. The wiki lists the hook as something that triggers it (source: deadlock.wiki, 2026-12-24), the game files leave it open, so it is not certain.
 - If the hook is your problem, stand behind somebody. No item fixes it as well.
 - Storm Cloud from a spot he has no line to. His laser out-ranges your cloud. (judgment)
 
@@ -141,4 +141,5 @@ The first number is Bebop's own win rate, the second is points above or below wh
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

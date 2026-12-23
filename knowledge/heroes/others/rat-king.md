@@ -25,7 +25,7 @@ Throw a grenade of scrap that detonates multiple times, dealing bullet damage an
 
 - **Numbers:** cooldown 26s, detonation damage 60 (grows with weapon damage), move speed slow 20% (+0.08 per spirit power), big detonation move speed slow 40%, slow duration 4s, detonation radius 8m, detonations 3
 - **Upgrades:** 1) Cooldown -8s / 2) Detonation Damage +60 / 3) Add an additional final Bigger Detonation; Detonations +1; Big Detonation Damage +275; Big Detonation Radius +14m
-- One grenade goes off three times in 8 metres, 60 each time and 120 upgraded. You can melee it to knock it away. Maxed, it adds a fourth blast that is much bigger (22 metres), so run when you hear the third.
+- One grenade goes off three times in 8 metres, 60 each time and 120 upgraded. You can melee it to knock it away. Maxed, it adds a fourth blast that is much bigger (14 metres), so run when you hear the third.
 - It counts as bullet damage: bullet resist works, spirit resist does not.
 
 ### Rat Swarm
@@ -84,7 +84,7 @@ Charge up and summon the banner of Ratannia, granting all nearby allies increase
 
 - Fine for you. Power Surge and Lightning Ball ignore the bullet reflection, and his grouped banner push is a perfect Storm Cloud target.
 - He cannot stun you from range. Only the banner slam knocks you up, so channel out of his reach.
-- Static Charge him during the 2 seconds he raises the banner, but throw it early: it fires 3.5 seconds later. (judgment)
+- Static Charge is too slow to answer the banner: he raises it in 2 seconds, the charge needs 3.5. Put it on him when he walks in, before he starts. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.
 

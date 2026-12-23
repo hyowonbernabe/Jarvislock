@@ -92,7 +92,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 
 ## Common builds
 
-- Pure gun and health. Metal Skin, Bullet Resilience and Battle Vest all work well against that.
+- Pure gun and health, so Battle Vest helps all game. Metal Skin fits on paper but tests badly on Haze, Wraith and Seven.
 - Silencer (+1.5) on 3 in 10, late: his gun then stops your abilities.
 - **Maxed first:** Ira Domini (76% of players, 45.9% wins), Gutshot (17% of players, 45.1% wins) (stats).
 - **Most common first 10 points:** Gutshot, Gutshot, Consecrating Grenade, Hex-Lined Snap Trap, Gutshot, Ira Domini, Ira Domini, Ira Domini, Ira Domini, Consecrating Grenade (stats).

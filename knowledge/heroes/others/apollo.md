@@ -49,7 +49,7 @@ Charge up and perform a long range slash. Struck enemies cannot take action or h
 
 - **Numbers:** cooldown 145s, cast delay 1.5s, dash range 27m, radius 7m, debuff duration 1.8s, impact damage 70 (+0.77 per spirit power), delayed damage 200 (+2.6 per spirit power), dash distance -26%, low health threshold 50%, bonus damage 60%, time slow damage reduction 70%
 - **Upgrades:** 1) Dash Range +8m / 2) Cooldown -35s / 3) Bonus Damage +60%
-- 1.5 seconds of charging, then a dash up to 27 metres (35 upgraded). Everyone he passes is frozen for 1.8 seconds, cannot heal, and then takes the real hit. Under half health it does 60% more (120% maxed).
+- 1.5 seconds of charging, then a dash up to 27 metres (35 upgraded). Everyone he passes is frozen for 1.8 seconds, cannot heal, and then takes the real hit. Under half health it does 60% more (120% maxed). Unstoppable stops the freeze, Reactive Barrier gives its shield, Indomitable does nothing here (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -140,4 +140,5 @@ The first number is Apollo's own win rate, the second is points above or below w
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

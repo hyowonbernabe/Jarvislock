@@ -8,7 +8,7 @@
 - **Escape:** Quantum Entanglement, a 10 metre blink (16 upgraded) that makes him untouchable for a moment and can bring allies.
 - **Dangerous when:** Singularity is ready (250 second cooldown) and your team stands close together. He often buys Refresher around minute 29, so expect it twice. (judgment, stats)
 - **Weak to:** Spread teams, Unstoppable, and being interrupted during Singularity. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when the hole or the pulse catches you), Indomitable (late, removes the first stun), Unstoppable (press it before he jumps in, if you must fight in a group), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Reactive Barrier (325 barrier when the hole catches you), Unstoppable (late, press it before he jumps in. Indomitable does not work on the hole), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** group up in a doorway or on an objective while Singularity is ready.
 - **Note for Haze:** Bullet Dance pulls you into his range and his hole ends it. Wait until he has used it, or press Unstoppable first. Haze wins 51.6%, -0.4 vs expected (stats).
 - **Note for Wraith:** Stay 10 metres from your teammates. You are the one outside the hole, so lift him: that ends it. Wraith wins 44.5%, +0.5 vs expected (stats).
@@ -49,7 +49,7 @@ Create a singularity in your hands, dealing spirit damage over time, applying st
 
 - **Numbers:** cooldown 250s, cast delay 0.2s, singularity radius 7m, speed 200, damage per second 75 (+0.28 per spirit power)
 - **Upgrades:** 1) Singularity Radius +2m / 2) Channel Duration +0.75s / 3) Max Health as Damage +6%
-- A short jump, then everybody within 7 metres (9 upgraded) is pulled in and held for 2.75 seconds (3.5). Maxed, it also does damage worth 6% of your max health.
+- A short jump, then everybody within 7 metres (9 upgraded) is pulled in and held for 2.75 seconds (3.5). Maxed, it also does 6% of your max health a second. Unstoppable pressed first keeps you out, Reactive Barrier gives its shield, Indomitable does nothing here (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -143,4 +143,5 @@ The first number is Dynamo's own win rate, the second is points above or below w
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

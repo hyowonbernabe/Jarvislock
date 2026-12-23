@@ -8,11 +8,11 @@
 - **Escape:** Vapors on herself. Otherwise soft: 695 health.
 - **Dangerous when:** Late in a fight behind a tanky ally, when she has 10 or more leeches. Leeches eat the time off your buffs. (judgment, stats)
 - **Weak to:** Heal reduction, being jumped, and turning around. She does 50% damage to people facing away. (judgment)
-- **Buy against them:** Crippling Headshot (for Haze, cuts healing by 40%), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, its text lists fear), Spirit Resilience (leeches and ult are spirit) (judgment)
+- **Buy against them:** Crippling Headshot (for Haze, cuts healing by 40%), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
 - **Do not:** look at her during the ult. Turn your back, or step behind a wall. Do not blow your burst during vapors, hit when they end.
 - **Note for Haze:** Even. You can kill her fast. Sleep will not stop her ult, turning around will. Haze wins 53.6%, +0.0 vs expected (stats).
 - **Note for Wraith:** Even. Focus her first with Telekinesis, her team melts without her. Wraith wins 45.3%, -0.2 vs expected (stats).
-- **Note for Seven:** Even. Cast Storm Cloud with your back turned or from behind cover. Indomitable is your best late item here, its text lists fear. Seven wins 55.8%, +0.4 vs expected (stats).
+- **Note for Seven:** Even. Cast Storm Cloud with your back turned or from behind cover. Indomitable is your best late item here, it stops the fear. Seven wins 55.8%, +0.4 vs expected (stats).
 
 ## Abilities
 
@@ -49,7 +49,7 @@ Open your bag and reveal the horrors you carry inside, dealing spirit damage ove
 
 - **Numbers:** cooldown 200s, cast range 35m, cast delay 1.3s, damage per second 60 (+0.3 per spirit power), fear duration 2.2s, fear buildup time 1.75s, fear buildup decay time 10s, stamina lock linger 0.3s, air acceleration -50%, fear duration per leech 0.1s, move speed slow 30%, fire rate slow 30%
 - **Upgrades:** 1) Cooldown -50s / 2) -20% Move Speed and Fire Rate +30 DPS / 3) +3.0s Channel Time +0.5 Spirit Scaling Takes 50% Reduced Damage while channeling
-- She opens her bag: everyone in front of her takes 60 a second (90 upgraded). If you look at her for 1.75 seconds you run away in fear for 2.2 seconds, longer with leeches. While you look you cannot dash or use movement abilities.
+- She opens her bag: everyone in front of her takes 60 a second (90 upgraded). If you look at her for 1.75 seconds you run away in fear for 2.2 seconds, longer with leeches. While you look you cannot dash or use movement abilities. Indomitable and Unstoppable stop the fear (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -141,4 +141,5 @@ The first number is Nurse Harrow's own win rate, the second is points above or b
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

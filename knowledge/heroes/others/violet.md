@@ -8,7 +8,7 @@
 - **Escape:** Flow State brush ride, 20 metres a second. Ink walls block bullets.
 - **Dangerous when:** Early to mid. She wins 53% of games under 25 minutes. Each finished sketch gives permanent stats. (judgment, stats)
 - **Weak to:** Breaking line of sight for one second kills the sketch. Ink walls break to a heavy melee. (judgment)
-- **Buy against them:** Dispel Magic (clears silence and slow), Spirit Resilience (ink splash, sketch and trail are spirit), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
+- **Buy against them:** Dispel Magic (clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
 - **Do not:** stand in her sight for 2.6 seconds. In the ult circle, either stay in and fight or leave after 6 seconds, do not run out silenced.
 - **Note for Haze:** Even. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
 - **Note for Wraith:** Even. Your bullets are blocked by ink walls, so angle around them. Wraith wins 47.4%, +0.0 vs expected (stats).
@@ -49,7 +49,7 @@ Create a circular display of ink that blocks vision and grants allies Spirit. En
 
 - **Numbers:** cooldown 180s, duration 6s (+0.01 per spirit power), spirit power 25, damage 100 (+1.4 per spirit power), display radius 18m, silence duration 2s, move speed slow 30%
 - **Upgrades:** 1) Cooldown -20s / 2) On Buff: +25% Spirit Lifesteal +15 Spirit Power / 3) +1.25s Silence Duration +4s Ability Duration
-- A ring of ink, 18 metres, 6 seconds (10 maxed). Nobody sees through it. Her side gets 25 spirit power (40). If you walk out you take 100 and are silenced for 2 seconds (3.25).
+- A ring of ink, 18 metres, 6 seconds (10 maxed). Nobody sees through it. Her side gets 25 spirit power (40). If you walk out you take 100 and are silenced for 2 seconds (3.25). Dispel Magic does not clear this silence, Indomitable does (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -142,4 +142,5 @@ The first number is Violet's own win rate, the second is points above or below w
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
 - Violet page, ultimatemove.eu, 2026-12-23: https://ultimatemove.eu/en/deadlock-violet/
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

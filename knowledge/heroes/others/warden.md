@@ -9,7 +9,7 @@
 - **Dangerous when:** Early and mid game. He wins 53 to 54% of games shorter than 35 minutes and drops below 49% in long ones. Last Stand has a 2 second warm-up. (judgment, stats)
 - **Weak to:** Being kited, and leaving Last Stand. It only reaches 11 metres (15 upgraded). (judgment)
 - **Buy against them:** Dispel Magic (removes the curse and the flask debuff), Silencer (late for Haze and Wraith, no curse and no ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%) (judgment)
-- **Do not:** stay inside Last Stand hoping to kill him. He has 50 to 80% resist while it runs. Walk out, come back after 6 to 10 seconds.
+- **Do not:** stay inside Last Stand hoping to kill him. It heals him 70% or more of what it does, and he takes half damage or less while he charges it. Walk out, come back after 6 to 10 seconds.
 - **Note for Haze:** His flask guts your gun damage, so wait it out (7 seconds) before Bullet Dance. When he binds you, sleep him and run. Haze wins 52.7%, -0.2 vs expected (stats).
 - **Note for Wraith:** Save Project Mind for Binding Word. If you teleport out he has nothing. Once the curse is maxed it silences you first, so then run 20 metres or use Dispel Magic. Wraith wins 45.3%, +0.4 vs expected (stats).
 - **Note for Seven:** His root does not end a running Storm Cloud, but his silence stops you from starting it. Ult from beyond 15 metres. Seven wins 54.6%, -0.2 vs expected (stats).
@@ -49,7 +49,7 @@ After charging for 2s, release pulses that damage enemies and heal you based on 
 
 - **Numbers:** cooldown 180s, duration 6s, cast delay 2s, pulse interval 0.5s, DPS 65 (+1.3 per spirit power), radius 11m, hero lifesteal 70%, non-hero lifesteal 15%, bullet resist 50%, spirit resist 50%
 - **Upgrades:** 1) Radius +4m / 2) +40.0 DPS -40.0s Cooldown +20% Hero Lifesteal / 3) +4s Duration Unstoppable and +30% Resists while channeling
-- Two seconds of charging, then 65 damage a second (105 upgraded) in 11 metres (15 upgraded) for 6 seconds (10 maxed). It heals him 70% of what he does. He takes half damage during it, 80% less when maxed.
+- Two seconds of charging, then 65 damage a second (105 upgraded) in 11 metres (15 upgraded) for 6 seconds (10 maxed). It heals him 70% of what he does. During the two seconds of charging he takes half damage (80% less when maxed), after that normal damage (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -70,7 +70,7 @@ After charging for 2s, release pulses that damage enemies and heal you based on 
 
 - Normal overall, fine in lane (+0.5). His flask is the problem: half your gun damage gone is half your hero gone.
 - Fight when the flask has just been thrown at someone else, or after the 7 seconds have passed.
-- Do not start Bullet Dance into Last Stand. He heals off you and takes half damage. Sleep does not stop the charge, only a stun does, so use the 2 seconds to leave.
+- Do not start Bullet Dance into Last Stand. He heals off you, and while he charges he takes half damage or less. Sleep does not stop the charge, only a stun does, so use the 2 seconds to leave.
 - Build choice: Silence Wave path. Silence stops flask, shield and curse. (judgment)
 
 **As Wraith** (45.3% wins, +0.4 vs expected; same lane 46.0%, +1.1) (stats)
@@ -144,4 +144,5 @@ The first number is Warden's own win rate, the second is points above or below w
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

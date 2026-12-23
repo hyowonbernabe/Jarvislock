@@ -140,5 +140,5 @@ The first number is Mirage's own win rate, the second is points above or below w
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
-- [deadlock.wiki, Slowing Hex](https://deadlock.wiki/Slowing_Hex), read 2026-12-24, for which abilities it turns off.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.

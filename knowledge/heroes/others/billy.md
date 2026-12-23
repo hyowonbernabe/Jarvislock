@@ -8,7 +8,7 @@
 - **Escape:** Rising Ram, plus 40% bullet and spirit resist during the chain once upgraded.
 - **Dangerous when:** After Lifestrike (17), Spirit Snatch (19) and Crushing Fists (27). A teammate with area damage follows his chain. Weak before minute 25 (45% wins). (judgment, stats)
 - **Weak to:** Breaking line of sight, which snaps the chain. Range. Parrying. (judgment)
-- **Buy against them:** Reactive Barrier (325 barrier when you are chained), Battle Vest (his gun is half of his damage), Rebuttal (for Wraith and Seven, parry the melee he needs for ammo and health), Indomitable (late, breaks the first chain by itself), Unstoppable (if chain plus another stun kills you every fight) (judgment)
+- **Buy against them:** Reactive Barrier (325 barrier when you are chained), Battle Vest (his gun is half of his damage), Rebuttal (for Wraith and Seven, parry the melee he needs for ammo and health), Indomitable (late, stops the pull at the end, not the chain), Unstoppable (if chain plus another stun kills you every fight) (judgment)
 - **Do not:** pull against the chain in the open. Run behind a wall, it snaps after half a second out of sight.
 - **Note for Haze:** Slightly bad for you. He wants you close and so does Bullet Dance, so sleep him first. Haze wins 55.2%, -0.5 vs expected (stats).
 - **Note for Wraith:** Slightly bad in the numbers, although your gun outranges his by a lot. If chained, use a corner, Project Mind is blocked. Wraith wins 47.1%, -0.6 vs expected (stats).
@@ -49,7 +49,7 @@ Chain nearby enemies to you. Chained enemies cannot use movement abilities and r
 
 - **Numbers:** cooldown 175s, duration 2.8s, cast range 12m, chain length 2m, max chain distance 45m, velocity slow 35%, damage 120 (+0.7 per spirit power), damage per second 45 (+0.9 per spirit power)
 - **Upgrades:** 1) +40% spirit resist & bullet resist / 2) Cooldown -40s / 3) +5m Range +1.3s of Unstoppable Per Hero pulled in
-- Everyone within 12 metres (17 maxed) is chained for 2.8 seconds: no movement abilities, slowed when pulling, then yanked to him for 120. Losing sight of him for half a second breaks it.
+- Everyone within 12 metres (17 maxed) is chained for 2.8 seconds: no movement abilities, slowed when pulling, then yanked to him for 120. Losing sight of him for half a second breaks it. Unstoppable stops the chain, Indomitable only the pull at the end (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 
@@ -143,4 +143,5 @@ The first number is Billy's own win rate, the second is points above or below wh
 
 - `data/heroes.json` and `data/items.json` for all ability and item numbers, `data/stats/` for win rates (2026-12-01 to 12-21, all ranks).
 - Win rate by game length: https://api.deadlock-api.com, same dates.
+- [deadlock.wiki](https://deadlock.wiki/Slowing_Hex), the Slowing Hex page and the page of this hero, read 2026-12-24, for which item stops which ability.
 - [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11. One player's view, read as a transcript.
