@@ -29,7 +29,7 @@ Everything lives in `.claude/skills/jarvislock/`. Claude Code loads an add-on fr
 
 ## How it finds your match
 
-With `-condebug`, Deadlock writes a text log. It names the match number when a match starts. The helper asks deadlock-api.com once for the address of that match's broadcast, then reads the scoreboard from it every 20 seconds.
+With `-condebug`, Deadlock writes a text log. It names the match number when a match starts. The helper asks deadlock-api.com once for the address of that match's broadcast, then reads the scoreboard from it every 20 seconds. When the match ends or the broadcast stops, the facts are dropped, so old ones never pass as current.
 
 - The broadcast starts a little after the match does, and some matches never get one.
 - Facts are about half a minute old.

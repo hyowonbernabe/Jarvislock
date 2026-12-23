@@ -188,7 +188,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
 
 1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A note at the left edge of the screen says **Ready**.
 2. Play. When your match is found, the coach reads up on all twelve heroes and tells you who to watch.
-3. Send `/jarvis` again to stop.
+3. Send `/jarvis` again to stop. If you forget and start it in a new session, the new one takes over the key.
 
 <details>
 <summary><b>Change the key, the microphone or the voice</b></summary>
@@ -199,9 +199,9 @@ Make a file `knowledge/me/helper.json`. Everything in it is optional:
 { "key": "F9", "mic": "Headset", "voice": "Microsoft Zira Desktop", "speed": 2 }
 ```
 
-- `key`: F1 to F24, a letter, a digit, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. The game no longer sees that key while JarvisLock runs, so pick one you do not use.
+- `key`: F1 to F24, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. No other program, the game included, sees that key while JarvisLock runs, so pick one you do not use.
 - `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the note on screen lists the names.
-- `voice`: a voice from **Settings > Time & language > Speech**.
+- `voice`: `Microsoft David Desktop` or `Microsoft Zira Desktop`. Without it, Windows picks an English one.
 - `speed`: from -10 to 10. Normal is 1.
 
 </details>
