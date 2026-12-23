@@ -40,14 +40,15 @@ Written for the build each hero folder uses. "Route" and group names are the one
 
 ### You are Haze (Renon's Gun Haze)
 
-The build asks one question after lane: silence, hex, or neither. The enemy team answers it. The points of every hero, the count and 15 worked teams are in [routes.md](../heroes/haze/routes.md), this is the short form.
+The build asks one question after lane: silence, hex, or neither. The enemy team answers it. The points of every hero, the count and worked teams are in [routes.md](../heroes/haze/routes.md), this is the short form.
 
 | If | Then |
 |---|---|
-| they have three or more big casters: Seven, Lady Geist, Dynamo, Pocket, Yamato. One who is far ahead counts double | **Silence Wave path**, then Silencer |
-| they have two or more runners: Calico, Lash, Abrams, Shiv, Mina. Counted the same way | **Slowing Hex path**, then Silencer |
+| they have four or more big casters: Seven, Lady Geist, Dynamo, Pocket, Yamato. One who is far ahead counts double | **Silence Wave path**, then Silencer |
+| they have three or more runners: Calico, Lash, Abrams, Shiv, Mina. Counted the same way | **Slowing Hex path**, then Silencer |
 | both kinds | the tool for the enemy who is winning the game. Still equal: silence |
-| neither, which is most games: Venator, Vyper, Victor, Kelvin | no path item. Surge of Power, Burst Fire, Fortitude, then Silencer |
+| one enemy beats you twice with the same cast, or gets away every time | that one is enough: silence for the cast, hex for the runner |
+| neither, which is most games: Venator, Vyper, Victor, Kelvin | no path item. Burst Fire, Surge of Power, Fortitude, then Silencer |
 | your team already has a silence or a hex | no path item, save the souls |
 | your team has holds (Dynamo, Lash, Seven, Solomon) | normal damage. They set up Bullet Dance for you |
 | your team has no front line | Fortitude before Burst Fire, second smoke only for leaving |
@@ -67,7 +68,7 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 | your team is mostly spirit | Spirit Shredder from 10 minutes, Spirit Rend after 20, it lowers resist for everyone. Outside: Escalating Exposure |
 | they stand together | Ricochet, after Magnum |
 | they split up | Silencer and Cheat Death, no Ricochet |
-| they dive you | Dispel Magic, Indomitable, teleport kept for leaving |
+| they dive you | Cheat Death, then Indomitable. Dispel Magic if a silence, root or hex starts it. Teleport kept for leaving |
 | they are tanky or heal | Toxic Bullets, Spirit Rend, Crippling Headshot |
 | they are mostly guns | Battle Vest in lane, then Cheat Death or Juggernaut. Not Bullet Resilience or Metal Skin, the build's Anti Gun group is its weakest part |
 
@@ -84,7 +85,7 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 | two or more ways to stop your ult | Unstoppable, pressed first. If you play for Power Surge and the ult is only extra: Indomitable |
 | they are mostly guns | Battle Vest instead of Enchanter's Emblem, in lane only |
 
-On the current page skip Fleetfoot, and the group the author named "dropped" (Arcane Surge, Surge of Power, Enduring Speed, Sprint Boots). If the game still shows the version from 2026-11-26, those four sit in the main list, so skip them there, and Toxic Bullets and Spiritual Overflow too. Why, and what goes there instead: [builds.md](../heroes/seven/builds.md).
+On the current page Fleetfoot is optional, after Healbane and only if you slide and shoot in every fight. Skip the group the author named "dropped" (Arcane Surge, Surge of Power, Enduring Speed, Sprint Boots). If the game still shows the version from 2026-11-26, those four sit in the main list, so skip them there, and Toxic Bullets and Spiritual Overflow too. Why, and what goes there instead: [builds.md](../heroes/seven/builds.md).
 
 (judgment, with item values from `data/stats/items/`)
 

@@ -8,7 +8,7 @@
 - **Escape:** Jumpstart gives up to 6 metres a second. No jump or teleport. His second life is the real defence.
 - **Dangerous when:** Minute 23 onward with Infuser and Escalating Exposure, and any time his ult is ready. He gets better the longer the game goes. (judgment, stats)
 - **Weak to:** Heal reduction, range and patience. Only his battery reaches past 10 metres (28). (judgment)
-- **Buy against them:** Toxic Bullets (for Haze and Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit), Enchanter's Emblem (the cheap version early) (judgment)
+- **Buy against them:** Crippling Headshot (for Haze if you hit heads, cuts healing by 40%), Toxic Bullets (for Wraith, and for Haze as the cheap version, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit), Enchanter's Emblem (the cheap version early) (judgment)
 - **Do not:** stand on his body. When he dies with the ult up, move 18 metres away, reload, then kill him again at half or full health.
 - **Note for Haze:** You do slightly worse than usual here. Sleep him, back off, never dance inside his aura without heal reduction. Save half your magazine for life number two. Haze wins 51.2%, -0.5 vs expected (stats).
 - **Note for Wraith:** Kite. You outrange his aura, only the battery reaches you. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
@@ -71,7 +71,7 @@ Release a wave after taking lethal damage, applying a diminishing slow. After a 
 
 - Slightly bad. He is happy to be shot, and Bullet Dance keeps you inside his aura.
 - Shoot from 12 to 20 metres and let Fixation stack. Sleep Dagger when the aura is at full strength, walk out, start again: the aura has to climb from zero.
-- Inhibitor (-2.1), Cheat Death (-2.5) and Armor Piercer (-1.0) do clearly worse than usual against him (stats). For his healing take Toxic Bullets: Crippling Headshot looks a little worse than usual here (-0.8, a hint).
+- Inhibitor (-2.1), Cheat Death (-2.5) and Armor Piercer (-1.0) do clearly worse than usual against him (stats). For his healing take Crippling Headshot if you hit heads. It looks a little worse than usual here (-0.8, a hint), but still better than Toxic Bullets, the cheap 3,200 version.
 - Build choice: plain gun path. Neither silence nor hex changes this fight.
 - Keep half a magazine for the second life. Dagger him as the revive ends. (judgment)
 

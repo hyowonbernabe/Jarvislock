@@ -10,7 +10,7 @@ Item details live in [by-problem.md](../items/by-problem.md). One enemy in detai
 
 ## The short version
 
-1. **Who killed you most, and with what?** That enemy is the threat, whatever the scoreboard says.
+1. **Who killed you most, and with what?** That enemy is the threat, whatever the scoreboard says. If the live facts show that this enemy has far fewer kills than you have deaths, someone else kills you too: name both and pick the item that helps against both.
 2. **Nobody clear?** Then the richest enemy whose hero carries: gun or spirit damage, not a helper.
 3. **Name the way they kill.** Burst spirit, steady spirit, gun, chain of stuns, healing too much, or getting away.
 4. **Buy the cheapest item that breaks that one way**, from the player's own build if it has one. Then go back to that build.
@@ -168,13 +168,13 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | Guns | Battle Vest (+1.9) | Fortitude (+0.6) | Fortitude, Juggernaut* after 30 min (+0.8), Inhibitor in a duel |
 | Stuns, hooks, sleep | Extra Health (+1.5). Reactive Barrier (-1.8) only if that one stun starts every death | straight to Indomitable if you can afford it (+2.2). They end your ult every fight: Unstoppable instead | Indomitable (+0.5). Unstoppable to protect the ult |
 | Silence, root, burn | step away, no item | Dispel Magic (+0.2) | Dispel Magic (+0.2, after 30 min +1.3) |
-| Healing | shoot someone else | shoot someone else | Inhibitor (+0.1 for all Hazes, about +2 for players of this build, best against Lady Geist). Crippling Headshot* (+1.5) costs the same and is as good if you hit heads. Against Victor Toxic Bullets* (-0.6), Inhibitor is clearly worse there |
+| Healing | shoot someone else | shoot someone else | Inhibitor (+0.1 for all Hazes, about +2 for players of this build, best against Lady Geist). Crippling Headshot* (+1.5) costs the same and is as good if you hit heads. Against Victor never Inhibitor, it is clearly worse there: Crippling Headshot* if you hit heads, else Toxic Bullets* (-0.6) |
 | Abilities or many stuns beat you | none | Silence Wave for a name (-0.5), or straight to Silencer if rich (+1.9) | Silencer (+1.8) |
 | Tanky | Bullet Resist Shredder (+1.1) | Bullet Resist Shredder (+1.8) | Bullet Resist Shredder (+0.9), Armor Piercer after 30 min (+0.5), or Crippling Headshot* (+1.5) |
 | I just die too fast | Extra Health (+1.5) | Fortitude (+0.6) | Fortitude (+0.8), then Cheat Death* (+0.8) |
 | They escape | Slowing Hex for a name only (-1.7) | Slowing Hex for a name (-0.4) | sell it for the next big item |
 
-Spirit Resilience or Silencer first? Four or more of them deal spirit damage, or a spirit hero is fed: Spirit Resilience. Otherwise Silencer (judgment).
+**What goes first on Haze**, the first yes wins: 1. The same thing killed you the last two times: its answer, now. 2. The same stun ends your ult in every fight: Unstoppable. 3. A fed enemy hits with spirit: Spirit Resilience. 4. Else Silencer, also against many spirit heroes, healers or guns. The full ranking is step 3 in [routes.md](../heroes/haze/routes.md).
 
 ### Wraith
 
@@ -183,7 +183,7 @@ Spirit Resilience or Silencer first? Four or more of them deal spirit damage, or
 | Spirit damage | Enchanter's Emblem (+3.5) or Spirit Shielding* (+1.5) | Enchanter's Emblem (+1.0), Spirit Resilience (+0.9), or Spirit Shielding* (+1.6) | Spirit Resilience (+1.4) |
 | One big spirit hit | Enchanter's Emblem (+3.5), or Spirit Shielding* (+1.5) | Spirit Resilience (+0.9), or Spirit Shielding* (+1.6) from Grit* | Spellbreaker (+1.8, then +0.8) |
 | Guns | Battle Vest (+1.6) | Fortitude (+0.8) | Cheat Death (+2.7), Juggernaut (+1.1) |
-| Stuns, hooks, sleep | Grit* (+1.7) | Reactive Barrier (0), Indomitable if rich (+3.9) | Indomitable (+1.5) |
+| Stuns, hooks, sleep | Grit* (+1.7) | Reactive Barrier (0), Indomitable if rich (+3.9) | Cheat Death (+2.7), then Indomitable (+1.5) |
 | Silence, root, burn | step away, no item | Dispel Magic (+1.4) | Dispel Magic (0) |
 | Healing | shoot someone else | Toxic Bullets (+0.1) | Toxic Bullets (+0.7), Crippling Headshot (+0.9) |
 | A caster runs the fight | none | Silencer (+1.1) | Silencer (+2.0) |
@@ -192,7 +192,7 @@ Spirit Resilience or Silencer first? Four or more of them deal spirit damage, or
 | They escape | your own lift | your own lift | your own lift |
 
 - Extra Regen is in the build and loses (-1.0). If you hit heads, take Headshot Booster* instead (+2.3 before 10 minutes, bad after). Else Grit* (+1.7).
-- Indomitable or Cheat Death first? Normally Cheat Death: bought in the same minutes with the same souls after 20 minutes, it wins 6 to 8 points more, though this is not clear at high rank (stats, test in the Wraith folder). Three or more of them can stun or hold you: Indomitable first (judgment).
+- Indomitable or Cheat Death first? Cheat Death, also against many stuns: bought in the same minutes with the same souls after 20 minutes, it wins 6 to 8 points more, though this is not clear at high rank. Indomitable does no better against heroes who stun (stats, tests in the Wraith folder). Indomitable first only if your last two deaths both began with a stun and Reactive Barrier did not save you (judgment).
 
 ### Seven
 
@@ -256,11 +256,11 @@ Check before saying it:
 
 | They have | Buy |
 |---|---|
-| 4 or more spirit heroes | Enchanter's Emblem, then Spirit Resilience. Often both |
+| 4 or more spirit heroes | Enchanter's Emblem, then Spirit Resilience. Often both. Haze takes Silencer before Spirit Resilience, unless one of them is fed or spells killed you twice |
 | 3 or more gun heroes | Battle Vest early, then Fortitude or Juggernaut |
 | even split | health first, then the resist against the one who is ahead |
-| 3 or more stuns | Indomitable or Unstoppable before the second big damage item |
-| 2 or more healers | Wraith and Seven: the healing cut comes before your first 6,400 item. Haze: Inhibitor is the cut and costs 6,400, so it becomes the first or second big item |
+| 3 or more stuns | the answer from your hero's table comes before the second big damage item: Haze Unstoppable, Wraith Reactive Barrier and Cheat Death, Seven Indomitable |
+| 2 or more healers | Wraith and Seven: the healing cut comes before your first 6,400 item. Haze: Inhibitor is the cut and costs 6,400, so it comes right after Silencer |
 
 (judgment)
 
@@ -318,7 +318,7 @@ One threat, spirit damage plus a stun that ends your ult. All three are on the b
 No enemy named, so the usual reasons: bullet resist, or an ult into stuns. If the Shredder is owned: Silencer, then Frenzy, then Siphon Bullets for long fights, or Armor Piercer if two of them stack bullet resist.
 
 **"Haze, 11 minutes, Calico and Lash dive me and leave."**
-> Slowing Hex, Surge of Power, Burst Fire. That's the hex route, the author made it for these two. Use it when they turn to leave, and sell it once Silencer is up.
+> Slowing Hex, Burst Fire, Surge of Power. That's the hex route, the author made it for these two. Use it when they turn to leave, and sell it once Silencer is up.
 
 They get away with movement abilities. If their stuns were the problem it would be the silence route, because hex does not stop a stun.
 
@@ -327,7 +327,7 @@ They get away with movement abilities. If their stuns were the problem it would 
 **"Wraith, 18 minutes, Haze sleeps me and I'm dead."**
 > Reactive Barrier, Surge of Power, Cheat Death. You get a shield the moment you fall asleep, and it upgrades into Indomitable later. Stay near a friend, and lift Haze out of the ult.
 
-The sleep starts it, and Haze is the only one who catches you. One answer now, then the core item that is still missing at this minute, then the big one. If Surge is owned: Reactive Barrier, Cheat Death, Indomitable. With three or more of them able to stun you, Indomitable comes before Cheat Death. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
+The sleep starts it, and Haze is the only one who catches you. One answer now, then the core item that is still missing at this minute, then the big one. If Surge is owned: Reactive Barrier, Cheat Death, Indomitable. Indomitable comes before Cheat Death only if the last two deaths both began with a stun and the barrier did not save you. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
 
 **"Wraith, 12 minutes, two spirit heroes in lane."**
 > Enchanter's Emblem, Fortitude, Surge of Power. Take the Emblem where your build has Enduring Speed, then go on as usual. Get Spirit Resilience next if it isn't enough.
@@ -347,7 +347,7 @@ No threat named, so the build itself, in the order that wins more. Cheat Death b
 ### Seven
 
 **"Seven, 22 minutes, I get stunned out of my ult every time."**
-> Reactive Barrier, Indomitable, Lightning Scroll. The barrier upgrades into Indomitable, which takes the first stun off by itself. Ult after you've seen one stun used.
+> Reactive Barrier, Indomitable, Spirit Burn. The barrier upgrades into Indomitable, which takes the first stun off by itself. Ult after you've seen one stun used.
 
 One type of threat. The author prefers Unstoppable, the numbers prefer Indomitable. With two or more ways to stop the ult, Unstoppable instead, pressed first.
 
@@ -362,9 +362,9 @@ Same way: healing. All three are in the main list of the build. Spirit Burn need
 Static Charge takes 3.5 seconds to go off, so it only stops the ult if it was already on Haze. Metal Skin scores below zero on Seven even against Haze. Before you own your big damage item, Escalating Exposure takes the third place.
 
 **"Seven, 9 minutes, my build says Fleetfoot."**
-> Skip it. Get Mystic Expansion, Healbane, Duration Extender. Fleetfoot does badly on Seven at every stage, and the second upgrade of Power Surge already gives you speed.
+> Mystic Expansion, Healbane, Duration Extender. Fleetfoot can wait. It is only worth it after these, if you slide and shoot in every fight.
 
-Mystic Expansion goes on Static Charge, the Extender on Power Surge. The same goes for Surge of Power, the worst popular buy on Seven. The author moved it to a group named "dropped", in the version from 2026-11-26 it was still in the main list. [builds.md](../heroes/seven/builds.md) has both versions.
+Mystic Expansion goes on Static Charge, the Extender on Power Surge. Surge of Power is different: skip it, it is the worst popular buy on Seven. The author moved it to a group named "dropped", in the version from 2026-11-26 it was still in the main list. [builds.md](../heroes/seven/builds.md) has both versions.
 
 ## Common mistakes
 

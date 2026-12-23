@@ -13,18 +13,18 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 
 | Problem | Haze | Wraith | Seven |
 |---|---|---|---|
-| They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor: Toxic Bullets | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
+| They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
 | One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
-| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Unstoppable |
+| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, or if Dynamo is one of them |
 | Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
 | Slows | Enduring Speed | Enduring Speed | Dispel Magic |
-| Steady spirit damage | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Spirit Resilience |
+| Steady spirit damage | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Infuser. Spirit Resilience only against two spirit heroes |
 | One big spirit hit | Spellbreaker | Spirit Shielding, Spellbreaker | Spirit Shielding, Spellbreaker |
 | Guns | Battle Vest in lane, Inhibitor | Battle Vest in a gun lane only, Cheat Death | Battle Vest, Suppressor |
 | A fed enemy Haze | you are the only Haze in the match | Reactive Barrier, Cheat Death | Reactive Barrier, Indomitable |
 | A caster decides the fights | Silencer | Silencer | no silence item pays off: Indomitable, Spellbreaker |
-| Someone escapes with a dash ability | Slowing Hex | Club cards slow them. Capacitor only for the one nobody catches | Mystic Slow, Lightning Scroll |
+| Someone escapes with a dash ability | Slowing Hex | Club cards slow them. Capacitor only for the one nobody catches | Mystic Slow, Greater Expansion. Lightning Scroll only if you play for the ult |
 | Vindicta or Danny flies | Vindicta: Slowing Hex before the take-off, or Sleep Dagger to end the flight. Danny: Slowing Hex any time, it cuts his push in the air too | no item for the flight. Spellbreaker for her shot | no item for the flight. Spellbreaker for her shot |
 | Grey Talon or Ivy in the air | Silence Wave | no item for the flight. Spellbreaker for the owl | no item for the flight. Spellbreaker for the owl |
 | They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Mercurial Magnum, Escalating Exposure | not your problem |
@@ -41,7 +41,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 
 | Problem | Cheap fix | Strong fix |
 |---|---|---|
-| They heal too much | Healbane | Spirit Burn (abilities), Crippling Headshot (gun), Decay (one target) |
+| They heal too much | Healbane (abilities). Haze and Wraith: see the table above | Spirit Burn (abilities), Crippling Headshot (gun), Decay (one target) |
 | I get stunned or chained in place | Reactive Barrier | Indomitable, then Unstoppable |
 | I get slept | Reactive Barrier | Indomitable, Unstoppable before it lands |
 | I get silenced | Reactive Barrier | Dispel Magic, Indomitable |
@@ -69,14 +69,14 @@ Buy one of these early. Two different ones multiply, they do not add: 40% and 40
 
 | Item | Cost | Healing cut | How it lands | Best when |
 |---|---|---|---|---|
-| Healbane | 1,600 | 35% for 8s | any spirit damage | almost always the first one; also heals you when the target dies |
+| Healbane | 1,600 | 35% for 8s | any spirit damage | almost always the first one for spirit heroes, not for Haze or Wraith; also heals you when the target dies |
 | Toxic Bullets | 3,200 | 40% for 4s | keep shooting one target | fast guns against high health |
 | Decay | 3,200 | 55% for 12s | aim at one enemy within 20m | one healer matters and you can get close |
 | Crippling Headshot | 6,400 | 40% for 12s | one headshot | gun heroes who can hit heads |
 | Inhibitor | 6,400 | 40% for 5s | keep shooting one target | you also want that enemy to hit 30% softer |
 | Spirit Burn | 6,400 | 70% for 7s | 500 spirit damage to one enemy inside 5s | heroes with heavy area damage, such as Seven |
 
-- Healbane is worth +1.0 on average, the best of the group for its price (stats).
+- Healbane is worth +1.0 on average, the best of the group for its price. Not on Haze (-1.4) or Wraith (-0.5, not proven) (stats). Their picks are in the table at the top.
 - Spirit Burn is the biggest cut in the shop, but each enemy can only be burned once every 20s.
 - Anti-heal does not stop barriers, Lady Geist swapping health, or Victor coming back to life (source: deadlockitembuilder.com).
 - Biggest healers to watch for: Nurse Harrow, Lady Geist, Abrams, Victor, Warden, Kelvin's dome, Ivy, Dynamo, Paige, Mo & Krill, plus anyone with Leech, Infuser or Vampiric Burst (judgment).

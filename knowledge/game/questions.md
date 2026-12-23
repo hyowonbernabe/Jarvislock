@@ -24,6 +24,11 @@ From: matches-by-numbers.md
 
 From: matches-by-numbers.md, lead table
 
+**Are we losing? They're ahead by less than five percent.**
+> It's close to even. Play as if it's a new game: take the next Walker or Rift together, and don't fight their richest player alone.
+
+From: matches-by-numbers.md, lead table
+
 **Is it over? They're thirty percent ahead at thirty minutes.**
 > It's nearly lost, so play for one big fight. Stay together in your base, clear waves, and try to catch their richest player alone. A long game helps you.
 
@@ -70,7 +75,7 @@ From: threats.md, step 2, by-problem.md
 **They heal through everything.**
 > You need a healing cut. Healbane if you do spirit damage, Toxic Bullets if you shoot. One or two on the team is enough, and shoot one target together.
 
-- **Haze:** "Inhibitor, Silencer, Ricochet." Against Victor, Toxic Bullets instead of Inhibitor, which is outside the build. Crippling Headshot is as good as Inhibitor if you hit heads, also outside. One of the two is enough.
+- **Haze:** "Silencer, Inhibitor, Siphon Bullets." Silencer stays first even then. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price. Both are outside the build.
 - **Wraith:** "Toxic Bullets, Spirit Rend, Crippling Headshot." All in the build.
 - **Seven:** "Healbane, Spirit Burn, Escalating Exposure." All in the build. Huge health without healing: Exposure before Burn.
 
@@ -79,7 +84,7 @@ From: by-problem.md, they heal too much
 **I can't kill anyone, they always get away.**
 > Stop starting the chase, wait until their escape is used, then go. If it's one person every time, Slowing Hex stops their movement abilities.
 
-- **Haze:** "Slowing Hex, Surge of Power, Burst Fire." That is the hex route.
+- **Haze:** "Slowing Hex, Burst Fire, Surge of Power." That is the hex route.
 - **Wraith:** "Don't buy for it. Lift them before they leave, and shoot someone else until then."
 - **Seven:** "Mystic Slow, Greater Expansion, Lightning Scroll." Mystic Slow is the first half of the Scroll.
 
@@ -130,7 +135,7 @@ From: economy.md, investment bonus
 **My slots are full.**
 > Sell the oldest cheap item that never grew into something. And take a Walker: each one your team destroys gives everybody one more slot.
 
-- **Haze:** Extra Regen or Grit, then Active Reload and Kinetic Dash, then Slowing Hex or Silence Wave once Silencer is up.
+- **Haze:** Extra Regen or Grit, then Active Reload and Kinetic Dash, then Slowing Hex or Silence Wave once Silencer is up, then Battle Vest or Enchanter's Emblem after 30 minutes.
 - **Wraith:** Extra Regen, then Monster Rounds, then the cheap green item late.
 - **Seven:** Extra Regen, then Battle Vest, then Opening Rounds and Arcane Surge, then Enchanter's Emblem once Infuser is in.
 
@@ -184,7 +189,9 @@ From: objectives.md, Guardians
 From: economy.md, troopers
 
 **When do I get my ult?**
-> At about six minutes, it's your fourth unlock.
+> At level eight, usually around six minutes.
+
+The same goes for every enemy: under level 8 on the scoreboard means no ult yet. After about ten minutes everybody has one.
 
 From: economy.md, boons
 

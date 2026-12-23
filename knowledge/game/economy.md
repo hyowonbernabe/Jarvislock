@@ -30,7 +30,7 @@ Souls earned give you levels, called boons. Spending does not take levels away. 
 | 1st ability | 0 | start |
 | 2nd ability | 500 | 1 to 2 min |
 | 3rd ability | 1,400 | 3 to 4 min |
-| Ultimate (the 4th unlock) | 3,200 | about 6 min |
+| Ultimate (the 4th unlock) | 3,200, that is **level 8** | about 6 min |
 | Every other level | see below | 1 ability point each |
 
 The 600 souls you start with do not count here. So "3,200 earned" shows as about 3,800 total on the scoreboard. (checked against average levels in match data)

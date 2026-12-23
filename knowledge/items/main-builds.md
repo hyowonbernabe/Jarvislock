@@ -16,7 +16,7 @@ Every item in the builds this player uses on Haze, Wraith and Seven: what it doe
 |---|---|---|---|
 | Haze | Extra Spirit into Surge of Power, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Burst Fire | Silencer | Kinetic Dash, Healing Rite, Weapon Shielding, Echo Shard, Boundless Spirit, Blood Tribute |
 | Wraith | Monster Rounds, Swift Striker, Quicksilver Reload, Tesla Bullets, Surge of Power, Extra Health into Fortitude | Mercurial Magnum, then Cheat Death | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
-| Seven | Mystic Vulnerability, Duration Extender into Superior Duration, Mystic Expansion into Greater Expansion, Healbane, Enchanter's Emblem | Escalating Exposure | Fleetfoot, Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
+| Seven | Mystic Vulnerability, Duration Extender into Superior Duration, Mystic Expansion into Greater Expansion, Healbane, Enchanter's Emblem | Escalating Exposure | Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
 
 Then add what answers the enemy: [by-problem.md](by-problem.md).
 
@@ -37,9 +37,10 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 | Button | yes, and you must land it | yes, you aim at the target |
 | Sell it for | Silencer or Cursed Relic | Silencer, Capacitor or Cursed Relic |
 
+- **When is it worth it?** Count the enemy team with the points in [routes.md](../heroes/haze/routes.md): silence from 4 points, hex from 3, else no path. Most games end up without one. A single enemy who killed you twice the same way is also enough.
 - **Lots of stuns or other crowd control: silence.** A stun is an ability, and the hex does not stop it.
 - **Lots of runners: hex.** The item costs half as much and is ready about two minutes earlier.
-- **Both: silence.** A dash that is an ability, like Calico's or Abrams', gets silenced too. Warp Stone and Magic Carpet are items, only the hex stops those.
+- **Both reached: the tool for the enemy who is winning the game.** Still equal: silence. A dash that is an ability, like Calico's or Abrams', gets silenced too. Warp Stone and Magic Carpet are items, only the hex stops those.
 - **Neither: take no path.** Bullet Resist Shredder (+1.5) and Surge of Power (+0.6) are the good parts of the two paths, and you can buy both without either tool (stats).
 - **Never both.** 4,800 souls for two items under average.
 - No single enemy has a proven gain for either item in the corrected match data. The names above come from the abilities and the build's author (judgment).
@@ -106,7 +107,7 @@ See the comparison above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Silence Wave | 3,200 | press: wave silences for 3s | -0.7 | one or more casters beat you with abilities, or they have many stuns. Weak on this build without such a reason | a Lane Sustain item |
+| Silence Wave | 3,200 | press: wave silences for 3s | -0.7 | four or more points of casters, or the same cast killed you twice. Weak on this build without such a reason | a Lane Sustain item |
 | Bullet Resist Shredder | 1,600 | spirit damage cuts bullet resist 10% | +1.5 | always, on every path. Sleep Dagger and Fixation T1 both apply it | Kinetic Dash or a Lane Sustain item |
 
 ### Haze, Slow Hex Path
@@ -115,7 +116,7 @@ See the comparison above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Slowing Hex | 1,600 | press: no movement abilities on target | -0.8 | one enemy lives by a dash, flight, grapple or teleport | a Lane Sustain item |
+| Slowing Hex | 1,600 | press: no movement abilities on target | -0.8 | three or more points of runners, or the same enemy got away or jumped you every time | a Lane Sustain item |
 | Surge of Power | 3,200 | chosen ability: 28 spirit, then speed | +0.6 | always, on Sleep Dagger. It is good without the hex too | replaces Extra Spirit |
 
 ### Haze, Mid Game
@@ -340,7 +341,7 @@ Indomitable first, the rest for special games.
 
 ### Seven, Lane, early
 
-Not everything here. Skip Fleetfoot, and Monster Rounds without Cultist Sacrifice.
+Not everything here. Fleetfoot is optional. Skip Monster Rounds without Cultist Sacrifice.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
@@ -354,8 +355,8 @@ Not everything here. Skip Fleetfoot, and Monster Rounds without Cultist Sacrific
 | Mystic Vulnerability | 1,600 | spirit damage cuts spirit resist 8% | +0.4 | always. First step of Escalating Exposure | nothing |
 | Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +0.7 | every lane that is not mostly guns | nothing. Sell when Infuser or a 3,200 green comes |
 | Escalating Exposure | 6,400 | each spirit hit makes the next stronger | +0.4 | the first big item, best before 20 minutes | replaces Mystic Vulnerability |
-| Healbane | 1,600 | spirit damage cuts healing 35% | +0.6 | always, first if they have healers | nothing. Sell once you own Spirit Burn |
-| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -2.6 | skip. Clearly bad on Seven, about even on this build | do not buy |
+| Healbane | 1,600 | spirit damage cuts healing 35% | +0.6 | always, first if they have healers | nothing. Sell once you own Spirit Burn, unless a big healer is left |
+| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -2.6 | only if you slide and shoot in every fight, after Healbane. Average on this build, clearly bad on other Sevens | Opening Rounds |
 
 ### Seven, Lane options
 
@@ -381,9 +382,9 @@ Superior Duration and Greater Expansion first, they cost little and test best.
 | Spirit Lifesteal | 1,600 | 15% spirit lifesteal | +0.5 | always. Turns into Infuser | Extra Regen |
 | Mystic Expansion | 800 | one ability: 20% more range and size | +1.4 | always, early, on Static Charge | nothing. Turns into Greater Expansion |
 | Greater Expansion | 3,200 | 30% more range and size on everything | +2.2 | always, before 20 minutes | replaces Mystic Expansion |
-| Unstoppable | 6,400 | press: immune to control for 5.5s | -0.9 | two or more enemies can stop your ult | Enchanter's Emblem. Replaces Debuff Reducer |
-| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | you die during your own ult, or while casting up close | replaces Spirit Lifesteal |
-| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | they heal or have big health | Healbane, it does the same job weaker |
+| Unstoppable | 6,400 | press: immune to control for 5.5s | -0.9 | you play for the ult and two or more enemies can stop it, or Dynamo is one of them | Enchanter's Emblem. Replaces Debuff Reducer |
+| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | plain damage kills you, not stuns. Press it while you shoot into a group, or before the ult | replaces Spirit Lifesteal |
+| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | they heal or have big health | Healbane. Against big healers keep both: each enemy burns only once every 20s |
 
 ### Seven, Survivability
 
@@ -426,7 +427,7 @@ Mostly traps. Only Rapid Recharge is fine.
 |---|---|---|---|---|---|
 | Rapid Recharge | 3,200 | 2 more charges, 30% faster | +0.4 | you max Lightning Ball, before 20 minutes | replaces Extra Charge |
 | Echo Shard | 6,400 | press: use one ability twice | -2.3 | far ahead, and two stuns in a row win the fight | Opening Rounds |
-| Transcendent Cooldown | 6,400 | 25% shorter cooldowns, items too | -0.0~ | you live through fights and want the ult more often | replaces Superior Cooldown |
+| Transcendent Cooldown | 6,400 | 25% shorter cooldowns, items too | -0.0~ | you live through fights. Power Surge then runs almost without a break | replaces Superior Cooldown |
 | Ethereal Shift | 6,400 | press: cannot be hurt for 4s | -4.5 | everyone jumps you and nothing else helped | Enchanter's Emblem |
 | Silencer | 6,400 | bullets build a 2.5s silence | -3.5 | never on Seven | do not buy |
 | Spiritual Overflow | 6,400 | shooting charges fire rate and spirit | -1.6 | almost never. Infuser is the better use of Spirit Lifesteal | replaces Spirit Lifesteal |

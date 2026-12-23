@@ -154,7 +154,7 @@ Bebop hook: the wiki says Reactive Barrier and Indomitable react to it, the game
 | **Shields, which healing cuts do not stop** | Paige, Rat King, Solomon, Celeste, The Doorman's doors, Mirage after teleport, Ivy after a drop |
 | **Saves someone about to die** | Viscous cube, Nurse Harrow vapors, Kelvin dome, Paige shield, Rem jump, Victor (comes back himself) |
 
-Healing cut: Inhibitor or Crippling Headshot for Haze (Toxic Bullets against Victor, never Inhibitor against him), Toxic Bullets for Wraith, Healbane then Spirit Burn for Seven.
+Healing cut: Inhibitor or Crippling Headshot for Haze (against Victor never Inhibitor: Crippling Headshot, or Toxic Bullets as the cheap version), Toxic Bullets for Wraith, Healbane then Spirit Burn for Seven.
 
 **They cut your healing:** Drifter (40%, maxed mark), Vyper (40%, upgraded venom), Vindicta (35%, upgraded crow), Infernus (33%, maxed napalm), Venator (30%, 50% maxed), Pocket (all of it, maxed ult).
 
