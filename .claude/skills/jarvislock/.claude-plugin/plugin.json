@@ -1,0 +1,6 @@
+{
+  "name": "jarvislock",
+  "version": "0.1.0",
+  "description": "One key for the JarvisLock coach while Deadlock is in front: tap to type, hold to talk, spoken answers, live match facts.",
+  "types": "./types/index.d.ts"
+}
