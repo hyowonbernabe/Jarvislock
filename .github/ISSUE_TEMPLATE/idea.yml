@@ -1,0 +1,13 @@
+name: Idea
+description: Something the coach should know or do.
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: Please look at "What works today" in the README first. Planned things do not need a new issue.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you in a match?
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: Wrong or outdated advice
+description: The coach said something that is not true, or not true any more.
+title: "Wrong: "
+body:
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask?
+      description: Include your hero and the enemy team if you gave them.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What did it say?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct, and how do you know?
+      description: Patch notes, the in-game shop, or a recent match all help.
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which file is wrong?
+      description: Optional. Ask the coach "where did you get that?" to find it.
+      placeholder: knowledge/items/by-problem.md
