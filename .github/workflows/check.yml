@@ -19,6 +19,7 @@ jobs:
       - run: python tools/check.py
       - run: python tools/test_refresh.py
       - run: python tools/test_live.py
+      - run: python tools/build_math.py
       - name: Last updated line and newest patch note
         if: github.event_name == 'push'
         run: python tools/stamp.py --check

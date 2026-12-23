@@ -38,7 +38,7 @@ Read as little as answers the question, in this order, and stop when you have it
 | My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then only the part of `builds.md` you need (search for the heading), then the enemy's block in `matchups.md` |
 | My hero: any other | `knowledge/heroes/others/<hero>.md`, first "If you play this hero". Only if that is not enough: search one item's name in `data/stats/items/<hero>.json` (`wpa` is win chance added, `grade` says whether it is proven), or look into their builds in `data/builds/<hero>.json` |
 | Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
-| The whole build from start to end, when am I strong | `best-build.md` in the hero's folder. Long, so not for a single "what do I buy" |
+| The whole build from start to end, when am I strong | `best-build.md` in the hero's folder. Long, so not for a single "what do I buy". `best-build-math.md` next to it only for "why" and number questions |
 | The match starts, or both teams are named for the first time | The `## Quick` block of all twelve heroes, one time. Later only the enemy the question is about |
 | Items | `knowledge/items/by-problem.md` when it is about an enemy or a problem, `main-builds.md` for the items of the three builds |
 | Exact numbers | `data/items.json` and `data/heroes.json`. Look them up, never recall them |
@@ -76,7 +76,9 @@ When two files disagree: `data/` for facts, then the player's hero folder, then 
 python tools/check.py          # dead item names, missing parts, personal details
 python tools/test_refresh.py   # checks the statistics maths and the stamp
 python tools/test_live.py      # checks the live match facts
-python tools/best_builds.py    # checks the best-build pages, --write also redraws docs/best-builds.html
+python tools/best_builds.py    # checks the best-build pages, --write redraws tables and docs/best-builds.html,
+                               # --reviewed after going through them for a new patch
+python tools/build_math.py     # checks the damage and souls sums
 python tools/refresh.py        # rebuild data/ from downloads already on disk, --fresh downloads again
 python tools/stamp.py          # write the "Last updated" line, needs internet
 ```

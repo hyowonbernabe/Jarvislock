@@ -277,6 +277,11 @@ def main():
     save("removed_items.json", sorted({i["name"] for i in raw_items if i.get("type") == "upgrade" and i.get("disabled")
                                        and i["name"] != i["class_name"] and i["name"] not in current}))
     save("heroes.json", heroes)
+    rules = [{"levels": [int(l["required_gold"]) for l in h["level_info"].values()],
+              "shop_bonus": {c: [[b["gold_threshold"], b["bonus"]] for b in rows] for c, rows in h["cost_bonuses"].items()}}
+             for h in raw_heroes if h.get("player_selectable") and not h.get("disabled")]
+    assert all(r == rules[0] for r in rules), "levels or shop bonuses now differ between heroes"
+    save("rules.json", rules[0])
 
     iname = {i["id"]: i["name"] for i in items}
     kind = {i["id"]: i["kind"] for i in items}

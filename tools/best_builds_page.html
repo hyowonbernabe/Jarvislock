@@ -30,6 +30,9 @@ a { color: var(--lamp); }
 header.wrap { padding-top: 2.5rem; padding-bottom: 1.25rem; }
 h1 { font: 700 clamp(1.9rem, 5vw, 3.25rem)/1.05 var(--display); letter-spacing: -.02em; margin: 0 0 .75rem; text-wrap: balance; }
 header p { max-width: 62ch; margin: 0 0 .5rem; color: var(--soft); }
+.stamp { margin: 0 0 1.25rem; padding: .7rem 1rem; border: 2px solid var(--rule); max-width: 84ch; font-size: .92rem; line-height: 1.45; }
+.stamp ul { margin: 0; padding: 0; list-style: none; }
+#old { margin: .5rem 0 0; font-weight: 700; color: var(--ink); }
 nav { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 2px solid var(--line); }
 nav .wrap { display: flex; gap: 1.5rem; }
 nav a { font: 700 1.1rem/1 var(--display); color: var(--ink); text-decoration: none; padding: .9rem 0; }
@@ -42,6 +45,10 @@ nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .hero { padding: 2.5rem 0 1rem; scroll-margin-top: 3rem; }
 .hero h2 { font: 700 2rem/1.1 var(--display); margin: 0 0 .4rem; }
 .lead { max-width: 75ch; margin: 0 0 1.25rem; }
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .8rem 2rem; margin: 0 0 1.25rem; line-height: 1.45; }
+.glance dt { font: 700 1rem/1.3 var(--display); }
+.glance dd { margin: 0; }
+.hint { margin: 0 0 .4rem; font-size: .92rem; color: var(--soft); }
 
 /* the map: one line per hero, left to right, with branch lines underneath */
 .map { position: relative; overflow-x: auto; background: var(--sheet); scrollbar-color: var(--branch) transparent;
@@ -57,6 +64,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .stop .dot { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 7px solid var(--c); background: var(--sheet); }
 .stop .name { font-weight: 650; font-size: .86rem; line-height: 1.15; }
 .stop .num { font-size: .78rem; line-height: 1.25; color: var(--soft); font-variant-numeric: tabular-nums; }
+.stop .jump { color: var(--ink); font-weight: 700; }
 .main { justify-content: flex-end; }
 .main .dot { margin-top: .45rem; }
 .side .dot { width: 22px; height: 22px; border-width: 5px; margin-bottom: .3rem; }
@@ -80,6 +88,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .panel dt { font-weight: 700; }
 .panel dd { margin: 0; }
 
+.more > h3 { font: 700 1.5rem/1.2 var(--display); margin: 2rem 0 .75rem; }
 .more details { border-top: 1px solid var(--rule); }
 .more details:last-child { border-bottom: 1px solid var(--rule); }
 .more summary { font: 700 1.1rem/1.3 var(--display); padding: .8rem 0; cursor: pointer; }
@@ -100,6 +109,7 @@ footer.wrap { padding-top: 2rem; padding-bottom: 3rem; color: var(--soft); font-
 <body>
 <header class="wrap">
   <h1>Three heroes, first buy to last</h1>
+  <div class="stamp"><!--STAMP--><p id="old" hidden>This page is more than 30 days old. Look at Valve's newest patch notes before you trust it.</p></div>
   <p>Read each line from left to right. Every stop is one item, with the souls you need in total to own everything up to there. Lines that split off below are the other ways to go, and they show where you come back.</p>
   <p>Press any stop, branch or option to see what it does, why it is there and when to skip it. Arrow keys walk along the line.</p>
   <ul class="key">
@@ -113,8 +123,9 @@ footer.wrap { padding-top: 2rem; padding-bottom: 3rem; color: var(--soft); font-
 <main class="wrap">
 <!--HEROES-->
 </main>
-<footer class="wrap">Made by <code>tools/best_builds.py</code> from the three <code>best-build.md</code> files in <code>knowledge/heroes/</code>. <!--STAMP--></footer>
+<footer class="wrap">Made by <code>tools/best_builds.py</code> from the <code>best-build.md</code> and <code>best-build-math.md</code> files in <code>knowledge/heroes/</code>.</footer>
 <script>
+document.getElementById('old').hidden = Date.now() - Date.parse('<!--CHECKED-->') < 30 * 864e5;
 for (const hero of document.querySelectorAll('.hero')) {
   const keys = [...hero.querySelectorAll('[data-show]')], panel = hero.querySelector('.panel');
   const show = key => {

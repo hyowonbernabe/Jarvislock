@@ -2,6 +2,15 @@
 
 The one build to follow when nothing special is going on, with every place where it splits. Prices, running totals and slots are filled in and checked by `python tools/best_builds.py`. Souls always mean the number on the scoreboard. Values and tests are explained under [How this was decided](#how-this-was-decided).
 
+<!--auto:stamp-->
+- **Checked:** 24 December 2026, game build 6950. No price or value behind it has changed since.
+- **Newest patch note read:** [22 December 2026, The Broker arrives for the holidays](../../patches/2026-12-22.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/675140507765047883)). No balance change for normal matches.
+- **Last balance patch:** [30 November 2026, Mid-Boss and Rift fix](../../patches/2026-11-30.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678034212)). **Last big one:** [26 November 2026, Thanksgiving balance update](../../patches/2026-11-26.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678032838)).
+- **Win rates and tests:** normal and ranked games, 1 December 2026 to 21 December 2026, after all of these balance patches.
+<!--/auto-->
+
+The sums behind it: [best-build-math.md](best-build-math.md). What to watch: [What would make this outdated](#what-would-make-this-outdated).
+
 ## Quick
 
 - **In one breath:** Win lane with cheap items, get all three colours to 4,800 by about 14,400 souls, buy Silencer as the first big item, then one answer to whatever kills you, then Mercurial Magnum or Crippling Headshot, whichever fits your hands.
@@ -228,7 +237,7 @@ Both cost you time: Silence Wave does about 3 points worse than Surge of Power a
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
 | Guns | one or two gun carries kill you: they deal 30% less and heal 40% less while you shoot them. Not against Victor | Inhibitor | step 12 |
-| Being held | a stun or lift ends every ult you press: Dynamo, Lash, Bebop, Mo & Krill. If that is already so at 14,400 souls, buy it before Silencer | Unstoppable | step 12 |
+| Being held | a stun or lift ends every ult you press: Dynamo, Lash, Mo & Krill. Bebop only if his hook ends your ults. If that is already so at 14,400 souls, buy it before Silencer | Unstoppable | step 12 |
 | Being caught | hooks, sleeps and holds when you are alone. Does nothing against Dynamo's or Apollo's ult | Indomitable | step 12 |
 | One huge hit | Lady Geist, Pocket, Vindicta | Spellbreaker | step 12 |
 
@@ -262,7 +271,6 @@ These cost 6,400 instead of 3,200, so Mercurial Magnum comes about two minutes l
 |---|---|---|---|
 | Extra Regen | Early | you are poked out of lane and Extra Health is already in | nothing, it delays the Shredder by one wave. Sell it first |
 | Rusted Barrel | Early | one strong gun hero in lane: 32% slower fire rate for them | Extra Health goes one step later. Bad after 10 minutes |
-| Reactive Barrier | Early | a hook, lasso, swap or lift gets you every time: Bebop, Holliday, Paradox, Wraith | Battle Vest. Turns into Indomitable |
 | Weakening Headshot | Mid | you hit heads and have 1,600 spare after Fortitude. About 17% more damage for everyone who shoots the same target | nothing, it is the first quarter of Crippling Headshot |
 | Tesla Bullets | Mid | they stand together early, or somebody lives behind Metal Skin | Fortitude goes one step later. Equal to Fortitude overall, a little better in high rank |
 | Hollow Point | Mid | you are ahead and shoot from 20m with high health | Fortitude goes one step later |
@@ -297,6 +305,26 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 - **They are all big and you stand and shoot:** Fixation T3 before Sleep Dagger T3. A small loss on average.
 - **Winning lane hard:** Sleep Dagger T1 before Smoke Bomb. Same results.
 - **The main build in the shop** takes Bullet Dance T1 before Sleep Dagger T3. Skip that, the 5 points for the dagger come first.
+
+## Colours
+
+The shop pays a bonus for what you own in one colour. It grows slowly up to 3,200 souls, then **jumps at 4,800**. After that every step is small.
+
+<!--auto:jumps-->
+| Colour | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
+| --- | --- | --- | --- | --- | --- |
+| orange | 7. Burst Fire | 9,600 | 13 | +12 to +46% | 10% more damage in a 10 second fight |
+| purple | 8. Surge of Power | 12,000 | 15 | +15 to +38 | 20% more damage in a 10 second fight |
+| green | 9. Fortitude | 14,400 | 17 | +15 to +38% | 321 more health, 16% more than without it |
+<!--/auto-->
+
+- **All three matter to you, until each has its 4,800. After that, never buy an item for its colour.** This order has all three at 14,400 souls. That is three times 4,800, so no order can be faster.
+- **Orange (gun) first.** Each bullet hits about 28% harder. Your whole damage grows less, because Fixation adds a fixed amount to every bullet and cares little for weapon damage.
+- **Purple (spirit) second, and it is worth more than it looks:** every point of spirit is half a bullet more in your magazine, a harder dagger and harder Fixation bursts.
+- **Green (health) third.** It is the only one that helps when they shoot first.
+- **Selling late:** Swift Striker costs you no bonus, Enchanter's Emblem costs a little green. Never sell what holds a colour at 4,800.
+
+Totals after every single buy, branches and selling: [best-build-math.md](best-build-math.md#colour-totals).
 
 ## Power curve
 
@@ -425,6 +453,39 @@ The other enemies: [matchups.md](matchups.md).
 | Hunting while a full wave waits | farm first |
 | Saving for a 6,400 item while losing | two cheap items now |
 
+## Copy into the game
+
+For the build editor in the game: make these groups in this order, put the items in from top to bottom, and type the note under each one. The points go into the ability order. You do that part yourself, the coach never touches the game. Surge of Power, Quicksilver Reload and Mercurial Magnum all go on **Sleep Dagger**. Points: see [Ability order](#ability-order).
+
+| Group | Item | Note |
+|---|---|---|
+| 1. Lane, to 6,400 | Extra Spirit | First buy. Bigger magazine |
+| 1. Lane, to 6,400 | Rapid Rounds | Half of Swift Striker |
+| 1. Lane, to 6,400 | Swift Striker | More hits, more stacks |
+| 1. Lane, to 6,400 | Extra Health | Before this if you get hurt early |
+| 1. Lane, to 6,400 | Enchanter's Emblem | Two gun heroes in lane? Battle Vest |
+| 1. Lane, to 6,400 | Bullet Resist Shredder | Never skip. Best cheap item |
+| 2. Core, to 20,800 | Burst Fire | Orange 4,800. Start hunting |
+| 2. Core, to 20,800 | Surge of Power | On Sleep Dagger. Purple 4,800 |
+| 2. Core, to 20,800 | Fortitude | Green 4,800 |
+| 2. Core, to 20,800 | Silencer | First big item. Now group up |
+| 3. Big items, to 30,400 | Spirit Resilience | Or the answer to what killed you twice |
+| 3. Big items, to 30,400 | Quicksilver Reload | On Sleep Dagger. Only a step to Magnum |
+| 3. Big items, to 30,400 | Mercurial Magnum | On Sleep Dagger. Hit heads better? Crippling first |
+| 4. Late | Crippling Headshot | Needs headshots. Cuts healing |
+| 4. Late | Frenzy | Works alone |
+| 4. Late | Siphon Bullets | Sell the Emblem for it |
+| One enemy beats you, step 7 | Silence Wave | One cast starts every death |
+| One enemy beats you, step 7 | Slowing Hex | They always get away |
+| What killed you twice, step 11 | Inhibitor | Guns |
+| What killed you twice, step 11 | Unstoppable | Dynamo, Lash. Press before going in |
+| What killed you twice, step 11 | Indomitable | Hooks, sleeps, holds |
+| What killed you twice, step 11 | Spellbreaker | One huge hit |
+| Swaps | Battle Vest | Gun lane |
+| Swaps | Ricochet | They stand together. Only after Magnum |
+| Swaps | Toxic Bullets | Victor or a huge healer |
+| Swaps | Armor Piercer | Late, two or more own bullet armour |
+
 ## What to change in the main build
 
 The main build is Renon's Gun Haze, 239009, version 308. To put this into the game: copy the build, move the items, save it as your own.
@@ -464,6 +525,38 @@ The main build is Renon's Gun Haze, 239009, version 308. To put this into the ga
 - **Views differ on the second big item.** Mercurial Magnum is ahead of Crippling Headshot among all Haze players (1.3, high rank 6.3). Among owners of the core and Silencer they are level (0.3, noise 0.7). Magnum goes first here because it needs no headshots and is part of the main build. If your aim is good, trust your hands.
 - **Not proven, judgment:** Spirit Resilience as the default answer and its place before the second big item, the order of steps 14 to 16 (few games get that far, and Siphon Bullets with Healing Tempo beat the plain core by 3 points in a small sample), the exact sell order.
 - **Weak spot of all of this:** nobody has played this exact list from step 1 to 16 often enough to count. The parts were tested, and the core with Silencer and Crippling Headshot was tested as a set.
+
+## What would make this outdated
+
+This build has to be checked again when one of these changes. `python tools/best_builds.py` compares all of them with `data/`, together with every item in the branches and options, the levels and the shop bonus, and reports each difference. A balance patch that is newer than the check is reported too, even if no number here moved.
+
+<!--auto:leans-->
+| Rests on | Price | Values when it was checked |
+| --- | --- | --- |
+| Haze |  | bullet 5.26, 9.52 shots a second, magazine 25, reload 2.35s, health 695. Every level: +0.143 bullet, +35 health, +0.5 spirit |
+| Sleep Dagger |  | Cooldown 30s, Cast Delay 0.2s, Channel Move Speed 1.3m, Damage 65 (+2.2 per spirit), Sleep Duration 2.75s, Wake Up Delay 0.1s (+0.002 per spirit). T1: Bullet Resist -10%, Bullet Resist Reduction Duration 6. T2: Sleep Duration 1s, Fixation Stacks 15. T3: Cooldown -17s, Move Speed Slow 40%, Dash Distance -45% |
+| Smoke Bomb |  | Cooldown 33s, Duration 8s (+0.1 per spirit), Charge Delay 7s, Invis Alert When Fading 1, Fade Time 1.5s, Spot Radius 18m. T1: Invis Sprint Speed 7m. T2: Charges 2. T3: Bullet Lifesteal 50, Buff Duration 5s, Dispel On Use 1 |
+| Fixation |  | Duration 6s, Max Stacks 40, Headshot Stacks 3, Weapon Damage 0.2/stack. T1: Spirit Damage 40, Spirit Damage 0.8, Proc Damage Stack Count 20. T2: Duration 5s, Max Stacks 40. T3: Weapon Damage 0.11/stack, Weapon Damage 0.00035/stack |
+| Bullet Dance |  | Cooldown 165s, Duration 3.5s (+0.03 per spirit), Cast Delay 0.4s, Dance Movespeed 4m, Radius 16m, Radius Min 0.75. T1: Bullet Damage 7. T2: Fire Rate 10%, Dance Movespeed 3m. T3: Bullet Evasion 40%, Cooldown -65s |
+| Extra Spirit | 800 | Spirit Power 10 |
+| Rapid Rounds | 800 | Fire Rate 9% |
+| Swift Striker | 1,600 | Fire Rate 20%, Sprint Speed 0.75m |
+| Extra Health | 800 | Bonus Health 210 |
+| Enchanter's Emblem | 1,600 | Spirit Power 15, Spirit Resist 18%, Out of Combat Regen 2, Life Threshold 65%, Ability Cooldown Reduction 5% |
+| Bullet Resist Shredder | 1,600 | Duration 8s, Bullet Resist -10%, Weapon Damage 9%, Bullet Resist 9% |
+| Burst Fire | 3,200 | Cooldown 9s, Duration 4.5s, Fire Rate 10%, Fire Rate 32%, Slide Distance 50%, Move Speed 1.25m |
+| Surge of Power | 3,200 | Cooldown 14s, Imbued Ability Spirit Power 28, Fire Rate Bonus 20%, Move Speed 1.75m, Move Speed Duration 8s, Move While Shooting Speed Penalty Reduction Percent 100 |
+| Fortitude | 3,200 | Restore Delay 10s, Max Health Regen 2.25%, Health Threshold 75, Move Speed 1.5m, Bonus Health 375 |
+| Silencer | 6,400 | Spirit Resist 12%, Spirit Damage Reduction -25%, Silence Duration 2.5s, Debuff Duration 6s, Immunity Duration 10s, Buildup Per Shot 1.04% |
+| Spirit Resilience | 3,200 | Spirit Resist 30%, Health Threshold 50, Spirit Resist 15%, Out of Combat Regen 3 |
+| Quicksilver Reload | 1,600 | Cooldown 18s, Fire Rate 10%, Buff Duration 12s, Damage 44 (+0.16 per spirit), Bullets Reloaded 100%, Charge-Up Time 18s |
+| Mercurial Magnum | 6,400 | Cooldown 15s, Spirit Power 7, Fire Rate 22%, Buff Duration 12s, Damage 60 (+0.16 per spirit), Bullets Reloaded 100% |
+| Crippling Headshot | 6,400 | Bonus Health 125, Bullet Resist -16%, Spirit Resist -16%, Incoming Healing -40%, Incoming Healing -40%, Debuff Duration 12s |
+| Frenzy | 6,400 | Cooldown 16s, Duration 10s, Health Threshold 50%, Bonus Health 160, Fire Rate 15%, Bullet Lifesteal 10% |
+| Siphon Bullets | 6,400 | Weapon Damage 15%, Bullet Resist 10%, Steal Per Hit 1, Steal Per Kill 1, Stack Lost Per Death 2, Max Stacks 9999 |
+<!--/auto-->
+
+Also look again when a new public build beats the ones in the table above, or when the main build gets a new version.
 
 ## Sources
 

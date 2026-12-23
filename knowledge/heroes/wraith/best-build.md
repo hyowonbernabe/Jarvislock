@@ -2,12 +2,21 @@
 
 The one build to follow when nothing special is going on, for a Wraith who shoots, throws cards while shooting, and uses the lift to pick people off. Prices, running totals and slots are filled in and checked by `python tools/best_builds.py`. Souls always mean the number on the scoreboard. Values and tests are explained under [How this was decided](#how-this-was-decided).
 
+<!--auto:stamp-->
+- **Checked:** 24 December 2026, game build 6950. No price or value behind it has changed since.
+- **Newest patch note read:** [22 December 2026, The Broker arrives for the holidays](../../patches/2026-12-22.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/675140507765047883)). No balance change for normal matches.
+- **Last balance patch:** [30 November 2026, Mid-Boss and Rift fix](../../patches/2026-11-30.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678034212)). **Last big one:** [26 November 2026, Thanksgiving balance update](../../patches/2026-11-26.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678032838)).
+- **Win rates and tests:** normal and ranked games, 1 December 2026 to 21 December 2026, after all of these balance patches.
+<!--/auto-->
+
+The sums behind it: [best-build-math.md](best-build-math.md). What to watch: [What would make this outdated](#what-would-make-this-outdated).
+
 ## Quick
 
 - **In one breath:** Survive the lane with cheap items, take Fortitude before any damage item, finish all three colours by about 16,800 souls, then buy Cheat Death before any big damage item, and win the game after minute 30.
 - **First three buys:** Monster Rounds, Quicksilver Reload on Card Trick, Grit.
 - **Early, to 6,400 souls, about minute 10:** then Rapid Rounds, Extra Health, Bullet Resist Shredder.
-- **Mid, to 23,200 souls, about minute 24:** Fortitude, Spirit Shielding, Surge of Power on Card Trick, Tesla Bullets, Swift Striker, Cheat Death. Against Victor buy Silencer instead of Cheat Death.
+- **Mid, to 23,200 souls, about minute 24:** Fortitude, Spirit Shielding, Surge of Power on Card Trick, Tesla Bullets, Swift Striker, Cheat Death (also against Victor).
 - **Mid-late, to about 32,000 souls, about minute 30:** Spirit Shredder, Spirit Rend, Spellslinger.
 - **Late, after that:** Boundless Spirit, then Mercurial Magnum out of the Quicksilver. **One enemy ult decides every fight?** Silencer first.
 - **Points:** Card Trick, Card Trick, Full Auto, Project Mind, Card Trick, Full Auto, Telekinesis, then Full Auto to the end, then Card Trick to the end.
@@ -130,7 +139,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 #### 10. Tesla Bullets
 - **Facts:** 3,200 souls, total 16,000 at about minute 18, orange, 8 slots used. Orange now 4,800: +46% weapon damage. Grows into Capacitor.
 - **What:** 15% of your hits shock the target and jump to up to 4 more enemies within 8m, 33 damage each plus spirit.
-- **Why here:** Clears waves and camps, and with Swift Striker it brings orange to 4,800, which jumps weapon damage from 12% to 46%. Cores that end up with both Tesla Bullets and Spirit Rend win 3 to 4 points more often than cores with only one of them, on the main build 5 to 6.
+- **Why here:** Clears waves and camps, and it brings orange to 4,800, which jumps weapon damage from 12% to 46%. Cores that end up with both Tesla Bullets and Spirit Rend win 3 to 4 points more often than cores with only one of them, on the main build 5 to 6.
 - **Why now:** Not first. Bought at minute 9 to 13 in place of Fortitude it does 3 to 5 points worse, on the main build 7 worse at minute 11 to 13. Surge of Power before it is 1.6 better, on the main build 3.2.
 - **Skip when:** Never for good. If they hold you all the time, Dispel Magic goes before it.
 - **Instead:** Dispel Magic when they hold you. If you are far behind, Tesla Bullets goes before it, see the routes.
@@ -150,7 +159,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **What:** Once every 105 seconds, when you should die, you cannot die for 4.5 seconds, and bad effects come off, except stuns. 200 health and 15% bullet resist. While it runs you deal and heal 60% less.
 - **Why here:** The clearest result of all Wraith tests. As first big item it beats Mercurial Magnum by 7 points at the same souls, 14 in high rank, 11 for players of this core. It gives you the one thing the hero lacks: the seconds Project Mind needs to go off. It has no button. When it saves you, press Project Mind at once: only a new stun, sleep or root still stops you.
 - **Why now:** Its value is highest between 10 and 30 minutes (+3.4 and +2.7) and drops after that.
-- **Skip when:** Victor is on the other team.
+- **Skip when:** the same thing killed you twice and Cheat Death does not stop it, for example one fed spirit hero. Then Spirit Resilience first. Victor on their team is no reason: Cheat Death does 1.4 worse against him, Silencer 0.7, so it stays ahead.
 - **Instead:** Silencer or Spiritual Overflow. Both also beat Mercurial Magnum as first big item, by 2 to 4 points.
 - **Sell it:** Never.
 
@@ -222,7 +231,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Poor | you had less than 8,000 souls at minute 12. Fortitude still comes first. After it you need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. With 5,000 to 8,000 souls Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths. You buy it a little later than that, so `(judgment)` |
+| Poor | you had less than 8,000 souls at minute 12, and you are still far behind when Fortitude is done. Fortitude still comes first. After it you need the waves back faster than you need the fights. Recovered before minute 16? Normal order, Surge of Power is 1 to 1.5 better there | Tesla Bullets | step 8, and step 10 is done. At minute 16 to 20 with 9,000 to 12,000 souls Tesla Bullets is 0.6 ahead of Surge of Power for all Wraiths (noise 0.5) and level on the main build, so the farm decides `(judgment)` |
 
 **Rich and left alone is no reason for Tesla Bullets first.** Between minute 9 and 12, with 7,000 to 12,000 souls, Fortitude first is still 3.6 points better for all Wraiths and 4.2 on the main build.
 
@@ -238,7 +247,6 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 |---|---|---|---|
 | Spirit damage | one fed spirit hero | Spirit Resilience | step 12 |
 | Stuns | they end with a stun. Already own Reactive Barrier? Then go on with step 12, Cheat Death is 6 to 8 points better than Indomitable, also against teams full of stuns. Indomitable comes after it, and before it only if both last deaths began with a stun and the barrier did not save you | Reactive Barrier | step 12 |
-| Victor | he is on the other team, so no Cheat Death | Silencer | step 13 |
 
 ### How do you win fights? (after step 14)
 
@@ -296,6 +304,26 @@ Points: `Card Trick, Card Trick T1, Full Auto, Project Mind, Card Trick T2, Full
 - **Proof:** counted once both orders have spent the same number of points, at the same souls. After the same first seven, Project Mind T1 before Full Auto T2 and T3 is 2.4 points worse, in high rank 3.7. Card Trick T3 before Full Auto T2 is level. (stats)
 - **You keep getting caught:** Project Mind T1 between Full Auto T2 and T3: 1.4 better for all players, 1.3 worse in high rank. T2 after point 9.
 - **You live from picks:** Card Trick T3 before Full Auto T2.
+
+## Colours
+
+The shop pays a bonus for what you own in one colour. It grows slowly up to 3,200 souls, then **jumps at 4,800**. After that every step is small.
+
+<!--auto:jumps-->
+| Colour | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
+| --- | --- | --- | --- | --- | --- |
+| green | 8. Spirit Shielding | 9,600 | 13 | +20 to +38% | 218 more health, 12% more than without it |
+| purple | 9. Surge of Power | 12,800 | 16 | +19 to +45 | 13% more damage in a 10 second fight |
+| orange | 10. Tesla Bullets | 16,000 | 18 | +12 to +46% | 9% more damage in a 10 second fight |
+<!--/auto-->
+
+- **Purple (spirit) carries your damage:** more than half of it is cards, Full Auto and Tesla Bullets, and one card gains almost 1 damage for every point of spirit.
+- **Green (health) still comes first.** On paper Surge of Power or Tesla Bullets add a third more damage at that moment and Fortitude adds none. In matches Fortitude first is 3 to 5 points better, because a dead Wraith throws no cards.
+- **Orange (gun) last of the three.** The jump makes each bullet about a quarter harder, but bullets are only about 40% of your damage.
+- **All three are done at 16,000 souls.** Swift Striker right after adds nothing to a bonus, you buy it for the fire rate: more hits, more cards.
+- **Selling late:** Monster Rounds and Bullet Resist Shredder cost you no bonus once the last items are in.
+
+Totals after every single buy, branches and selling: [best-build-math.md](best-build-math.md#colour-totals).
 
 ## Power curve
 
@@ -387,7 +415,7 @@ Points against expected are in brackets. Nobody truly counters Wraith, the worst
 | Graves | 40.7% (+0.9) | Spirit Resilience before Cheat Death if fed | 20m, shoot her and not the skulls. One of the best lifts in the game |
 | Seven | 41.4% (+1.2) | Spirit Shielding, Silencer | keep the lift for Storm Cloud, it ends it from 10m, 16m maxed. Come from behind a wall or with Project Mind, never across the open: the cloud reaches 30m, 40m upgraded. Silencer only helps before it starts |
 | Haze | 42.5% (+0.4) | Reactive Barrier out of Grit at step 8, Cheat Death, later Juggernaut | break sight for 6 seconds, lift her out of the ult |
-| Victor | 43.6% | Toxic Bullets at step 13, Crippling Headshot. No Cheat Death | kill his team first |
+| Victor | 43.6% | Cheat Death first as always, Toxic Bullets at step 13, later Crippling Headshot. No Inhibitor | kill his team first |
 | Baba | 43.6% (+0.4) | Dispel Magic after Spirit Shielding, Spirit Resilience if fed | past 20m, 25m once her ult is upgraded. Lift her out of the bread |
 | Lady Geist | 43.8% | Toxic Bullets, Silencer | 20m and cover. When she is low, throw her away and finish from range |
 | Dynamo | 44.5% (+0.5) | Reactive Barrier, Unstoppable late | 10m from your friends, lift him out of the black hole |
@@ -419,6 +447,39 @@ The other enemies: [matchups.md](matchups.md).
 | Choosing between farm and fights | farm first, then the fights close by |
 | Lifting a full health tank | soft heroes, or the one who is using a big ult |
 
+## Copy into the game
+
+For the build editor in the game: make these groups in this order, put the items in from top to bottom, and type the note under each one. The points go into the ability order. You do that part yourself, the coach never touches the game. Quicksilver Reload, Surge of Power and Mercurial Magnum all go on **Card Trick**. Points: see [Ability order](#ability-order).
+
+| Group | Item | Note |
+|---|---|---|
+| 1. Lane, to 6,400 | Monster Rounds | Waves and camps. Sell first |
+| 1. Lane, to 6,400 | Quicksilver Reload | On Card Trick. Becomes Magnum |
+| 1. Lane, to 6,400 | Grit | Becomes Spirit Shielding |
+| 1. Lane, to 6,400 | Rapid Rounds | More hits, more cards |
+| 1. Lane, to 6,400 | Extra Health | First part of Fortitude |
+| 1. Lane, to 6,400 | Bullet Resist Shredder | Best second 1,600 item |
+| 2. Core, to 23,200 | Fortitude | Always before damage |
+| 2. Core, to 23,200 | Spirit Shielding | Green 4,800. Stuns? Reactive Barrier |
+| 2. Core, to 23,200 | Surge of Power | On Card Trick. Purple 4,800 |
+| 2. Core, to 23,200 | Tesla Bullets | Orange 4,800. Clears waves |
+| 2. Core, to 23,200 | Swift Striker | More hits, more cards |
+| 2. Core, to 23,200 | Cheat Death | First big item, every game |
+| 3. Big items, to 32,800 | Spirit Shredder | Half of Spirit Rend |
+| 3. Big items, to 32,800 | Spirit Rend | Tanks, Victor: Toxic Bullets |
+| 3. Big items, to 32,800 | Spellslinger | Long fights |
+| 4. Late | Boundless Spirit | Picks: buy before Spellslinger |
+| 4. Late | Mercurial Magnum | Out of Quicksilver, no new slot |
+| Held or slowed, after step 8 | Dispel Magic | Silences, roots, Slowing Hex |
+| What killed you twice, step 12 | Spirit Resilience | Fed spirit hero |
+| What killed you twice, step 12 | Indomitable | Stuns, after Cheat Death |
+| Swaps | Silencer | One ult decides every fight |
+| Swaps | Battle Vest | Gun lane |
+| Swaps | Reactive Barrier | Out of Grit, against stuns and grabs |
+| Swaps | Headshot Booster | You hit heads |
+| Swaps | Toxic Bullets | Healers, tanks |
+| Swaps | Crippling Headshot | Good aim against tanks and healers |
+
 ## What to change in the main build
 
 The main build is SN|P3R's Wraith's Wrath, 245681, version 604. To put this into the game: copy the build, move the items, save it as your own.
@@ -441,13 +502,13 @@ The main build is SN|P3R's Wraith's Wrath, 245681, version 604. To put this into
 
 **How the public builds compare** at the same souls, against the main build:
 
-| Build | Win rate, all / high rank | At the same souls |
-|---|---|---|
-| SN&#124;P3R, the main build | 48.2% / 43.7% | 0 |
-| Parzelion | 48.6% / 47.5% | +0.3, high rank +3.2 |
-| Actual Tesla Shred | 48.2% / 45.1% | +0.2, high rank not proven |
-| oses | 48.3% / 49.1% | -1.0, high rank +5.2, few games |
-| EXODIA | 48.6% / 49.7% | +0.5, high rank +6.2, few games |
+| Build | Updated | Win rate, all / high rank | At the same souls |
+|---|---|---|---|
+| SN&#124;P3R, the main build | 2026-12-02 | 48.2% / 43.7% | 0 |
+| Parzelion | 2026-12-15 | 48.6% / 47.5% | +0.3, high rank +3.2 |
+| Actual Tesla Shred | 2026-12-22 | 48.2% / 45.1% | +0.2, high rank not proven |
+| oses | 2026-12-06 | 48.3% / 49.1% | -1.0, high rank +5.2, few games |
+| EXODIA | 2026-12-03 | 48.6% / 49.7% | +0.5, high rank +6.2, few games |
 
 All five are level for the average player. Changing the build does not fix this hero, changing the items above does a little, and the first 25 minutes do most.
 
@@ -459,6 +520,39 @@ All five are level for the average player. Changing the build does not fix this 
 - **Clear:** no Extra Regen, no Capacitor, Shredder early, Fortitude before Tesla Bullets, Cheat Death before Mercurial Magnum, Card Trick and Full Auto before Project Mind.
 - **Not proven, judgment:** Spirit Shielding as the default out of Grit, Surge of Power before Tesla Bullets (clear for all Wraiths, weaker for the main build alone. A second test from the other end agrees: Wraiths who are still missing Surge at 15,000 to 20,000 souls also do worse than those still missing Tesla Bullets), the order of steps 15 to 17, the sell order.
 - **Early Cheat Death has few buyers** (4,435 before 26 minutes). Calm players may be more likely to buy it. The gap is too big, and in every group, for that to be all of it.
+
+## What would make this outdated
+
+This build has to be checked again when one of these changes. `python tools/best_builds.py` compares all of them with `data/`, together with every item in the branches and options, the levels and the shop bonus, and reports each difference. A balance patch that is newer than the check is reported too, even if no number here moved.
+
+<!--auto:leans-->
+| Rests on | Price | Values when it was checked |
+| --- | --- | --- |
+| Wraith |  | bullet 5.64, 10.58 shots a second, magazine 52, reload 2.82s, health 695. Every level: +0.14 bullet, +37 health, +1.1 spirit |
+| Card Trick |  | Cooldown 0.6s, Cast Range 500m, Ability Post Cast Duration 0.1, Charges 2, Damage 45 (+0.55 per spirit), Radius 4m. T1: Charges 2. T2: Damage 40, Damage 0.4. T3: Improved Joker Chance 1, Bonus Damage 40%, Bullet and Spirit Resist Reduction -4% |
+| Project Mind |  | Cooldown 50s, Cast Range 25m, Cast Delay 1s, Channel Move Speed 5.1m, Camera Distance 250, Trail Interval 0.1. T1: Cast Range 15m. T2: Barrier 300, Barrier Duration 5s, Barrier 1.7. T3: Cooldown -32s |
+| Full Auto |  | Cooldown 45s, Duration 5s, Fire Rate 20%, Spirit Damage Per Bullet 2 (+0.045 per spirit). T1: Cooldown -20s. T2: Fire Rate 10%, Duration 3s. T3: Spirit Damage Per Bullet 0.03, Unlimited Ammo 1 |
+| Telekinesis |  | Cooldown 150s, Duration 2.25s, Cast Range 10m, Cast Delay 0.45s, Channel Duration 1.25s, Damping Factor 0.3. T1: Damage 100. T2: Cooldown -45s. T3: Duration 1.5s, Throw Range 6m, Cast Range 6m |
+| Monster Rounds | 800 | Weapon Damage vs. NPCs 25%, Out of Combat Regen 1, Bullet Resist vs. NPCs 25% |
+| Quicksilver Reload | 1,600 | Cooldown 18s, Fire Rate 10%, Buff Duration 12s, Damage 44 (+0.16 per spirit), Bullets Reloaded 100%, Charge-Up Time 18s |
+| Grit | 800 | Cooldown 60s, Barrier 200, Out of Combat Regen 1, Barrier Duration 4s |
+| Rapid Rounds | 800 | Fire Rate 9% |
+| Extra Health | 800 | Bonus Health 210 |
+| Bullet Resist Shredder | 1,600 | Duration 8s, Bullet Resist -10%, Weapon Damage 9%, Bullet Resist 9% |
+| Fortitude | 3,200 | Restore Delay 10s, Max Health Regen 2.25%, Health Threshold 75, Move Speed 1.5m, Bonus Health 375 |
+| Spirit Shielding | 1,600 | Cooldown 45s, Time Frame 3.5s, Damage Threshold 225, Barrier 300 (+5.0 x boons (levels)), Out of Combat Regen 2.5, Barrier Duration 8s |
+| Surge of Power | 3,200 | Cooldown 14s, Imbued Ability Spirit Power 28, Fire Rate Bonus 20%, Move Speed 1.75m, Move Speed Duration 8s, Move While Shooting Speed Penalty Reduction Percent 100 |
+| Tesla Bullets | 3,200 | Max Frequency 0.2s, Shock Damage 33 (+0.19 per spirit), Damage on Jump 33 (+0.19 per spirit), Jump Radius 8m, Proc Chance 15%, Max Jumps 4 |
+| Swift Striker | 1,600 | Fire Rate 20%, Sprint Speed 0.75m |
+| Cheat Death | 6,400 | Cooldown 105s, Death Immunity Duration 4.5s, Bonus Health 200, Bullet Resist 15%, Damage Reduction -60%, Incoming Healing -60% |
+| Spirit Shredder | 1,600 | Spirit Resist -8%, Debuff Duration 8s, Spirit Lifesteal 10% |
+| Spirit Rend | 3,200 | Max Frequency 2s, Bonus Health 75, Max Stacks 4, Spirit Lifesteal 10%, Spirit Resist on Headshot -7%, Spirit Resist -8% |
+| Spellslinger | 6,400 | Ability Cooldown Reduction 5%, Fire Rate 11%, Reload Time -10%, Buff Duration 18s, Max Stacks 6 |
+| Boundless Spirit | 6,400 | Spirit Power 30, Bonus Health 75, Out of Combat Regen 4, Spirit Power 15% |
+| Mercurial Magnum | 6,400 | Cooldown 15s, Spirit Power 7, Fire Rate 22%, Buff Duration 12s, Damage 60 (+0.16 per spirit), Bullets Reloaded 100% |
+<!--/auto-->
+
+Also look again when a new public build beats the ones in the table above, or when the main build gets a new version.
 
 ## Sources
 

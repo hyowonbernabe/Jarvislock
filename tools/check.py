@@ -2,6 +2,8 @@
 import json, re, sys
 from pathlib import Path
 
+import best_builds
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.stdout.reconfigure(encoding="utf8")
 items = {i["name"]: i["kind"] for i in json.loads((ROOT / "data/items.json").read_text("utf8"))}
@@ -50,11 +52,18 @@ def check(f):
 def main():
     paths = [Path(a).resolve() for a in sys.argv[1:]] or [ROOT / "knowledge"]
     files = [f for p in paths for f in (sorted(p.rglob("*.md")) if p.is_dir() else [p]) if f.name != "GUIDE.md"]
-    problems = [p for f in files for p in check(f)]
+    problems, warnings = [p for f in files for p in check(f)], []
     if not sys.argv[1:]:
         others = ROOT / "knowledge/heroes/others"
         problems += [f"missing hero file: others/{h['slug']}.md" for h in heroes
                      if h["slug"] not in ("haze", "wraith", "seven") and not (others / f"{h['slug']}.md").exists()]
+        for d, wrong, old in best_builds.look():
+            problems += [f"best build, {d['hero']}: {w}" for w in wrong]
+            warnings += [f"  {d['hero']}: {w}" for w in old]
+        read = json.loads(best_builds.REVIEW.read_text("utf8"))["patch"]
+        warnings += [f"  patch note {k} is newer than the last check" for k in best_builds.patches() if k > read]
+    if warnings:
+        print("WARNING, best builds may be outdated. Go through them, then python tools/best_builds.py --reviewed", *warnings, sep="\n")
     print("\n".join(problems) or "All good.", f"\n{len(files)} files, {len(problems)} problems")
     sys.exit(bool(problems))
 

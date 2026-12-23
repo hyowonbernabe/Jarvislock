@@ -2,6 +2,15 @@
 
 The one build to follow when nothing special is going on, for a Seven who upgrades Power Surge first and shoots people with it. Not for ball or ult players, see [builds.md](builds.md#ball-style-and-ult-style-what-changes). Prices, running totals and slots are filled in and checked by `python tools/best_builds.py`. Souls always mean the number on the scoreboard. Values and tests are explained under [How this was decided](#how-this-was-decided).
 
+<!--auto:stamp-->
+- **Checked:** 24 December 2026, game build 6950. No price or value behind it has changed since.
+- **Newest patch note read:** [22 December 2026, The Broker arrives for the holidays](../../patches/2026-12-22.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/675140507765047883)). No balance change for normal matches.
+- **Last balance patch:** [30 November 2026, Mid-Boss and Rift fix](../../patches/2026-11-30.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678034212)). **Last big one:** [26 November 2026, Thanksgiving balance update](../../patches/2026-11-26.md) ([Valve's post](https://store.steampowered.com/news/app/1422450/view/680768104678032838)).
+- **Win rates and tests:** normal and ranked games, 1 December 2026 to 21 December 2026, after all of these balance patches.
+<!--/auto-->
+
+The sums behind it: [best-build-math.md](best-build-math.md). What to watch: [What would make this outdated](#what-would-make-this-outdated).
+
 ## Quick
 
 - **In one breath:** Live through lane with cheap items, get Superior Duration and Greater Expansion by about 12,000 souls, buy Spirit Burn as the first big item, then Indomitable so no stun ends your fight. With a lead, finish the game.
@@ -286,6 +295,26 @@ Points: `Power Surge, Power Surge T1, Static Charge, Lightning Ball, Power Surge
 - **Not the middle way:** stun and ball first but not the ult is the weakest of the three, 2.3 to 3.7 points behind.
 - **Static Charge before Lightning Ball** is a tie: 0.7 better for all players, 2.2 worse in high rank (noise 1.8), level there for owners of Superior Duration. Take the stun first, it is your only safety. `(judgment)`
 
+## Colours
+
+The shop pays a bonus for what you own in one colour. It grows slowly up to 3,200 souls, then **jumps at 4,800**. After that every step is small.
+
+<!--auto:jumps-->
+| Colour | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
+| --- | --- | --- | --- | --- | --- |
+| purple | 7. Superior Duration | 9,600 | 13 | +19 to +38 | 10% more damage in a 10 second fight |
+| green | 9. Spirit Lifesteal | 13,600 | 16 | +20 to +38% | 272 more health, 14% more than without it |
+| orange | never |  |  |  |  |
+<!--/auto-->
+
+- **Purple (spirit) is your colour.** Every shock, every jump, the stun and the ult grow with it. It keeps growing to the very end: at 28,800 there is a second big step, from 75 to 100 spirit. Escalating Exposure takes you there.
+- **Green (health) second,** with Spirit Lifesteal. It grows to 50% with Indomitable.
+- **Orange (gun) never, and that is right.** Reaching 4,800 there would add about 10% damage against one enemy and 4% when three stand together. The same souls in purple items add far more, and matches say the same: fire rate and gun items are the worst things a Seven can buy.
+- **Going home too often?** Spirit Lifesteal before Greater Expansion brings green at 11,200 instead of 13,600 souls and delays no jump.
+- **Selling late:** Monster Rounds costs 9% gun damage, hardly anything. The cheap green items cost 4% health each.
+
+Totals after every single buy, branches and selling: [best-build-math.md](best-build-math.md#colour-totals).
+
 ## Power curve
 
 | Souls | Minute | Strength | What it feels like | What to do |
@@ -410,6 +439,37 @@ The other enemies: [matchups.md](matchups.md).
 | Chasing past 30m | turn to the next one |
 | Farming on with a lead at minute 32 | end it. But never force a fight only because of the clock |
 
+## Copy into the game
+
+For the build editor in the game: make these groups in this order, put the items in from top to bottom, and type the note under each one. The points go into the ability order. You do that part yourself, the coach never touches the game. Mystic Expansion goes on **Static Charge**, Duration Extender on **Power Surge**. Greater Expansion and Superior Duration work on everything, they need no ability. Points: see [Ability order](#ability-order).
+
+| Group | Item | Note |
+|---|---|---|
+| 1. Lane, to 6,400 | Monster Rounds | Waves and camps. Sell first |
+| 1. Lane, to 6,400 | Enchanter's Emblem | Two gun heroes in lane? Battle Vest |
+| 1. Lane, to 6,400 | Mystic Expansion | On Static Charge |
+| 1. Lane, to 6,400 | Healbane | Second buy against Lady Geist |
+| 1. Lane, to 6,400 | Mystic Slow | Easier to hit. Becomes Lightning Scroll |
+| 2. Core, to 20,000 | Duration Extender | On Power Surge |
+| 2. Core, to 20,000 | Superior Duration | Purple 4,800 |
+| 2. Core, to 20,000 | Greater Expansion | Now fight with the team |
+| 2. Core, to 20,000 | Spirit Lifesteal | Green 4,800. Hunted? Reactive Barrier |
+| 2. Core, to 20,000 | Spirit Burn | First big item. Cuts healing 70% |
+| 3. Big items, to 31,200 | Indomitable | Stunned to death? Buy before Burn |
+| 3. Big items, to 31,200 | Lightning Scroll | Hardly ever ult? Boundless Spirit |
+| 4. Late | Boundless Spirit | Hurts from the first shock |
+| 4. Late | Mystic Vulnerability | Becomes Escalating Exposure |
+| 4. Late | Escalating Exposure | Purple 28,800, second big step |
+| 4. Late | Transcendent Cooldown | Surge almost never stops |
+| Who hunts you, step 9 | Reactive Barrier | A stun or grab you can name |
+| Who hunts you, step 9 | Spirit Resilience | Two spirit heroes kill you |
+| Who hunts you, step 9 | Dispel Magic | Infernus, Paige, Mirage, Baba |
+| Swaps | Battle Vest | Gun lane |
+| Swaps | Unstoppable | Dynamo. Press before going in |
+| Swaps | Infuser | Plain damage kills you |
+| Swaps | Mercurial Magnum | Great aim, after three big items |
+| Swaps | Bullet Resilience | A fed gun hero, late |
+
 ## What to change in the main build
 
 The main build is BurgerCat's | Electricity Storm, 267109, version 230. To put this into the game: copy the build, move the items, save it as your own.
@@ -433,14 +493,14 @@ The main build is BurgerCat's | Electricity Storm, 267109, version 230. To put t
 
 **How the public builds compare** at the same souls, against the main build:
 
-| Build | Win rate, all / high rank | At the same souls |
-|---|---|---|
-| BurgerCat, the main build | 58.5% / 50.0% (only 310 games) | 0 |
-| Parzelion | 58.9% / 56.6% | 0.0, high rank +7.0 |
-| Ball Out with Seven | 58.5% / 52.9% | +0.2, high rank +3.9 |
-| deadlocked.gg balls and ult | 57.5% / 54.2% | -1.3, high rank +5.4 |
-| JonJon | 56.9% / 55.6% | -2.1, high rank +5.6 |
-| Sensu | 56.4% / 55.0% | -2.5, high rank +5.3 |
+| Build | Updated | Win rate, all / high rank | At the same souls |
+|---|---|---|---|
+| BurgerCat, the main build | 2026-12-17 | 58.5% / 50.0% (only 310 games) | 0 |
+| Parzelion | 2026-12-12 | 58.9% / 56.6% | 0.0, high rank +7.0 |
+| Ball Out with Seven | 2026-12-12 | 58.5% / 52.9% | +0.2, high rank +3.9 |
+| deadlocked.gg balls and ult | 2026-12-23 | 57.5% / 54.2% | -1.3, high rank +5.4 |
+| JonJon | 2026-12-12 | 56.9% / 55.6% | -2.1, high rank +5.6 |
+| Sensu | 2026-12-10 | 56.4% / 55.0% | -2.5, high rank +5.3 |
 
 For the average player no public build is better than the main one. In high rank it has too few games to judge.
 
@@ -453,6 +513,38 @@ For the average player no public build is better than the main one. In high rank
 - **Clear:** no Extra Regen, no Surge of Power, Spirit Burn before Escalating Exposure, no gun finish. Opening Rounds is a fair lane item that loses to Enchanter's Emblem and Healbane for you.
 - **Not proven, judgment:** Indomitable before Lightning Scroll (the test says the Scroll is 3 points ahead, but it only works through the ult, and staying alive does not show in it), Mystic Slow as early as step 5 (few buyers there), Escalating Exposure as late as step 15.
 - **Few people buy Spirit Burn early** (about 6,000 before 18,000 souls). As very first big item its lead is clear for everyone who upgrades Power Surge first, but not proven in high rank or on the main build. From minute 24 on it is proven in both. It is probably smaller than it looks.
+
+## What would make this outdated
+
+This build has to be checked again when one of these changes. `python tools/best_builds.py` compares all of them with `data/`, together with every item in the branches and options, the levels and the shop bonus, and reports each difference. A balance patch that is newer than the check is reported too, even if no number here moved.
+
+<!--auto:leans-->
+| Rests on | Price | Values when it was checked |
+| --- | --- | --- |
+| Seven |  | bullet 11.23, 5.83 shots a second, magazine 29, reload 2.35s, health 695. Every level: +0.252 bullet, +43 health, +1.1 spirit |
+| Lightning Ball |  | Cooldown 26s, Cast Delay 0.2s, Charge Delay 6s, Channel Move Speed 1.3m, Radius 4.25m, Damage Per Second 75 (+0.5 per spirit). T1: Charges 1. T2: Move Speed Slow 28%, Lifetime 1s. T3: Damage Per Second 58.5, Radius 1.75m |
+| Static Charge |  | Cooldown 42s, Cast Range 15m, Cast Delay 0.2s, Channel Move Speed 1.3m, Radius 5m, Damage 35 (+0.7921 per spirit). T1: Cooldown -20s. T2: Radius 7m, Cast Range 5m. T3: Stun Duration 1.1s, Damage 160 |
+| Power Surge |  | Cooldown 50s, Duration 10s, Cast Delay 0.2s, Shock Damage 10 (+0.14 per spirit), Damage on Jump 10 (+0.32 per spirit), Max Jumps 4. T1: Cooldown -18s. T2: Move Speed 3m, Damage on Jump 8, Shock Damage 8. T3: Tech Resist Debuff -15, Debuff Duration 10s, Duration 10s |
+| Storm Cloud |  | Cooldown 205s, Channel Duration 7s, Radius 30m, Initial Radius 10m, Damage Per Second 95 (+0.6 per spirit), Damage Interval 0.3. T1: Bullet Resist 55%. T2: Radius 10m, Initial Radius 5m, Channel Duration 7s. T3: Damage Per Second 65, Flight Speed 4m |
+| Monster Rounds | 800 | Weapon Damage vs. NPCs 25%, Out of Combat Regen 1, Bullet Resist vs. NPCs 25% |
+| Enchanter's Emblem | 1,600 | Spirit Power 15, Spirit Resist 18%, Out of Combat Regen 2, Life Threshold 65%, Ability Cooldown Reduction 5% |
+| Mystic Expansion | 800 | Ability Range 20%, Radius 20% |
+| Healbane | 1,600 | Duration 8s, Spirit Power 7, Incoming Healing -35%, Incoming Healing -35%, Stacking Penalty Anchor Percent 80, Heal On Hero Kill 170 (+3.0 x boons (levels)) |
+| Mystic Slow | 1,600 | Duration 2s, Move Speed Slow 24%, Dash Distance -12%, Sprint Speed 0.75m, Bonus Health 50 |
+| Duration Extender | 1,600 | Ability Duration 22% |
+| Superior Duration | 3,200 | Ability Duration 28%, Bullet Resist 8% |
+| Greater Expansion | 3,200 | Ability Range 30%, Radius 30%, Spirit Resist 10% |
+| Spirit Lifesteal | 1,600 | Spirit Power 8, Spirit Lifesteal 15%, Non Hero Ability Lifesteal Tooltip Only 3%, Bonus Health 90 |
+| Spirit Burn | 6,400 | Ability Range 6%, Radius 6%, Damage Threshold 500, Damage Threshold Duration 5, Explosion Damage 50, Explosion Radius 3m |
+| Indomitable | 6,400 | Cooldown 55s, Duration 10s, Bullet Resist 10%, Spirit Resist 10%, Cooldown Reduction 20s, Barrier 325 (+2.0 per spirit) |
+| Lightning Scroll | 6,400 | Duration 2s, Damage 150 (+0.35 per spirit), Move Speed Slow 64%, Bonus Health 50, Stun Duration 0.75s, Delay Before Effect 3s |
+| Boundless Spirit | 6,400 | Spirit Power 30, Bonus Health 75, Out of Combat Regen 4, Spirit Power 15% |
+| Mystic Vulnerability | 1,600 | Duration 7s, Spirit Resist -8%, Spirit Resist 8% |
+| Escalating Exposure | 6,400 | Duration 12s, Max Frequency Per Target 0.7s, Spirit Amp per Stack 4.5%, Spirit Resist 17%, Max Stacks 12, Spirit Resist On Spirit Damage -8% |
+| Transcendent Cooldown | 6,400 | Ability Cooldown Reduction 25%, Item Cooldown Reduction 25%, Out of Combat Regen 4 |
+<!--/auto-->
+
+Also look again when a new public build beats the ones in the table above, or when the main build gets a new version.
 
 ## Sources
 
