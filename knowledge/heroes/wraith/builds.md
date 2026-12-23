@@ -150,7 +150,7 @@ The table above has a weak spot: people who own both late items already had a lo
 | Ricochet | 6,400 | -0.8 (-0.8) | 82% | **delay or drop.** Good only when they stand within 13m of each other, and useless on a lonely target. The author likes it because extra hits make cards faster |
 | Mercurial Magnum | 6,400 | +0.7 (+0.8) | 74% | keep, as the first big item. It is the cheap one, because you own half of it |
 | Burst Fire | 3,200 | -0.2~ (-0.7) | 37% | fine on this build, better than for other Wraiths. Good for chasing one person. Spirit Rend is as good and helps the team. Your Rapid Rounds already went into Swift Striker, so it costs the full 3,200 |
-| Spiritual Overflow | 6,400 | +0.4 (+0.5) | 43% | **buy it earlier.** 3 points better than Magnum at the same minute and souls. Needs about 90 hits to charge, so it is for long fights, not for one quick kill. Costs 4,800 if you bought Spirit Lifesteal |
+| Spiritual Overflow | 6,400 | +0.4 (+0.5) | 43% | **buy it earlier.** 3 points better than Magnum at the same minute and souls. Charges after a short burst of steady hits (likely about a dozen, judgment), then lasts 15 seconds. The first card and bullets of a pick do not get the bonus yet. Costs 4,800 if you bought Spirit Lifesteal |
 | Boundless Spirit | 6,400 | 0.0~ (-0.3) | 38% | **better than it looks.** Average for all Wraiths, clearly good for people on this build. It adds the most damage to a lift kill. Improved Spirit (1,600) is a good first half |
 | Toxic Bullets | 3,200 | +0.6 (-0.3) | 39% | keep for healers and big health. Bad before 10 minutes |
 | Spirit Resilience | 3,200 | +1.3 (+2.7) | 23% | good when spirit damage is what kills you. As a habit it is no better than Fortitude or Dispel Magic |

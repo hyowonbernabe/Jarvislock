@@ -209,6 +209,7 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
 - **A soft hero at full health** needs about 4 seconds of shooting with good aim, not 2. That works when nobody comes to help. With normal aim, poke first or bring one friend.
 - **Best moments:** right after Tesla Bullets with Swift Striker, and right after Mercurial Magnum. Late, Boundless Spirit is the next one.
+- **Seven:** headshots add little on him, but the table still fits. It drops by 1 to 2% (worked out). Aim for the body.
 - **Take off about 300** for a Reactive Barrier, and expect no kill through Indomitable, Unstoppable or a ready Spellbreaker. Look at their items before you jump someone.
 - About half of the damage is your cards. **With two cards in hand, do not go.**
 

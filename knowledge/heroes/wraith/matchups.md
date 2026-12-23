@@ -71,8 +71,9 @@
 |---|---|---|
 | Your lift ends their ult | Seven, Haze, Bebop, McGinnis, Dynamo, Lash, Baba, Nurse Harrow, Mo & Krill (while he holds a friend), Warden (while he charges) | hold Telekinesis for it. You need to be within 10m, 16m with T3 |
 | Your lift does nothing | Yamato in shadow form, Warden, Abrams, Rem and Billy during a fully upgraded ult, anyone with Unstoppable on | walk away instead |
-| Blocks or cuts Project Mind | Silver (bola), Billy (chain, Bashdown), Rem (gaze), Holliday (barrel), Kelvin (beam), Paradox (a swap during the cast), Warden (maxed binding word silences), Nurse Harrow (while you look at her ult), any enemy with Slowing Hex | teleport before it lands, or own Dispel Magic |
-| Sends bullets back or dodges them | Apollo (guard), Rat King (armour), Mirage (after the tornado), Paradox and Violet (walls) | stop firing, throw cards or wait |
+| Blocks or cuts Project Mind | Silver (bola), Billy (chain, Bashdown), Rem (gaze), Holliday (barrel), Kelvin (beam, reported before it was weakened on 2026-11-29), Paradox (a swap during the cast), Warden (maxed binding word silences), Nurse Harrow (while you look at her ult), any enemy with Slowing Hex | teleport before it lands, or own Dispel Magic |
+| Sends bullets back or dodges them | Rat King (armour), Mirage (after the tornado) | stop firing, throw cards or wait |
+| Stops bullets and cards | Apollo (guard), Paradox and Violet (walls) | Apollo: do nothing for 0.8 seconds. Walls: walk around them |
 | Hunts people who are alone | Haze, Drifter, Mo & Krill, Calico, Bebop, Lash | check the map before you split push |
 | Do not shoot first | Victor, Abrams, Mo & Krill | hit their friends |
 | Best lift targets | Graves, Nurse Harrow, Celeste, Paige, Grey Talon, Seven, Haze, Vindicta, Violet | soft, or no way to escape. All 43 sorted: [playing.md](playing.md#who-to-lift) |
@@ -96,7 +97,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 46.8% win (-0.2), lane 46.7% (-0.3). Normal. Do not shoot the guard.
 
 - **Why:** Riposte (0.8s) sends **every bullet** back and answers abilities. The sigil hits hard at 6.5m. His ult freezes from 27m.
-- **Do:** The second he raises the guard, let go of the trigger. Bait it with one card, then Full Auto during its 20s cooldown. Never lift into it.
+- **Do:** The second he raises the guard, stop shooting, throwing and punching for 0.8 seconds. Never bait it with a card: it blocks the card and lets him dash to you (50% slow, no stamina for 2 seconds). Then Full Auto during its cooldown, 20s or 11s upgraded. Never lift into it.
 - **Buy:** Spirit Resilience, Spirit Shielding, Dispel Magic.
 - **Fight when:** Riposte is used.
 - **Leave when:** he charges the ult and you are in the open.
@@ -105,8 +106,8 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 43.6% win (+0.4), lane 44.1% (+0.8). Uphill. Gun that steals spirit, silences and slows groups.
 
-- **Why:** Heavy gun up to 15m, tea that can silence or burn, a kick that slows, and a pigeon channel worth up to 650 damage in front of her.
-- **Do:** Stay just past 20m, where the kick, tea and pigeons do not reach, and past 25m once her ult is upgraded. You lose up to a fifth of your bullet damage there. At 30m it is a third. Lift her out of the pigeon channel. Never melee her while the bench legs are out.
+- **Why:** Heavy gun up to 15m, tea that can silence or burn, a kick that knocks you back, a ground pound that slows, and a pigeon channel worth up to 650 damage in front of her.
+- **Do:** Stay just past 20m, where the kick, ground pound, tea and pigeons do not reach, and past 25m once her ult is upgraded. You lose up to a fifth of your bullet damage there. At 30m it is a third. Lift her out of the pigeon channel. Never melee her while the bench legs are out.
 - **Buy:** Spirit Resilience, Dispel Magic for the silence.
 - **Fight when:** the legs and the tea are used.
 - **Leave when:** the bread starts landing on you: get out of sight or 25m away.
@@ -246,7 +247,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 47.9% win (+0.5), lane 48.5% (+1.1). Normal, better than expected. Good for you in lane.
 
 - **Why:** Slows everywhere, a road of ice, and a dome that saves his team for 5 seconds.
-- **Do:** He is huge, so card charge is easy. Shoot him off the road, never chase on it. When the dome drops, hit the people outside. His beam can cut your teleport (source: MrSupplyDrops, 2026-11-26).
+- **Do:** He is huge, so card charge is easy. Shoot him off the road, never chase on it. When the dome drops, hit the people outside. His beam could cut your teleport (source: MrSupplyDrops, 2026-11-26, from before the beam was weakened on 2026-11-29, not confirmed since).
 - **Buy:** Enduring Speed, Toxic Bullets.
 - **Fight when:** the beam is used (29s).
 - **Leave when:** you are the one inside the dome.
@@ -327,7 +328,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Her shield makes an ally deal more damage and soak yours, her circle roots for 1s after a delay, and her ult sends knights across the whole map. Very hard to out trade in lane.
 - **Do:** Shoot whoever does not have the shield. When it is on a friend, Paige herself is soft (650 health): lift her then. Step out of the glowing circle at once.
-- **Buy:** Dispel Magic for the root, Spirit Resilience (all of her damage is spirit), Reactive Barrier if the root starts every death.
+- **Buy:** Dispel Magic for the root, Spirit Resilience (all of her ability damage is spirit), Reactive Barrier if the root starts every death.
 - **Fight when:** the shield is on someone else.
 - **Leave when:** you are rooted without Dispel Magic, or you hear the horses.
 
@@ -335,8 +336,8 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 49.6% win (-0.4), lane 50.0% (0.0). Good. Clock sound means hide.
 
-- **Why:** Grenade, a wall that stops your bullets, a time stop shot, and a swap that puts you in her team.
-- **Do:** When you hear ticking, get behind cover for 3.5 seconds. Do not Full Auto into the wall. Project Mind straight back after a swap, not during it: a swap cuts the cast.
+- **Why:** Grenade, a wall that stops your bullets and cards, a time stop shot, and a swap that puts you in her team.
+- **Do:** When you hear ticking, get behind cover for 3.5 seconds. Do not shoot or throw into the wall, walk around it. Project Mind straight back after a swap, not during it: a swap cuts the cast.
 - **Buy:** Reactive Barrier, Cheat Death.
 - **Fight when:** the carbine missed (28s).
 - **Leave when:** you hear the clock on open ground.
@@ -376,7 +377,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 41.4% win (+1.2), lane 41.6% (+1.4). Hard, better than expected. Slow start, monster late.
 
 - **Why:** His stun lands 3.5s after he marks you, the ball burns a lane, and Storm Cloud wins fights by itself. You do better against him than most heroes do.
-- **Do:** Save Telekinesis for Storm Cloud: it ends it from 10m (16m with T3). When marked, walk away from friends and behind a wall. Kill him in his own jungle early, he is weak then.
+- **Do:** Save Telekinesis for Storm Cloud: it ends it from 10m (16m with T3). When marked, walk away from friends and behind a wall. Kill him in his own jungle early, he is weak then. Aim for the body: he takes 55% less extra damage from headshots.
 - **Buy:** Silencer late (it cannot stop a cloud that already runs). Spirit Resilience. Reactive Barrier for the stun.
 - **Fight when:** his mark is used (42s) or he farms alone.
 - **Leave when:** the cloud is up and your lift is not.
@@ -406,7 +407,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 50.1% win (-0.5), lane 50.0% (-0.6). Good, slightly bad for you. Slightly bad in the numbers.
 
 - **Why:** Bolts hurt more the further they fly, the hex turns you into a rabbit for 2 seconds, and your own lift can be copied.
-- **Do:** Get inside 15m, where bolts are weak. Do not show your ult when Sinclair is looking for something to copy. Kill the assistant side first.
+- **Do:** Get inside 15m, where bolts are weak. Do not show your ult when Sinclair is looking for something to copy. Shoot Sinclair, not the assistant (likely, the data gives the assistant no health).
 - **Buy:** Spirit Resilience, Spellbreaker. Skip cooldown items.
 - **Fight when:** the hex is used (26s).
 - **Leave when:** you walk straight at them from far away.
@@ -465,7 +466,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 47.4% win (0.0), lane 47.3% (-0.1). Normal. Needs to look at you.
 
-- **Why:** A sketch that takes 2.6 seconds and ends in a stun, ink walls that eat bullets, and an ult circle that hides the inside.
+- **Why:** A sketch that takes 2.6 seconds and ends in a stun, ink walls that eat bullets and cards, and an ult circle that hides the inside.
 - **Do:** Break sight before the sketch ends. Shoot around ink walls. In the circle, stay and fight or wait 6 seconds, do not run through the edge.
 - **Buy:** Dispel Magic, Spirit Resilience.
 - **Fight when:** the sketch is used (35s).

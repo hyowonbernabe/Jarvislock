@@ -117,7 +117,7 @@ Against anything that is not a hero you get only 35% of that, so about 105 body 
 |---|---|
 | **Slowing Hex, Vortex Web, Capacitor** | they switch off movement abilities. Hex is the classic answer to Wraith, 1,600 souls |
 | Stuns, sleeps and silences | you cannot press it |
-| Knock ups, pulls and other shoves during the cast | cut the cast. Billy's Bashdown, Holliday's barrels and Kelvin's Arctic Beam are named (source: MrSupplyDrops, 2026-11-26) |
+| Knock ups, pulls and other shoves during the cast | cut the cast. Billy's Bashdown, Holliday's barrels and Kelvin's Arctic Beam are named (source: MrSupplyDrops, 2026-11-26). The beam was weakened on 2026-11-29, not confirmed since |
 | Paradox's swap during the cast | cuts it since 2026-11-27 (source: game files, see `knowledge/patches/`) |
 | Bola and chain effects that ban movement abilities | Silver, Billy, Rem's ult, another Wraith's lift |
 
