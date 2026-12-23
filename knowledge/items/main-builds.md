@@ -348,14 +348,14 @@ Not everything here. Fleetfoot is optional. Skip Monster Rounds without Cultist 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Extra Regen | 800 | 2.5 health per second | -0.8 | normal lane | nothing. Sell first |
-| Opening Rounds | 1,600 | +25% gun damage to enemies above half health | +0.6 | you want kill power in lane | nothing. Sell after 15 to 20 minutes |
+| Opening Rounds | 1,600 | +25% gun damage to enemies above half health | +0.6 | you want kill power in lane, after Enchanter's Emblem. Emblem won the direct test in lane | nothing. Sell after 15 to 20 minutes |
 | Monster Rounds | 800 | +25% damage to non-players | +0.0~ | only on the way to Cultist Sacrifice | nothing |
 | Battle Vest | 1,600 | 18% bullet resist, gun damage when healthy | -0.1~ | gun lane, instead of Enchanter's Emblem | nothing. Sell any time after lane |
 | Cultist Sacrifice | 3,200 | eat a monster for souls and a buff | -0.9 | before 10 minutes, and you will use it every time it is ready | replaces Monster Rounds. Sell by 35,000 souls |
 | Improved Spirit | 1,600 | 18 spirit power, 75 health | +0.3~ | 10 to 20 minutes, or on the way to Boundless Spirit | replaces Extra Spirit |
 | Duration Extender | 1,600 | one ability: lasts 22% longer | +0.4 | always, on Power Surge. Turns into Superior Duration | nothing |
 | Mystic Vulnerability | 1,600 | spirit damage cuts spirit resist 8% | +0.4 | always. First step of Escalating Exposure | nothing |
-| Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +0.7 | every lane that is not mostly guns | nothing. Sell when Infuser or a 3,200 green comes |
+| Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +0.7 | first lane item, unless both lane enemies shoot | nothing. Sell once Indomitable is in and you need the slot |
 | Escalating Exposure | 6,400 | each spirit hit makes the next stronger | +0.4 | the first big item, best before 20 minutes | replaces Mystic Vulnerability |
 | Healbane | 1,600 | spirit damage cuts healing 35% | +0.6 | always, first if they have healers | nothing. Sell once you own Spirit Burn, unless a big healer is left |
 | Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -2.6 | only if you slide and shoot in every fight, after Healbane. Average on this build, clearly bad on other Sevens | Opening Rounds |
@@ -385,8 +385,8 @@ Superior Duration and Greater Expansion first, they cost little and test best.
 | Mystic Expansion | 800 | one ability: 20% more range and size | +1.4 | always, early, on Static Charge | nothing. Turns into Greater Expansion |
 | Greater Expansion | 3,200 | 30% more range and size on everything | +2.2 | always, before 20 minutes | replaces Mystic Expansion |
 | Unstoppable | 6,400 | press: immune to control for 5.5s | -0.9 | you play for the ult and two or more enemies can stop it, or Dynamo is one of them | Enchanter's Emblem. Replaces Debuff Reducer |
-| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | plain damage kills you, not stuns. Press it while you shoot into a group, or before the ult | replaces Spirit Lifesteal |
-| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | they heal or have big health | Healbane. Against big healers keep both: each enemy burns only once every 20s |
+| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | last of the big items, it needs no new slot. Earlier only if plain damage kills you, not stuns. Press it while you shoot into a group, or before the ult | replaces Spirit Lifesteal |
+| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | always, right after your anti stun item. The strongest late damage item in direct tests, and a big healing cut | Healbane. Against big healers keep both: each enemy burns only once every 20s |
 
 ### Seven, Survivability
 

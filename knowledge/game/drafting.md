@@ -81,7 +81,7 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 | you are the only spirit damage | they will buy spirit resist: Mystic Vulnerability early, it turns into Escalating Exposure |
 | they have many healers | Healbane now, Spirit Burn as an early big item |
 | they have flyers or divers | keep Static Charge, Reactive Barrier early, then Indomitable |
-| nobody on their team can stop you | Infuser before Indomitable |
+| nobody on their team can stop you | Spirit Burn before Indomitable |
 | many ways to stop you | Indomitable. Unstoppable, pressed first, only if you play around your ult or Dynamo's black hole is the problem |
 | they are mostly guns | Battle Vest instead of Enchanter's Emblem, in lane only |
 

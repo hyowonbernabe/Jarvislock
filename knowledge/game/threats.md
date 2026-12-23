@@ -208,7 +208,7 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | I just die too fast | Emblem or Battle Vest | Reactive Barrier (+0.9) | Indomitable (+2.2) |
 | They escape | Mystic Slow (+1.9) | Mystic Slow (+2.4) | Mystic Slow (+3.1), it becomes Lightning Scroll |
 
-- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items after Escalating Exposure, in order: Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser. The Scroll does 2.4 points better than Boundless Spirit for exactly these players (stats, test in the Seven folder). Refresher stays at the very end.
+- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items after Escalating Exposure, in order: Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser. The Scroll does 2.4 points better than Boundless Spirit for exactly these players, not clear at high rank (stats, test in the Seven folder). If you hardly ever ult: Boundless Spirit first. Refresher stays at the very end.
 - They heal: Spirit Burn before Escalating Exposure. They have huge health but no healing: the other way round (judgment).
 
 ### Reading the numbers
