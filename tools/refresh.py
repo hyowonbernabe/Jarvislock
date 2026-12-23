@@ -260,11 +260,18 @@ def main():
 
     old = DATA / "items.json"
     items = build_items(raw_items, xmas, names)
-    if not xmas and old.exists():   # no game on this machine: keep the holiday texts we already have
+    if not xmas and old.exists():   # no game on this machine: keep the holiday texts and short names we already have
         keep = {i["class"]: i for i in json.loads(old.read_text("utf8"))}
         items = [keep.get(i["class"], i) if i["kind"] == "broker" or i["class"] in keep and
                  keep[i["class"]]["kind"] == "broker" else i for i in items]
-    heroes = build_heroes(raw_heroes, raw_items, game_text("citadel_heroes"))
+        for i in items:
+            i["aliases"] = i["aliases"] or keep.get(i["class"], i)["aliases"]
+    herotext, old = game_text("citadel_heroes"), DATA / "heroes.json"
+    heroes = build_heroes(raw_heroes, raw_items, herotext)
+    if not herotext and old.exists():       # the same for a few abilities described only in the game's files
+        keep = {a["id"]: a["text"] for h in json.loads(old.read_text("utf8")) for a in h["abilities"]}
+        for a in (a for h in heroes for a in h["abilities"] if not a["text"]):
+            a["text"] = keep.get(a["id"], "")
     save("items.json", items)
     current = {i["name"] for i in items}
     save("removed_items.json", sorted({i["name"] for i in raw_items if i.get("type") == "upgrade" and i.get("disabled")
