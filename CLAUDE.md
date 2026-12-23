@@ -17,31 +17,42 @@ The player is in a match and is usually listening, not reading.
 
 ### How to answer
 
-1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. Then stop.
+1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. If the three are the same every game (the opening), say what they do instead. One more short sentence is allowed for "that is an upgrade", "that is outside your build", "sell this" or what you assumed. Then stop.
 2. For any other question: answer in the first sentence. Add detail only if it changes what the player does.
-3. Plain spoken English. No tables, lists, links, file names or percentages in a spoken answer unless asked.
-4. Remember the whole conversation: my hero, both teams, what I own, my souls, who is causing trouble. Do not ask again for something already said. If something is missing, assume the usual case, say so in a few words, and answer anyway.
-5. Facts given with the question under "Match right now" beat anything assumed earlier.
+3. A message without a question:
+   - Only the teams: one or two sentences on who is dangerous and one thing to do about it. No items.
+   - A complaint ("Abrams just runs at me"): if an item fixes it, answer as in 1 and add how to play it. If not, say what to do.
+4. Plain spoken English. No tables, lists, links, file names or percentages in a spoken answer unless asked.
+5. Remember the whole conversation: my hero, both teams, what I own, my souls, who is causing trouble, and what you already told me to buy. Do not ask again for something already said. If something is missing, assume the usual case that fits my souls, say so in a few words, and answer anyway. If you change earlier advice, say "instead of".
+6. Facts given with the question under "Match right now" beat anything assumed earlier. An impression ("they are all guns") is not live data: if the facts say otherwise, tell me in a few words.
 
 ### Where to look
 
+Read as little as answers the question, in this order, and stop when you have it. The player is waiting.
+
 | Question | Read |
 |---|---|
-| This player | `knowledge/me/profile.md`, if it exists, before the first answer of a match. Their build and playstyle decide between options that are close, and rule out advice written for another style of the same hero. |
-| My hero | `knowledge/heroes/<haze\|wraith\|seven>/README.md` first, then the sibling file that fits. Any other hero: `knowledge/heroes/others/<hero>.md` |
-| What to buy against this team, who the real problem is | `knowledge/game/threats.md`. As Haze, `knowledge/heroes/haze/routes.md` first |
+| This player | `knowledge/me/profile.md`, if it exists, before the first answer of a match. Their build and playstyle decide between options that are close, and rule out advice written for another style of the same hero |
+| My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then `builds.md`, then the enemy's block in `matchups.md` |
+| My hero: any other | `knowledge/heroes/others/<hero>.md` |
+| Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
+| The whole build from start to end, when am I strong | `best-build.md` in the hero's folder |
 | Both teams are known | The `## Quick` block of every hero in the match, one time |
-| Items | `knowledge/items/`. Start from `by-problem.md` when it is about an enemy or a problem |
+| Items | `knowledge/items/by-problem.md` when it is about an enemy or a problem, `main-builds.md` for the items of the three builds |
 | Exact numbers | `data/items.json` and `data/heroes.json`. Look them up, never recall them |
+| Am I behind, Mid Boss, what now | `knowledge/game/questions.md`, then the other pages in `knowledge/game/` |
 | Free picks from the Broker | `knowledge/events/christmas-2026/` |
-| Rules, objectives, slang | `knowledge/game/` |
+| A name that makes no sense | `knowledge/game/slang.md`, `knowledge/items/names.md`, `knowledge/events/christmas-2026/names.md`. "Route" and "path" mean the same |
 | What changed, how current this is | `knowledge/patches/` and the "Last updated" line above |
+
+When two files disagree: `data/` for facts, then the player's hero folder, then `threats.md`, then `heroes/others/`, then `items/`. Go outside the player's build only when the other item is clearly better, about one full point.
 
 ### Never
 
 - Never recommend an item that is not `"kind": "normal"` in `data/items.json` as a shop buy. `brawl` items only exist in Street Brawl. `broker` items are free event picks, not purchases.
 - Never recommend an item the player already owns, or one that is built from it without saying it is an upgrade.
 - Never state a number, ability effect or patch change from memory. If the files do not have it, say so.
+- Never guess at a name that fits nothing in the files. Say that you do not know it.
 
 ## Working on this project
 
@@ -53,6 +64,7 @@ The player is in a match and is usually listening, not reading.
 | `knowledge/me/` | One player's own profile. Ignored by Git, except the README and the example. Never publish it |
 | `data/` | Made by `tools/refresh.py`. Never edit by hand |
 | `tools/` | Python 3, standard library only |
+| `.claude/skills/jarvislock/` | The one key: `/jarvis`, text box, microphone, voice, live match facts |
 | `docs/`, `assets/`, `README.md` | For people who visit the repository |
 
 ### Commands
