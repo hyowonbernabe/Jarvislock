@@ -70,7 +70,7 @@
 | Problem | Who | What to change |
 |---|---|---|
 | They shoot from further away | Vindicta's rifle, Violet's steered ink, Grey Talon's charged shot | corners and short streets. Past 30m you lose a quarter of your damage, past 40m half |
-| They win up close | Drifter, Baba, Vyper, Haze, Yamato | stay at 20 to 25m, stun first, Surge speed to keep the gap |
+| They win up close | Drifter, Baba, Vyper, Haze, Yamato | stay at 20 to 25m, against Drifter 28 to 30m, stun first, Surge speed to keep the gap |
 | Bullets miss, pass through or bounce | Haze's ult, Mirage after the tornado, Grey Talon's glide, Rat King's armour, Apollo's guard, The Doorman's bell (you miss more) | shoot the one next to them. The jump needs no bullet |
 | Bullets are blocked | Paradox's wall, Violet's ink wall, Kelvin's dome, Viscous' cube, Solomon's pieces | go around, or shoot the ones outside |
 | You cannot shoot | Mo & Krill's sand, Grey Talon's trap, Silver's wolf tail, Sinclair's rabbit, every stun and sleep | Reactive Barrier into Indomitable against stuns and the rabbit. Neither lists a disarm, so keep your distance there |
@@ -90,7 +90,7 @@ Mostly for the ult and for farming.
 | Ends it only up close | Abrams, Ivy, Mo & Krill, Danny, Venator, Victor's revive, Viscous in ball form, The Doorman, late also Silver as a wolf and Mirage's maxed marks | float at the far edge, start from high ground |
 | Stops you from starting it | Haze and Rem (sleep), Celeste, Mina, Baba, Violet, Lady Geist, Warden, Drifter, Paradox (silence), Sinclair (rabbit) | ult before they do it, or after it ends |
 | Hunts a lonely farmer | Haze, Drifter, Mo & Krill, Calico, Bebop, Lash, Wraith | farm on your side when they are missing, stun ready |
-| Cuts your damage | Infernus (burn, 35%), Mirage (scarabs), Baba (steals spirit), Silver (kick) | Dispel Magic, or break contact before you ult |
+| Cuts your damage | Infernus (burn, 35%, once upgraded), Mirage (scarabs), Baba (steals spirit), Silver (kick) | Dispel Magic, or break contact before you ult |
 | Heals through it | Victor, Abrams, Lady Geist, Mo & Krill, Kelvin, Nurse Harrow, Ivy, Dynamo, Warden, Paige's shields | Healbane, then Spirit Burn. Shields are not healing |
 | Blocks it | Kelvin's dome, Viscous' cube, any wall | hit the ones outside |
 | Food for you | McGinnis' turrets, Graves' skulls, Rat King's group, Ivy's pair, any team that stands together | Power Surge and the ball into the pile |

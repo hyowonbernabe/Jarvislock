@@ -95,7 +95,7 @@ From: builds.md, which big item first
 From: builds.md, worth leaving the build for
 
 **I'm full, what do I sell?**
-> Extra Regen first, then Battle Vest, then Opening Rounds. After that Cultist, if you still have it. Keep Superior Duration, Greater Expansion and Escalating Exposure to the end.
+> Extra Regen first, then Battle Vest, then Opening Rounds. After that Cultist, if you still have it, then Enchanter's Emblem once you own Indomitable. Keep Superior Duration, Greater Expansion and Escalating Exposure to the end.
 
 From: builds.md, what to sell
 

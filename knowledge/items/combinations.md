@@ -33,7 +33,7 @@ Source for the table: deadlock.wiki, late 2026 pages, and the 2026-11-26 patch n
 | Weakening Headshot, later Crippling Headshot + Lucky Shot | the shred makes every lucky bullet bigger |
 | Ricochet + Silencer, Inhibitor or Toxic Bullets | bounced bullets carry your bullet effects, so a whole group gets them. When and in what order: [main-builds.md](main-builds.md) |
 | Split Shot + Tesla Bullets or Toxic Bullets | more bullets, more chances to trigger |
-| Siphon Bullets + Healing Tempo | the health you steal counts as a heal, so Tempo's 35% fire rate stays on (source: Renon's Haze build notes, 2026-12) |
+| Siphon Bullets + Healing Tempo | the health you steal is said to count as a heal, so Tempo's 35% fire rate stays on (source: Renon's Haze build notes, 2026-12; not tested by us) |
 | Frenzy + Vampiric Burst | under half health you shoot faster, and Burst heals you back up |
 | Fleetfoot or Surge of Power + close range guns | no slowdown while shooting, so you stay on the target |
 | Glass Cannon + Cheat Death | keeps your stacks by not dying |

@@ -91,7 +91,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 
 | Enemy | How they kill | First answer | If still a problem |
 |---|---|---|---|
-| Abrams | charge and stun, melee, heals through it | Reactive Barrier | healing cut, Rebuttal |
+| Abrams | charge and stun, melee, heals through it | Reactive Barrier, Haze: Slowing Hex | healing cut, Rebuttal |
 | Apollo | spirit burst, freeze | Spirit Resilience | Spellbreaker |
 | Baba | spirit on bullets, hex | Spirit Resilience | Reactive Barrier, Dispel Magic |
 | Bebop | hook, then bombs | a trooper between you and him, Reactive Barrier | Spirit Resilience, Dispel Magic takes the bomb off, Unstoppable |
@@ -100,7 +100,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | Celeste | bouncing spirit on grouped teams | Spirit Resilience | Dispel Magic |
 | Deadman Danny | dive from above | Slowing Hex | Knockdown, Spirit Resilience |
 | Drifter | shotgun on the lonely one | stay grouped, Battle Vest in lane | gun answer after lane, Reactive Barrier |
-| Dynamo | black hole for the whole team | spread out | Unstoppable, healing cut |
+| Dynamo | black hole for the whole team | spread out | Unstoppable, Haze: Silence Wave, healing cut |
 | Graves | steady spirit from summons | Spirit Resilience | Dispel Magic |
 | Grey Talon | long range spirit burst | Spirit Resilience | Spellbreaker, Knockdown |
 | Haze | sleep, then gun ult | Reactive Barrier | Metal Skin for the ult, Juggernaut |
@@ -119,7 +119,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | Paradox | swaps you into her team | Reactive Barrier | Warp Stone, Unstoppable |
 | Pocket | spirit burst, blocks healing | Spirit Resilience | silence before the combo, Spellbreaker |
 | Rat King | tanky team push, bullet damage | Fortitude, and back off from the banner | Toxic Bullets on gun heroes, Juggernaut late |
-| Rem | group sleep | Reactive Barrier | Unstoppable, Slowing Hex |
+| Rem | group sleep | Reactive Barrier | Indomitable, Haze: Silence Wave before the cast |
 | Seven | storm ult, chain stun | Spirit Resilience, and break his sight | Reactive Barrier, Knockdown, silence before the cast |
 | Shiv | bleed, then execute | Dispel Magic | healing cut, Spirit Resilience |
 | Silver | gun burst, then wolf | Battle Vest in lane, Rebuttal if you can parry | Reactive Barrier, Unstoppable |
@@ -224,7 +224,8 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 |---|---|
 | Lane, losing to one enemy | one 800 or 1,600 answer now. It pays for itself in one death avoided |
 | Before 12 minutes, not losing | finish the 4,800 in your main colour first |
-| 12 to 20 minutes, a clear threat | one 1,600 or 3,200 answer, then back to your build |
+| 12 to 20 minutes, the same thing keeps killing you | one 1,600 or 3,200 answer now, then back to your build |
+| 12 to 20 minutes, an enemy is fed but it is not what kills you | the cheap core first, then the answer before your first 6,400 item |
 | After 20, still no defence | the next buy is defence, clear threat or not |
 | The answer is the start of a 6,400 item you want anyway | buy the first half early if it is good alone: Reactive Barrier on Seven, Mystic Slow on Seven, Spirit Shredder on Wraith |
 | The enemy is behind and only annoying | nothing. Play around them |

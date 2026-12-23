@@ -305,7 +305,7 @@ Selling gives half back, or all of it within 12 seconds. You have 9 item slots, 
 2. Battle Vest, any time after lane.
 3. Opening Rounds and Arcane Surge, after 15 to 20 minutes. Both turn clearly negative.
 4. Cultist Sacrifice, by 35,000 souls at the latest.
-5. Enchanter's Emblem, when Infuser or a 3,200 green item is in.
+5. Enchanter's Emblem, once Indomitable is in and you need the slot. With the buy order above that is for Boundless Spirit at the latest, if no Walker is down.
 6. Healbane, once you own Spirit Burn, but not against Abrams, Victor, Mo & Krill, Kelvin or Nurse Harrow. Spirit Burn can burn each enemy only once every 20s, Healbane works all the time, and the two add up. Sell something else there.
 
 Never sell Superior Duration, Greater Expansion or Escalating Exposure.
