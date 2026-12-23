@@ -14,8 +14,8 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Problem | Haze | Wraith | Seven |
 |---|---|---|---|
 | They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
-| One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
-| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, if Dynamo is one of them, or if Indomitable was already used up in your last two deaths |
+| One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, then Indomitable after Cheat Death | Reactive Barrier, Indomitable |
+| Stun after stun, or they stop my ult | Unstoppable | Reactive Barrier, Cheat Death, then Indomitable. Unstoppable only if you must walk through several stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, if Dynamo is one of them, or if Indomitable was already used up in your last two deaths |
 | Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
 | Slows | Enduring Speed | Enduring Speed | Dispel Magic |
@@ -27,13 +27,13 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Someone escapes with a dash ability | Slowing Hex | Club cards slow them. Capacitor only for the one nobody catches | Mystic Slow, Greater Expansion. Lightning Scroll only if you play for the ult |
 | Vindicta or Danny flies | Vindicta: Slowing Hex before the take-off, or Sleep Dagger to end the flight. Danny: Slowing Hex any time, it cuts his push in the air too | no item for the flight. Spellbreaker for her shot | no item for the flight. Spellbreaker for her shot |
 | Grey Talon or Ivy in the air | Silence Wave | no item for the flight. Spellbreaker for the owl | no item for the flight. Spellbreaker for the owl |
-| They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Mercurial Magnum, Escalating Exposure | not your problem |
+| They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Spirit Shredder, then Mystic Vulnerability into Escalating Exposure | not your problem |
 | They stack spirit resist | not your problem | Spirit Shredder, Mystic Vulnerability | Mystic Vulnerability, Escalating Exposure |
 | Huge health | Siphon Bullets | Toxic Bullets, Spirit Rend | Escalating Exposure, Spirit Burn |
 | I just die too fast | Extra Health, Fortitude | Cheat Death | Indomitable, Infuser |
 
 - Indomitable does nothing against Dynamo's or Apollo's ult. Reactive Barrier still gives its shield there (source: deadlock.wiki, read 2026-12-24).
-- Against Victor: no Cheat Death and no Inhibitor on Haze or Wraith, both do clearly worse there (stats).
+- Against Victor: no Cheat Death and no Inhibitor on Haze or Wraith, both do clearly worse there (stats). Wraith's first big item is Silencer then.
 - Seven on the player's build: Spirit Resilience does about 3 points worse than on Seven in general, so buy it only against two or more spirit damage heroes, not by habit (stats).
 - Reasons, and what to skip for it: the swap table in [Haze](../heroes/haze/builds.md), [Wraith](../heroes/wraith/builds.md) or [Seven](../heroes/seven/builds.md) builds.
 

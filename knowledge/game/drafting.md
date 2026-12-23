@@ -63,11 +63,11 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 
 | If | Then |
 |---|---|
-| your team has a healer or front line | full damage: Mercurial Magnum, Silencer, Spirit Rend. Stand behind them |
-| your team is all soft | Spirit Resilience and Cheat Death before Ricochet |
+| your team has a healer or front line | Cheat Death first as always, then full damage: Spirit Rend, Silencer. Stand behind them |
+| your team is all soft | Cheat Death, then Spirit Resilience or Indomitable before the first big damage item |
 | your team is mostly spirit | Spirit Shredder from 10 minutes, Spirit Rend after 20, it lowers resist for everyone. Outside: Escalating Exposure |
-| they stand together | Ricochet, after Magnum |
-| they split up | Silencer and Cheat Death, no Ricochet |
+| they stand together | Ricochet, after Cheat Death |
+| they split up | Cheat Death, then Spirit Rend, no Ricochet |
 | they dive you | Cheat Death, then Indomitable. Dispel Magic if a silence, root or hex starts it. Teleport kept for leaving |
 | they are tanky or heal | Toxic Bullets, Spirit Rend, Crippling Headshot |
 | they are mostly guns | Battle Vest in lane, then Cheat Death or Juggernaut. Not Bullet Resilience or Metal Skin, the build's Anti Gun group is its weakest part |

@@ -331,9 +331,9 @@ They get away with movement abilities. If their stuns were the problem it would 
 The sleep starts it, and Haze is the only one who catches you. One answer now, then the core item that is still missing at this minute, then the big one. If Surge is owned: Reactive Barrier, Cheat Death, Indomitable. Indomitable comes before Cheat Death only if the last two deaths both began with a stun and the barrier did not save you. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
 
 **"Wraith, 12 minutes, two spirit heroes in lane."**
-> Enchanter's Emblem, Fortitude, Surge of Power. Take the Emblem where your build has Enduring Speed, then go on as usual. Get Spirit Resilience next if it isn't enough.
+> Spirit Shielding, Fortitude, Surge of Power. Shielding is a cheap upgrade of your Grit, it isn't on your build page. Get Spirit Resilience next if it isn't enough.
 
-Same way of killing, one answer, and it is in the 1600 Greens group. With Grit already bought, Spirit Shielding is the better one (+1.6 against +1.0), as an upgrade from outside the build.
+Same way of killing, one answer. The normal order has Grit third, so the upgrade costs only 800. No Grit: Enchanter's Emblem instead, it is in the 1600 Greens group.
 
 **"Wraith, 30 minutes, everyone jumps on me."**
 > Cheat Death, Indomitable, Spirit Resilience. Teleport away first and shoot second. Stand further behind your front line.
@@ -341,9 +341,9 @@ Same way of killing, one answer, and it is in the 1600 Greens group. With Grit a
 Three or more threats, so general survival. Swap the third one for Juggernaut if they are mostly guns.
 
 **"Wraith, 20 minutes, the build says Ricochet now."**
-> Mercurial Magnum, Cheat Death, Spirit Shredder. Magnum upgrades your Quicksilver, so it's cheaper and takes no new slot. Get Ricochet later, and only if they stand together.
+> Cheat Death, Spirit Shredder, Spirit Rend. Cheat Death is your best first big item, so save for it, and Rend is the upgrade of Shredder. Get Ricochet only if they always stand together.
 
-No threat named, so the build itself, in the order that wins more. Cheat Death before the Shredder wins 7 points more at the same minute and souls (stats, test in the Wraith folder). If spirit damage has killed you twice already, Spirit Resilience comes before Cheat Death (judgment).
+No threat named, so the build itself, in the order that wins more. Bought in the same minutes with the same souls, Cheat Death does 5 to 7 points better than Ricochet or Mercurial Magnum (stats, "The fairer test" in the Wraith folder). Magnum comes when the slots are full, because it upgrades Quicksilver Reload and needs no new one. If spirit damage has killed you twice already, Spirit Resilience comes before Cheat Death (judgment).
 
 ### Seven
 

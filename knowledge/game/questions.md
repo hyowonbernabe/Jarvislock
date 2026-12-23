@@ -67,7 +67,7 @@ From: threats.md, two threats at once
 > That's burst, usually spirit damage. Get Spirit Shielding now and Spellbreaker later, and stand further back until their big ability is used.
 
 - **Haze:** "Spirit Resilience, Silencer, Spellbreaker." In lane, Enchanter's Emblem first.
-- **Wraith:** "Spirit Resilience, Cheat Death, Spellbreaker." In lane, Enchanter's Emblem first.
+- **Wraith:** "Spirit Shielding, Spirit Resilience, Spellbreaker." Shielding is the cheap upgrade of Grit, outside the build. Without Grit, Enchanter's Emblem.
 - **Seven:** "Spirit Resilience, Indomitable, Infuser." In lane, Enchanter's Emblem first.
 
 From: threats.md, step 2, by-problem.md
@@ -94,7 +94,7 @@ From: by-problem.md, fast or slippery enemies
 > They bought bullet resist or you're too far away. Look at the dots on their health bar: red means walk closer. If it's resist, get Bullet Resist Shredder.
 
 - **Haze:** "Bullet Resist Shredder, Silencer, Armor Piercer." The build only lists the Shredder on the silence route. Take it on every route.
-- **Wraith:** "Mercurial Magnum, Spirit Shredder, Spirit Rend." Half the damage is spirit already, so go around the resist.
+- **Wraith:** "Spirit Shredder, Mystic Vulnerability, Escalating Exposure." Much of the damage is spirit already, so go around the bullet resist. The last two are outside the build.
 - **Seven:** "Escalating Exposure, Superior Duration, Greater Expansion." The gun only delivers the shocks, so buy spirit.
 
 From: mechanics.md, bullets, by-problem.md, tanky enemies
@@ -123,7 +123,7 @@ From: economy.md, decisions, buying.md
 **When do I buy defence?**
 > By twenty minutes at the latest, and right now if the same thing killed you twice.
 
-The usual first one, all in the builds: Haze Enchanter's Emblem in lane, then Fortitude. Wraith Enchanter's Emblem or Battle Vest if you lose lane, then Fortitude, then Spirit Resilience or Dispel Magic. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
+The usual first one: Haze Enchanter's Emblem in lane, then Fortitude. Wraith Grit in lane, then Fortitude and Spirit Shielding out of the Grit, then Cheat Death. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
 
 From: threats.md, step 5
 
@@ -136,7 +136,7 @@ From: economy.md, investment bonus
 > Sell the oldest cheap item that never grew into something. And take a Walker: each one your team destroys gives everybody one more slot.
 
 - **Haze:** Extra Regen or Grit, then Active Reload and Kinetic Dash, then Slowing Hex or Silence Wave once Silencer is up, then Battle Vest or Enchanter's Emblem after 30 minutes.
-- **Wraith:** Extra Regen, then Monster Rounds, then the cheap green item late.
+- **Wraith:** Extra Regen if you have it, then Monster Rounds, then Headshot Booster, then Bullet Resist Shredder. Mercurial Magnum needs no slot, it upgrades Quicksilver Reload.
 - **Seven:** Extra Regen, then Battle Vest, then Opening Rounds and Arcane Surge, then Enchanter's Emblem once Infuser is in.
 
 From: economy.md, objectives.md, item slots

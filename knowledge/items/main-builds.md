@@ -15,7 +15,7 @@ Every item in the builds this player uses on Haze, Wraith and Seven: what it doe
 | Hero | Buy nearly every game | First big item (6,400) | Leave out without a clear reason |
 |---|---|---|---|
 | Haze | Extra Spirit into Surge of Power, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Burst Fire | Silencer | Kinetic Dash, Healing Rite, Weapon Shielding, Echo Shard, Boundless Spirit, Blood Tribute |
-| Wraith | Monster Rounds, Swift Striker, Quicksilver Reload, Tesla Bullets, Surge of Power, Extra Health into Fortitude | Mercurial Magnum, then Cheat Death | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
+| Wraith | Monster Rounds, Quicksilver Reload, Grit into Spirit Shielding, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Tesla Bullets, Surge of Power | Cheat Death. Against Victor Silencer | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
 | Seven | Mystic Vulnerability, Duration Extender into Superior Duration, Mystic Expansion into Greater Expansion, Healbane, Enchanter's Emblem | Escalating Exposure | Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
 
 Then add what answers the enemy: [by-problem.md](by-problem.md).
@@ -55,7 +55,7 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 - **After a silence the target is immune for 10s.** Switch to the next caster instead of staying on the same one.
 - **It does not save you by itself.** With two or more spirit damage heroes buy Spirit Resilience before Ricochet: +1.0 on Haze, +1.3 on Wraith (stats).
 
-**On Wraith** Silencer is a later item: Mercurial Magnum and Cheat Death come before both. Spirit Resilience goes right after Surge of Power, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Magnum before Ricochet is only a small lean (stats).
+**On Wraith** Silencer is a later item: Cheat Death and Spirit Rend come before both. Spirit Resilience goes right after Surge of Power, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Silencer does about 3 points better than Ricochet after 24 minutes, and 3 to 4 better than Mercurial Magnum, which comes last (stats).
 
 **On Haze** Silencer goes first, also against four or more spirit heroes. Full ranking: step 3 in [routes.md](../heroes/haze/routes.md).
 
@@ -233,40 +233,40 @@ A fun group. Only Enduring Speed holds up.
 
 ### Wraith, Early
 
-The first nine buys. Tesla Bullets is the one to rush.
+Two good early buys are not on the build page: Grit instead of Extra Regen, and Bullet Resist Shredder before Tesla Bullets. Full order: [builds.md](../heroes/wraith/builds.md).
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Extra Regen | 800 | 2.5 health per second | -1.0 | never first choice. Grit does the job better | nothing. Sell first |
-| Monster Rounds | 800 | +25% damage to non-players | +0.7 | always, first buy | nothing. Sell around 30 minutes |
+| Monster Rounds | 800 | +25% damage to non-players | +0.7 | always, first buy | nothing. Sell it for Spirit Shredder, around 25 minutes |
 | Rapid Rounds | 800 | 9% fire rate | +0.3~ | always | nothing. Turns into Swift Striker |
 | Quicksilver Reload | 1,600 | chosen ability reloads your gun | -0.4 | always, on Card Trick, before 10 minutes | nothing. Turns into Mercurial Magnum |
 | Extra Health | 800 | 210 health | +0.0~ | you plan Fortitude | nothing |
-| Tesla Bullets | 3,200 | bullets sometimes shock groups for 33 | +0.0~ | always, as early as you can. It is how you farm | nothing |
+| Tesla Bullets | 3,200 | bullets sometimes shock groups for 33 | +0.0~ | always, by about 13,000 souls. It is how you farm. Fortitude first if you keep dying | nothing |
 | Swift Striker | 1,600 | 20% fire rate, a bit of sprint | +0.2~ | always | replaces Rapid Rounds |
-| Fortitude | 3,200 | 375 health, regen, speed | +0.6 | you keep dying. Otherwise Surge of Power first, the order makes no difference in results | replaces Extra Health |
-| Enduring Speed | 1,600 | 2m move speed, slows 25% weaker | +0.0~ | they slow you, or nothing special is going on. Otherwise pick another 1,600 green | Extra Regen |
+| Fortitude | 3,200 | 375 health, regen, speed | +0.6 | always. After Swift Striker, or before Tesla Bullets if you keep dying | replaces Extra Health |
+| Enduring Speed | 1,600 | 2m move speed, slows 25% weaker | +0.0~ | they slow you, or you have no Grit. With Grit take Spirit Shielding, it does as well and costs 800 instead of 1,600 | Extra Regen if you bought it |
 
 ### Wraith, Early options
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -0.0~ | only until Surge of Power, which removes the same slowdown | Extra Regen |
-| Dispel Magic | 3,200 | press: remove bad effects, heal 250 | +0.8 | Slowing Hex, silences, roots or burns. It gives you Project Mind back. Not by habit, it does worse on this build | Extra Regen |
+| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -0.0~ | only until Surge of Power, which removes the same slowdown | Extra Regen if you bought it |
+| Dispel Magic | 3,200 | press: remove bad effects, heal 250 | +0.8 | Slowing Hex, silences, roots or burns. It gives you Project Mind back. Not by habit, it does worse on this build | Extra Regen if you bought it |
 
 ### Wraith, Core
 
-Surge of Power, Mercurial Magnum, Cheat Death, then the rest.
+Surge of Power, Cheat Death from Best Late Items, Spirit Rend, then the rest. Mercurial Magnum comes last.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Surge of Power | 3,200 | chosen ability: 28 spirit, then speed | +0.3~ | always, on Card Trick | replaces Extra Spirit if you own it |
-| Ricochet | 6,400 | bullets bounce to 2 more enemies | -0.8 | they stand within 13m of each other, and you own Magnum and Cheat Death. The weakest of this group on this build | Monster Rounds |
-| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | +0.7 | first big item, on Card Trick | replaces Quicksilver Reload |
+| Ricochet | 6,400 | bullets bounce to 2 more enemies | -0.8 | they stand within 13m of each other, and you own Cheat Death. The weakest of this group on this build | Monster Rounds, then Bullet Resist Shredder |
+| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | +0.7 | last big item, on Card Trick. It costs 4,800 more and needs no new slot, so buy it when your slots are full | replaces Quicksilver Reload |
 | Burst Fire | 3,200 | 10% fire rate, 42% after a hit | -0.2~ | you chase alone. Does 2 points better on this build than on other Wraiths. Spirit Rend if you hit heads | Monster Rounds |
 | Spiritual Overflow | 6,400 | shooting charges fire rate and spirit | +0.4 | early in the late game, before 25 minutes | replaces Spirit Lifesteal |
-| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | +0.0~ | you own Magnum and one defensive item. Does 2.5 points better on this build, so take it before Ricochet | Monster Rounds. Replaces Improved Spirit |
-| Toxic Bullets | 3,200 | bleed for % health, cuts healing 40% | +0.6 | a healer or a very big health bar | Extra Regen |
+| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | +0.0~ | you own Cheat Death and live from picks. Does 2.5 points better on this build, so take it before Ricochet and Mercurial Magnum | Monster Rounds, then Bullet Resist Shredder. Replaces Improved Spirit |
+| Toxic Bullets | 3,200 | bleed for % health, cuts healing 40% | +0.6 | a healer or a very big health bar | Monster Rounds |
 | Spirit Resilience | 3,200 | 30% spirit resist, more when low | +1.3 | spirit damage kills you. By habit it is no better than Fortitude or Dispel Magic | Enchanter's Emblem |
 | Capacitor | 6,400 | better Tesla, plus a hard slow | -1.2 | one enemy nobody can catch. Otherwise keep Tesla Bullets | replaces Tesla Bullets, so you lose no slot |
 
@@ -285,9 +285,9 @@ Choose by what loses you fights.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, second big item. Best late item for Wraith in every test. Not against Victor | Enduring Speed or Monster Rounds |
+| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, first big item, right after Surge of Power. Best late item for Wraith in the tests. Not against Victor, take Silencer there | nothing, it takes the ninth slot. Else Monster Rounds |
 | Spirit Rend | 3,200 | bullets cut spirit resist, headshots more | +0.8 | always fine after 20 minutes, the whole team hits harder | replaces Spirit Shredder |
-| Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | one caster decides fights | Monster Rounds |
+| Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | team fights, or one caster decides them. After Cheat Death and Spirit Rend. First big item against Victor | Monster Rounds, then Bullet Resist Shredder |
 | Inhibitor | 6,400 | bullets make the target hit 30% softer | +0.3~ | one gun carry who also heals. Not against Victor | Battle Vest |
 | Crippling Headshot | 6,400 | headshot cuts all resists 16%, healing 40% | +1.1 | tanks and healers, and you hit heads | Toxic Bullets. Replaces Weakening Headshot |
 | Leech | 6,400 | 30% lifesteal of both kinds | -0.5~ | you win fights but leave them nearly dead. Fine on this build, bad at high rank | replaces Bullet Lifesteal or Spirit Lifesteal |
@@ -313,7 +313,7 @@ Early only. Under 65% health both keep the resist and lose the rest.
 
 ### Wraith, Green Options
 
-Indomitable first, the rest for special games.
+Indomitable first, normally after Cheat Death. The rest for special games.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
@@ -328,8 +328,8 @@ Indomitable first, the rest for special games.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Spellslinger | 6,400 | casting stacks fire rate | +0.5~ | sixth or seventh item. Every card adds fire rate | Monster Rounds |
-| Armor Piercer | 6,400 | 60% of bullets ignore bullet resist | +0.1~ | they stacked bullet resist, late | Monster Rounds. Replaces High-Velocity Rounds |
+| Spellslinger | 6,400 | casting stacks fire rate | +0.5~ | long fights, from about 28 minutes, after Cheat Death and Spirit Rend. Every card adds 11% fire rate | Monster Rounds, then Bullet Resist Shredder |
+| Armor Piercer | 6,400 | 60% of bullets ignore bullet resist | +0.1~ | they stacked bullet resist, late | Monster Rounds, then Bullet Resist Shredder. Replaces High-Velocity Rounds |
 | Escalating Resilience | 3,200 | hits give bullet resist up to 30% | -1.2 | you own Extended Magazine and only guns hurt you. Rare | replaces Extended Magazine |
 
 ### Wraith, Spirit Options
