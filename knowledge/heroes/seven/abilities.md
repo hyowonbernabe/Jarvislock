@@ -138,7 +138,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 | Surge of Power (28 spirit on it, 20% fire rate for the first 8 seconds of every Surge) | +18% | +27% | only early, see [builds.md](builds.md#surge-of-power-fleetfoot-and-the-other-surge-items) |
 | Mystic Vulnerability | +3% | +6% | a step to Escalating Exposure |
 | 20% fire rate from any item | +20% | +20% | looks great, but fire rate items test badly on every kind of Seven |
-| Spiritual Overflow, charged | +40% | +55% | needs about 93 bullet hits on heroes to fill, 16 seconds without a miss. Tests badly |
+| Spiritual Overflow, charged | +40% | +55% | fills after about 8 bullet hits on one enemy, so about three bursts, then lasts 15s (source: deadlock.wiki, read 2026-12-24). Still tests badly |
 | Titanic Magazine | +6% | +3% | plus fewer reloads, which sliding already gives you |
 | Superior Duration, Duration Extender | more seconds, not more damage per shot | | core |
 | Greater Expansion, Mystic Expansion on it | jump reach 13m or 12m instead of 10m | | core for the stun and ball as well |
@@ -374,5 +374,5 @@ Power Surge T1 and T2 for farm, one point in the stun, then Storm Cloud T2 by ab
 - BurgerCat's | Electricity Storm, build notes in game (build id 267109), version of 2026-12-17. Slide shooting: also Natan's ZapzapPewpew build notes (id 236324, 2026-11-10) and Classic Seven (id 955360, 2026-11-02), read in game data.
 - BasimZB, [Seven full gameplay, every decision explained](https://www.youtube.com/watch?v=H2NWuRNVHWQ), 2026-12-13.
 - Zero Discernable Skills, [How to win every game as Seven](https://www.youtube.com/watch?v=LnkHtainrM8), 2026-12-13. Xeratricky, [top 9 Seven builds tested](https://www.youtube.com/watch?v=tBcmRI1Go8g), 2026-12-16. Sensu, [ball build](https://www.youtube.com/watch?v=PUxvRxAkd6w), 2026-12-16. KiwiSeal, [Seven](https://www.youtube.com/watch?v=pW0v9ctDE2I), 2026-11-22.
-- deadlock.wiki pages for [Seven](https://deadlock.wiki/Seven), [Storm Cloud](https://deadlock.wiki/Storm_Cloud), [Sliding](https://deadlock.wiki/Sliding), [Metal Skin](https://deadlock.wiki/Metal_Skin), [Plated Armor](https://deadlock.wiki/Plated_Armor) and [Bullet Evasion](https://deadlock.wiki/Bullet_Evasion), read 2026-12-24.
+- deadlock.wiki pages for [Seven](https://deadlock.wiki/Seven), [Storm Cloud](https://deadlock.wiki/Storm_Cloud), [Sliding](https://deadlock.wiki/Sliding), [Metal Skin](https://deadlock.wiki/Metal_Skin), [Plated Armor](https://deadlock.wiki/Plated_Armor), [Spiritual Overflow](https://deadlock.wiki/Spiritual_Overflow) and [Bullet Evasion](https://deadlock.wiki/Bullet_Evasion), read 2026-12-24.
 - Claim we did not follow (silence cancels the ult): [deadlockhandbook.com, Seven](https://deadlockhandbook.com/heroes/seven/).

@@ -39,7 +39,7 @@ From: builds.md, green slot
 From: builds.md, order questions
 
 **I finished Surge of Power, what now?**
-> Cheat Death, Spirit Shredder, Spirit Rend. Cheat Death is by far your best first big item, so save for it. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
+> Cheat Death, Spirit Shredder, Spirit Rend. Cheat Death is by far your best first big item, so save for it. Rend is the upgrade of Shredder. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
 
 From: builds.md, next three items
 
@@ -151,12 +151,12 @@ From: matchups.md, Abrams
 From: matchups.md, Lady Geist
 
 **One big ability takes my whole health bar.**
-> Enchanter's Emblem, Spirit Resilience, Spellbreaker. Emblem is cheap resist for lane, Resilience is the real one, and Spellbreaker cuts the big hit late.
+> Spirit Shielding, Spirit Resilience, Spellbreaker. Shielding is a cheap upgrade of Grit, but it isn't on your build page. Without Grit, take Enchanter's Emblem. Spellbreaker cuts the big hit late.
 
 From: builds.md, swap table
 
 **They stacked bullet resist.**
-> Spirit Shredder, Mystic Vulnerability, Mercurial Magnum. Much of your damage is spirit already, so lower their spirit resist and lean on that. Magnum upgrades your Quicksilver.
+> Spirit Shredder, Mystic Vulnerability, Escalating Exposure. Much of your damage is spirit already, so lower their spirit resist and lean on that. Exposure is the upgrade of Mystic Vulnerability.
 
 From: builds.md, swap table
 
@@ -166,7 +166,7 @@ From: builds.md, swap table
 From: builds.md, swap table
 
 **Rat King's whole team runs me over.**
-> Fortitude, Spirit Resilience, Juggernaut. Those are upgrades of your Extra Health and, later, Enduring Speed. Back off when the banner goes up and come back when it is gone.
+> Fortitude, Enduring Speed, Juggernaut. Fortitude upgrades your Extra Health, and Juggernaut upgrades Enduring Speed, so take that instead of Spirit Shielding here. Back off when the banner goes up and come back when it is gone.
 
 From: matchups.md, Rat King
 
@@ -178,7 +178,7 @@ From: matchups.md, Rat King
 From: builds.md, what to sell
 
 **Can I sell Monster Rounds?**
-> Yes, once you own Tesla Bullets and Swift Striker and need the slot. You keep the big weapon bonus with those two.
+> Yes, but only when your slots are full. Once you own Tesla Bullets and Swift Striker you keep the big weapon bonus without it.
 
 From: builds.md, what to sell
 

@@ -117,7 +117,7 @@ Mostly for the ult and for farming.
 
 - **Power Surge:** Fine. Stop shooting for the 0.8s of his guard, your bullets come back. His own gun ends at 25m: stand at 26 to 30m and he cannot answer. With his lunge upgraded he shrugs off 60% of bullets, not of shocks.
 - **Stops your ult?** Probably: his ult freezes you in slow motion from 27m away.
-- **Why:** Riposte (0.8s) eats Static Charge and lets him dash to you. The ball keeps rolling whatever he does.
+- **Why:** Riposte (0.8s) eats Static Charge and lets him dash to you. His guard does not stop Lightning Ball, but if it hits him in those 0.8s he may dash to you (not tested). Send it after the guard.
 - **Do:** Wait out the 0.8s guard, then mark him while it is on cooldown (20s). Use ball and surge on his team. Ult when he is more than 35m away or his ult is used (145s).
 - **Buy:** Reactive Barrier for the shield, Spellbreaker for the big hit. Not Indomitable for his ult: it does nothing there. (source: deadlock.wiki, 2026-12)
 - **Fight when:** Riposte has just been used (20s).

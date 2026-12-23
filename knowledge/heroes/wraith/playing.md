@@ -201,11 +201,11 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 | 10,400, Tesla and Swift Striker | 1,220 | 1,440 | 75 to 90% | 60 to 70% | 50 to 60% |
 | 16,800, Surge of Power | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
 | 23,200, Cheat Death | 1,620 | 1,890 | 65 to 75% | 50 to 60% | 40 to 45% |
-| 26,000, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
-| 32,400, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
-| 32,400, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 38,800, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 43,600, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
+| 26,400, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,800, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,800, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 39,200, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 44,000, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
 
 (worked out from `data/`, first number for normal aim, second for good aim)
 
@@ -272,7 +272,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 ### If your aim is good
 
-- **Lane:** Headshot Booster instead of Grit, unless you are being dived. It can grow into Headhunter.
+- **Lane:** Headshot Booster instead of Grit, unless you are being dived. Do not grow it into Headhunter, Tesla Bullets comes first.
 - **Spirit Rend before Burst Fire.** Each headshot takes more spirit resist away, for your cards too.
 - **Weakening Headshot, later Crippling Headshot,** once you own Cheat Death. Details in [builds.md](builds.md#if-your-aim-is-good).
 - **Ricochet: still no.** Aim does not make bullets bounce better. It needs people standing close together.

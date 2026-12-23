@@ -56,7 +56,7 @@ Power Surge damage comes from spirit, and your gun gets its damage from levels w
 
 - **Surge of Power looks made for you and still loses.** It gives 28 spirit to Power Surge, 20% fire rate for the first 8 seconds of every Power Surge and full speed while shooting. On paper that is 18 to 27% more Surge damage. But it costs 2,400 on top of Extra Spirit (3,200 without it) at the time when Greater Expansion, Superior Duration and Mystic Vulnerability are waiting, and those help the stun too. (judgment)
 - **Fleetfoot** removes the slowdown while shooting (you normally walk at 75%), makes slides 35% longer and gives a short burst of speed. That is worth 1,600 only if you use it every fight. Buy it after Mystic Expansion and Healbane, never before.
-- **Spiritual Overflow** is the biggest Surge boost on paper: 25% fire rate and 38 spirit. But it needs about 93 bullet hits on heroes to fill, and drains after 5 seconds without one. In matches it stays under average for every kind of Seven. Good players like it, the numbers do not. (stats, judgment)
+- **Spiritual Overflow** is the biggest Surge boost on paper: 25% fire rate and 38 spirit. It fills after about 8 bullet hits on the same enemy, a few more from far away, and lasts 15 seconds. (source: deadlock.wiki, read 2026-12-24; if that table is older than the September change, it is about 12) So filling it is not the problem. Still, in matches it stays under average for every kind of Seven (stats), and we do not know why. Good players like it, the numbers do not.
 - **Good aim is no reason to buy gun items.** Heads already give you 65% more bullet damage for free. One exception at the very end: Mercurial Magnum is a fair last item in place of Boundless Spirit if you hit your shots. After 24 minutes the two are level. Before that Magnum is clearly worse. (stats; source: BurgerCat build notes, 2026-12-17, allows the same swap)
 - **Fire rate and magazines** do not pay here. The slide gives free ammo, and a spirit item makes the stun and the ball stronger as well.
 
@@ -220,7 +220,7 @@ After Escalating Exposure the author leaves this open. Value for all Sevens when
 - **Nobody on their team can stop you:** Spirit Burn right after Escalating Exposure.
 - **Infuser first** when plain damage kills you instead of stuns. Press it with Power Surge on and shoot into a group: every shock heals you. You already own its first step, Spirit Lifesteal.
 - **Unstoppable first** only in the three cases in the next section.
-- **Not Spiritual Overflow first,** in any style. It needs a long gun fight to charge up, and it uses up the Spirit Lifesteal that Infuser is built from. If you want its spirit, Boundless Spirit tests better.
+- **Not Spiritual Overflow first,** in any style. It does worse than Indomitable and Infuser in every column, and it uses up the Spirit Lifesteal that Infuser is built from. If you want its spirit, Boundless Spirit tests better.
 - Do any of these before Escalating Exposure? Only the cheap first step, Reactive Barrier at 1,600, when stuns are killing you. Against a fed Haze go on to Indomitable at once.
 
 ## Indomitable or Unstoppable
@@ -425,4 +425,4 @@ Free picks at 7, 14, 21 and 28 minutes are not in this file. See `knowledge/even
 - Sensu, [ball build in Eternus](https://www.youtube.com/watch?v=ob6P3Dszvjw), 2026-12-07, [60% win rate build](https://www.youtube.com/watch?v=ugTDrjTkyq8), 2026-12-12, [Seven's balls](https://www.youtube.com/watch?v=nFHkiFroz-c), 2026-12-21.
 - Xeratricky, [top 9 Seven builds tested](https://www.youtube.com/watch?v=tBcmRI1Go8g), 2026-12-16.
 - Gamer Guides, [Seven build](https://gamer-guides.com/deadlock/seven-build/), updated 2026-11-26.
-- Slots and button limit: [deadlock.wiki](https://deadlock.wiki/Items), read 2026-12-24.
+- Slots and button limit: [deadlock.wiki](https://deadlock.wiki/Items), read 2026-12-24. Hits to fill Spiritual Overflow: [deadlock.wiki](https://deadlock.wiki/Spiritual_Overflow), read 2026-12-24.
