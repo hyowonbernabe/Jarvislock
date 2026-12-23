@@ -52,6 +52,8 @@ Everything the coach says should come from two folders you can open and read you
 
 The coach knows Haze, Wraith and Seven best. For any other hero it works from that hero's page and what their players usually buy, so the reasons are more general. You can [give your hero the full set](#make-it-yours).
 
+**Just want the build?** `docs/best-builds.html` in your copy draws the whole build for Haze, Wraith and Seven as a map: every buy in order, the souls you need, where the routes split, and why. Open it with a double click. The same as text: [Haze](knowledge/heroes/haze/best-build.md), [Wraith](knowledge/heroes/wraith/best-build.md), [Seven](knowledge/heroes/seven/best-build.md).
+
 The win rates cover 1 to 21 December 2026, after the last balance patch: about 4.9 million matches at all ranks. [`knowledge/GUIDE.md`](knowledge/GUIDE.md) sets the rules for the notes: nothing from memory, and anything that is opinion or statistics gets labelled as such.
 
 It can still be wrong. If an answer looks off, ask "where did you get that?" and it can show you the file.
@@ -199,7 +201,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
 
 | What you see | What to do |
 |---|---|
-| `/jarvis` is unknown | Update the Claude app and start a new session in this folder. Still unknown? Claude may trust only a folder above this one. Move JarvisLock to a place of its own and open it again |
+| `/jarvis` is unknown | Update the Claude app and start a new session in this folder. Still unknown? Then Claude does not trust this folder yet, and it does not say so. Say yes if it asks. If it never asks, move JarvisLock to a place of its own, outside any folder you already use with Claude, and open it again |
 | "Could not start uv" | Do step 1 again, close the Claude app completely and open it. If uv is there, update the Claude app |
 | "Heard nothing" | In Windows, open **Settings > Privacy & security > Microphone** and switch on **Let desktop apps access your microphone**. Or name your microphone, see below |
 | "Another program already uses F8" | Choose another key, see below |
