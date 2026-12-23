@@ -223,6 +223,12 @@ Both cost you time: Silence Wave does about 3 points worse than Surge of Power a
 |---|---|---|---|
 | Hunter | you have 12,000 souls before minute 13, you kill from smoke and nobody catches you | Silencer, Fortitude | step 11 |
 
+### Rich very early? (after step 9)
+
+| Branch | Take it when | Buy, in order | Joins again |
+|---|---|---|---|
+| Fed | you have the 6,400 before about 18,000 souls or minute 17, because you skipped a piece or are far ahead, and you shoot one target for long | Spiritual Overflow | step 11. Early it is 3.4 points better than Silencer, at the normal time 1.6 worse. With both you do better still, so Silencer is the next damage item |
+
 ### What killed you the last two times? (after step 10)
 
 | Branch | Take it when | Buy, in order | Joins again |
@@ -305,12 +311,12 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 | 36,800 | 32 to 40 | Peak | three big items and full slots | force the fight you want: Shrines, Mid Boss, base |
 | 48,000 | 40 on | Holding | everybody has a full build now, your lead in items is gone | do not give them time. Win the next fight and end it |
 
-- Haze wins 50% of games that end before 25 minutes, 54% of those that end by 35, 56% of those that end between 35 and 45, and 54% after that. (stats) So your best window is 35 to 45 minutes.
+- There is no best minute to wait for: Hazes who are still playing at 25, 30, 35 and 40 minutes all win about 55%, at 45 it is 53.5%. (stats) The peak above is about how strong the build is, not a reason to wait.
 - You do not fall off, the others catch up.
 
 ## Farm plan
 
-**When to start:** the small camp next to your lane from minute 2, only between waves. Real farming starts at about minute 8, when your wave is pushed in or your lane tower is down.
+**When to start:** the small camp next to your lane from minute 2, only between waves. Real farming starts at about minute 8, when your wave is pushed in or their Guardian in your lane is down.
 
 | Minute | Behind (15% under) | Normal | Ahead (top 10%) |
 |---|---|---|---|
@@ -452,7 +458,7 @@ The main build is Renon's Gun Haze, 239009, version 308. To put this into the ga
 ## How this was decided
 
 - **The main test:** two items, bought in the same minutes by players who had the same souls at that moment. That takes out "bought by people who were already winning". A star of doubt stays: it does not know the enemy team, so items people buy because they are losing (Unstoppable, Metal Skin, Dispel Magic) look worse than they are. For those the second measure counts more: win chance added compared with other buys in the same spot (`data/stats/items/haze.json`).
-- **Differences under about 1 point are a tie.** The order of steps 1 to 4, Surge before or after Fortitude, and Crippling Headshot against Mercurial Magnum are ties. Pick what fits you.
+- **Differences under about 1 point are a tie.** The order of steps 1 to 4, and Crippling Headshot against Mercurial Magnum are ties. Surge before Fortitude is about 1 point ahead, so barely more than that. Pick what fits you.
 - **Clear:** Shredder early, no Active Reload, no Kinetic Dash, Silencer first, Ricochet not first, dagger maxed first.
 - **Views differ on the second big item.** Mercurial Magnum is ahead of Crippling Headshot among all Haze players (1.3, high rank 6.3). Among owners of the core and Silencer they are level (0.3, noise 0.7). Magnum goes first here because it needs no headshots and is part of the main build. If your aim is good, trust your hands.
 - **Not proven, judgment:** Spirit Resilience as the default answer and its place before the second big item, the order of steps 14 to 16 (few games get that far, and Siphon Bullets with Healing Tempo beat the plain core by 3 points in a small sample), the exact sell order.
