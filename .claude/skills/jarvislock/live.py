@@ -15,7 +15,8 @@ P = "m_PlayerDataGlobal__m_"
 PLAYERS = (f'SELECT tick, entity_index AS slot, "m_iTeamNum" AS team, "m_steamID" AS steam, "{P}nHeroID" AS hero, '
            f'"{P}iGold" AS unspent, "{P}iGoldNetWorth" AS souls, "{P}iLevel" AS level, "{P}iPlayerKills" AS kills, '
            f'"{P}iDeaths" AS deaths, "{P}vecUpgrades" AS items FROM CCitadelPlayerController WHERE "{P}nHeroID" > 0')
-CLOCK = ('SELECT tick, "m_pGameRules__m_flGameStartTime" AS start, "m_pGameRules__m_nTotalPausedTicks" AS paused '
+RULES = ('SELECT tick, "m_pGameRules__m_flGameStartTime" AS start, "m_pGameRules__m_nTotalPausedTicks" AS paused, '
+         '"m_pGameRules__m_eGameMode" AS mode '
          "FROM CCitadelGameRulesProxy")
 
 
@@ -64,18 +65,20 @@ def item_name(code):
     return ITEMS.get(int.from_bytes(bytes.fromhex(code)[:4], "little"))
 
 
-def describe(players, clock, my_steam):
+def describe(players, clock, my_steam, brawl=False):
     """Only what the scoreboard shows. Unspent souls are private, so they are given for the player alone."""
     me = next((p for p in players if p["steam"] == my_steam), None)
 
     def line(p):
         items = ", ".join(filter(None, map(item_name, p["items"]))) or "nothing yet"
-        purse = f", {p['unspent']:,} unspent" if p is me else ""
+        purse = f", {p['unspent']:,} unspent" if p is me and not brawl else ""
         return (f"{HEROES.get(p['hero'], 'unknown hero')}: {p['souls']:,} souls{purse}, level {p['level']}, "
                 f"{p['kills']} kills, {p['deaths']} deaths. Items: {items}")
 
     minute = "unknown" if clock is None else f"{int(clock // 60)}:{int(clock % 60):02d}" if clock > 0 else "not started"
     out = [f"Match right now, from the public broadcast, about half a minute old. Game clock {minute}."]
+    if brawl:
+        out.append("This is Street Brawl, 4 against 4: nobody buys in the shop, everyone picks from offers before each round.")
     if me:
         mine, theirs = (sum(p["souls"] for p in players if (p["team"] == me["team"]) == same) for same in (True, False))
         out += [f"Team souls: mine {mine:,}, theirs {theirs:,}.", "Me: " + line(me)]
@@ -88,23 +91,24 @@ def describe(players, clock, my_steam):
 
 
 @functools.lru_cache(1)     # ponytail: read once per match to spare the server, so the clock runs ahead after a pause
-def start_of(broadcast):
-    row = rows(broadcast, CLOCK, lambda r: r.get(0, {}).get("start") is not None, 10).get(0)
+def rules(broadcast):
+    """When the match started, and whether it is Street Brawl."""
+    row = rows(broadcast, RULES, lambda r: r.get(0, {}).get("start") is not None, 10).get(0)
     if not row or not row.get("start"):
         raise LookupError("no clock yet")       # not kept, so the next try asks again
-    return row["start"] + (row["paused"] or 0) / 64
+    return row["start"] + (row["paused"] or 0) / 64, (row.get("mode") or "").startswith("04")
 
 
 def snapshot(broadcast, my_steam=None):
-    found = rows(broadcast, PLAYERS, lambda r: len(r) >= 12, 12)
+    try:
+        start, brawl = rules(broadcast)
+    except (LookupError, OSError):
+        start, brawl = None, False
+    found = rows(broadcast, PLAYERS, lambda r: len(r) >= (8 if brawl else 12), 12)
     players = [p for p in found.values() if p["team"] in (2, 3)]
     if not players:
         return None
-    try:
-        seconds = max(p["tick"] for p in players) / 64 - start_of(broadcast)
-    except (LookupError, OSError):
-        seconds = None
-    return describe(players, seconds, my_steam)
+    return describe(players, None if start is None else max(p["tick"] for p in players) / 64 - start, my_steam, brawl)
 
 
 def broadcast_url(match):

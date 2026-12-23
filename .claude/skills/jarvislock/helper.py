@@ -293,8 +293,8 @@ def follow_match():
             log = max((l for l in logs if l.exists()), key=lambda l: l.stat().st_mtime, default=None)
             match = live.running_match(log.read_text("utf8", "replace")) if log else None
             now = time.time()
-            lookups = [t for t in lookups if now - t < 3600]        # the server allows six an hour
-            if match and match not in addresses and len(lookups) < 5 and now - max(lookups, default=0) > 180:
+            lookups = [t for t in lookups if now - t < 3600]        # the server allows six an hour, so wait longer each time
+            if match and match not in addresses and len(lookups) < 5 and now - max(lookups, default=0) > 60 * len(lookups):
                 lookups.append(now)
                 addresses[match] = live.broadcast_url(match)
             broadcast = addresses.get(match)

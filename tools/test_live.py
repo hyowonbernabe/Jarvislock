@@ -20,4 +20,5 @@ text = live.describe(everyone, 605.0, 1)
 assert "Game clock 10:05" in text and "mine 9,000, theirs 7,000" in text and live.ITEMS[item] in text
 assert text.count("unspent") == 1 and next(l for l in text.splitlines() if "unspent" in l).startswith("Me: ")
 assert "unspent" not in live.describe(everyone, None, None)
+assert "Street Brawl" in live.describe(everyone, 1.0, 1, True) and "unspent" not in live.describe(everyone, 1.0, 1, True) and "Brawl" not in text
 print("live ok")

@@ -43,6 +43,7 @@ Read as little as answers the question, in this order, and stop when you have it
 | Items | `knowledge/items/by-problem.md` when it is about an enemy or a problem, `main-builds.md` for the items of the three builds |
 | Exact numbers | `data/items.json` and `data/heroes.json`. Look them up, never recall them |
 | Am I behind, Mid Boss, what now | `knowledge/game/questions.md`, then the other pages in `knowledge/game/` |
+| Street Brawl (4 against 4, nobody buys) | `knowledge/items/street-brawl.md`. Ask which items are on offer, then choose. Never name shop items |
 | Free picks from the Broker | `knowledge/events/christmas-2026/` |
 | A name that makes no sense | `knowledge/game/slang.md`, `knowledge/items/names.md`, `knowledge/events/christmas-2026/names.md`. "Route" and "path" mean the same |
 | What changed, how current this is | `knowledge/patches/` and the "Last updated" line above |

@@ -193,7 +193,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
 ### Every match
 
 1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A note at the left edge of the screen says **Ready**.
-2. Play. With live match facts on, the coach reads up on all twelve heroes once your match is found, and tells you who to watch. Without them, tell it both teams yourself.
+2. Play. With live match facts on, the coach reads up on all twelve heroes once your match is found (one or two minutes in), and tells you who to watch. Without them, tell it both teams yourself.
 3. Send `/jarvis` again to stop. If you forget and start it in a new session, the new one takes over the key. After `/clear` the key keeps working, so do not send `/jarvis` again.
 
 <details>
