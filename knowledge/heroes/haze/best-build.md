@@ -9,7 +9,7 @@ The one build to follow when nothing special is going on, with every place where
 - **Early, to 6,400 souls, about minute 9:** then Extra Health, Enchanter's Emblem (Battle Vest if guns are hurting you), Bullet Resist Shredder.
 - **Mid, to 20,800 souls, about minute 22:** Burst Fire, Surge of Power on Sleep Dagger, Fortitude, Silencer.
 - **Mid-late, to 30,400 souls, about minute 28:** Spirit Resilience (or the answer to what kills you), Quicksilver Reload, Mercurial Magnum on Sleep Dagger.
-- **Late, after 30,400 souls:** Crippling Headshot, Frenzy, Siphon Bullets.
+- **Late, after 30,400 souls:** Crippling Headshot (outside the main build), Frenzy, Siphon Bullets.
 - **You hit heads better than daggers:** Crippling Headshot before Mercurial Magnum. The two are level.
 - **Points:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then Sleep Dagger to the end.
 - **Weak:** the first 9 minutes, and any fight you start in the open. **First spike:** Burst Fire at 9,600. **Real spike:** Silencer at 20,800. **Peak:** three big items, about 37,000 to 48,000 souls, minute 32 to 40.
@@ -132,7 +132,7 @@ The one build to follow when nothing special is going on, with every place where
 - **What:** Your bullets build up a silence: about a second of steady hits, then 2.5 seconds without abilities. After that the same target cannot be silenced for 10 seconds. Hit targets also deal 25% less spirit damage for 6 seconds. You get 12% spirit resist.
 - **Why here:** The best first big item. At the same souls and minute it beats Ricochet by 2 to 3 points, Lucky Shot by 1, Crippling Headshot by 2, Inhibitor by 4 to 5. In high rank the same, only Lucky Shot is a tie there before 24 minutes.
 - **Why now:** It is worth more before 20 minutes than after. It also makes an early Silence Wave unnecessary.
-- **Skip when:** Nobody on their team casts anything that matters. That is rare. Spiritual Overflow is only better if you buy your first big item with less than 18,000 souls in total, so with a 2,400 piece still missing (3.4 points). At the normal 20,800 it is 1.6 worse.
+- **Skip when:** Nobody on their team casts anything that matters. That is rare. Spiritual Overflow is only better if you buy your first big item with less than 18,000 souls in total (3.4 points). At the normal 20,800 it is 1.6 worse.
 - **Instead:** Unstoppable first when one single stun or lift ends every ult you press, for example Dynamo.
 - **Sell it:** Never.
 
@@ -162,7 +162,7 @@ The one build to follow when nothing special is going on, with every place where
 - **Why here:** With the dagger maxed it is up nearly every fight, it needs no headshots, and its spirit damage still hurts people behind Metal Skin. Bought in the same minutes at the same souls it is 1.3 points ahead of Crippling Headshot for all Haze players and 6.3 in high rank. Among players who own the core and Silencer the two are level.
 - **Why now:** From 25 minutes on fights are long enough to need a second magazine.
 - **Skip when:** They silence you before you can throw, or more than half of your daggers miss.
-- **Instead:** Crippling Headshot. Siphon Bullets for long fights against big bodies.
+- **Instead:** Crippling Headshot if you hit heads better than daggers. Ricochet only if they stand together in most fights and most of your daggers miss.
 - **Sell it:** Never.
 
 ### Late
@@ -239,8 +239,14 @@ These cost 6,400 instead of 3,200, so Mercurial Magnum comes about two minutes l
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
 | Headshots | you hit heads better than you hit daggers, or they live from healing | Weakening Headshot, Crippling Headshot | step 14, which is then Mercurial Magnum |
-| Long fights | big health on their side: Abrams, Mo & Krill, Kelvin, Rat King, Viscous | Siphon Bullets, Healing Tempo | step 14 |
-| They stand together | three or more within 13m of each other in most fights | Ricochet | step 14. It is 3 points worse than the main line on average, so it needs this reason |
+
+**Big bodies on their side are no reason to change the order.** Mercurial Magnum stays the second big item: between minute 20 and 30 Siphon Bullets is 7.3 points behind it in high rank, and against heroes with a lot of health it gains nothing extra. Siphon Bullets comes after it.
+
+### Do they stand together? (after step 13)
+
+| Branch | Take it when | Buy, in order | Joins again |
+|---|---|---|---|
+| Ricochet | three or more within 13m of each other in most fights | Ricochet | step 15. Not before Mercurial Magnum: there it is 2 to 3 points worse, so it takes the place of Crippling Headshot. Only if most of your daggers miss does it take the place of Magnum |
 
 ### How do you finish? (after step 14)
 
@@ -266,7 +272,6 @@ These cost 6,400 instead of 3,200, so Mercurial Magnum comes about two minutes l
 | Juggernaut | Late | two or more guns on you | Siphon Bullets |
 | Cursed Relic | Late | one fed carry decides everything, or Metal Skin is up every fight. Weak on average | Siphon Bullets |
 | Lucky Shot | Late | you want simple damage and have all of the above | Siphon Bullets |
-| Ricochet | Late | they fight as five in narrow streets | Siphon Bullets |
 
 ## Ability order
 
@@ -288,7 +293,7 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 | 14 to 16 | Bullet Dance T1, T2, T3 | last. The third one makes the ult ready every 100 seconds |
 
 - **Proof:** counted once both orders have spent the same number of points, at the same souls. After the same first seven, finishing Sleep Dagger before Fixation T3 is 1.7 points better, in high rank 2.3. Fixation T3 before Smoke Bomb T1 is 2.3 better, in high rank 4.1. Bullet Dance T1 before Sleep Dagger T3 is 2.1 worse, in high rank not clear. (stats)
-- **You keep getting caught, or you live off picks:** Smoke Bomb T1 already between Sleep Dagger T2 and T3. It costs one point and tests level with the order above.
+- **You keep getting caught, or you live off picks:** Smoke Bomb T1 already between Sleep Dagger T2 and T3. It costs one point. Level with the order above for all players, but 1.8 worse for owners of Silencer (noise 1.2), so only if getting caught is really your problem.
 - **They are all big and you stand and shoot:** Fixation T3 before Sleep Dagger T3. A small loss on average.
 - **Winning lane hard:** Sleep Dagger T1 before Smoke Bomb. Same results.
 - **The main build in the shop** takes Bullet Dance T1 before Sleep Dagger T3. Skip that, the 5 points for the dagger come first.
@@ -377,7 +382,7 @@ Points against expected are in brackets: how much worse Haze does than both hero
 | Mina (-1.1) | cannot be hit for a moment, her bats silence you | Spirit Resilience at step 11. Slowing Hex only if she got away from you twice | win the lane hard, dagger after Sanguine Retreat |
 | Calico (-1.0) | jumps on you, turns untouchable and wastes your stacks | Emblem in lane. Slowing Hex after the Shredder only if she got away twice | keep the dagger until she lands, ult after Return to Shadows |
 | Deadman Danny (-0.8) | grabs you out of the ult | Unstoppable at step 11 if the grab ends your ults. Press it before you go in, never when you are already held | stay out of his reach until the grab is used |
-| Abrams (-0.7) | charges you into a wall and stuns | Unstoppable if the charge keeps catching you, later Siphon Bullets | keep 15m and do not stand near walls |
+| Abrams (-0.7) | charges you into a wall and stuns | Slowing Hex after the Shredder if he keeps jumping you, Unstoppable at step 11 if the charge ends your ults. Later Siphon Bullets | keep 15m and do not stand near walls |
 | Drifter (-0.7) | nobody shoots harder at close range, full damage to about 22m | Battle Vest at step 5, later Inhibitor. Slowing Hex on the mark stops his teleport | marked? Walk to a friend and dagger the spot behind you. In the open stay 28m away or more, his gun ends at about 27m (worked out from the game files, not tested) |
 
 **Strong against everyone, so you lose to them more often:**
@@ -387,7 +392,7 @@ Points against expected are in brackets: how much worse Haze does than both hero
 | Graves | 48.4% | Emblem in lane, Spirit Resilience before Silencer if fed | fight from 20m in the open, never on her wall of hands |
 | Paige | 48.5% | straight to Silencer. Silence Wave after the Shredder only if her root and shield beat you twice | shoot the one without the barrier, then turn on her: 650 health and no escape |
 | Seven | 48.8% | Silencer. Spirit Resilience right after Silencer, before it only if he is fed or killed you twice, Unstoppable late | hunt him before 20 minutes. Charged? Step away from friends and do not ult |
-| Rat King | 49.5% | Siphon Bullets as second big item | stop shooting while his armour is on (6 seconds, 10 upgraded) |
+| Rat King | 49.5% | Siphon Bullets, after Mercurial Magnum | stop shooting while his armour is on (6 seconds, 10 upgraded) |
 | Baba | 50.8% (-0.4) | Silencer, Spirit Resilience | past 20m, 25m once her ult is upgraded. Your ult is free, leave when she throws bread |
 | Victor | 51.2% | Silencer, then Crippling Headshot if you hit heads, else Toxic Bullets for half the price. Both cut his healing. No Inhibitor, no Cheat Death, no Armor Piercer: all three do clearly worse here | kill his team first, walk 18m away after he falls |
 | Dynamo | 51.6% | Unstoppable before Silencer if the black hole catches you every fight. Inside the hole it is too late to press it | never next to teammates while his ult is up |

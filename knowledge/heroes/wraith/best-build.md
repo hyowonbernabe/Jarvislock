@@ -7,7 +7,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **In one breath:** Survive the lane with cheap items, take Fortitude before any damage item, finish all three colours by about 16,800 souls, then buy Cheat Death before any big damage item, and win the game after minute 30.
 - **First three buys:** Monster Rounds, Quicksilver Reload on Card Trick, Grit.
 - **Early, to 6,400 souls, about minute 10:** then Rapid Rounds, Extra Health, Bullet Resist Shredder.
-- **Mid, to 23,200 souls, about minute 24:** Fortitude, Spirit Shielding, Surge of Power on Card Trick, Tesla Bullets, Swift Striker, Cheat Death.
+- **Mid, to 23,200 souls, about minute 24:** Fortitude, Spirit Shielding, Surge of Power on Card Trick, Tesla Bullets, Swift Striker, Cheat Death. Against Victor buy Silencer instead of Cheat Death.
 - **Mid-late, to about 32,000 souls, about minute 30:** Spirit Shredder, Spirit Rend, Spellslinger.
 - **Late, after that:** Boundless Spirit, then Mercurial Magnum out of the Quicksilver. **One enemy ult decides every fight?** Silencer first.
 - **Points:** Card Trick, Card Trick, Full Auto, Project Mind, Card Trick, Full Auto, Telekinesis, then Full Auto to the end, then Card Trick to the end.
@@ -222,7 +222,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Poor | you had less than 8,000 souls at minute 12. Fortitude still comes first. After it you need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. Here Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths, not proven for the main build |
+| Poor | you had less than 8,000 souls at minute 12. Fortitude still comes first. After it you need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. With 5,000 to 8,000 souls Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths. You buy it a little later than that, so `(judgment)` |
 
 **Rich and left alone is no reason for Tesla Bullets first.** Between minute 9 and 12, with 7,000 to 12,000 souls, Fortitude first is still 3.6 points better for all Wraiths and 4.2 on the main build.
 

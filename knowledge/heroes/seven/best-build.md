@@ -10,7 +10,7 @@ The one build to follow when nothing special is going on, for a Seven who upgrad
 - **Mid, to 20,000 souls, about minute 21:** Duration Extender on Power Surge, Superior Duration, Greater Expansion, Spirit Lifesteal, Spirit Burn.
 - **Mid-late, to 31,200 souls, about minute 29:** Indomitable, then Lightning Scroll out of Mystic Slow.
 - **Late, after that:** Boundless Spirit, Mystic Vulnerability into Escalating Exposure, Transcendent Cooldown.
-- **You hardly ever ult:** Boundless Spirit before Lightning Scroll. The Scroll only works through Storm Cloud.
+- **You hardly ever ult:** Boundless Spirit instead of Lightning Scroll. The Scroll only works through Storm Cloud.
 - **Points:** Power Surge, Power Surge, Static Charge, Lightning Ball, Power Surge, then one cheap upgrade each in Static Charge, Lightning Ball and Storm Cloud, then the last Power Surge upgrade, then Static Charge to the end.
 - **Weak:** the first 10 minutes, and any time you walk alone without the stun ready. **First spike:** the last Power Surge upgrade, about 9,000 souls. **Second:** Superior Duration and Greater Expansion at 12,000. **Peak:** 26,000 to 40,000 souls, minute 26 to 35.
 - **Start farming:** boxes and the camps beside your lane from minute 6, the next lane once their Guardian is down, usually minute 10 to 13. **Start fighting with the team:** at 12,000 souls. **Ahead at minute 30:** end it. **Even or behind:** no hurry, you still win more than half of the games that go on.
@@ -77,7 +77,7 @@ The one build to follow when nothing special is going on, for a Seven who upgrad
 - **Why now:** Lane healing is what keeps enemies in lane, and one Power Surge puts it on everyone.
 - **Skip when:** Nobody on their side heals. Then Duration Extender now.
 - **Instead:** Spirit Shredder if you hit most bullets: 1.1 points ahead at this moment, but it leads nowhere and is average later.
-- **Sell it:** Late, after Spirit Burn, but not against Abrams, Victor, Mo & Krill, Kelvin or Nurse Harrow.
+- **Sell it:** Late, after Spirit Burn, but not against healers. All nine are named in the swap table of [builds.md](builds.md).
 
 #### 5. Mystic Slow
 - **Facts:** 1,600 souls, total 6,400 at about minute 9, purple, 5 slots used. Purple now 2,400: +15 spirit power. Grows into Lightning Scroll.
@@ -182,7 +182,7 @@ The one build to follow when nothing special is going on, for a Seven who upgrad
 #### 15. Escalating Exposure
 - **Facts:** 4,800 souls more (full price 6,400, uses up Mystic Vulnerability), total 44,000 at about minute 38, purple, 11 slots used. Purple now 32,000: +100 spirit power. Does not grow into anything.
 - **What:** Your spirit damage on that enemy grows by 4.5% with every stack, up to 12 stacks, at most one every 0.7 seconds. It keeps the 8% spirit resist loss. 17% spirit resist for you.
-- **Why here:** 79% of players buy it, most as first big item, and most build authors call it the biggest spike. The tests say: a good item, behind Spirit Burn as first big one, and next to Indomitable 6 points behind Boundless Spirit. As fourth or fifth big item it is a tie. Take it before Boundless Spirit when fights are long or they have tanks.
+- **Why here:** 79% of players buy it, most as first big item, and most build authors call it the biggest spike. The tests say: a good item, behind Spirit Burn as first big one, and next to Indomitable 6 points behind Boundless Spirit. As fourth or fifth big item it is a tie. Tanks are no reason to buy it earlier: in games against Abrams, Mo & Krill, Warden, Dynamo, Victor or Kelvin it is 1.9 to 2.8 points behind Boundless Spirit.
 - **Why now:** It needs about 12 seconds on one target to fill. Only late do fights and targets last that long.
 - **Skip when:** Fights are short. Then Transcendent Cooldown first.
 - **Instead:** Transcendent Cooldown, a tie in the tests.
@@ -192,13 +192,13 @@ The one build to follow when nothing special is going on, for a Seven who upgrad
 - **Facts:** 6,400 souls, total 50,000 at about minute 42, purple, 11 slots used. Purple now 38,400: +100 spirit power. Does not grow into anything.
 - **Sells:** Monster Rounds
 - **What:** All abilities and items are ready 25% sooner. 4 health a second out of combat.
-- **Why here:** Power Surge is then ready after 24 seconds and lasts 26, so it hardly ever stops. At the same souls 3.4 points better than Infuser in this place, and level with Boundless Spirit and Escalating Exposure.
+- **Why here:** Power Surge is then ready after 24 seconds and lasts 26, so it should hardly ever stop (not tested in a match). At the same souls 3.4 points better than Infuser in this place, and level with Boundless Spirit and Escalating Exposure.
 - **Why now:** You own long Surge, big hits and one life saver. More of all three is what is left. Superior Cooldown for 3,200 is a good first half.
 - **Skip when:** The game ends first, and it mostly does. Half of all games are over by 36:30.
 - **Instead:** Infuser out of Spirit Lifesteal, 1,600 cheaper and without a new slot, when plain damage kills you and not stuns.
 - **Sell it:** The game is over before that.
 
-**Slots full earlier than this?** Sell in this order: Monster Rounds, Battle Vest if you bought it, Enchanter's Emblem, Healbane. Selling pays back half. Keep green at 4,800 or more, it is worth 18% base health.
+**Slots full earlier than this?** Sell in this order: Monster Rounds, Battle Vest if you bought it, Enchanter's Emblem, Healbane (not against healers). Selling pays back half. Keep green at 4,800 or more, it is worth 18% base health.
 
 ## Routes
 
@@ -215,7 +215,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| One stun or grab | you can name it: Abrams, Bebop, Mo & Krill, Haze, Lash | Reactive Barrier | step 10. It turns into Indomitable later. Green is at 4,800 with it, so Spirit Lifesteal waits |
+| One stun or grab | you can name it, for example Abrams, Bebop, Mo & Krill, Haze, Lash | Reactive Barrier | step 10. It turns into Indomitable later. Green is at 4,800 with it, so Spirit Lifesteal waits |
 | Spirit damage | two spirit heroes keep killing you | Spirit Resilience | step 10. Not by habit: on the main build it does worse than usual |
 | Burn or root | Infernus, Paige, Mirage, Baba start your deaths | Dispel Magic | step 9 |
 
@@ -240,7 +240,6 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 |---|---|---|---|
 | Gun | your aim is good and you win duels at 20m | Mercurial Magnum | step 14 |
 | Surge without a break | you live through whole fights | Transcendent Cooldown | step 14. Step 16 is then Infuser. 24 seconds of cooldown against 26 of Surge. Whether it really never stops is not tested in a match |
-| Big targets | two tanks who stand and fight | Mystic Vulnerability, Escalating Exposure | step 16 |
 | One huge spirit hit | Vindicta, Grey Talon, Lash or Danny takes you out in one go. Weak on Seven on average (-0.7), so only for a name | Spellbreaker | step 13 |
 
 ## Optional items
@@ -285,7 +284,7 @@ Points: `Power Surge, Power Surge T1, Static Charge, Lightning Ball, Power Surge
 - **Proof:** counted after minute 14 at the same souls, when every order has the last Power Surge upgrade and the same number of points. All three cheap upgrades first is level with the main build's order for all players (+0.4, noise 0.3) and 2.7 ahead in high rank (noise 1.3). For owners of Superior Duration the same: +0.5 and +3.0.
 - **Rushing the last Power Surge upgrade** (6,000 instead of 8,400 souls earned), as the main build does, is therefore fine for most players, above all when nobody hunts you and you want to farm.
 - **Not the middle way:** stun and ball first but not the ult is the weakest of the three, 2.3 to 3.7 points behind.
-- **Static Charge second,** not the ball: 59.3% against 58.6% of games won. A small gap. (stats)
+- **Static Charge before Lightning Ball** is a tie: 0.7 better for all players, 2.2 worse in high rank (noise 1.8), level there for owners of Superior Duration. Take the stun first, it is your only safety. `(judgment)`
 
 ## Power curve
 
@@ -453,7 +452,7 @@ For the average player no public build is better than the main one. In high rank
 - **Differences under about 1 point are a tie.** Monster Rounds or High-Velocity Rounds, Superior Duration or Greater Expansion first, and the order of the items after the third big one are ties.
 - **Clear:** no Extra Regen, no Surge of Power, Spirit Burn before Escalating Exposure, no gun finish. Opening Rounds is a fair lane item that loses to Enchanter's Emblem and Healbane for you.
 - **Not proven, judgment:** Indomitable before Lightning Scroll (the test says the Scroll is 3 points ahead, but it only works through the ult, and staying alive does not show in it), Mystic Slow as early as step 5 (few buyers there), Escalating Exposure as late as step 15.
-- **Few people buy Spirit Burn early** (about 6,000 before 18,000 souls). Its lead is clear for everyone who upgrades Power Surge first, not proven in high rank and on the main build, and probably smaller than it looks.
+- **Few people buy Spirit Burn early** (about 6,000 before 18,000 souls). As very first big item its lead is clear for everyone who upgrades Power Surge first, but not proven in high rank or on the main build. From minute 24 on it is proven in both. It is probably smaller than it looks.
 
 ## Sources
 

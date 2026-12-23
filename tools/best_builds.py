@@ -13,7 +13,7 @@ sys.stdout.reconfigure(encoding="utf8")
 HEROES = ("haze", "wraith", "seven")
 STAGES = ("Early", "Mid", "Mid-late", "Late")
 COLOUR = {"weapon": "orange", "vitality": "green", "spirit": "purple"}
-SLOTS = {"Early": 9, "Mid": 9, "Mid-late": 10, "Late": 12}      # 9, plus one per enemy Walker your team has destroyed
+SLOTS = {"Early": 9, "Mid": 9, "Mid-late": 11, "Late": 12}      # 9, plus one per enemy Walker down. A normal team has about 11 at minute 28
 BUTTONS = 4
 STEPS = (800, 1600, 2400, 3200, 4800, 6400, 8000, 11200, 16000, 22400, 28800)
 BONUS = {"weapon": ("weapon damage", "%", (9, 12, 15, 18, 46, 54, 62, 74, 86, 100, 115)),
@@ -26,6 +26,9 @@ CURVE = {"haze": ((0, 600), (6, 3600), (9, 6050), (12, 9000), (15, 12350), (20, 
          "seven": ((0, 600), (6, 3600), (9, 6000), (12, 9000), (15, 12350), (20, 18300), (25, 25200), (30, 32450), (35, 39800), (40, 47600))}
 
 ITEMS = {i["name"]: i for i in json.loads((ROOT / "data/items.json").read_text("utf8")) if i["kind"] == "normal"}
+# the plain "Does" line of every item, from its own page
+DOES = {name.strip(): does for page in ("weapon", "vitality", "spirit")
+        for name, does in re.findall(r"^### (.+)\n(?:(?!^###? ).*\n)*?- \*\*Does:\*\* (.+)", (ROOT / f"knowledge/items/{page}.md").read_text("utf8"), re.M)}
 
 
 def minute(hero, souls):
@@ -306,7 +309,8 @@ def draw(d):
     for k, w in enumerate(ways):
         key, y = f"{h}-way{k}", y0 + 78 + w["row"] * step_y
         o.append(f'<button type="button" class="way" data-show="{key}" style="left:{X(w["start"]) + 14:.0f}px;top:{y - 36}px">{html.escape(w["name"])}</button>')
-        article(key, w["name"], w["title"] + ".", [("Take it when", w["when"]), ("Buy", ", then ".join("".join(f"sell {q}, " for q in b["sold"]) + f"{b['name']} ({b['total']:,})" for b in w["buy"])), ("Joins again", w["then"])])
+        article(key, w["name"], w["title"], [("Take it when", w["when"]), ("Buy", ", then ".join("".join(f"sell {q}, " for q in b["sold"]) + f"{b['name']} ({b['total']:,})" for b in w["buy"])), ("Joins again", w["then"])]
+                + [(b["name"], DOES.get(b["name"], "")) for b in w["buy"]])
         for b, bx in zip(w["buy"], w["x"]):
             o.append(f'<button type="button" class="stop side {b["slot"]}" data-show="{key}" style="left:{bx:.0f}px;top:{y - 11}px">{dot}'
                      f'<span class="name">{html.escape(b["name"])}</span><span class="num">{b["total"]:,}</span></button>')
@@ -317,7 +321,7 @@ def draw(d):
             for r in mine:
                 key = f"{h}-opt-{re.sub(r'[^a-z]+', '-', (s + ' ' + r[0]).lower())}"
                 o.append(f'<button type="button" class="chip {ITEMS[r[0]]["slot"]}" data-show="{key}">{html.escape(r[0])}</button>')
-                article(key, r[0], f"Optional, {ITEMS[r[0]]['cost']:,} souls, {COLOUR[ITEMS[r[0]]['slot']]}.", [("Take it when", r[2]), ("Instead of", r[3])])
+                article(key, r[0], f"Optional, {ITEMS[r[0]]['cost']:,} souls, {COLOUR[ITEMS[r[0]]['slot']]}.", [("What", DOES.get(r[0], "")), ("Take it when", r[2]), ("Instead of", r[3])])
             o.append("</div>")
 
     def at(souls):                                                    # place on the line for a number of souls
