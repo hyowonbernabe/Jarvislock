@@ -72,7 +72,8 @@ When two files disagree: `data/` for facts, then the player's hero folder, then 
 
 ```bash
 python tools/check.py          # dead item names, missing parts, personal details
-python tools/test_refresh.py   # checks the statistics maths
+python tools/test_refresh.py   # checks the statistics maths and the stamp
+python tools/test_live.py      # checks the live match facts
 python tools/refresh.py        # rebuild data/ from downloads already on disk, --fresh downloads again
 python tools/stamp.py          # write the "Last updated" line, needs internet
 ```
@@ -90,5 +91,5 @@ python tools/stamp.py          # write the "Last updated" line, needs internet
 
 1. Run `python tools/stamp.py`. It asks Valve's news feed whether there is a patch note without a page in `knowledge/patches/`. If there is one, it stops: read the note, add the page, update every file it changes, then run it again.
 2. It then writes today's date, the newest patch note and the win rate dates into the "Last updated" line in this file and in `README.md`. Never edit that line by hand.
-3. Run `python tools/check.py` and `python tools/test_refresh.py`. Both must pass.
+3. Run `python tools/check.py`, `python tools/test_refresh.py` and `python tools/test_live.py`. All must pass.
 4. Commit the changed line together with your work, then push. GitHub repeats these checks on every push to `main`.

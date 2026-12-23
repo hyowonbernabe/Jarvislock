@@ -18,6 +18,7 @@ jobs:
           python-version: "3.12"
       - run: python tools/check.py
       - run: python tools/test_refresh.py
+      - run: python tools/test_live.py
       - name: Last updated line and newest patch note
         if: github.event_name == 'push'
         run: python tools/stamp.py --check
