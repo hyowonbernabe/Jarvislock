@@ -82,7 +82,7 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 | they have many healers | Healbane now, Spirit Burn as an early big item |
 | they have flyers or divers | keep Static Charge, Reactive Barrier early, then Indomitable |
 | nobody on their team can stop you | Infuser before Indomitable |
-| two or more ways to stop your ult | Unstoppable, pressed first. If you play for Power Surge and the ult is only extra: Indomitable |
+| many ways to stop you | Indomitable. Unstoppable, pressed first, only if you play around your ult or Dynamo's black hole is the problem |
 | they are mostly guns | Battle Vest instead of Enchanter's Emblem, in lane only |
 
 On the current page Fleetfoot is optional, after Healbane and only if you slide and shoot in every fight. Skip the group the author named "dropped" (Arcane Surge, Surge of Power, Enduring Speed, Sprint Boots). If the game still shows the version from 2026-11-26, those four sit in the main list, so skip them there, and Toxic Bullets and Spiritual Overflow too. Why, and what goes there instead: [builds.md](../heroes/seven/builds.md).

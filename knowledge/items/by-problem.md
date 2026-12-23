@@ -15,7 +15,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 |---|---|---|---|
 | They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
 | One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
-| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, or if Dynamo is one of them |
+| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, if Dynamo is one of them, or if Indomitable was already used up in your last two deaths |
 | Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
 | Slows | Enduring Speed | Enduring Speed | Dispel Magic |

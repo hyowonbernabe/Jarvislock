@@ -55,15 +55,17 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 - **After a silence the target is immune for 10s.** Switch to the next caster instead of staying on the same one.
 - **It does not save you by itself.** With two or more spirit damage heroes buy Spirit Resilience before Ricochet: +1.0 on Haze, +1.3 on Wraith (stats).
 
-On Wraith, buy Mercurial Magnum and Cheat Death before Ricochet. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Magnum before Ricochet is only a small lean (stats). The table only orders the other items.
+**On Wraith** Silencer is a later item: Mercurial Magnum and Cheat Death come before both. Spirit Resilience goes right after Surge of Power, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Magnum before Ricochet is only a small lean (stats).
 
-| Their spirit users | Order |
+**On Haze** Silencer goes first, also against four or more spirit heroes. Full ranking: step 3 in [routes.md](../heroes/haze/routes.md).
+
+| Their spirit users | Order on Haze |
 |---|---|
-| One fed caster | Silencer, Spirit Resilience. Skip Ricochet |
-| Two or three who stand together | Spirit Resilience, Silencer, Ricochet |
-| Two or three who split up | Spirit Resilience, Silencer, then Spellbreaker or Cheat Death |
-| One big hit kills you | Spellbreaker before Ricochet |
-| Mostly stuns, little damage | Silencer, then Unstoppable or Indomitable. Ricochet last |
+| Spirit damage killed you the last two times, or a fed enemy hits with spirit | Spirit Resilience, Silencer. Ricochet later, if at all |
+| Several who stand together, nobody fed | Silencer, Spirit Resilience, Ricochet |
+| Several who split up, nobody fed | Silencer, Spirit Resilience. Skip Ricochet |
+| One big hit kills you | Silencer, then Spellbreaker before Ricochet |
+| Mostly stuns, little damage | Silencer, then Unstoppable or Indomitable. If the same stun ends your ult in every fight, Unstoppable first |
 
 Guides say the bounces also work during Bullet Dance (source: upforge.gg, checked 2026-11-29), but nobody has shown a hard test. Ricochet cannot set off Tesla Bullets or Capacitor. More: [Haze abilities](../heroes/haze/abilities.md).
 
@@ -181,7 +183,7 @@ Emblem in lane, Resilience after it.
 | Spirit Shielding | 1,600 | 300 shield after a spirit burst | -0.8 | one burst in lane keeps killing you, and you own Grit. Does about 2 points better on this build | replaces Grit |
 | Reactive Barrier | 1,600 | 325 shield when you are stunned | -0.7~ | you get caught first and die second. The way to Indomitable | replaces Grit |
 | Dispel Magic | 3,200 | press: remove bad effects, heal 250 | +0.6~ | burns, bleeds, marks, roots. Not stuns | the path item |
-| Spirit Resilience | 3,200 | 30% spirit resist, more when low | +1.0 | two or more spirit damage heroes, or one fed one. The default | Enchanter's Emblem after 20 minutes |
+| Spirit Resilience | 3,200 | 30% spirit resist, more when low | +1.0 | right after Silencer against several spirit heroes. Before it if spirit killed you twice in a row, or a fed enemy hits with spirit | Enchanter's Emblem after 20 minutes |
 | Counterspell | 3,200 | parry blocks an ability | -2.1 | one slow, visible cast and you parry well | do not sell anything for it |
 | Indomitable | 6,400 | cleanses the first stun by itself | +0.6~ | one stun starts every kill on you. No button | replaces Reactive Barrier |
 | Spellbreaker | 6,400 | next big spirit hit -65%, every 9s | +0.5~ | one big spirit hit kills you, not many small ones | Enchanter's Emblem. Replaces Debuff Reducer |

@@ -208,13 +208,13 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | I just die too fast | Emblem or Battle Vest | Reactive Barrier (+0.9) | Indomitable (+2.2) |
 | They escape | Mystic Slow (+1.9) | Mystic Slow (+2.4) | Mystic Slow (+3.1), it becomes Lightning Scroll |
 
-- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Lightning Scroll and Refresher move to the very end.
+- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items after Escalating Exposure, in order: Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser. The Scroll does 2.4 points better than Boundless Spirit for exactly these players (stats, test in the Seven folder). Refresher stays at the very end.
 - They heal: Spirit Burn before Escalating Exposure. They have huge health but no healing: the other way round (judgment).
 
 ### Reading the numbers
 
 - "If rich" means few people can afford it that early, so part of the number is that they were already winning.
-- Indomitable or Unstoppable? Indomitable when one stun catches you, it works by itself. Unstoppable when you want to go in with your ult through two or more stuns, pressed first. On Haze one stun is enough reason, if it is the one that ends Bullet Dance every time.
+- Indomitable or Unstoppable? **Wraith and Seven: Indomitable**, however many stuns they have, it works by itself. Unstoppable on Seven only if you play around your ult or Dynamo's black hole is what kills you, on Wraith only to walk through several stuns. **Haze: Unstoppable** if a stun keeps ending Bullet Dance, Indomitable if you get caught alone. Unstoppable has to be pressed first.
 - An answer with a minus is still right when that one enemy decides your game. It is wrong as a habit.
 - Clearly better than usual against one enemy, for our three: Metal Skin against Haze (Wraith and Seven), Plated Armor against Infernus (Wraith and Seven), Inhibitor against Lady Geist (Haze). The first two start from a very low value: on Wraith they about break even there, on Seven they stay below zero. Nearly everything else is close enough to even that the reason matters more than the item (stats).
 
@@ -349,7 +349,7 @@ No threat named, so the build itself, in the order that wins more. Cheat Death b
 **"Seven, 22 minutes, I get stunned out of my ult every time."**
 > Reactive Barrier, Indomitable, Spirit Burn. The barrier upgrades into Indomitable, which takes the first stun off by itself. Ult after you've seen one stun used.
 
-One type of threat. The author prefers Unstoppable, the numbers prefer Indomitable. With two or more ways to stop the ult, Unstoppable instead, pressed first.
+One type of threat. The author prefers Unstoppable, the numbers prefer Indomitable, also against many stuns. Unstoppable instead, pressed first, only if you play around your ult or if it is Dynamo's black hole, which Indomitable does not stop.
 
 **"Seven, 16 minutes, Victor and Abrams are unkillable."**
 > Healbane, Spirit Burn, Escalating Exposure. Healbane is cheap and works from any shock. Spirit Burn cuts most of the healing on whoever you keep shocking.
