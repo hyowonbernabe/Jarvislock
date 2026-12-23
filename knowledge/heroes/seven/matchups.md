@@ -14,8 +14,8 @@
 - **Nobody hard counters Seven.** The worst true matchup, Sinclair, costs about 1.4 points and you still win 59% of those games.
 - The games you lose are against heroes strong for everyone: Paige, Graves, Rat King, and the one who hunts you, Haze.
 - Your true best enemy is McGinnis (+1.1): everything she builds stands still in a pile.
-- **They fade in long games:** Rat King, Danny, Solomon, Bebop, Violet, Warden, Graves and Paige. Survive their early push. **They grow in long games:** Wraith, Kelvin, Mina, Rem, Victor, Vyper, Sinclair, Pocket and Billy. Finish those. (stats, each hero's own win rate by match length, 2026-12-01 to 12-21. It is not measured against Seven only)
-- You fade too: 60% wins at 25 to 35 minutes, 53% past 45. So with a lead, end the game against anyone.
+- **They fade in long games:** Rat King, Danny, Solomon, Bebop, Violet, Warden, Graves and Paige. Survive their early push. **They grow in long games:** Wraith, Kelvin, Mina, Rem, Victor, Vyper, Sinclair, Pocket and Billy. Finish those. (stats, each hero's own win rate by match length, 2026-12-01 to 12-21. It is not measured against Seven only, and it looks steeper than it is, because teams that are ahead end early)
+- **You lose only a little with time:** Sevens still playing at minute 30 win 55.6%, at 45 53.0%, other heroes 49.7%. (stats, one day, 2026-12-10) With a lead, end the game. Even or behind: no hurry, you still win more than half.
 
 ## Table
 
@@ -53,7 +53,7 @@
 | Wraith | 58.6% | -1.2 | 58.4% | -1.4 | Good, counters you a bit | Hard | Yes | Slightly bad for you, end it early |
 | Yamato | 58.9% | +0.1 | 59.0% | +0.2 | Good | Hard | No | Wait out the shadow form |
 | Sinclair | 59.0% | -1.4 | 59.0% | -1.4 | Good, counters you a bit | Good | No | They will steal your Storm Cloud |
-| Silver | 59.4% | +0.5 | 59.5% | +0.5 | Good | Fine | Only late | Mark the leap, walk from the wolf |
+| Silver | 59.4% | +0.5 | 59.5% | +0.5 | Good | Fine | Only late | Mark the leap, save Surge for the wolf |
 | Holliday | 59.4% | -0.1 | 59.2% | -0.3 | Good | Fine | Yes | Wait for the lasso |
 | Paradox | 59.7% | -0.1 | 59.7% | -0.1 | Good | Hard | Not sure | Ult after the swap |
 | Shiv | 59.8% | +0.3 | 60.1% | +0.6 | Good | Good | No | Keep your health up and he does nothing |
@@ -107,7 +107,7 @@ Mostly for the ult and for farming.
 - **Stops your ult?** Yes: his ult stuns 1.6s, his charge stuns against walls.
 - **Why:** He heals from being hit, charges you into walls and jumps on you from far away while you float.
 - **Do:** Fight away from walls. Ult after his leap (215s). If he charges, sidestep and mark him: he will stand in the middle of your team when it pops.
-- **Buy:** Rebuttal in lane if you can parry, Reactive Barrier. Healbane, then Spirit Burn. Escalating Exposure.
+- **Buy:** Rebuttal in lane if you can parry, Reactive Barrier. Healbane, then Spirit Burn. Escalating Exposure late.
 - **Fight when:** the charge missed (33s).
 - **Leave when:** your back is to a wall.
 
@@ -307,7 +307,7 @@ Mostly for the ult and for farming.
 
 53.4% win (-0.4), lane 53.3% (-0.5). Uphill. Finish her from far away.
 
-- **Power Surge:** Fine. A slow gun and a big body. Shoot her from 20m, she needs to come close. Stop when she is low and you are full: that is when she swaps. After a maxed swap leave her alone for 8 seconds, your shocks do half.
+- **Power Surge:** Fine. A slow gun and a big body. Shoot her from 20m, she needs to come close. When she is low, finish her from there. Never within 6m of her then, that is where she swaps. After a maxed swap leave her alone for 8 seconds, your shocks do half.
 - **Stops your ult?** No, but her upgraded swap silences everyone within 25m for 3s, which stops you from starting it.
 - **Why:** She drains you to heal and swaps health bars when she is nearly dead. If you ult her at close range at full health, she takes your health.
 - **Do:** Mark her as she walks in for the swap. Ult from more than 25m, or 28m if her drain is already on you. Break sight during the drain.
@@ -431,7 +431,7 @@ Mostly for the ult and for farming.
 - **Stops your ult?** Maybe: the banner slam knocks people up for about 1.2s.
 - **Why:** He wins early and with his team around the banner. His armour bounces bullets back but not your shocks, ball or cloud.
 - **Do:** Give up space while the banner stands (12 to 17s), then fight. He is best before 25 minutes, you are best after. Ball and cloud into the group under the banner from outside its 20m.
-- **Buy:** Battle Vest in lane, since his grenade counts as gun damage. Escalating Exposure for his big health.
+- **Buy:** Battle Vest in lane, since his grenade counts as gun damage. Escalating Exposure late, for his big health.
 - **Fight when:** the banner has just ended (180s cooldown).
 - **Leave when:** the banner goes up and your team is not all there.
 
@@ -461,12 +461,12 @@ Mostly for the ult and for farming.
 
 ### Silver
 
-59.4% win (+0.5), lane 59.5% (+0.5). Good. Mark the leap, walk from the wolf.
+59.4% win (+0.5), lane 59.5% (+0.5). Good. Mark the leap, save Surge for the wolf.
 
-- **Power Surge:** Fine. Good target outside the wolf: slow and big. As a wolf she resists 15% more once upgraded, but heads count 20% more. Her tail takes your gun away for 2 to 3.5s within 10m. Use the Surge speed to stay 20m away, then turn.
+- **Power Surge:** Fine. Good target outside the wolf: slow and big. As a wolf she resists 15% more once upgraded, but heads count 20% more. Her tail takes your gun away for 2 to 3.5s within 10m. Use the Surge speed to stay 20m away, then turn. Once she has her speed upgrade she is faster than that, so stay with your team.
 - **Stops your ult?** Only late: in wolf form her maxed Crushing Leap stuns for 1.2s. The bola does not stop it.
 - **Why:** Wolf form lasts 15s and longer while she hits you. Otherwise she is slow with 2 stamina.
-- **Do:** Static Charge when she kicks in. Walk away from the wolf for 15s, shoot again after. Ult the team around her, not the wolf.
+- **Do:** Static Charge when she kicks in. Keep Power Surge for the wolf and use its speed to stay 20m away. Without Surge, or once her own speed upgrade is in, you cannot outrun her: stay with your team and stun her as she comes in. Ult the team around her, not the wolf.
 - **Buy:** Battle Vest in lane. Healbane. Bullet Resilience if she is fed.
 - **Fight when:** she has just turned back from the wolf (60s).
 - **Leave when:** she turns wolf within 15m.
@@ -527,7 +527,7 @@ Mostly for the ult and for farming.
 - **Stops your ult?** Yes: when he dies he revives and stuns for 1.5s in 18m (3s maxed).
 - **Why:** He heals through your damage and gets stronger with time, like you. Killing him near you ends your ult.
 - **Do:** Ult from the far edge: your cloud reaches 30 to 40m around you, his aura 8m. When he falls, move 18m away and be ready for the second life. Kill others first.
-- **Buy:** Healbane early, Spirit Burn by the middle. Escalating Exposure. Spirit Resilience (only with a second spirit hero on their team).
+- **Buy:** Healbane early, Spirit Burn by the middle. Escalating Exposure late. Spirit Resilience (only with a second spirit hero on their team).
 - **Fight when:** his revive is on cooldown (240s, 145s maxed).
 - **Leave when:** he walks at you with his aura on and full health.
 

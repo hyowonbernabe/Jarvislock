@@ -9,7 +9,7 @@ Written for the **Power Surge carry**: you shoot people while Power Surge runs. 
 3. **Mid:** walk into fights with the stun already ticking on somebody and Power Surge just pressed. Slide, shoot, stay near 20m.
 4. **Your gun with Power Surge is the plan. The ult is the bonus** for a base, an objective or a clumped team.
 5. **You are slow and have no escape skill.** The stun and Power Surge speed are your escape. Never spend both.
-6. **You peak at 25 to 35 minutes:** 60% wins in games that end there, 53% past 45 (stats, our own count by match length, 2026-12-01 to 12-21). Use the lead, do not sit on it.
+6. **You lose only a little with time:** Sevens still playing at minute 25 win 56%, at 45 53%, others about 50% (stats, one day, 2026-12-10). Ahead: use the lead, do not sit on it. Even or behind: no hurry, never force a bad fight because of the clock.
 
 ## What stronger players do differently
 
@@ -66,7 +66,7 @@ This is what the style is about. Numbers behind it: [abilities.md](abilities.md#
 - They all hide: take the wave, the camp or the tower. They gave you the map.
 - They turn on you together: if their stuns are used, this is the moment for a low ult behind a wall edge. If not, leave.
 
-**The rhythm.** Once Power Surge is maxed (about 6,000 souls) it lasts 20 seconds and is back after 32. The stun with one upgrade is back after 22. So a second stun is ready as Surge runs out: use it to leave, or to hold them for your team. Then farm for ten seconds and go again. Before the last upgrade Surge lasts only 10 seconds: fight for those 10, then leave.
+**The rhythm.** Once Power Surge is maxed (about 9,000 souls on the scoreboard, 6,600 if you rush it) it lasts 20 seconds and is back after 32. The stun with one upgrade is back after 22. So a second stun is ready as Surge runs out: use it to leave, or to hold them for your team. Then farm for ten seconds and go again. Before the last upgrade Surge lasts only 10 seconds: fight for those 10, then leave.
 
 ## What the ult is for in this style
 

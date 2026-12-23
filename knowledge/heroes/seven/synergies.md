@@ -76,7 +76,7 @@ For a **ball or ult player** the best are the ones who block the way out: Dynamo
 - **With another farmer** (Haze, Wraith, Infernus, Mina): take opposite sides. Two heroes at one wave get 54% each.
 - **With a diver** (Drifter, Billy, Lash, Abrams): follow three seconds behind, that is exactly your charge time.
 - **With a healer** (Kelvin, Ivy, Nurse Harrow, Paige): you can delay Infuser and buy damage or Indomitable first.
-- **With no front line:** you are the one they jump on. Reactive Barrier and Indomitable before Escalating Exposure is not a waste.
+- **With no front line:** you are the one they jump on. Reactive Barrier and Indomitable before Spirit Burn is not a waste.
 - **One item per team:** Mystic Vulnerability from two people does not add up. Healbane does, with less each time. Ask who has what.
 
 ## Sources

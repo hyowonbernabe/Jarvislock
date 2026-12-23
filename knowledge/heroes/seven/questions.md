@@ -10,27 +10,27 @@
 ## Buying: the normal game
 
 **What do I buy first?**
-> Extra Regen, Enchanter's Emblem, Opening Rounds. That keeps you in lane, covers you against spirit, and gives your gun some bite. If both of them shoot, take Battle Vest instead of the Emblem.
+> Monster Rounds, Enchanter's Emblem, Mystic Expansion. Faster farm, the best lane defence you have, and a wider stun. If both of them shoot, take Battle Vest instead of the Emblem.
 
 From: builds.md, buy order by souls
 
 **Lane is over, what now?**
-> Mystic Expansion, Healbane, Duration Extender. Put the first one on Static Charge and the last one on Power Surge. All three are cheap and good at once.
+> Healbane, Mystic Slow, Duration Extender. Your shocks put the first two on everyone they touch. Put Duration Extender on Power Surge. If you don't have Mystic Expansion yet, buy that first and put it on Static Charge.
 
 From: builds.md, buy order by souls
 
 **I have the cheap stuff, what is the next big step?**
-> Superior Duration, Greater Expansion, Spirit Lifesteal. The first two upgrade what you own, so you pay less, and they make everything longer and wider. After that Escalating Exposure. If Duration Extender or Mystic Vulnerability is still missing, buy that first.
+> Superior Duration, Greater Expansion, Spirit Lifesteal. The first two upgrade what you own, so you pay less, and they make everything longer and wider. After that save up for Spirit Burn.
 
 From: builds.md, buy order by souls
 
 **I have six thousand souls, nobody is a problem.**
-> Spirit Lifesteal, Escalating Exposure, Indomitable. Lifesteal is cheap and gives you a lot of base health. Exposure upgrades Mystic Vulnerability and is your biggest jump in damage. Then the item that takes the first stun off you.
+> Spirit Burn, Indomitable, Lightning Scroll. Whoever takes your shocks for five seconds burns and heals much less. Then the item that takes the first stun off you. If Greater Expansion or Spirit Lifesteal is still missing, buy that first.
 
 From: builds.md, buy order by souls
 
 **What do I finish with?**
-> Spirit Burn, Lightning Scroll, Boundless Spirit. Spirit Burn cuts their healing, and Lightning Scroll upgrades Mystic Slow. If you hardly ever ult, take Boundless before the Scroll, it makes every shock stronger.
+> Lightning Scroll, Boundless Spirit, Escalating Exposure. The Scroll upgrades Mystic Slow, and Exposure upgrades Mystic Vulnerability. If you hardly ever ult, take Boundless before the Scroll, it makes every shock stronger.
 
 From: builds.md, buy order by souls
 
@@ -55,7 +55,7 @@ From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
 **What do I skip in my build?**
-> Fleetfoot, unless you slide and shoot all the time. Cultist Sacrifice, unless you get it before ten minutes. And Refresher. Buy Greater Expansion earlier than the page shows it.
+> Extra Regen, Opening Rounds and Refresher. Also Cultist Sacrifice, unless you get it before ten minutes, and Fleetfoot, unless you slide and shoot all the time. Buy Greater Expansion and Spirit Burn earlier than the page shows them.
 
 From: builds.md, buy order by souls
 
@@ -70,7 +70,7 @@ From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
 **Should I buy more gun items, my aim is good?**
-> No, not before the very end. Good aim already gives you the gun damage for free, and spirit makes the shocks, the stun and the ball stronger too. As your last item Mercurial Magnum is fine instead of Boundless Spirit.
+> No. Good aim already gives you the gun damage for free, and spirit makes the shocks, the stun and the ball stronger too. If you want one anyway, take Mercurial Magnum as your very last item.
 
 From: abilities.md, gun or shock
 
@@ -85,22 +85,22 @@ From: abilities.md, how long it is up
 From: builds.md, Indomitable or Unstoppable
 
 **Unstoppable, Infuser or Spiritual Overflow first?**
-> Indomitable, then Spirit Burn. Infuser comes last, it upgrades your Spirit Lifesteal and needs no new slot. Take it sooner only if plain damage keeps killing you, and leave Spiritual Overflow out.
+> None of them first. Spirit Burn, then Indomitable. Infuser only if plain damage keeps killing you, it upgrades your Spirit Lifesteal and needs no new slot. Leave Spiritual Overflow out.
 
 From: builds.md, which big item first
 
 **What is a cheap item that is always fine?**
-> Mystic Slow. It tests best of everything on Seven, everyone you shock gets slower, and it becomes the Lightning Scroll in your build.
+> Mystic Slow. It tests best of everything on Seven, everyone you shock gets slower, and it becomes the Lightning Scroll in your build. It is outside your build on its own.
 
 From: builds.md, worth leaving the build for
 
 **I'm full, what do I sell?**
-> Extra Regen first, then Battle Vest, then Opening Rounds. After that Cultist, if you still have it, then Enchanter's Emblem once you own Indomitable. Keep Superior Duration, Greater Expansion and Escalating Exposure to the end.
+> Monster Rounds or Extra Regen first, then Battle Vest, then Opening Rounds. After that Cultist, if you have it, then Enchanter's Emblem once you own Indomitable. Keep Superior Duration, Greater Expansion and Spirit Burn to the end.
 
 From: builds.md, what to sell
 
 **I'm way ahead, what do I buy?**
-> Escalating Exposure, Indomitable, Spirit Burn. Exposure upgrades Mystic Vulnerability. Damage early while it counts most, then make sure one stun can't throw the game.
+> Superior Duration, Spirit Burn, Indomitable. Get the big damage early while it counts most, then make sure one stun can't throw the game.
 
 From: builds.md, when you are ahead
 
@@ -132,7 +132,7 @@ From: builds.md, spirit users or stuns
 From: matchups.md, Lash and Dynamo
 
 **Haze keeps killing me.**
-> Reactive Barrier, Indomitable, Escalating Exposure. The barrier saves you when she sleeps you and upgrades into Indomitable, which wakes you up. Exposure upgrades Mystic Vulnerability. Stop farming alone when you can't see her.
+> Reactive Barrier, Indomitable, Spirit Burn. The barrier saves you when she sleeps you and upgrades into Indomitable, which wakes you up. Stop farming alone when you can't see her.
 
 From: matchups.md, Haze
 
@@ -152,12 +152,12 @@ From: abilities.md, Storm Cloud
 From: matchups.md, Infernus
 
 **They heal too much.**
-> Healbane, Spirit Burn, Escalating Exposure. Healbane is cheap and every shock puts it on. Spirit Burn cuts most of the healing. Exposure upgrades Mystic Vulnerability and comes last here.
+> Healbane, Spirit Burn, Indomitable. Healbane is cheap and every shock puts it on. Spirit Burn cuts most of the healing on top. Keep both to the end of the game.
 
 From: builds.md, swap table
 
 **Their tank just walks through me.**
-> Healbane, Escalating Exposure, Spirit Burn. Exposure upgrades Mystic Vulnerability, and every hit makes the next one stronger. If the tank heals a lot, take Spirit Burn before Exposure.
+> Healbane, Spirit Burn, Boundless Spirit. The burn hurts and stops most of their healing, and Boundless makes every shock stronger. If stuns stop you, Indomitable goes before Boundless. Escalating Exposure is a late buy, even against tanks.
 
 From: builds.md, swap table
 
@@ -194,7 +194,7 @@ From: builds.md, spirit users or stuns
 ## Abilities
 
 **What do I level first?**
-> Max Power Surge. Then one point each in the stun and the ball, then max the stun, then the ult. That is the order in your build, and it is fine as it is.
+> Two upgrades in Power Surge, then one cheap upgrade each in the stun, the ball and the ult. After that the last Power Surge upgrade, then max the stun. Your build maxes Power Surge first, and that is also fine if you mostly farm.
 
 From: abilities.md, skill order
 
@@ -316,7 +316,7 @@ From: playing.md, mid game
 From: playing.md, mid game
 
 **We are ahead at thirty minutes, now what?**
-> End it. You are strongest from twenty-five to thirty-five minutes and get worse after. Group, take the Mid Boss or push the base.
+> End it. You are ahead now, and you only get a little weaker later. Group, take the Mid Boss or push the base, but don't force a bad fight.
 
 From: playing.md, late game
 

@@ -6,7 +6,7 @@
 - **Crowd control:** Static Charge: 3.5s warning, then a 0.9s stun (2s maxed) in 5m (12m upgraded). Lightning Ball slows by 28% once upgraded.
 - **Healing:** None of his own. Late he heals a lot in his ult with Infuser.
 - **Escape:** No escape skill. Power Surge gives 3m of speed once upgraded, and the stun keeps people off. 695 health at the start.
-- **Dangerous when:** Your team stands together in the open. From about 24 minutes with Escalating Exposure. Strongest in games that end at 25 to 35 minutes.
+- **Dangerous when:** Your team stands together in the open. From about 21 minutes with Spirit Burn or Escalating Exposure. He stays above average to the end.
 - **Weak to:** Walls (the ult needs to see you), any stun or lift during the ult, being hunted alone in the jungle, and weak damage in lane.
 - **Buy against them:** Spirit Resilience (30% spirit resist), Reactive Barrier (325 barrier when stunned), Dispel Magic (takes the charge off before it stuns), Knockdown (stuns him out of the ult from 45m), Healbane or Toxic Bullets late against Infuser.
 - **Do not:** Stand next to friends or troopers while Power Surge is on, keep the charge on you in a group, or fight under the cloud. Walk behind a wall, or stay past 30m. Silence does not stop an ult that is already running.
@@ -37,10 +37,10 @@
 
 For the Power Surge carry:
 
-- **Buy** (BurgerCat's | Electricity Storm, with small changes): Extra Regen, Enchanter's Emblem or Battle Vest, Opening Rounds, Mystic Expansion, Healbane, Duration Extender, Mystic Vulnerability, Superior Duration, Greater Expansion, Spirit Lifesteal, Escalating Exposure, Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser.
-- **Optional:** Fleetfoot if you slide and shoot all the time. **Skip:** Surge of Power (below average even for shooters), magazines, Spiritual Overflow, Refresher.
+- **Buy** (BurgerCat's | Electricity Storm, with changes from tests): Monster Rounds, Enchanter's Emblem or Battle Vest, Mystic Expansion, Healbane, Mystic Slow, Duration Extender, Superior Duration, Greater Expansion, Spirit Lifesteal, Spirit Burn, Indomitable, Lightning Scroll, Boundless Spirit, Escalating Exposure, Transcendent Cooldown. Infuser only if plain damage kills you. Step by step: [best-build.md](best-build.md).
+- **Optional:** Fleetfoot if you slide and shoot all the time. **Skip:** Extra Regen, Opening Rounds, Surge of Power (below average even for shooters), magazines, Spiritual Overflow, Refresher.
 - **Anti stun item:** Indomitable, however many stuns they have. Unstoppable only for ult play or against Dynamo's hole.
-- **Level:** max Power Surge, then one point each in Static Charge and Lightning Ball, then max Static Charge, then Storm Cloud, ball last.
+- **Level:** two upgrades in Power Surge, then one cheap upgrade each in Static Charge, Lightning Ball and Storm Cloud, then the last Power Surge upgrade, then max Static Charge, then Storm Cloud, ball last. The order in the build, Power Surge maxed first, is also fine.
 - **Fight:** Static Charge on the one in the middle, wait a second, Power Surge, slide out and shoot from 15 to 20m. Heads while your aim is steady, bodies in a big pile.
 - **Slide while you shoot:** it uses no ammo.
 - **Ult:** as Power Surge ends, or for a base, the Rift or the Mid Boss. Three or more in the open with their stuns used: at once if the ult is maxed or your shots are not landing. Against one or two, shoot. You cannot shoot during it.
@@ -66,7 +66,7 @@ Base: 695 health (+43 per boon), 6.7m speed, 11.23 bullet damage in bursts of 3,
 - **Shocks through a group.** Each burst hits one person with bullets and shocks up to four more around them.
 - **Stun in the middle.** One marked tank walking into his own team stuns everyone.
 - **One ult they cannot leave,** at a Rift, a Mid Boss or a base.
-- **Time, up to a point.** Wins peak in games of 25 to 35 minutes (60%) and fall to 53% past 45 (stats, our own count by match length, 2026-12-01 to 12-21).
+- **Time, a little.** Sevens who are still playing at minute 25 win 56%, at 35 54.5%, at 45 53%. Other heroes stay near 50%. (stats, one day, 2026-12-10) So he gets weaker slowly, but is ahead of the average all game.
 
 ## How to beat them
 

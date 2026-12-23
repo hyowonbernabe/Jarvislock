@@ -132,7 +132,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 
 | What you add | One enemy | Three together | In matches |
 |---|---|---|---|
-| Escalating Exposure, full | +26% | +47% | core. About 12s of hits on one person for all 12 stacks |
+| Escalating Exposure, full | +26% | +47% | good late, but behind Spirit Burn. About 12s of hits on one person for all 12 stacks |
 | Boundless Spirit | +15% | +29% | good late |
 | Improved Spirit | +6% | +11% | good, cheap, and a step to Boundless |
 | Surge of Power (28 spirit on it, 20% fire rate for the first 8 seconds of every Surge) | +18% | +27% | only early, see [builds.md](builds.md#surge-of-power-fleetfoot-and-the-other-surge-items) |
@@ -308,7 +308,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 | Superior or Transcendent Cooldown | yes, 25.6s or 24s cooldown | yes | yes | yes |
 | Mystic Slow | yes: everyone shocked is 24% slower for 2s, easier to hit | | | |
 | Healbane | yes, on everyone shocked | | yes | yes |
-| Spirit Burn | yes, from about 100 spirit: 5 seconds of hits reach the 500 damage it needs (simple math) | | almost, maxed | yes |
+| Spirit Burn | yes: the people next to your target reach the 500 damage in 5 seconds first, the target itself only if nearly every burst lands or with the stun on top (simple math) | | almost, maxed | yes |
 | Suppressor | yes, everyone shocked shoots 28% slower | | yes | yes |
 | Infuser | yes: 7s of 75% spirit healing while you shoot into a group | | | yes, to full health |
 | Lightning Scroll | only the slow it keeps from Mystic Slow | no | no | **yes, a stun** |
@@ -326,28 +326,31 @@ Unlocks are free and arrive at 0, 500, 1,400 and 3,200 souls **earned**. Every o
 
 ### Power Surge carry (main style)
 
-**BurgerCat's order, the one to follow:** unlock Power Surge, Lightning Ball, Static Charge, Storm Cloud. Then Power Surge T1, T2, T3, Static Charge T1, Lightning Ball T1, Static Charge T2, T3, Storm Cloud T1, T2, T3, Lightning Ball T2, T3.
+**The order to follow:** Power Surge, Power Surge T1, Static Charge, Lightning Ball, Power Surge T2, Static Charge T1, Storm Cloud, Lightning Ball T1, Storm Cloud T1, Power Surge T3, Static Charge T2, T3, Storm Cloud T2, T3, Lightning Ball T2, T3.
+
+**Also fine, the order in BurgerCat's build:** Power Surge T1, T2, T3 straight away, then Static Charge T1 and Lightning Ball T1, then the same as above.
 
 When each one is ready, if you put every point there (simple math from the level table):
 
-| Upgrade | Souls earned |
-|---|---|
-| Power Surge T1 | 200 |
-| Power Surge T2 | 2,000 |
-| Power Surge T3 | 6,000 |
-| Static Charge T1 | 6,800 |
-| Lightning Ball T1 | 7,600 |
-| Static Charge T2 | 9,200 |
-| Static Charge T3 | 13,800 |
-| Storm Cloud T1 | 14,900 |
-| Storm Cloud T2 | 17,400 |
-| Storm Cloud T3 | 26,900 |
-| Lightning Ball T2, T3 | 32,100 and 48,600 |
+| Upgrade | Souls earned, our order | BurgerCat's order |
+|---|---|---|
+| Power Surge T1 | 200 | 200 |
+| Power Surge T2 | 2,000 | 2,000 |
+| Static Charge T1 | 2,600 | 6,800 |
+| Lightning Ball T1 | 3,900 | 7,600 |
+| Storm Cloud T1 | 4,600 | 14,900 |
+| Power Surge T3 | 8,400 | 6,000 |
+| Static Charge T2 | 10,100 | 9,200 |
+| Static Charge T3 | 14,900 | 13,800 |
+| Storm Cloud T2 | 17,400 | 17,400 |
+| Storm Cloud T3 | 26,900 | 26,900 |
+| Lightning Ball T2, T3 | 32,100 and 48,600 | the same |
 
-- **The order is at least as good as any other.** Players who finish Power Surge first and the stun second win 59.3%, ball second 58.6%, ult second 58.4%. (stats, our own count)
-- **Power Surge T3 as early as you can (6,000 souls).** It doubles the time you can shoot with shocks and adds the resist loss. This is the first big jump of this style.
-- **One early point elsewhere?** Of the players who finish Power Surge first, those with only Lightning Ball T1 before it win 59.9%, with neither 58.4%, with only Static Charge T1 58.1%, with both 57.8%. (stats, 2026-12) The gaps are small and different players choose different orders. So follow the order in the build. If you want one early point, take the ball. The early stun is only for lanes where divers keep jumping on you. (judgment)
-- **Static Charge second, not the ball or the ult.** The 2 second stun gives you four still bursts, and it is your only safety. (judgment)
+- **Why the three cheap upgrades first:** they cost one point each, Power Surge T3 costs five. For three points you get the stun twice as often, a second ball and a safer ult.
+- **Proof:** compared at the same souls after minute 14, when both orders own Power Surge T3. For all players the two are level (0.4 points ahead, noise 0.3). In high rank ours is 2.7 ahead (noise 1.3). (stats, our own count)
+- **When to rush Power Surge T3 instead:** nobody hunts you and you mostly want to farm. It comes 2,400 souls sooner, doubles the time you can shoot with shocks and adds the resist loss. (judgment)
+- **Not the middle way.** Stun and ball upgraded first but not the ult tests 2 to 4 points worse than all three. (stats, our own count)
+- **Static Charge second, not the ball or the ult.** Players who max Power Surge first and the stun second win 59.3%, ball second 58.6%, ult second 58.4%. (stats, our own count) The 2 second stun gives you four still bursts, and it is your only safety. (judgment)
 
 ### Ball style
 
