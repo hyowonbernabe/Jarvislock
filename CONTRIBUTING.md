@@ -27,7 +27,11 @@ A few rules that save time:
 
 ## Change the code
 
-The tools use Python's standard library only. Please keep it that way. Anything that reads game memory, plays for the user or shows information a spectator could not see will not be accepted.
+The tools use Python's standard library only. Please keep it that way. The one key in `.claude/skills/jarvislock/` may use what its first lines list, and nothing more. Anything that reads game memory, plays for the user or shows information a spectator could not see will not be accepted.
+
+## Push to main
+
+Everything on `main` is live, so it has to say how current it is. Run `python tools/stamp.py` first. It checks Valve's news for patch notes we have not covered yet, then writes the "Last updated" line in `README.md` and `CLAUDE.md`. GitHub fails the push check when that line is old.
 
 ## Change the pictures
 

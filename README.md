@@ -11,7 +11,7 @@
 **Last updated: 24 December 2026.** Based on Deadlock's patch notes up to **22 December 2026** ([The Broker arrives for the holidays](knowledge/patches/2026-12-22.md)). Last balance patch: 30 November 2026. Win rates: 1 December 2026 to 21 December 2026.
 <!-- /stamp -->
 
-[Set it up](#set-it-up-yourself) | [Use it in a match](#use-it-in-a-match) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
+[Set it up](#set-it-up-yourself) | [Use it in a match](#use-it-in-a-match) | [The one key](#the-one-key) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
 
 > [!NOTE]
 > This is a fan project. It is not affiliated with or endorsed by Valve or Anthropic. Deadlock and its names belong to Valve.
@@ -68,7 +68,7 @@ It can still be wrong. If an answer looks off, ask "where did you get that?" and
 3. **It looks things up** in the notes on your hero, the enemies and the items.
 4. **It answers.** In the same conversation it remembers both teams and what you own.
 
-There is no server and nothing else to install or pay for. It is a folder of text files and Claude.
+There is no server and nothing else to pay for. It is a folder of text files and Claude. Only [the one key](#the-one-key) needs a small extra tool, and you can leave it out.
 
 ## Set it up yourself
 
@@ -159,7 +159,62 @@ The first start asks you to log in and to trust the folder. New to terminals? Re
    | `how do I beat lash` | What to do first, then detail if it matters |
    | `what does dynamo's ult do` | A straight answer with the current numbers |
 
-Put Claude on a second screen if you have one. With one screen you need to switch windows. You can also type from your phone: enter `/remote-control` in the session, then open it in the Claude app. This is [a Claude Code feature](https://code.claude.com/docs/en/remote-control), and your computer has to stay on.
+On Windows, [the one key](#the-one-key) reaches the coach without leaving the game. You can also type from your phone: enter `/remote-control` in the session, then open it in the Claude app. This is [a Claude Code feature](https://code.claude.com/docs/en/remote-control), and your computer has to stay on.
+
+## The one key
+
+On Windows you never have to leave the game. One key does it all, and the answer is spoken.
+
+| You do | What happens |
+|---|---|
+| Tap **F8** | A small text box opens over the game. Enter sends, Escape closes |
+| Hold **F8** and talk | It listens for as long as you hold the key, then sends what you said |
+| Press **F8** while it speaks | It goes quiet |
+
+With live match facts switched on (step 3), it also knows both teams, everyone's items and your souls, so "what next" is enough.
+
+### Set it up, once
+
+1. **Install uv**, a small free tool that fetches the parts the key needs. Open PowerShell, paste this, then restart the Claude app:
+
+   ```powershell
+   winget install --id astral-sh.uv -e
+   ```
+
+2. **Set Deadlock to borderless window** in its video settings. Windows cannot show anything over a true full screen game.
+3. **Switch on live match facts.** In Steam, right-click Deadlock, choose **Properties**, and type `-condebug` under **Launch Options**. Deadlock then writes a plain text log, which is how JarvisLock learns which match you are in. Everything else works without this.
+
+### Every match
+
+1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A note at the left edge of the screen says **Ready**.
+2. Play. When your match is found, the coach reads up on all twelve heroes and tells you who to watch.
+3. Send `/jarvis` again to stop.
+
+<details>
+<summary><b>Change the key, the microphone or the voice</b></summary>
+
+Make a file `knowledge/me/helper.json`. Everything in it is optional:
+
+```json
+{ "key": "F9", "mic": "Headset", "voice": "Microsoft Zira Desktop", "speed": 2 }
+```
+
+- `key`: F1 to F24, a letter, a digit, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. The game no longer sees that key while JarvisLock runs, so pick one you do not use.
+- `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the note on screen lists the names.
+- `voice`: a voice from **Settings > Time & language > Speech**.
+- `speed`: from -10 to 10. Normal is 1.
+
+</details>
+
+<details>
+<summary><b>What it listens to, and what leaves your computer</b></summary>
+
+- The microphone is on only while you hold the key. Speech becomes text on your own computer, and the recording is deleted straight away. The text goes to Claude as your question.
+- Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). JarvisLock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list.
+- The facts are about half a minute old. Some matches have no broadcast, and then you tell it the teams yourself.
+- It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log.
+
+</details>
 
 ## Make it yours
 
@@ -240,21 +295,21 @@ If Deadlock is installed, the script also reads the game's English text files fr
 | Ask about heroes, items, rules and patches | **Works** |
 | Remember both teams and your items during a conversation | **Works** |
 | Refresh the numbers after a patch | **Works** |
-| One key that reaches the coach while the game is in front | Planned |
-| Ask with your microphone, hear the answer | Planned |
-| Cut a spoken answer short | Planned |
-| Fill in both teams from public spectator data | Planned, if it proves possible |
-| A panel that shows the current match | Planned |
+| One key for typing and talking while the game is in front | **New**, Windows only |
+| Spoken answers, cut short with the same key | **New**, Windows only |
+| Both teams, items and souls filled in from the public broadcast | **New**, needs `-condebug` |
+| A panel in Claude that shows what the coach knows about the match | **New**, opens with `/jarvis` |
 
-Planned means not built. There is no date for any of it.
+New means tested on one computer. Tell us when it does not work on yours.
 
-The Claude desktop app has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock, and we have not tested it with a game running.
+The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It listens all the time instead of only while you hold a key.
 
 ## Fair play
 
 - It never reads or changes the game's memory, and it never touches the running game.
 - It never clicks, aims, moves or buys. You play.
-- It knows what you tell it, plus public statistics about past matches. If live match data is added later, it will only be what any spectator can see.
+- It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard: heroes, items, souls, levels, kills and deaths. Enemy positions, health, cooldowns and unspent souls are never passed on.
+- The key only starts and stops JarvisLock's own microphone and text box. It sends nothing to the game.
 - `tools/refresh.py` can read text files from your Deadlock folder, as described above. It changes nothing there.
 
 We cannot speak for Valve. If a tournament or league has rules about outside help, ask before you use this.
@@ -266,6 +321,8 @@ Wrong advice is the most useful thing to report. [Open an issue](https://github.
 ## Credits
 
 - **[deadlock-api.com](https://deadlock-api.com)** supplies the match statistics, community builds, and hero and item data. It is run by the community, not by Valve. None of this would work without it.
+- **[DeadlockScout](https://github.com/sputhuffup-debug/DeadlockScout)** (BSD licence) showed which lines in Deadlock's log name the match.
+- **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** (MIT licence) turns speech into text on your computer.
 - **Valve** makes Deadlock and writes the patch notes the advice is based on.
 - **Players** who wrote the guides and builds we learned from are named in the Sources section of the pages that use them.
 - **[Claude Code](https://code.claude.com/docs/en/overview)** by Anthropic runs the coach, and was used to write much of this project.
