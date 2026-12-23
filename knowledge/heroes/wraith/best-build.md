@@ -133,7 +133,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Why here:** Clears waves and camps, and with Swift Striker it brings orange to 4,800, which jumps weapon damage from 12% to 46%. Cores that end up with both Tesla Bullets and Spirit Rend win 3 to 4 points more often than cores with only one of them, on the main build 5 to 6.
 - **Why now:** Not first. Bought at minute 9 to 13 in place of Fortitude it does 3 to 5 points worse, on the main build 7 worse at minute 11 to 13. Surge of Power before it is 1.6 better, on the main build 3.2.
 - **Skip when:** Never for good. If they hold you all the time, Dispel Magic goes before it.
-- **Instead:** Dispel Magic when they hold you. If you are far behind, Tesla Bullets goes first, see the routes.
+- **Instead:** Dispel Magic when they hold you. If you are far behind, Tesla Bullets goes before it, see the routes.
 - **Sell it:** Never.
 
 #### 11. Swift Striker
@@ -148,7 +148,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 #### 12. Cheat Death
 - **Facts:** 6,400 souls, total 23,200 at about minute 24, green, 9 slots used. Green now 11,200: +50% base health. Does not grow into anything.
 - **What:** Once every 105 seconds, when you should die, you cannot die for 4.5 seconds, and bad effects come off, except stuns. 200 health and 15% bullet resist. While it runs you deal and heal 60% less.
-- **Why here:** The clearest result of all Wraith tests. As first big item it beats Mercurial Magnum by 7 points at the same souls, 14 in high rank, 11 for players of this core. It gives you the one thing the hero lacks: the seconds Project Mind needs to go off. Press it at once: only a new stun, sleep or root still stops you.
+- **Why here:** The clearest result of all Wraith tests. As first big item it beats Mercurial Magnum by 7 points at the same souls, 14 in high rank, 11 for players of this core. It gives you the one thing the hero lacks: the seconds Project Mind needs to go off. It has no button. When it saves you, press Project Mind at once: only a new stun, sleep or root still stops you.
 - **Why now:** Its value is highest between 10 and 30 minutes (+3.4 and +2.7) and drops after that.
 - **Skip when:** Victor is on the other team.
 - **Instead:** Silencer or Spiritual Overflow. Both also beat Mercurial Magnum as first big item, by 2 to 4 points.
@@ -176,8 +176,8 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 
 #### 15. Spellslinger
 - **Facts:** 6,400 souls, total 32,800 at about minute 31, orange, 11 slots used. Orange now 15,200: +74% weapon damage. Does not grow into anything.
-- **What:** Every ability or item you use gives 11% fire rate and faster reloads for 18 seconds, up to 6 times. Every card counts.
-- **Why here:** You throw a card every few seconds, so in a real fight you shoot half as fast again. From minute 28 on it beats Boundless Spirit by 3.5 points at the same souls and Silencer by 1.7, on the main build by 5.3 and 8.2.
+- **What:** Every ability or item you use gives 11% fire rate and faster reloads for 18 seconds, up to 6 times. The item text says every ability you cast. Whether every single card counts is not tested in a match.
+- **Why here:** If every card counts, you shoot half as fast again in a real fight. From minute 28 on it beats Boundless Spirit by 3.5 points at the same souls and Silencer by 1.7, on the main build by 5.3 and 8.2.
 - **Why now:** Fights are long now. Before minute 28 it is no better than Silencer. Few people buy it, so trust it a little less than Cheat Death.
 - **Skip when:** Your fights are over in five seconds. Then Boundless Spirit now.
 - **Instead:** Silencer when one enemy ult decides every team fight. On the other measure Silencer is ahead (+1.5 against +0.5), so call it a tie that your style decides.
@@ -222,7 +222,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Poor | you have less than 8,000 souls after minute 12. You need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. Here Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths, not proven for the main build |
+| Poor | you had less than 8,000 souls at minute 12. Fortitude still comes first. After it you need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. Here Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths, not proven for the main build |
 
 **Rich and left alone is no reason for Tesla Bullets first.** Between minute 9 and 12, with 7,000 to 12,000 souls, Fortitude first is still 3.6 points better for all Wraiths and 4.2 on the main build.
 
@@ -237,7 +237,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
 | Spirit damage | one fed spirit hero | Spirit Resilience | step 12 |
-| Stuns | they end with a stun. Reactive Barrier in your bag already? Straight to Indomitable | Reactive Barrier, Indomitable | step 12 |
+| Stuns | they end with a stun. Already own Reactive Barrier? Then go on with step 12, Cheat Death is 6 to 8 points better than Indomitable, also against teams full of stuns. Indomitable comes after it, and before it only if both last deaths began with a stun and the barrier did not save you | Reactive Barrier | step 12 |
 | Victor | he is on the other team, so no Cheat Death | Silencer | step 13 |
 
 ### How do you win fights? (after step 14)
@@ -267,12 +267,11 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 | Enduring Speed | Mid | they slow you and nothing bursts you | Spirit Shielding |
 | Dispel Magic | Mid | see the route after step 8 | Surge of Power goes one step later |
 | Toxic Bullets | Mid-late | big healers, tanks, Victor | Spirit Rend |
-| Spirit Resilience | Mid-late | spirit damage killed you twice | Spirit Rend goes one step later |
 | Burst Fire | Mid-late | you chase single people, few headshots | Spirit Rend |
 | Inhibitor | Late | one gun carry who also heals. Weak on average | Boundless Spirit |
 | Spellbreaker | Late | one huge spirit hit: Lady Geist, Graves, Grey Talon | Boundless Spirit |
 | Juggernaut | Late | two or more guns on you | Boundless Spirit |
-| Unstoppable | Late | Dynamo's black hole catches you every fight | Boundless Spirit |
+| Unstoppable | Late | Dynamo's black hole catches you every fight. Press it before you go in, inside the hole it is too late | Boundless Spirit |
 
 **Headhunter is not on the list on purpose.** The item alone looks good before minute 10, but whole builds with it in place of Tesla Bullets lost 2 to 4 points more often, also in high rank.
 
@@ -294,8 +293,8 @@ Points: `Card Trick, Card Trick T1, Full Auto, Project Mind, Card Trick T2, Full
 | 11 to 13 | Project Mind T1, T2, T3 | further, a shield, then every 18 seconds instead of 50 |
 | 14 to 16 | Telekinesis T1, T2, T3 | last. The third one gives 16m reach |
 
-- **Proof:** after the same first seven points Project Mind next is 2.9 points worse than Full Auto next, in high rank 3.1. Card Trick T3 before Full Auto T2 is level. (stats)
-- **You keep getting caught:** Project Mind T1 and T2 after point 9, not earlier.
+- **Proof:** counted once both orders have spent the same number of points, at the same souls. After the same first seven, Project Mind T1 before Full Auto T2 and T3 is 2.4 points worse, in high rank 3.7. Card Trick T3 before Full Auto T2 is level. (stats)
+- **You keep getting caught:** Project Mind T1 between Full Auto T2 and T3: 1.4 better for all players, 1.3 worse in high rank. T2 after point 9.
 - **You live from picks:** Card Trick T3 before Full Auto T2.
 
 ## Power curve
@@ -377,18 +376,19 @@ Points against expected are in brackets. Nobody truly counters Wraith, the worst
 | Venator (-0.7) | strong close gun, stuns near walls, traps, a finishing shot | Battle Vest in lane, Reactive Barrier out of Grit at step 8 | 18m and more, away from walls. Lift him when he loads the stakes |
 | Billy (-0.6) | ties you to him, blocks Project Mind | Battle Vest in lane, Reactive Barrier out of Grit at step 8 | shoot from 18m, break his chain behind a wall. Dispel Magic does not remove it, it is an ult |
 | Sinclair (-0.5) | turns you into a rabbit, can copy your lift | Spirit Shielding, later Spellbreaker | get inside 15m, do not show the lift |
-| Silver, Solomon, Paradox (-0.4) | hold you in place | Dispel Magic, or Reactive Barrier at step 8 | corner next to you, never the open street |
+| Silver, Solomon, Paradox (-0.4) | hold you in place | Silver: Dispel Magic takes the bola off. Solomon: that or Reactive Barrier. Paradox: Reactive Barrier, a swap cannot be taken off | corner next to you, never the open street |
 
 **Strong against everyone, so you lose to them more often:**
 
 | Enemy | Your win rate | What to buy, and when | How to play it |
 |---|---|---|---|
 | Paige | 39.9% | Dispel Magic after Spirit Shielding, Silencer | shoot the one without the shield, lift her when it is on a friend: 650 health |
-| Rat King | 40.5% | Toxic Bullets at step 13 | 15m away, hold fire for the 6 seconds of armour, trade buildings. He gets weaker, you get stronger |
+| Rat King | 40.5% | Toxic Bullets at step 13 | 15m away, hold fire while his armour is on (6 seconds, 10 upgraded), leave the circle of his banner for its 12 seconds, trade buildings. He gets weaker, you get stronger |
 | Graves | 40.7% (+0.9) | Spirit Resilience before Cheat Death if fed | 20m, shoot her and not the skulls. One of the best lifts in the game |
-| Seven | 41.4% (+1.2) | Spirit Shielding, Silencer | keep the lift for Storm Cloud, it ends it from 10m |
+| Seven | 41.4% (+1.2) | Spirit Shielding, Silencer | keep the lift for Storm Cloud, it ends it from 10m, 16m maxed. Come from behind a wall or with Project Mind, never across the open: the cloud reaches 30m, 40m upgraded. Silencer only helps before it starts |
 | Haze | 42.5% (+0.4) | Reactive Barrier out of Grit at step 8, Cheat Death, later Juggernaut | break sight for 6 seconds, lift her out of the ult |
 | Victor | 43.6% | Toxic Bullets at step 13, Crippling Headshot. No Cheat Death | kill his team first |
+| Baba | 43.6% (+0.4) | Dispel Magic after Spirit Shielding, Spirit Resilience if fed | past 20m, 25m once her ult is upgraded. Lift her out of the bread |
 | Lady Geist | 43.8% | Toxic Bullets, Silencer | 20m and cover. When she is low, throw her away and finish from range |
 | Dynamo | 44.5% (+0.5) | Reactive Barrier, Unstoppable late | 10m from your friends, lift him out of the black hole |
 
@@ -403,7 +403,7 @@ The other enemies: [matchups.md](matchups.md).
 | Shiv (+0.7) | needs to reach you | Dispel Magic takes the bleed off | open ground, after his dash is used |
 | Kelvin (+0.5) | the biggest body, your hand fills on him | Toxic Bullets | shoot him off the ice road, never chase on it |
 | Dynamo (+0.5) | big, slow, long ult cooldown | Toxic Bullets for his heal | go right after the black hole |
-| Pocket, Mirage, Mina | soft, and you win 52% against each | Boundless Spirit | lift Pocket once the suitcase is used. Beat Mina early |
+| Pocket, Mirage, Mina | weak for everyone, not a real counter: you win 52% against each | Boundless Spirit | lift Pocket once the suitcase is used. Beat Mina early |
 
 ## Common mistakes
 
@@ -436,7 +436,7 @@ The main build is SN|P3R's Wraith's Wrath, 245681, version 604. To put this into
 | 4 | Tesla Bullets first, Fortitude later | Fortitude first, then Spirit Shielding and Surge of Power | +3.3 at minute 9 to 11, +5.5 at 11 to 13. For this build +7.3 at 11 to 13 |
 | 5 | Ricochet and Mercurial Magnum as first big items | Cheat Death first | +7.3, high rank +14.0, for owners of this core +11.0 (noise 4.9) |
 | 6 | Capacitor in the core | out | Mercurial Magnum is 2.7 ahead of it, and that is one of the weaker ones |
-| 7 | Ricochet, Capacitor and Magnum together | Spirit Rend, Spellslinger, Boundless Spirit, Magnum last | sets with Cheat Death, Silencer, Overflow or Boundless Spirit in place of the two +4 to +4.5, high rank not clear. Tesla Bullets with Spirit Rend +4.7 over Tesla Bullets alone |
+| 7 | Ricochet, Capacitor and Magnum together | Spirit Rend, Spellslinger, Boundless Spirit, Magnum last | sets with Cheat Death, Silencer, Overflow or Boundless Spirit in place of the two +4 to +4.5, high rank not clear. Next to Spirit Rend, Tesla Bullets, Burst Fire and Toxic Bullets are level at the same price, Dispel Magic is 5.9 behind (noise 3.8) |
 | 8 | Enduring Speed | Spirit Shielding or another item out of Grit | level in the tests, but 800 cheaper |
 
 **How the public builds compare** at the same souls, against the main build:
@@ -454,7 +454,7 @@ All five are level for the average player. Changing the build does not fix this 
 ## How this was decided
 
 - **The main test:** two items, bought by players who had the same souls in the same minutes. For "which first" only souls were counted at which nobody can own both yet. It does not know the enemy team, so items people buy because they are losing look worse than they are.
-- **The set test:** players who end up with a whole set of items, at the same souls. It kept Tesla Bullets in the core: alone it looks weak, but cores without it did worse. It says nothing about the order.
+- **The set test:** players who end up with a whole set of items, at the same souls. Only sets of the same price are compared. It kept Tesla Bullets in the core: alone it looks weak, but with Fortitude, Surge of Power and Spirit Rend it is level with Burst Fire (-1.1, noise 1.9) and Toxic Bullets (+0.1) in its place, and it is the one that clears waves. It says nothing about the order.
 - **Differences under about 1 point are a tie.** Grit or Headshot Booster, and Boundless Spirit or Spiritual Overflow are ties.
 - **Clear:** no Extra Regen, no Capacitor, Shredder early, Fortitude before Tesla Bullets, Cheat Death before Mercurial Magnum, Card Trick and Full Auto before Project Mind.
 - **Not proven, judgment:** Spirit Shielding as the default out of Grit, Surge of Power before Tesla Bullets (clear for all Wraiths, weaker for the main build alone. A second test from the other end agrees: Wraiths who are still missing Surge at 15,000 to 20,000 souls also do worse than those still missing Tesla Bullets), the order of steps 15 to 17, the sell order.

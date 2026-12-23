@@ -103,7 +103,7 @@ High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first tw
 
 **Lanes to respect:** Paige, Rat King, Graves, Seven, Haze by plain win rate. Billy and Calico are a little worse than they look. Kelvin, Warden, Shiv and Graves go better than people think. See [matchups.md](matchups.md).
 
-**First power spike:** Surge of Power, about 12,800 souls: every card hits harder and speeds up the gun. **The real one:** Tesla Bullets with Swift Striker on top, about 16,800 souls. Waves and camps die much faster and cards fill quicker. Until then Fortitude is what lets you farm without dying.
+**First power spike:** Surge of Power, about 12,800 souls: every card hits harder, and at most every 14 seconds one of them speeds up the gun for 8. **The real one:** Tesla Bullets with Swift Striker on top, about 16,800 souls. Waves and camps die much faster and cards fill quicker. Until then Fortitude is what lets you farm without dying.
 
 ## Mid game (10 to 25 minutes)
 
@@ -185,7 +185,7 @@ This is what Wraith does best: a full hand, one lift, one kill, gone. It is also
 | 7 | Club when the slow runs out, if they still live | keeps them in range |
 
 - **They already saw you, or they are quick (Mina, Lash, Shiv, Haze)?** Lift first, Diamond when they land. A warning card makes them dash away.
-- **No Diamond?** Any card first. The item effects start with every card.
+- **No Diamond?** Any card first. The item effects start with whichever card you throw, once they are charged.
 - **No Quicksilver or Magnum charge?** Reload before you go in. With Full Auto T3 you no longer need ammo.
 - The free time is 2.25 seconds after landing: no dash, no movement ability, no movement item. With Telekinesis T3 it is 3.75.
 
@@ -204,10 +204,10 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 | 26,400, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
 | 32,800, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
 | 32,800, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 39,200, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 44,000, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
+| 38,800, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 43,600, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
 
-(worked out from `data/`, first number for normal aim, second for good aim)
+(worked out from `data/`, first number for normal aim, second for good aim. The rows with Spellslinger count every card as a cast, which is not tested in a match)
 
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
 - **Between 23,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.

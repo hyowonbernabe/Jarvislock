@@ -1,5 +1,7 @@
 # Wraith
 
+The Quick block is for people who play against Wraith. If you play Wraith yourself, start at [the 60 second version](#if-you-play-wraith-the-60-second-version).
+
 ## Quick
 - **What they do:** Shoots fast to charge magic cards, throws the cards for burst, teleports out, and lifts one person with the ult.
 - **Damage:** Mixed. Fast gun at 18m and closer, cards and Full Auto add spirit damage. Good at killing one target and taking buildings.
@@ -78,7 +80,7 @@ Whole builds since 2026-12-01 (stats). They all win about the same.
 | oses | about 59,000 | 48.3% | shields early, safest lane |
 | EXODIA | about 27,000 | 48.5% | Split Shot, Battle Vest, later Ricochet |
 
-Expect Tesla Bullets, Quicksilver Reload and Swift Striker in nearly every game, then Ricochet, Mercurial Magnum and Capacitor from about 25 minutes.
+This is what other Wraiths buy, not advice: Tesla Bullets, Quicksilver Reload and Swift Striker in nearly every game, then Ricochet, Mercurial Magnum and Capacitor from about 25 minutes.
 
 ## Good with / bad against
 

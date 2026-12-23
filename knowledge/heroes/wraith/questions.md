@@ -44,12 +44,12 @@ From: builds.md, order questions
 From: builds.md, next three items
 
 **I have Magnum, what big item is next?**
-> Cheat Death, Spirit Shredder, Spellslinger. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend, and with Spellslinger every card makes your gun faster.
+> Cheat Death, Spirit Shredder, Spellslinger. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend, and with Spellslinger, using your abilities makes your gun faster.
 
 From: builds.md, next three items
 
 **I'm at thirty thousand and nobody is a problem.**
-> Spellslinger, Boundless Spirit, Mercurial Magnum. With Spellslinger every card you throw makes your gun faster, and Boundless does very well on your build. Magnum upgrades Quicksilver, so it needs no slot. If you do not own Cheat Death yet, that comes first.
+> Spellslinger, Boundless Spirit, Mercurial Magnum. With Spellslinger, using your abilities makes your gun faster, and Boundless does very well on your build. Magnum upgrades Quicksilver, so it needs no slot. If you do not own Cheat Death yet, that comes first.
 
 From: builds.md, value tables
 
@@ -84,7 +84,7 @@ From: builds.md, changes
 From: builds.md, imbue table
 
 **I'm way ahead, what do I rush?**
-> Cheat Death, Spiritual Overflow, Boundless Spirit. You are the target now, and Cheat Death stops them from cashing in on you. Then stack damage.
+> Cheat Death, Spirit Shredder, Spirit Rend. Same order as always, you just get there sooner. You are the target now, and Cheat Death stops them from cashing in on you. Rend is the upgrade of Shredder.
 
 From: builds.md, when you are ahead
 
