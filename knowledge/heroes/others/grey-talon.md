@@ -20,11 +20,12 @@ For the player of Grey Talon. The other parts of this page are written for the e
 
 - **Start:** Mystic Burst, Extra Charge, Extra Spirit.
 - **Then:** Improved Spirit (grows out of Extra Spirit), Enchanter's Emblem, Extra Stamina. (stats: bought by at least half of all Grey Talon players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +0.6, later Spirit Resilience +1.4.
-- **Guns kill you:** nothing proven on Grey Talon, and these test badly: Battle Vest -1.1. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Stuns, sleeps and holds:** Indomitable +0.7.
+- **Best of all besides these six:** Boundless Spirit +0.9, 6,400 souls, around minute 26, bought by 77%.
+- **Spirit damage kills you:** Enchanter's Emblem +0.6, then Spirit Resilience +1.4.
+- **Guns kill you:** nothing proven on Grey Talon, and these test badly: Battle Vest -1.1, Rusted Barrel -1.6. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
+- **Stuns, sleeps and holds:** Late Indomitable +0.7.
 - **Burns, slows and marks:** Dispel Magic +1.1.
-- **They heal:** Healbane +0.4, not proven.
+- **They heal:** Healbane +0.4 (not proven).
 - **Not as a habit:** Transcendent Cooldown -1.4, Sharpshooter -0.8, Compress Cooldown -0.4. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

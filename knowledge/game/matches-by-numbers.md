@@ -52,6 +52,25 @@ Normal souls for each hero: the middle player. A hero page that says a little mo
 
 All three are farming heroes, so they should be slightly over the all-hero average from 15 minutes on. A Haze in a won match has about 19,000 at 20 and 34,750 at 30. In a lost match, 17,650 and 31,150.
 
+### Who fades, who grows
+
+Win rate of everyone who is **still playing** at that minute. This is the fair way to ask "am I too late". Win rates sorted by when the match ended look much steeper, because teams that are ahead finish early and drop out of the later rows.
+
+| Still playing at | Haze | Wraith | Seven | All others |
+|---|---|---|---|---|
+| start | 54.6% | 46.8% | 56.5% | 49.8% |
+| 25 min | 54.7% | 46.9% | 56.3% | 49.6% |
+| 30 min | 55.1% | 47.6% | 55.6% | 49.6% |
+| 35 min | 55.0% | 49.1% | 54.5% | 49.7% |
+| 40 min | 54.5% | 50.9% | 53.7% | 49.7% |
+| 45 min | 53.5% | 51.2% | 53.0% | 49.7% |
+
+- **Haze:** flat until 40, then slowly down. There is no best minute to wait for.
+- **Wraith:** really does grow.
+- **Seven:** loses a little after 30 and still wins more than half. In high rank it looks sharper, 49.8% at 35 minutes, but that is only 751 games, so give or take 4 points.
+
+One day of matches, 2026-12-10: 105,000 Haze, 52,000 Wraith and 94,000 Seven games at the start, 14,000, 7,000 and 14,000 left at 45 minutes.
+
 ## Can we still win?
 
 Chance that the team with more souls wins. "Lead" is how much richer one team is than the other, all six players added up.

@@ -20,11 +20,12 @@ For the player of Victor. The other parts of this page are written for the enemy
 
 - **Start:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Sprint Boots.
 - **Then:** Spirit Lifesteal, Torment Pulse, Healing Booster. (stats: bought by at least half of all Victor players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spellbreaker +1.2.
-- **Guns kill you:** Juggernaut +0.7.
+- **Best of all besides these six:** Greater Expansion +2.2, 3,200 souls, around minute 25, bought by 69%.
+- **Spirit damage kills you:** Spirit Resilience +0.6, late Spellbreaker +1.2.
+- **Guns kill you:** Late Juggernaut +0.7.
 - **Stuns, sleeps and holds:** nothing proven on Victor, and these test badly: Reactive Barrier -1.1. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Burns, slows and marks:** Debuff Reducer +0.8.
-- **They heal:** Healbane +1.7, later Spirit Burn +1.5.
+- **Burns, slows and marks:** Debuff Reducer +0.8. Against slows only: Enduring Speed +1.1.
+- **They heal:** Healbane +1.7, late Spirit Burn +1.5.
 - **Not as a habit:** Radiant Regeneration -1.7, Rapid Recharge -1.4, Extra Regen -1.1. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

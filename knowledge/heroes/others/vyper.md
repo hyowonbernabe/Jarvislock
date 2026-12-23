@@ -20,11 +20,12 @@ For the player of Vyper. The other parts of this page are written for the enemy.
 
 - **Start:** Close Quarters, Extra Spirit, Rapid Rounds.
 - **Then:** Improved Spirit (grows out of Extra Spirit), Quicksilver Reload, Split Shot. (stats: bought by at least half of all Vyper players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Shielding +1.1, later Spirit Resilience +2.0.
+- **Best of all besides these six:** Spirit Resilience +2.0, 3,200 souls, around minute 28, bought by 22%.
+- **Spirit damage kills you:** Spirit Shielding +1.1, then Spirit Resilience +2.0, late Silencer +1.5.
 - **Guns kill you:** Battle Vest +1.2.
 - **Stuns, sleeps and holds:** Reactive Barrier +0.8.
-- **Burns, slows and marks:** Debuff Reducer +0.6, later Dispel Magic +1.4.
-- **They heal:** Crippling Headshot +2.6, if you hit heads. Your upgraded venom cuts healing by 40%.
+- **Burns, slows and marks:** Debuff Reducer +0.6, then Dispel Magic +1.4. Against slows only: Fleetfoot +1.0.
+- **They heal:** Late Crippling Headshot +2.6 (if you hit heads). Your upgraded venom cuts healing by 40%.
 - **Not as a habit:** Capacitor -1.6, Extra Regen -1.2, Intensifying Magazine -1.0. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

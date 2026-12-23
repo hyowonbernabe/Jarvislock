@@ -603,7 +603,7 @@ Looking for an answer to an enemy? Start at [by-problem.md](by-problem.md). Slot
 
 - **Does:** Deal 500 spirit damage to one enemy within 5s and they explode for 50 and burn for 24 per second for 7s, healing 70% less. Each enemy can burn once every 20s. Half damage to non-heroes. 6% ability range and radius.
 - **When:** Heavy spirit damage: McGinnis, Nurse Harrow, Ivy, Celeste, Victor, Seven.
-- **Against it:** Spirit resist and shields, so the 500 is never reached.
+- **Against it:** Break off before the 500 is full. Whether spirit resist slows it down is not confirmed.
 - **Mistake:** Buying it on a gun hero.
 - **Haze, Wraith, Seven:** Good on Seven and his strongest anti-heal. Bad on Haze and Wraith.
 - **Value:** +0.2 on average, good on 14 heroes, bad on 8. Best on McGinnis, Nurse Harrow, Ivy, Celeste. Most bought by Mina, Lash, Pocket, around minute 32 (stats).

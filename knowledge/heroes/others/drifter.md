@@ -20,11 +20,12 @@ For the player of Drifter. The other parts of this page are written for the enem
 
 - **Start:** Melee Lifesteal, Close Quarters, Stalker.
 - **Then:** Spirit Strike, Sprint Boots, Spirit Snatch (grows out of Spirit Strike). (stats: bought by at least half of all Drifter players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Resilience +1.5.
-- **Guns kill you:** Battle Vest +0.5, later Juggernaut +0.8.
-- **Stuns, sleeps and holds:** Indomitable +0.7.
-- **Burns, slows and marks:** Debuff Reducer +0.9, later Dispel Magic +0.6.
-- **They heal:** Inhibitor +0.4, not proven. Your maxed mark cuts healing by 40%.
+- **Best of all besides these six:** Spirit Resilience +1.5, 3,200 souls, around minute 28, bought by 25%.
+- **Spirit damage kills you:** Spirit Resilience +1.5, late Spellbreaker +1.4.
+- **Guns kill you:** Battle Vest +0.5, late Juggernaut +0.8.
+- **Stuns, sleeps and holds:** Late Indomitable +0.7.
+- **Burns, slows and marks:** Debuff Reducer +0.9, then Dispel Magic +0.6. Against slows only: Fleetfoot +0.6.
+- **They heal:** Late Inhibitor +0.4 (not proven). Your maxed mark cuts healing by 40%.
 - **Not as a habit:** Mystic Burst -1.0, Superior Duration -0.8, Tankbuster -0.8. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

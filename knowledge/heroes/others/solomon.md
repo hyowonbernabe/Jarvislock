@@ -20,9 +20,10 @@ For the player of Solomon. The other parts of this page are written for the enem
 
 - **Start:** Extra Spirit, Mystic Burst, Mystic Expansion.
 - **Then:** Improved Spirit (grows out of Extra Spirit), Extra Stamina, Compress Cooldown. (stats: bought by at least half of all Solomon players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.9, later Spirit Resilience +1.4.
-- **Guns kill you:** nothing proven on Solomon, take the item for that enemy from [by-problem.md](../../items/by-problem.md). Your rooks cut their fire rate by 25% once upgraded.
-- **Stuns, sleeps and holds:** Reactive Barrier +0.1, not proven, later Indomitable +0.5, not proven.
+- **Best of all besides these six:** Enchanter's Emblem +1.9, 1,600 souls, around minute 15, bought by 39%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.9, then Spirit Resilience +1.4.
+- **Guns kill you:** nothing proven on Solomon, and these test badly: Suppressor -0.6. Play around it with cover and distance, and buy one only if that enemy really is what kills you. Your rooks cut their fire rate by 25% once upgraded.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.1 (not proven), late Indomitable +0.5 (not proven).
 - **Burns, slows and marks:** nothing proven on Solomon, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
 - **They heal:** Healbane +1.2.
 - **Not as a habit:** Opening Rounds -3.0, High-Velocity Rounds -2.8, Transcendent Cooldown -1.5. Many buy them and they test badly.

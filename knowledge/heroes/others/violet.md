@@ -20,11 +20,12 @@ For the player of Violet. The other parts of this page are written for the enemy
 
 - **Start:** Extra Charge, Extra Spirit, Grit.
 - **Then:** Improved Spirit (grows out of Extra Spirit), Mystic Shot, Spirit Shielding (grows out of Grit). (stats: bought by at least half of all Violet players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.4, later Spirit Resilience +1.3.
-- **Guns kill you:** Weapon Shielding +0.9.
-- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Best of all besides these six:** Healbane +1.8, 1,600 souls, around minute 16, bought by 41%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.4, then Spirit Resilience +1.3.
+- **Guns kill you:** Weapon Shielding +0.9, then Heroic Aura +1.1.
+- **Stuns, sleeps and holds:** Late Indomitable +0.8.
 - **Burns, slows and marks:** Dispel Magic +1.0.
-- **They heal:** Healbane +1.8, later Spirit Burn +0.6.
+- **They heal:** Healbane +1.8, late Spirit Burn +0.6.
 - **Not as a habit:** Cold Front -1.8, Rusted Barrel -1.8, Transcendent Cooldown -1.4. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

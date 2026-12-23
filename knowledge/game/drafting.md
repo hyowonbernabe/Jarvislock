@@ -32,7 +32,7 @@ Then ask: **are they mostly gun or mostly spirit?** That decides your first defe
 | **Late** | Wraith, Kelvin, Mina, Rem, Victor | not losing before 35 minutes | Walkers early, no slow games |
 | **Protect the carry** | Paige, Ivy, Kelvin or Harrow with Haze, Wraith or Vyper | one fed gun hero who cannot be killed | killing the helper first, healing cut |
 
-(judgment. Who gets better or worse with time is from match data: Rat King drops from 61% to 52% as games get longer, Wraith climbs from 41% to 51%.)
+(judgment. Who gets better or worse with time is from match data: Rat King drops from 61% to 52% as games get longer, Wraith climbs from 41% to 51%. Those are win rates by when the match ended, which makes the drop look steeper than it is, see [who fades, who grows](matches-by-numbers.md#who-fades-who-grows).)
 
 ## How the shape changes your items
 
@@ -77,11 +77,11 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 | If | Then |
 |---|---|
 | your team holds people (Dynamo, Lash, Billy, Warden) | Greater Expansion early, Lightning Scroll late. Your storm hits people who cannot leave |
-| your team has no front line | Indomitable right after Escalating Exposure, cast from cover, do not be first |
+| your team has no front line | Indomitable right after Spirit Burn, before it if stuns kill you. Cast from cover, do not be first |
 | you are the only spirit damage | they will buy spirit resist: Mystic Vulnerability early, it turns into Escalating Exposure |
-| they have many healers | Healbane now, Spirit Burn as an early big item |
+| they have many healers | Healbane now and keep it, Spirit Burn is your first big item anyway |
 | they have flyers or divers | keep Static Charge, Reactive Barrier early, then Indomitable |
-| nobody on their team can stop you | Spirit Burn before Indomitable |
+| nobody on their team can stop you | Lightning Scroll or Boundless Spirit before Indomitable |
 | many ways to stop you | Indomitable. Unstoppable, pressed first, only if you play around your ult or Dynamo's black hole is the problem |
 | they are mostly guns | Battle Vest instead of Enchanter's Emblem, in lane only |
 

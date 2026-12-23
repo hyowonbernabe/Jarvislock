@@ -20,11 +20,12 @@ For the player of Viscous. The other parts of this page are written for the enem
 
 - **Start:** Mystic Burst, Extra Charge, Spirit Strike.
 - **Then:** Mystic Expansion, Spirit Snatch (grows out of Spirit Strike), Greater Expansion (grows out of Mystic Expansion). (stats: bought by at least 45% of all Viscous players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.8, later Spirit Resilience +1.7.
-- **Guns kill you:** Bullet Resilience +0.8, not proven.
-- **Stuns, sleeps and holds:** Indomitable +1.0.
+- **Best of all besides these six:** Healbane +1.3, 1,600 souls, around minute 20, bought by 21%. Melee Charge tests higher (+3.5), but none of the public builds here has it.
+- **Spirit damage kills you:** Enchanter's Emblem +1.8, then Spirit Resilience +1.7, late Witchmail +1.8.
+- **Guns kill you:** Bullet Resilience +0.8 (not proven).
+- **Stuns, sleeps and holds:** Late Indomitable +1.0.
 - **Burns, slows and marks:** nothing proven on Viscous, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
-- **They heal:** Healbane +1.3, later Spirit Burn +0.8.
+- **They heal:** Healbane +1.3, late Spirit Burn +0.8.
 - **Not as a habit:** Healing Rite -2.6, Rescue Beam -2.0, Mystic Shot -1.6. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

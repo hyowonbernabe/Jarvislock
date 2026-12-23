@@ -20,11 +20,12 @@ For the player of Apollo. The other parts of this page are written for the enemy
 
 - **Start:** Extra Spirit, Mystic Burst, Mystic Expansion.
 - **Then:** Spirit Lifesteal, Enchanter's Emblem, Healbane. (stats: bought by at least half of all Apollo players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spellbreaker +1.4.
-- **Guns kill you:** nothing proven on Apollo, and these test badly: Battle Vest -1.4, Plated Armor -0.9, Metal Skin -4.4. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Stuns, sleeps and holds:** Indomitable +0.8.
-- **Burns, slows and marks:** Debuff Reducer +0.4, not proven, later Dispel Magic +0.1, not proven.
-- **They heal:** Healbane +0.5, later Spirit Burn +0.6.
+- **Best of all besides these six:** Torment Pulse +2.7, 3,200 souls, around minute 20, bought by 46%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, then Spirit Resilience +0.6, late Spellbreaker +1.4.
+- **Guns kill you:** nothing proven on Apollo, and these test badly: Battle Vest -1.4, Plated Armor -0.9, Metal Skin -4.4, Suppressor -1.2. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
+- **Stuns, sleeps and holds:** Late Indomitable +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.4 (not proven), then Dispel Magic +0.1 (not proven).
+- **They heal:** Healbane +0.5, late Spirit Burn +0.6.
 - **Not as a habit:** Healing Booster -2.1, Transcendent Cooldown -1.4, Arctic Blast -1.1. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

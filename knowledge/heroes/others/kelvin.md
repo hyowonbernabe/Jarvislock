@@ -20,10 +20,11 @@ For the player of Kelvin. The other parts of this page are written for the enemy
 
 - **Start:** Extra Charge, Extra Spirit, Enchanter's Emblem.
 - **Then:** Mystic Expansion, Improved Spirit (grows out of Extra Spirit), Healbane. (stats: bought by at least half of all Kelvin players, not proven bad, in order of the average minute)
+- **Best of all besides these six:** Torment Pulse +4.1, 3,200 souls, around minute 16, bought by 34%.
 - **Spirit damage kills you:** Enchanter's Emblem +2.0.
 - **Guns kill you:** Battle Vest +1.9. Your beam cuts their fire rate by up to 20% (45% upgraded).
-- **Stuns, sleeps and holds:** Indomitable +0.7, not proven.
-- **Burns, slows and marks:** nothing proven on Kelvin, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Late Indomitable +0.7 (not proven).
+- **Burns, slows and marks:** nothing proven on Kelvin, take the item for that enemy from [by-problem.md](../../items/by-problem.md). Against slows only: Enduring Speed +0.9.
 - **They heal:** Healbane +1.5.
 - **Not as a habit:** Extra Regen -2.4, Healing Booster -1.2, Transcendent Cooldown -1.2. Many buy them and they test badly.
 

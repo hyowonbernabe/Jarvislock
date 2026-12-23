@@ -20,11 +20,12 @@ For the player of Celeste. The other parts of this page are written for the enem
 
 - **Start:** Extra Regen, Mystic Burst, Mystic Expansion.
 - **Then:** Opening Rounds, Spirit Shielding, Healbane. (stats: bought by at least half of all Celeste players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Shielding +1.7, later Spirit Resilience +0.8.
+- **Best of all besides these six:** Grit +1.6, 800 souls, around minute 9, bought by 46%.
+- **Spirit damage kills you:** Spirit Shielding +1.7, then Spirit Resilience +0.8, late Spellbreaker +1.4.
 - **Guns kill you:** Weapon Shielding +1.1.
-- **Stuns, sleeps and holds:** Indomitable +0.2, not proven.
+- **Stuns, sleeps and holds:** Late Indomitable +0.2 (not proven).
 - **Burns, slows and marks:** Dispel Magic +1.1.
-- **They heal:** Healbane +1.4, later Spirit Burn +1.6.
+- **They heal:** Healbane +1.4, late Spirit Burn +1.6.
 - **Not as a habit:** Extra Spirit -2.2, Mystic Regeneration -2.2, Improved Spirit -1.7. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

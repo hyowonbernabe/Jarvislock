@@ -20,11 +20,12 @@ For the player of Bebop. The other parts of this page are written for the enemy.
 
 - **Start:** Mystic Burst, Spirit Strike, Sprint Boots.
 - **Then:** Trophy Collector (grows out of Sprint Boots), Extra Spirit, Improved Spirit (grows out of Extra Spirit). (stats: bought by at least half of all Bebop players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +0.8, later Spirit Resilience +1.5.
-- **Guns kill you:** Battle Vest +1.3, later Bullet Resilience +1.0.
-- **Stuns, sleeps and holds:** Indomitable +0.7.
-- **Burns, slows and marks:** Dispel Magic +0.4, not proven.
-- **They heal:** Healbane +1.1, later Spirit Burn +0.8.
+- **Best of all besides these six:** Spirit Resilience +1.5, 3,200 souls, around minute 26, bought by 38%.
+- **Spirit damage kills you:** Enchanter's Emblem +0.8, then Spirit Resilience +1.5, late Spellbreaker +0.9.
+- **Guns kill you:** Battle Vest +1.3, then Bullet Resilience +1.0, late Juggernaut +0.9.
+- **Stuns, sleeps and holds:** Late Indomitable +0.7.
+- **Burns, slows and marks:** Dispel Magic +0.4 (not proven). Against slows only: Enduring Speed +0.8.
+- **They heal:** Healbane +1.1, late Spirit Burn +0.8.
 - **Not as a habit:** Echo Shard -1.3, Slowing Hex -1.3, Compress Cooldown -1.2. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

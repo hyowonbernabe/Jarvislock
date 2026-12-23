@@ -132,7 +132,7 @@ The one build to follow when nothing special is going on, with every place where
 - **What:** Your bullets build up a silence: about a second of steady hits, then 2.5 seconds without abilities. After that the same target cannot be silenced for 10 seconds. Hit targets also deal 25% less spirit damage for 6 seconds. You get 12% spirit resist.
 - **Why here:** The best first big item. At the same souls and minute it beats Ricochet by 2 to 3 points, Lucky Shot by 1, Crippling Headshot by 2, Inhibitor by 4 to 5. In high rank the same, only Lucky Shot is a tie there before 24 minutes.
 - **Why now:** It is worth more before 20 minutes than after. It also makes an early Silence Wave unnecessary.
-- **Skip when:** Nobody on their team casts anything that matters. That is rare. Before about 20 minutes Spiritual Overflow is as good if you shoot one target for long, after 24 minutes it is clearly worse.
+- **Skip when:** Nobody on their team casts anything that matters. That is rare. Spiritual Overflow is only better if you buy your first big item with less than 18,000 souls in total, so with a 2,400 piece still missing (3.4 points). At the normal 20,800 it is 1.6 worse.
 - **Instead:** Unstoppable first when one single stun or lift ends every ult you press, for example Dynamo.
 - **Sell it:** Never.
 
@@ -223,12 +223,6 @@ Both cost you time: Silence Wave does about 3 points worse than Surge of Power a
 |---|---|---|---|
 | Hunter | you have 12,000 souls before minute 13, you kill from smoke and nobody catches you | Silencer, Fortitude | step 11 |
 
-### Rich very early? (after step 9)
-
-| Branch | Take it when | Buy, in order | Joins again |
-|---|---|---|---|
-| Fed | you have the 6,400 before about 18,000 souls or minute 17, because you skipped a piece or are far ahead, and you shoot one target for long | Spiritual Overflow | step 11. Early it is 3.4 points better than Silencer, at the normal time 1.6 worse. With both you do better still, so Silencer is the next damage item |
-
 ### What killed you the last two times? (after step 10)
 
 | Branch | Take it when | Buy, in order | Joins again |
@@ -293,8 +287,8 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 | 11 to 13 | Smoke Bomb T1, T2, T3 | speed, a second smoke, then a cleanse with 50% lifesteal |
 | 14 to 16 | Bullet Dance T1, T2, T3 | last. The third one makes the ult ready every 100 seconds |
 
-- **Proof:** after the same first seven points, putting the next one into Sleep Dagger wins 1.4 points more than Fixation at the same souls, 3.6 more in high rank. (stats)
-- **You keep getting caught, or you live off picks:** Smoke Bomb T1 and T2 after point 9. They cost 3 points together.
+- **Proof:** counted once both orders have spent the same number of points, at the same souls. After the same first seven, finishing Sleep Dagger before Fixation T3 is 1.7 points better, in high rank 2.3. Fixation T3 before Smoke Bomb T1 is 2.3 better, in high rank 4.1. Bullet Dance T1 before Sleep Dagger T3 is 2.1 worse, in high rank not clear. (stats)
+- **You keep getting caught, or you live off picks:** Smoke Bomb T1 already between Sleep Dagger T2 and T3. It costs one point and tests level with the order above.
 - **They are all big and you stand and shoot:** Fixation T3 before Sleep Dagger T3. A small loss on average.
 - **Winning lane hard:** Sleep Dagger T1 before Smoke Bomb. Same results.
 - **The main build in the shop** takes Bullet Dance T1 before Sleep Dagger T3. Skip that, the 5 points for the dagger come first.
@@ -382,8 +376,9 @@ Points against expected are in brackets: how much worse Haze does than both hero
 | Venator (-1.2) | strong close gun, traps hold and show you, the ult kills fragile heroes | Battle Vest at step 5, Inhibitor at step 11. Metal Skin only if a fed one ults you every fight | never near a wall, watch the floor in smoke, walk away from the ult |
 | Mina (-1.1) | cannot be hit for a moment, her bats silence you | Spirit Resilience at step 11. Slowing Hex only if she got away from you twice | win the lane hard, dagger after Sanguine Retreat |
 | Calico (-1.0) | jumps on you, turns untouchable and wastes your stacks | Emblem in lane. Slowing Hex after the Shredder only if she got away twice | keep the dagger until she lands, ult after Return to Shadows |
-| Deadman Danny (-0.8) | grabs you out of the ult | Unstoppable at step 11 if the grab ends your ults | stay out of his reach until the grab is used |
-| Abrams, Drifter (-0.7) | stuns or bursts at close range | Abrams: Unstoppable if the charge keeps catching you, later Siphon Bullets. Drifter: Battle Vest, later Inhibitor | keep 15m and do not stand near walls |
+| Deadman Danny (-0.8) | grabs you out of the ult | Unstoppable at step 11 if the grab ends your ults. Press it before you go in, never when you are already held | stay out of his reach until the grab is used |
+| Abrams (-0.7) | charges you into a wall and stuns | Unstoppable if the charge keeps catching you, later Siphon Bullets | keep 15m and do not stand near walls |
+| Drifter (-0.7) | nobody shoots harder at close range, full damage to about 22m | Battle Vest at step 5, later Inhibitor. Slowing Hex on the mark stops his teleport | marked? Walk to a friend and dagger the spot behind you. In the open stay 28m away or more, his gun ends at about 27m (worked out from the game files, not tested) |
 
 **Strong against everyone, so you lose to them more often:**
 
@@ -392,9 +387,10 @@ Points against expected are in brackets: how much worse Haze does than both hero
 | Graves | 48.4% | Emblem in lane, Spirit Resilience before Silencer if fed | fight from 20m in the open, never on her wall of hands |
 | Paige | 48.5% | straight to Silencer. Silence Wave after the Shredder only if her root and shield beat you twice | shoot the one without the barrier, then turn on her: 650 health and no escape |
 | Seven | 48.8% | Silencer. Spirit Resilience right after Silencer, before it only if he is fed or killed you twice, Unstoppable late | hunt him before 20 minutes. Charged? Step away from friends and do not ult |
-| Rat King | 49.5% | Siphon Bullets as second big item | stop shooting while his armour is on (6 seconds) |
+| Rat King | 49.5% | Siphon Bullets as second big item | stop shooting while his armour is on (6 seconds, 10 upgraded) |
+| Baba | 50.8% (-0.4) | Silencer, Spirit Resilience | past 20m, 25m once her ult is upgraded. Your ult is free, leave when she throws bread |
 | Victor | 51.2% | Silencer, then Crippling Headshot if you hit heads, else Toxic Bullets for half the price. Both cut his healing. No Inhibitor, no Cheat Death, no Armor Piercer: all three do clearly worse here | kill his team first, walk 18m away after he falls |
-| Dynamo | 51.6% | Unstoppable before Silencer if the black hole catches you every fight | never next to teammates while his ult is up |
+| Dynamo | 51.6% | Unstoppable before Silencer if the black hole catches you every fight. Inside the hole it is too late to press it | never next to teammates while his ult is up |
 
 The other enemies: [matchups.md](matchups.md).
 
@@ -406,7 +402,7 @@ The other enemies: [matchups.md](matchups.md).
 | Kelvin (+1.4) | the biggest and slowest body, your stacks love it | Crippling Headshot, it also cuts the healing in his dome | shoot him on sight. Alone with him in the dome is fine |
 | Sinclair (+0.8) | soft, and his hex does not stop a running ult | Silencer, above all while he holds a copy of your ult | dodge the bolt with a double jump, then go |
 | Celeste (+0.6) | weak gun, your ult keeps running through her silence | Silencer | hold fire for the 4 seconds of her shield, or break it from more than 14m |
-| Lady Geist (+0.5) | pays for her abilities with health | Inhibitor (proven good here), it cuts her healing | wait until she has spent health, then dagger |
+| Lady Geist (+0.5) | pays for her abilities with health | Inhibitor (proven good here), it cuts her healing. Silencer or Silence Wave stops the swap | past 18m, so she cannot drain you. When she is low, dagger from more than 6m and finish in one burst: inside that she swaps health with you |
 | Grey Talon (+0.4) | helpless when you stand next to him | Silence Wave stops trap, jump and owl | smoke in, dagger, shoot. Look for the trap circle before the ult |
 
 ## Common mistakes

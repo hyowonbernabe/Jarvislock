@@ -20,10 +20,11 @@ For the player of Sinclair. The other parts of this page are written for the ene
 
 - **Start:** Extra Charge, Extra Spirit, Improved Spirit (grows out of Extra Spirit).
 - **Then:** Rapid Recharge (grows out of Extra Charge), Mystic Expansion, Enchanter's Emblem. (stats: bought by at least half of all Sinclair players, not proven bad, in order of the average minute)
+- **Best of all besides these six:** Fortitude +1.8, 3,200 souls, around minute 17, bought by 31%.
 - **Spirit damage kills you:** Enchanter's Emblem +1.4.
 - **Guns kill you:** nothing proven on Sinclair, take the item for that enemy from [by-problem.md](../../items/by-problem.md). Your bolts cut their fire rate by 25% once upgraded.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.5, later Indomitable +1.4.
-- **Burns, slows and marks:** Dispel Magic +0.7, not proven.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.5, late Indomitable +1.4.
+- **Burns, slows and marks:** Dispel Magic +0.7 (not proven).
 - **They heal:** Healbane +2.0.
 - **Not as a habit:** Opening Rounds -1.7, Transcendent Cooldown -1.5, Compress Cooldown -1.5. Many buy them and they test badly.
 

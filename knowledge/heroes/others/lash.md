@@ -20,10 +20,11 @@ For the player of Lash. The other parts of this page are written for the enemy. 
 
 - **Start:** Mystic Burst, Quicksilver Reload, Extra Charge.
 - **Then:** Improved Spirit, Extra Stamina, Mystic Expansion. (stats: bought by at least half of all Lash players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.8, later Spirit Resilience +1.0.
+- **Best of all besides these six:** Enchanter's Emblem +1.8, 1,600 souls, around minute 15, bought by 31%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.8, then Spirit Resilience +1.0.
 - **Guns kill you:** Battle Vest +0.8. Flog cuts their fire rate by 30% once upgraded.
-- **Stuns, sleeps and holds:** Reactive Barrier +0.9, later Indomitable +1.8.
-- **Burns, slows and marks:** Debuff Reducer +0.8, later Dispel Magic +2.1.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.9, late Indomitable +1.8.
+- **Burns, slows and marks:** Debuff Reducer +0.8, then Dispel Magic +2.1.
 - **They heal:** Healbane +0.9.
 - **Not as a habit:** Mystic Shot -1.9, Transcendent Cooldown -1.4, Compress Cooldown -1.2. Many buy them and they test badly.
 

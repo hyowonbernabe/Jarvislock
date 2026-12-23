@@ -20,11 +20,12 @@ For the player of Paradox. The other parts of this page are written for the enem
 
 - **Start:** Restorative Shot, High-Velocity Rounds, Long Range.
 - **Then:** Battle Vest, Sharpshooter (grows out of Long Range), Tankbuster. (stats: bought by at least half of all Paradox players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +2.5, rarely bought.
+- **Best of all besides these six:** Fortitude +1.0, 3,200 souls, around minute 18, bought by 42%.
+- **Spirit damage kills you:** Enchanter's Emblem +2.5 (rarely bought).
 - **Guns kill you:** Battle Vest +0.7. Your wall eats bullets for 5.5 seconds.
 - **Stuns, sleeps and holds:** nothing proven on Paradox, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
 - **Burns, slows and marks:** Dispel Magic +0.9.
-- **They heal:** Healbane +0.2, not proven, later Crippling Headshot +0.3, if you hit heads, not proven.
+- **They heal:** Healbane +0.2 (not proven), late Crippling Headshot +0.3 (if you hit heads, not proven).
 - **Not as a habit:** Transcendent Cooldown -1.9, Headshot Booster -1.0, Sprint Boots -0.8. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

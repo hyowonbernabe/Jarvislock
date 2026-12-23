@@ -20,11 +20,12 @@ For the player of Rem. The other parts of this page are written for the enemy. P
 
 - **Start:** Extra Charge, Grit, Extra Spirit.
 - **Then:** Mystic Expansion, Guardian Ward (grows out of Grit), Improved Spirit (grows out of Extra Spirit). (stats: bought by at least half of all Rem players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +0.9, later Spirit Resilience +0.9.
-- **Guns kill you:** Juggernaut +1.2, rarely bought.
+- **Best of all besides these six:** Mystic Burst +1.4, 800 souls, around minute 8, bought by 46%.
+- **Spirit damage kills you:** Enchanter's Emblem +0.9, then Spirit Resilience +0.9.
+- **Guns kill you:** Battle Vest +0.9, then Heroic Aura +1.1.
 - **Stuns, sleeps and holds:** nothing proven on Rem, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
 - **Burns, slows and marks:** nothing proven on Rem, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
-- **They heal:** Healbane +1.4, later Spirit Burn +0.5.
+- **They heal:** Healbane +1.4, late Spirit Burn +0.5.
 - **Not as a habit:** Transcendent Cooldown -1.4, Opening Rounds -1.2, High-Velocity Rounds -1.1. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

@@ -15,8 +15,8 @@ Every item in the builds this player uses on Haze, Wraith and Seven: what it doe
 | Hero | Buy nearly every game | First big item (6,400) | Leave out without a clear reason |
 |---|---|---|---|
 | Haze | Extra Spirit into Surge of Power, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Burst Fire | Silencer | Kinetic Dash, Healing Rite, Weapon Shielding, Echo Shard, Boundless Spirit, Blood Tribute |
-| Wraith | Monster Rounds, Quicksilver Reload, Grit into Spirit Shielding, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Tesla Bullets, Surge of Power | Cheat Death. Against Victor Silencer | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
-| Seven | Mystic Vulnerability, Duration Extender into Superior Duration, Mystic Expansion into Greater Expansion, Healbane, Enchanter's Emblem | Escalating Exposure | Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
+| Wraith | Monster Rounds, Quicksilver Reload, Bullet Resist Shredder, Extra Health into Fortitude, Grit into Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker | Cheat Death. Against Victor Silencer | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
+| Seven | Monster Rounds, Enchanter's Emblem, Mystic Expansion into Greater Expansion, Healbane, Mystic Slow into Lightning Scroll, Duration Extender into Superior Duration, Spirit Lifesteal | Spirit Burn. Indomitable if a stun or grab was part of one of your last two deaths | Extra Regen, Opening Rounds, Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
 
 Then add what answers the enemy: [by-problem.md](by-problem.md).
 
@@ -55,7 +55,7 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 - **After a silence the target is immune for 10s.** Switch to the next caster instead of staying on the same one.
 - **It does not save you by itself.** With two or more spirit damage heroes buy Spirit Resilience before Ricochet: +1.0 on Haze, +1.3 on Wraith (stats).
 
-**On Wraith** Silencer is a later item: Cheat Death and Spirit Rend come before both. Spirit Resilience goes right after Surge of Power, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Silencer does about 3 points better than Ricochet after 24 minutes, and 3 to 4 better than Mercurial Magnum, which comes last (stats).
+**On Wraith** Silencer is a later item: Cheat Death and Spirit Rend come before both. Spirit Resilience goes before Cheat Death, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Silencer does about 3 points better than Ricochet after 24 minutes, and 3 to 4 better than Mercurial Magnum, which comes last (stats).
 
 **On Haze** Silencer goes first, also against four or more spirit heroes. Full ranking: step 3 in [routes.md](../heroes/haze/routes.md).
 
@@ -155,7 +155,7 @@ Long fights against big health.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Frenzy | 6,400 | below half health: 40% fire rate, 4m speed | +1.6 | you often fight at half health and live a while. Works alone | Lane Sustain, then the path item |
+| Frenzy | 6,400 | below half health: 40% fire rate, 4m speed | +1.6 | you often fight at half health and live a while. Works alone, so buy it before Siphon Bullets | Lane Sustain, then the path item |
 | Siphon Bullets | 6,400 | bullets steal max health | +0.2~ | enemies have 2,500 health or more. Needed before Healing Tempo | Battle Vest or Enchanter's Emblem after 30 minutes |
 | Healing Tempo | 6,400 | your heals also give 35% fire rate | +1.5 | only when Siphon Bullets is there. Alone it does nothing for you | the path item |
 
@@ -233,7 +233,7 @@ A fun group. Only Enduring Speed holds up.
 
 ### Wraith, Early
 
-Two good early buys are not on the build page: Grit instead of Extra Regen, and Bullet Resist Shredder before Tesla Bullets. Full order: [builds.md](../heroes/wraith/builds.md).
+Two good early buys are not on the build page: Grit instead of Extra Regen, and Bullet Resist Shredder before the first 3,200 item. That one is Fortitude, not Tesla Bullets. Full order: [builds.md](../heroes/wraith/builds.md).
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
@@ -242,9 +242,9 @@ Two good early buys are not on the build page: Grit instead of Extra Regen, and 
 | Rapid Rounds | 800 | 9% fire rate | +0.3~ | always | nothing. Turns into Swift Striker |
 | Quicksilver Reload | 1,600 | chosen ability reloads your gun | -0.4 | always, on Card Trick, before 10 minutes | nothing. Turns into Mercurial Magnum |
 | Extra Health | 800 | 210 health | +0.0~ | you plan Fortitude | nothing |
-| Tesla Bullets | 3,200 | bullets sometimes shock groups for 33 | +0.0~ | always, by about 13,000 souls. It is how you farm. Fortitude first if you keep dying | nothing |
-| Swift Striker | 1,600 | 20% fire rate, a bit of sprint | +0.2~ | always | replaces Rapid Rounds |
-| Fortitude | 3,200 | 375 health, regen, speed | +0.6 | always. After Swift Striker, or before Tesla Bullets if you keep dying | replaces Extra Health |
+| Tesla Bullets | 3,200 | bullets sometimes shock groups for 33 | +0.0~ | always, at about 16,000 souls, after Fortitude and Surge of Power. It is how you farm. Far behind, under 8,000 souls after 12 minutes: right after Fortitude | nothing |
+| Swift Striker | 1,600 | 20% fire rate, a bit of sprint | +0.2~ | always, right after Tesla Bullets | replaces Rapid Rounds |
+| Fortitude | 3,200 | 375 health, regen, speed | +0.6 | always, your first 3,200 item. At the same souls it does 2 to 5 points better than Tesla Bullets first | replaces Extra Health |
 | Enduring Speed | 1,600 | 2m move speed, slows 25% weaker | +0.0~ | they slow you, or you have no Grit. With Grit take Spirit Shielding, it does as well and costs 800 instead of 1,600 | Extra Regen if you bought it |
 
 ### Wraith, Early options
@@ -256,11 +256,11 @@ Two good early buys are not on the build page: Grit instead of Extra Regen, and 
 
 ### Wraith, Core
 
-Surge of Power, Cheat Death from Best Late Items, Spirit Rend, then the rest. Mercurial Magnum comes last.
+Surge of Power before Tesla Bullets. Then Cheat Death from Best Late Items, Spirit Rend, and the rest. Mercurial Magnum comes last.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Surge of Power | 3,200 | chosen ability: 28 spirit, then speed | +0.3~ | always, on Card Trick | replaces Extra Spirit if you own it |
+| Surge of Power | 3,200 | chosen ability: 28 spirit, then speed | +0.3~ | always, on Card Trick, after Fortitude and Spirit Shielding | replaces Extra Spirit if you own it |
 | Ricochet | 6,400 | bullets bounce to 2 more enemies | -0.8 | they stand within 13m of each other, and you own Cheat Death. The weakest of this group on this build | Monster Rounds, then Bullet Resist Shredder |
 | Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | +0.7 | last big item, on Card Trick. It costs 4,800 more and needs no new slot, so buy it when your slots are full | replaces Quicksilver Reload |
 | Burst Fire | 3,200 | 10% fire rate, 42% after a hit | -0.2~ | you chase alone. Does 2 points better on this build than on other Wraiths. Spirit Rend if you hit heads | Monster Rounds |
@@ -285,7 +285,7 @@ Choose by what loses you fights.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, first big item, right after Surge of Power. Best late item for Wraith in the tests. Not against Victor, take Silencer there | nothing, it takes the ninth slot. Else Monster Rounds |
+| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, first big item, once Tesla Bullets and Swift Striker are in. Best late item for Wraith in the tests. Not against Victor, take Silencer there | nothing, it takes the ninth slot. Else Monster Rounds |
 | Spirit Rend | 3,200 | bullets cut spirit resist, headshots more | +0.8 | always fine after 20 minutes, the whole team hits harder | replaces Spirit Shredder |
 | Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | team fights, or one caster decides them. After Cheat Death and Spirit Rend. First big item against Victor | Monster Rounds, then Bullet Resist Shredder |
 | Inhibitor | 6,400 | bullets make the target hit 30% softer | +0.3~ | one gun carry who also heals. Not against Victor | Battle Vest |
@@ -328,7 +328,7 @@ Indomitable first, normally after Cheat Death. The rest for special games.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Spellslinger | 6,400 | casting stacks fire rate | +0.5~ | long fights, from about 28 minutes, after Cheat Death and Spirit Rend. Every card adds 11% fire rate | Monster Rounds, then Bullet Resist Shredder |
+| Spellslinger | 6,400 | casting stacks fire rate | +0.5~ | long fights, from about 28 minutes, after Cheat Death and Spirit Rend. Every ability you cast adds 11% fire rate, up to 6 times. Whether every single card counts is not tested in a match | Monster Rounds, then Bullet Resist Shredder |
 | Armor Piercer | 6,400 | 60% of bullets ignore bullet resist | +0.1~ | they stacked bullet resist, late | Monster Rounds, then Bullet Resist Shredder. Replaces High-Velocity Rounds |
 | Escalating Resilience | 3,200 | hits give bullet resist up to 30% | -1.2 | you own Extended Magazine and only guns hurt you. Rare | replaces Extended Magazine |
 
@@ -343,22 +343,22 @@ Indomitable first, normally after Cheat Death. The rest for special games.
 
 ### Seven, Lane, early
 
-Not everything here. Fleetfoot is optional. Skip Monster Rounds without Cultist Sacrifice.
+Not everything here. Leave out Extra Regen and Opening Rounds. First buy: Monster Rounds. High-Velocity Rounds (not on the build page) tests level with it, take that for more gun damage in lane. Fifth buy: Mystic Slow, also not on the page. It turns into Lightning Scroll. Full order: [best-build.md](../heroes/seven/best-build.md).
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Extra Regen | 800 | 2.5 health per second | -0.8 | normal lane | nothing. Sell first |
-| Opening Rounds | 1,600 | +25% gun damage to enemies above half health | +0.6 | you want kill power in lane, after Enchanter's Emblem. Emblem won the direct test in lane | nothing. Sell after 15 to 20 minutes |
-| Monster Rounds | 800 | +25% damage to non-players | +0.0~ | only on the way to Cultist Sacrifice | nothing |
+| Extra Regen | 800 | 2.5 health per second | -0.8 | leave it out. Monster Rounds does about 1 point better as first buy | do not buy |
+| Opening Rounds | 1,600 | +25% gun damage to enemies above half health | +0.6 | leave it out. A fair lane item, but Enchanter's Emblem and Healbane do 2 to 3 points better at the same souls | nothing. If you have it, sell after 15 to 20 minutes |
+| Monster Rounds | 800 | +25% damage to non-players | +0.0~ | always, first buy: faster camps and waves. Also the way to Cultist Sacrifice | nothing. First thing to sell when all slots are full |
 | Battle Vest | 1,600 | 18% bullet resist, gun damage when healthy | -0.1~ | gun lane, instead of Enchanter's Emblem | nothing. Sell any time after lane |
-| Cultist Sacrifice | 3,200 | eat a monster for souls and a buff | -0.9 | before 10 minutes, and you will use it every time it is ready | replaces Monster Rounds. Sell by 35,000 souls |
+| Cultist Sacrifice | 3,200 | eat a monster for souls and a buff | -0.9 | most games not. Only before 10 minutes, and if you will use it every time it is ready | replaces Monster Rounds. Sell by 35,000 souls |
 | Improved Spirit | 1,600 | 18 spirit power, 75 health | +0.3~ | 10 to 20 minutes, or on the way to Boundless Spirit | replaces Extra Spirit |
 | Duration Extender | 1,600 | one ability: lasts 22% longer | +0.4 | always, on Power Surge. Turns into Superior Duration | nothing |
-| Mystic Vulnerability | 1,600 | spirit damage cuts spirit resist 8% | +0.4 | always. First step of Escalating Exposure | nothing |
-| Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +0.7 | first lane item, unless both lane enemies shoot | nothing. Sell once Indomitable is in and you need the slot |
-| Escalating Exposure | 6,400 | each spirit hit makes the next stronger | +0.4 | the first big item, best before 20 minutes | replaces Mystic Vulnerability |
-| Healbane | 1,600 | spirit damage cuts healing 35% | +0.6 | always, first if they have healers | nothing. Sell once you own Spirit Burn, unless a big healer is left |
-| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -2.6 | only if you slide and shoot in every fight, after Healbane. Average on this build, clearly bad on other Sevens | Opening Rounds |
+| Mystic Vulnerability | 1,600 | spirit damage cuts spirit resist 8% | +0.4 | late, as the first step of Escalating Exposure. Earlier only if they stack spirit resist | Monster Rounds, then Enchanter's Emblem, if your slots are full |
+| Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +0.7 | first 1,600 item, unless both lane enemies shoot | nothing. Sell once Indomitable is in and you need the slot |
+| Escalating Exposure | 6,400 | each spirit hit makes the next stronger | +0.4 | late, after Boundless Spirit, when fights are long enough to fill it. Not earlier against tanks either: Spirit Burn does 4 to 5 points better in those games | replaces Mystic Vulnerability |
+| Healbane | 1,600 | spirit damage cuts healing 35% | +0.6 | always, second 1,600 item. Nobody on their side heals? Duration Extender first | nothing. Sell late, once you own Spirit Burn, unless a big healer is left |
+| Fleetfoot | 1,600 | no shooting slowdown; press: 3m speed | -2.6 | only if you slide and shoot in every fight, after Healbane. Average on this build, clearly bad on other Sevens | Monster Rounds. Spirit Lifesteal waits |
 
 ### Seven, Lane options
 
@@ -366,27 +366,27 @@ One, for the lane you have.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Suppressor | 1,600 | spirit damage slows fire rate 28% | -0.7 | two fast shooting guns opposite you | Extra Regen |
+| Suppressor | 1,600 | spirit damage slows fire rate 28% | -0.7 | two fast shooting guns opposite you | nothing. Mystic Slow waits |
 | Weapon Shielding | 1,600 | 300 shield after a gun burst | -2.2 | almost never. Reactive Barrier or Battle Vest is better | replaces Grit |
 | Reactive Barrier | 1,600 | 325 shield when you are stunned | +1.1 | you get stunned, chained, slept or hooked. The way to Indomitable | Battle Vest |
-| Rebuttal | 800 | parry heals and hits back | +0.9~ | a melee hero in lane and you can parry | Extra Regen |
-| Debuff Reducer | 1,600 | bad effects end 25% sooner | -0.4~ | only as a step to Unstoppable or Spellbreaker | Extra Regen |
+| Rebuttal | 800 | parry heals and hits back | +0.9~ | a melee hero in lane and you can parry | Monster Rounds |
+| Debuff Reducer | 1,600 | bad effects end 25% sooner | -0.4~ | only as a step to Unstoppable or Spellbreaker | Monster Rounds |
 | Spirit Shielding | 1,600 | 300 shield after a spirit burst | +0.1~ | one burst caster in lane | replaces Grit |
 
 ### Seven, Mid and late
 
-Superior Duration and Greater Expansion first, they cost little and test best.
+Superior Duration and Greater Expansion by about 12,000 souls, then Spirit Lifesteal. Big items: Spirit Burn, Indomitable, Lightning Scroll, Boundless Spirit, Escalating Exposure, Transcendent Cooldown.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Superior Duration | 3,200 | everything lasts 28% longer | +1.3 | always first in this group | replaces Duration Extender |
-| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | -0.0~ | last. You have all your tools already | Opening Rounds. Replaces Improved Spirit |
-| Spirit Lifesteal | 1,600 | 15% spirit lifesteal | +0.5 | always. Turns into Infuser | Extra Regen |
+| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | -0.0~ | after Lightning Scroll. Before it if you hardly ever ult | Monster Rounds, if your slots are full. Replaces Improved Spirit |
+| Spirit Lifesteal | 1,600 | 15% spirit lifesteal | +0.5 | always, after Greater Expansion. It brings green to 4,800. Turns into Infuser if you need that | nothing |
 | Mystic Expansion | 800 | one ability: 20% more range and size | +1.4 | always, early, on Static Charge | nothing. Turns into Greater Expansion |
 | Greater Expansion | 3,200 | 30% more range and size on everything | +2.2 | always, before 20 minutes | replaces Mystic Expansion |
 | Unstoppable | 6,400 | press: immune to control for 5.5s | -0.9 | you play for the ult and two or more enemies can stop it, or Dynamo is one of them | Enchanter's Emblem. Replaces Debuff Reducer |
-| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | last of the big items, it needs no new slot. Earlier only if plain damage kills you, not stuns. Press it while you shoot into a group, or before the ult | replaces Spirit Lifesteal |
-| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | always, right after your anti stun item. The strongest late damage item in direct tests, and a big healing cut | Healbane. Against big healers keep both: each enemy burns only once every 20s |
+| Infuser | 6,400 | press: 75% spirit lifesteal | +0.2~ | only if plain damage kills you, not stuns. It needs no new slot. Press it while you shoot into a group, or before the ult | replaces Spirit Lifesteal |
+| Spirit Burn | 6,400 | 500 spirit damage: burn, 70% less healing | +1.4 | always, the first big item, at about 20,000 souls. Indomitable first if a stun or grab was part of one of your last two deaths. Also a big healing cut | nothing. Against big healers keep Healbane too: each enemy burns only once every 20s |
 
 ### Seven, Survivability
 
@@ -396,16 +396,16 @@ Two buttons at most. Indomitable is the default.
 |---|---|---|---|---|---|
 | Dispel Magic | 3,200 | press: remove bad effects, heal 250 | -0.2~ | burns, bleeds, silence, roots. Not while stunned | Battle Vest |
 | Counterspell | 3,200 | parry blocks an ability | -2.6 | one big, slow cast you can parry | do not sell anything for it |
-| Warp Stone | 3,200 | press: blink 11m, 30% bullet resist | -2.5 | melee divers and no other way out | Opening Rounds |
+| Warp Stone | 3,200 | press: blink 11m, 30% bullet resist | -2.5 | melee divers and no other way out | Monster Rounds |
 | Metal Skin | 3,200 | press: immune to bullets for 5s | -4.3 | a fed enemy Haze. Not against Lash or Paige | Battle Vest |
 | Spirit Resilience | 3,200 | 30% spirit resist, more when low | +0.8 | two or more spirit damage heroes, not by habit. Does about 3 points worse on this build | Enchanter's Emblem |
 | Spellbreaker | 6,400 | next big spirit hit -65%, every 9s | -0.7 | one hero kills you with one spirit hit | Enchanter's Emblem. Replaces Debuff Reducer |
 | Plated Armor | 6,400 | 30% chance to ignore a bullet | -3.9 | an enemy Infernus carrying | Battle Vest |
-| Indomitable | 6,400 | cleanses the first stun by itself | +1.8 | one stun or grab decides your fights. No button. Not against Dynamo's ult | replaces Reactive Barrier |
+| Indomitable | 6,400 | cleanses the first stun by itself | +1.8 | nearly always, right after Spirit Burn. First if stuns or grabs kill you. No button. Not against Dynamo's ult | replaces Reactive Barrier |
 
 ### Seven, Anti Tanks
 
-Both test badly on Seven. Spirit Burn and Escalating Exposure do this job.
+Both test badly on Seven. Spirit Burn does this job, Escalating Exposure helps late.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
@@ -418,21 +418,21 @@ When the big ult decides games. Unstoppable and Infuser are above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Lightning Scroll | 6,400 | your ult stuns 3s later | +2.3 | almost every long game. The best late item of this group | Opening Rounds or Cultist Sacrifice. Replaces Mystic Slow |
+| Lightning Scroll | 6,400 | your ult stuns 3s later | +2.3 | almost every long game, right after Indomitable. If you hardly ever ult, Boundless Spirit first | replaces Mystic Slow, so you lose no slot |
 | Refresher | 6,400 | press: all abilities ready again | +0.7 | very late, ult maxed, one fight decides the game | the weakest thing you own |
 
 ### Seven, Misc and replacements
 
-Mostly traps. Only Rapid Recharge is fine.
+Mostly traps. Rapid Recharge is fine for ball players, Transcendent Cooldown as the very last item.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Rapid Recharge | 3,200 | 2 more charges, 30% faster | +0.4 | you max Lightning Ball, before 20 minutes | replaces Extra Charge |
-| Echo Shard | 6,400 | press: use one ability twice | -2.3 | far ahead, and two stuns in a row win the fight | Opening Rounds |
-| Transcendent Cooldown | 6,400 | 25% shorter cooldowns, items too | -0.0~ | you live through fights. Power Surge then runs almost without a break | replaces Superior Cooldown |
+| Echo Shard | 6,400 | press: use one ability twice | -2.3 | far ahead, and two stuns in a row win the fight | Enchanter's Emblem |
+| Transcendent Cooldown | 6,400 | 25% shorter cooldowns, items too | -0.0~ | last big item, if the game gets that far. Power Surge then runs almost without a break | replaces Superior Cooldown |
 | Ethereal Shift | 6,400 | press: cannot be hurt for 4s | -4.5 | everyone jumps you and nothing else helped | Enchanter's Emblem |
 | Silencer | 6,400 | bullets build a 2.5s silence | -3.5 | never on Seven | do not buy |
-| Spiritual Overflow | 6,400 | shooting charges fire rate and spirit | -1.6 | almost never. Infuser is the better use of Spirit Lifesteal | replaces Spirit Lifesteal |
+| Spiritual Overflow | 6,400 | shooting charges fire rate and spirit | -1.6 | almost never. Indomitable and Infuser both test better | replaces Spirit Lifesteal |
 | Juggernaut | 6,400 | shooters fire 40% slower, 2.5m speed | -2.4 | two heroes hunt you with guns and slows | replaces Enduring Speed |
 | Leech | 6,400 | 30% lifesteal of both kinds | -1.4 | you want healing without a button. Infuser is better | replaces Spirit Lifesteal |
 
@@ -457,7 +457,7 @@ In versions from before 2 December, gone from the current one.
 | Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | -2.0 | never on Seven | do not buy |
 | Slowing Bullets | 1,600 | bullets build a 24% slow | -4.9 | never first choice. Mystic Slow does it with your abilities | do not buy |
 | Spirit Rend | 3,200 | bullets cut spirit resist, headshots more | -2.1 | never on Seven | do not buy |
-| Toxic Bullets | 3,200 | bleed for % health, cuts healing 40% | -1.1 | one enemy with huge health, and nobody else cuts healing | Opening Rounds |
+| Toxic Bullets | 3,200 | bleed for % health, cuts healing 40% | -1.1 | one enemy with huge health, and nobody else cuts healing | nothing. Spirit Burn waits |
 
 ## Sources
 

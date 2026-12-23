@@ -20,9 +20,10 @@ For the player of Rat King. The other parts of this page are written for the ene
 
 - **Start:** High-Velocity Rounds, Monster Rounds, Extra Health.
 - **Then:** Opening Rounds (grows out of High-Velocity Rounds), Enduring Speed, Fortitude (grows out of Extra Health). (stats: bought by at least half of all Rat King players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spellbreaker +0.8.
-- **Guns kill you:** Battle Vest +1.2, later Juggernaut +1.0.
-- **Stuns, sleeps and holds:** Indomitable +1.0, rarely bought.
+- **Best of all besides these six:** Greater Expansion +1.8, 3,200 souls, around minute 22, bought by 21%.
+- **Spirit damage kills you:** Spirit Resilience +0.6, late Spellbreaker +0.8.
+- **Guns kill you:** Battle Vest +1.2, then Heroic Aura +0.7, late Juggernaut +1.0.
+- **Stuns, sleeps and holds:** Late Indomitable +1.0 (rarely bought).
 - **Burns, slows and marks:** Dispel Magic +0.8.
 - **They heal:** nothing proven on Rat King, and these test badly: Toxic Bullets -2.0, Inhibitor -1.1. Play around it with cover and distance, let a friend cut the healing, and buy one only if that enemy really is what kills you.
 - **Not as a habit:** Close Quarters -0.9, Cultist Sacrifice -0.8, Rapid Rounds -0.7. Many buy them and they test badly.

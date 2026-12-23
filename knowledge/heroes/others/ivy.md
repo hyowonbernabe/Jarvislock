@@ -20,11 +20,12 @@ For the player of Ivy. The other parts of this page are written for the enemy. P
 
 - **Start:** Extended Magazine, Extra Charge, Mystic Expansion.
 - **Then:** Healbane, Improved Spirit, Greater Expansion (grows out of Mystic Expansion). (stats: bought by at least 35% of all Ivy players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +2.5, later Spirit Resilience +0.6.
-- **Guns kill you:** Battle Vest +0.3, not proven.
+- **Best of all besides these six:** Mystic Vulnerability +1.4, 1,600 souls, around minute 22, bought by 27%.
+- **Spirit damage kills you:** Enchanter's Emblem +2.5, then Spirit Resilience +0.6.
+- **Guns kill you:** Battle Vest +0.3 (not proven).
 - **Stuns, sleeps and holds:** nothing proven on Ivy, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
-- **Burns, slows and marks:** Dispel Magic +0.3, not proven.
-- **They heal:** Healbane +1.0, later Spirit Burn +2.4.
+- **Burns, slows and marks:** Dispel Magic +0.3 (not proven).
+- **They heal:** Healbane +1.0, then Decay +1.1, late Spirit Burn +2.4.
 - **Not as a habit:** Capacitor -1.8, Bullet Lifesteal -1.4, Titanic Magazine -1.4. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

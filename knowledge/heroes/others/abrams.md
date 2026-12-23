@@ -20,11 +20,12 @@ For the player of Abrams. The other parts of this page are written for the enemy
 
 - **Start:** Restorative Shot, Close Quarters, Melee Lifesteal.
 - **Then:** Melee Charge, Stalker, Bullet Resist Shredder. (stats: bought by at least half of all Abrams players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spellbreaker +1.7.
-- **Guns kill you:** Battle Vest +0.5, later Juggernaut +0.6.
-- **Stuns, sleeps and holds:** Indomitable +0.6.
-- **Burns, slows and marks:** Debuff Reducer +0.9, later Dispel Magic +0.5.
-- **They heal:** Healbane +0.1, not proven.
+- **Best of all besides these six:** Spirit Resilience +1.5, 3,200 souls, around minute 25, bought by 52%.
+- **Spirit damage kills you:** Spirit Resilience +1.5, late Spellbreaker +1.7.
+- **Guns kill you:** Battle Vest +0.5, late Juggernaut +0.6.
+- **Stuns, sleeps and holds:** Late Indomitable +0.6.
+- **Burns, slows and marks:** Debuff Reducer +0.9, then Dispel Magic +0.5.
+- **They heal:** Healbane +0.1 (not proven).
 - **Not as a habit:** Extra Regen -1.7, Warp Stone -1.1. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

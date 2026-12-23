@@ -55,7 +55,7 @@ Base: 695 health (+35 per boon), 8.2m speed, 5.26 bullet damage at 9.52 shots pe
 
 ## How they win
 
-- **Souls.** Fast wave clear, fast feet, safe trips through the jungle. Best in games of 35 to 45 minutes, a little worse after that.
+- **Souls.** Fast wave clear, fast feet, safe trips through the jungle. Weak in games that end before 25 minutes. After that there is no best minute to wait for: Hazes still playing at 25, 30, 35 and 40 minutes all win about 55% (stats).
 - **Picks.** Smoke, dagger, dead. One missing enemy before every objective.
 - **One good ult** after the enemy team has spent its stuns.
 - **Silence on bullets.** Silencer switches off casters one after another.

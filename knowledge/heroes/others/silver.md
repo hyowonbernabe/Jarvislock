@@ -7,7 +7,7 @@
 - **Healing:** Wolf form heals 30% of missing health on transforming and 40% of the bite damage.
 - **Escape:** Boot Kick pushes her away, and wolf form is faster (up to 5.5 metres a second when upgraded).
 - **Dangerous when:** Her bloodlust bar is full, and she fills it faster when hurt. Wolf form lasts 15 seconds and longer while she hits you. (judgment, stats)
-- **Weak to:** Kiting the wolf for 15 seconds. In wolf form headshots hurt her 20% more. Then she is a slow shotgun user with 2 stamina. (judgment)
+- **Weak to:** Slows, stuns and high ground while she is a wolf (15 seconds, you cannot simply outrun her). In wolf form headshots hurt her 20% more. Then she is a slow shotgun user with 2 stamina. (judgment)
 - **Buy against them:** Battle Vest (her human form is all shotgun), Rebuttal (for Wraith and Seven, parry the wolf, she is a melee hero then), Bullet Resilience (only if she is fed), Fortitude (for Haze and Wraith, more health than one Slam Fire takes), Cheat Death (for Wraith late, outlasts part of the wolf) (judgment)
 - **Do not:** leave her at 20% health and turn away. That is when she transforms by herself and heals.
 - **Note for Haze:** Normal. Do not duel the wolf, sleep it and leave, 15 seconds is short. Haze wins 56.4%, -0.7 vs expected (stats).
@@ -20,11 +20,12 @@ For the player of Silver. The other parts of this page are written for the enemy
 
 - **Start:** Restorative Shot, Melee Lifesteal, Close Quarters.
 - **Then:** Stalker, Battle Vest, Lifestrike (grows out of Melee Lifesteal). (stats: bought by at least half of all Silver players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.2, later Spirit Resilience +2.0.
-- **Guns kill you:** Juggernaut +1.1.
-- **Stuns, sleeps and holds:** Indomitable +0.7.
-- **Burns, slows and marks:** Debuff Reducer +0.7, later Dispel Magic +0.6.
-- **They heal:** Healbane +0.1, not proven, later Inhibitor +0.1, not proven.
+- **Best of all besides these six:** Spirit Resilience +2.0, 3,200 souls, around minute 26, bought by 44%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.2, then Spirit Resilience +2.0, late Spellbreaker +1.6.
+- **Guns kill you:** Late Juggernaut +1.1.
+- **Stuns, sleeps and holds:** Late Indomitable +0.7.
+- **Burns, slows and marks:** Debuff Reducer +0.7, then Dispel Magic +0.6. Against slows only: Enduring Speed +0.9.
+- **They heal:** Healbane +0.1 (not proven), late Inhibitor +0.1 (not proven).
 - **Not as a habit:** Extra Stamina -1.6, Warp Stone -1.0, Unstoppable -0.6. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
@@ -119,7 +120,7 @@ Leap through the air before landing, dealing melee damage and applying slow to n
 ## How to beat them
 
 - Kill her from full to nothing in one go, or not at all. At 20% she transforms and heals.
-- Kite the wolf. She has no gun as a wolf, only claws and leaps.
+- The wolf is faster than you: 1.5 metres a second, 5.5 upgraded. Walking away only works with a slow, a stun or your own speed. She has no gun then, only claws and leaps, so get up high or behind a friend.
 - Aim for the head of the wolf. Break line of sight to stop the timer from growing.
 - She becomes a wolf faster by dealing damage, so Rusted Barrel and Disarming Hex slow that down. Go in when Slam Fire and her stamina are used. (source: Paz, 2026-12-11)
 - As a human she has 2 stamina and 7 bullets. Go in after a reload. (judgment)

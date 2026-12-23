@@ -20,10 +20,11 @@ For the player of Billy. The other parts of this page are written for the enemy.
 
 - **Start:** Melee Lifesteal, Monster Rounds, Close Quarters.
 - **Then:** Stalker, Battle Vest, Spirit Strike. (stats: bought by at least half of all Billy players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +0.9, later Spirit Resilience +1.6.
-- **Guns kill you:** Juggernaut +0.8.
-- **Stuns, sleeps and holds:** Indomitable +0.8.
-- **Burns, slows and marks:** Debuff Reducer +0.4, not proven, later Dispel Magic +0.2, not proven.
+- **Best of all besides these six:** Spirit Resilience +1.6, 3,200 souls, around minute 24, bought by 58%.
+- **Spirit damage kills you:** Enchanter's Emblem +0.9, then Spirit Resilience +1.6, late Spellbreaker +1.6.
+- **Guns kill you:** Late Juggernaut +0.8.
+- **Stuns, sleeps and holds:** Late Indomitable +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.4 (not proven), then Dispel Magic +0.2 (not proven). Against slows only: Enduring Speed +0.6.
 - **They heal:** Healbane +0.5.
 - **Not as a habit:** Extra Regen -1.2, Weighted Shots -0.9, Slowing Hex -0.9. Many buy them and they test badly.
 

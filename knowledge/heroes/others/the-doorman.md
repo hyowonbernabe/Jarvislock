@@ -20,10 +20,11 @@ For the player of The Doorman. The other parts of this page are written for the 
 
 - **Start:** Extra Charge, Mystic Burst, Mystic Expansion.
 - **Then:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Rapid Recharge (grows out of Extra Charge). (stats: bought by at least half of all The Doorman players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spirit Resilience +1.4.
-- **Guns kill you:** Battle Vest +0.2, not proven. Your bell makes them shoot 40% less accurately.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.3, later Indomitable +0.9.
-- **Burns, slows and marks:** Debuff Reducer +1.2, rarely bought.
+- **Best of all besides these six:** Cheat Death +1.9, 6,400 souls, around minute 29, bought by 39%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, then Spirit Resilience +1.4, late Spellbreaker +0.9.
+- **Guns kill you:** Battle Vest +0.2 (not proven). Your bell makes them shoot 40% less accurately.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.3, late Indomitable +0.9.
+- **Burns, slows and marks:** Debuff Reducer +1.2 (rarely bought).
 - **They heal:** Healbane +1.7.
 - **Not as a habit:** Opening Rounds -1.6, Transcendent Cooldown -1.2, Superior Cooldown -0.9. Many buy them and they test badly.
 

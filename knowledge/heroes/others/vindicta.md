@@ -20,11 +20,12 @@ For the player of Vindicta. The other parts of this page are written for the ene
 
 - **Start:** High-Velocity Rounds, Extra Spirit, Extra Charge.
 - **Then:** Rapid Rounds, Improved Spirit (grows out of Extra Spirit), Long Range. (stats: bought by at least half of all Vindicta players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Shielding +1.2, later Spirit Resilience +1.8.
+- **Best of all besides these six:** Vampiric Burst +1.0, 6,400 souls, around minute 31, bought by 22%.
+- **Spirit damage kills you:** Spirit Shielding +1.2, then Spirit Resilience +1.8, late Spellbreaker +1.4.
 - **Guns kill you:** Battle Vest +0.7.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.0, later Indomitable +1.5.
-- **Burns, slows and marks:** Dispel Magic +1.6.
-- **They heal:** Crippling Headshot +0.6, if you hit heads. Your upgraded crow cuts healing by 35%.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.0, late Indomitable +1.5.
+- **Burns, slows and marks:** Dispel Magic +1.6. Against slows only: Enduring Speed +0.5.
+- **They heal:** Late Crippling Headshot +0.6 (if you hit heads). Your upgraded crow cuts healing by 35%.
 - **Not as a habit:** Opening Rounds -1.0, Boundless Spirit -1.0, Mystic Burst -0.5. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

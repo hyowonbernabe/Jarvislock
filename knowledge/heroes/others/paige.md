@@ -20,11 +20,12 @@ For the player of Paige. The other parts of this page are written for the enemy.
 
 - **Start:** High-Velocity Rounds, Grit, Extra Charge.
 - **Then:** Guardian Ward (grows out of Grit), Extra Spirit, Mystic Expansion. (stats: bought by at least half of all Paige players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.6, later Spirit Resilience +0.8.
-- **Guns kill you:** nothing proven on Paige, and these test badly: Battle Vest -2.4, Juggernaut -1.8, Plated Armor -3.3, Metal Skin -4.2. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Best of all besides these six:** Greater Expansion +1.5, 3,200 souls, around minute 24, bought by 73%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.6, then Spirit Resilience +0.8.
+- **Guns kill you:** Heroic Aura +0.1 (not proven).
+- **Stuns, sleeps and holds:** Late Indomitable +0.8.
 - **Burns, slows and marks:** nothing proven on Paige, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
-- **They heal:** Healbane +1.3, later Spirit Burn +0.7.
+- **They heal:** Healbane +1.3, late Spirit Burn +0.7.
 - **Not as a habit:** Opening Rounds -1.1, Healing Rite -0.8, Extra Stamina -0.7. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

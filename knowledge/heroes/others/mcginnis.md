@@ -20,11 +20,12 @@ For the player of McGinnis. The other parts of this page are written for the ene
 
 - **Start:** Monster Rounds, Extra Charge, Mystic Expansion.
 - **Then:** Mystic Vulnerability, Mystic Slow, Compress Cooldown. (stats: bought by at least 45% of all McGinnis players, not proven bad, in order of the average minute)
+- **Best of all besides these six:** Heroic Aura +3.6, 3,200 souls, around minute 18, bought by 40%.
 - **Spirit damage kills you:** Enchanter's Emblem +2.1.
-- **Guns kill you:** nothing proven on McGinnis, and these test badly: Battle Vest -3.6, Bullet Resilience -1.2, Juggernaut -1.7. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.9, later Indomitable +1.4.
+- **Guns kill you:** Suppressor +2.0, then Heroic Aura +3.6.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.9, late Indomitable +1.4.
 - **Burns, slows and marks:** nothing proven on McGinnis, and these test badly: Debuff Reducer -1.7. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **They heal:** Healbane +3.1, later Spirit Burn +3.1.
+- **They heal:** Healbane +3.1, late Spirit Burn +3.1.
 - **Not as a habit:** Extended Magazine -4.6, Enduring Speed -1.1, Sprint Boots -0.8. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

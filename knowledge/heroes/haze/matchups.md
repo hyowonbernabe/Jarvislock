@@ -37,7 +37,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 
 | Enemy | Win | Against expected | Lane win | Lane against expected | Feel | Path | Later, from the build |
 |---|---|---|---|---|---|---|---|
-| Graves | 48.4% | +0.7 | 48.2% | +0.5 | Hard | silence, light | Spirit Resilience, Silencer. Ricochet is fine but not first: some bounces go into skulls |
+| Graves | 48.4% | +0.7 | 48.2% | +0.5 | Hard | silence, light | Silencer, Spirit Resilience. Ricochet is fine but not first: some bounces go into skulls |
 | Paige | 48.5% | +0.4 | 48.5% | +0.5 | Hard | **Silence** | Silencer, then Ricochet |
 | Seven | 48.8% | +0.7 | 48.9% | +0.9 | Hard | **Silence** | Silencer, Spirit Resilience, Unstoppable against the stun |
 | Rat King | 49.5% | +0.9 | 49.8% | +1.2 | Hard | plain | Siphon Bullets, Unstoppable, Silencer |
@@ -53,12 +53,12 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Ivy | 53.2% | -0.3 | 53.5% | 0.0 | Uphill | silence, light | Silencer, Inhibitor for the healing |
 | McGinnis | 53.3% | -0.2 | 53.1% | -0.4 | Uphill | silence, light | Hollow Point, Lucky Shot |
 | Nurse Harrow | 53.6% | 0.0 | 53.7% | +0.2 | Uphill | silence, light | Silencer, Inhibitor for the healing |
-| Calico | 54.0% | -1.0 | 53.8% | -1.2 | Normal, counters you a bit | **Hex** | Spirit Resilience, Silencer |
+| Calico | 54.0% | -1.0 | 53.8% | -1.2 | Normal, counters you a bit | **Hex** | Silencer, Spirit Resilience |
 | Violet | 54.9% | -0.5 | 54.7% | -0.7 | Normal | silence, light | Dispel Magic, Silencer |
 | Vindicta | 55.1% | -0.4 | 55.3% | -0.2 | Normal | **Hex** | Silencer, Spirit Resilience |
 | Billy | 55.2% | -0.5 | 54.9% | -0.8 | Normal | hex, light | Unstoppable against the chain |
 | Apollo | 55.3% | +0.3 | 55.3% | +0.3 | Normal | silence, light | Silencer |
-| Infernus | 55.3% | 0.0 | 55.3% | 0.0 | Normal | plain | Spirit Resilience, Silencer, Dispel Magic if the burn is what kills you |
+| Infernus | 55.3% | 0.0 | 55.3% | 0.0 | Normal | plain | Silencer, Spirit Resilience, Dispel Magic if the burn is what kills you |
 | Vyper | 55.3% | -1.5 | 54.9% | -2.0 | Normal, counters you a bit | plain | Battle Vest early, Inhibitor late. Skip Unstoppable |
 | Mo & Krill | 56.0% | 0.0 | 56.0% | +0.1 | Normal | **Silence** | Unstoppable, then the tank route for the huge health |
 | Solomon | 56.0% | -0.1 | 55.7% | -0.4 | Normal | silence, light | Silencer, Unstoppable for the queen |
@@ -75,7 +75,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Venator | 57.9% | -1.2 | 57.8% | -1.3 | Good, counters you a bit | plain | Battle Vest early, Inhibitor late, Metal Skin only against the ult of a fed one |
 | The Doorman | 58.3% | -0.6 | 58.2% | -0.7 | Good | silence, light | Silencer, Reactive Barrier through Grit |
 | Viscous | 58.3% | +0.3 | 58.5% | +0.4 | Good | silence, light | Unstoppable against the ball, Siphon Bullets |
-| Mina | 58.9% | -1.1 | 59.0% | -1.0 | Good, counters you a bit | **Hex** | Spirit Resilience, Silencer |
+| Mina | 58.9% | -1.1 | 59.0% | -1.0 | Good, counters you a bit | **Hex** | Silencer, Spirit Resilience |
 | Shiv | 59.2% | +1.5 | 59.5% | +1.8 | Good, you counter them | **Hex** | Inhibitor for the healing, Dispel Magic for the bleed |
 | Sinclair | 59.3% | +0.8 | 59.3% | +0.7 | Good | silence, light | Silencer |
 | Pocket | 59.4% | -0.6 | 59.1% | -0.9 | Good | **Silence** | Spirit Resilience, Spellbreaker |
@@ -98,7 +98,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 
 ## Every enemy
 
-**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
+**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. Spirit Resilience moves before Silencer if this enemy hits with spirit and is fed, or killed you the last two times ([routes.md](routes.md), step 3). **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
 
 ### Abrams
 
@@ -134,7 +134,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Do:** Fight at 20m or more, where her gun has faded and yours has not. Walk out of the bread area. Punish the 1s brew channel.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops thread, bench and brew, not a bread channel that is already running.
 - **Later:** Silencer.
-- **Buy:** Spirit Resilience. Silencer.
+- **Buy:** Silencer. Spirit Resilience.
 - **Ult:** free. Leave if she channels the birds.
 - **Fight when:** she is alone and past 20m.
 - **Leave when:** she starts Feed The Birds and you cannot leave 20m (25m once her ult is upgraded), or she has long legs and you are close.
@@ -172,7 +172,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** She dives, bursts with bombs, and turns untouchable for a moment in her ult, which wastes your stacks and your Bullet Dance.
 - **Do:** Keep your back near a wall and jump off it when she leaps. Save the dagger for when she lands. Do not ult until Return to Shadows is used.
 - **Path:** Slowing Hex path: it stops the slash, the cat and the movement in the ult. First name on the author's list.
-- **Later:** Spirit Resilience, Silencer.
+- **Later:** Silencer, Spirit Resilience.
 - **Buy:** Slowing Hex: it shuts off her leap, her cat form and her ult. Enchanter's Emblem in lane, Spirit Shielding only if her burst keeps killing you.
 - **Ult:** after Return to Shadows, else it hits nothing.
 - **Fight when:** she has just used leap and bombs (13 to 14s).
@@ -238,7 +238,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Skulls chase you, hands hold you, her gun steals weapon damage, and the fight happens on her ground. She wins against everyone.
 - **Do:** Her gun only reaches about 8 to 17m. In lane fight from 20m, later come by surprise. Never stand on the line her wall of hands leaves on the ground. Shoot or punch the skulls. Two heavy punches break the ult's gravestone.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the wall, the hands and the gravestone from going down.
-- **Later:** Spirit Resilience, Silencer. Ricochet is fine but not first: some bounces go into skulls.
+- **Later:** Silencer, Spirit Resilience. Ricochet is fine but not first: some bounces go into skulls.
 - **Buy:** Enchanter's Emblem in lane, then Spirit Resilience.
 - **Numbers:** Ricochet +0.6, a hint only.
 - **Ult:** free, her hands only root you.
@@ -279,7 +279,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Burn needs time to build, Fixation does not. He slides away with Flame Dash, and his ult stuns 1.25s (2.15s maxed) in a wide circle.
 - **Do:** Trade in short bursts, leave when the burn bar is over half. When he turns into a bomb, run: it cannot be stopped once cast. The burn also shows you through Smoke Bomb, unless you have Smoke T3 to clean it.
 - **Path:** plain path, neither tool is worth it here: burn is already on you when you silence, and hex only stops the dash.
-- **Later:** Spirit Resilience, Silencer, Dispel Magic if the burn is what kills you.
+- **Later:** Silencer, Spirit Resilience, Dispel Magic if the burn is what kills you.
 - **Buy:** Enchanter's Emblem in lane. Later Dispel Magic or Smoke T3 clears the burn.
 - **Ult:** free until he turns into a bomb.
 - **Fight when:** before the burn bar fills.
@@ -316,7 +316,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 52.4% win (+0.5), lane 52.2% (+0.3). Uphill. Burst her past the swap.
 
 - **Why:** She trades her own health for damage and then swaps health with you at close range (5.5m). Malice makes you take more damage and slows you.
-- **Do:** Stay past 18m so Life Drain cannot attach. Do not stand near her when she is low and her arm is up. Sleep her at low health, then finish with one burst.
+- **Do:** Stay past 18m so Life Drain cannot attach. Do not stand near her when she is low and her arm is up. Sleep her at low health, then finish with one burst from more than 6m, inside that she can swap.
 - **Path:** Silence Wave path: a silenced Geist cannot swap health or drain. The author names Geist for it.
 - **Later:** Inhibitor (proven here), Silencer, Spellbreaker.
 - **Buy:** Silencer, or Silence Wave earlier: a silenced Geist cannot swap. Inhibitor late, it also cuts her healing.
@@ -358,7 +358,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Slippery and untouchable for a moment, bursts with Love Bites, and her bats silence you. She gets better the longer the game goes.
 - **Do:** Win the lane hard, 630 health is the lowest start in the game. Dagger after Sanguine Retreat, not before. Back off right when the bite is about to trigger, then turn.
 - **Path:** Slowing Hex path: no Retreat means a dead Mina.
-- **Later:** Spirit Resilience, Silencer.
+- **Later:** Silencer, Spirit Resilience.
 - **Buy:** Slowing Hex: no Retreat. Enchanter's Emblem, later Spirit Resilience. Spirit Shielding only if the bite keeps killing you.
 - **Ult:** after Retreat, else she leaves.
 - **Fight when:** Retreat is used (32s).

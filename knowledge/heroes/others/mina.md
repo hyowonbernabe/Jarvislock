@@ -20,10 +20,11 @@ For the player of Mina. The other parts of this page are written for the enemy. 
 
 - **Start:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Quicksilver Reload.
 - **Then:** Mystic Expansion, Extra Stamina, Stamina Mastery (grows out of Extra Stamina). (stats: bought by at least half of all Mina players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Shielding +0.9, later Spellbreaker +1.4.
-- **Guns kill you:** Weapon Shielding +0.2, not proven.
-- **Stuns, sleeps and holds:** Reactive Barrier +0.5, later Indomitable +1.2.
-- **Burns, slows and marks:** Debuff Reducer +1.0, later Dispel Magic +1.1.
+- **Best of all besides these six:** Dispel Magic +1.1, 3,200 souls, around minute 18, bought by 46%.
+- **Spirit damage kills you:** Spirit Shielding +0.9, then Spirit Resilience +0.8, late Spellbreaker +1.4.
+- **Guns kill you:** Weapon Shielding +0.2 (not proven).
+- **Stuns, sleeps and holds:** Reactive Barrier +0.5, late Indomitable +1.2.
+- **Burns, slows and marks:** Debuff Reducer +1.0, then Dispel Magic +1.1.
 - **They heal:** nothing proven on Mina, and these test badly: Toxic Bullets -0.6. Play around it with cover and distance, let a friend cut the healing, and buy one only if that enemy really is what kills you.
 - **Not as a habit:** Rapid Rounds -1.3, Transcendent Cooldown -1.2, Swift Striker -0.9. Many buy them and they test badly.
 

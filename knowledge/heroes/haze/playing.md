@@ -7,7 +7,7 @@
 3. **Late:** you decide fights with one ult, if nobody has a stun left.
 4. **Second in, never first.** You are fast and fragile.
 5. **One target.** Changing target throws your stacks away.
-6. **Short games are your worst:** 50% wins under 25 minutes, 54% to 35, 56% to 45, then 54% (stats, counted by the `characters` notes). Do not panic early, but do not drag out a won game either.
+6. **Short games are your worst:** 50% wins under 25 minutes, 54% to 35, 56% to 45, then 54% (stats, counted by the `characters` notes). That is by when the game ended. Hazes still playing at 25, 30, 35 or 40 minutes all win about 55%, so do not panic early and do not wait for a better minute.
 
 ## Lane (0 to about 10 minutes)
 

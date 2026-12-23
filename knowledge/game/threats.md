@@ -204,12 +204,12 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | Stuns, hooks, sleep | save for it | Reactive Barrier (+0.9) | Indomitable (+2.2), Reactive Barrier (+1.6) as the cheap step |
 | Silence, root, burn | Dispel Magic if it decides lane (+1.9) | Dispel Magic (+0.5) | Dispel Magic (+0.4), not after 30 min |
 | Healing | Healbane (+0.6) | Healbane (+0.5), Spirit Burn if rich (+2.0) | Spirit Burn (+1.2), Healbane (+1.1) |
-| Tanky | Mystic Vulnerability (+0.3) | Mystic Vulnerability (+0.4), Escalating Exposure if rich (+1.0) | Escalating Exposure (+0.1, then +0.6) |
+| Tanky | Mystic Vulnerability (+0.3) | Mystic Vulnerability (+0.4), Spirit Burn if rich (+2.0) | Spirit Burn (+1.2), then Boundless Spirit |
 | I just die too fast | Emblem or Battle Vest | Reactive Barrier (+0.9) | Indomitable (+2.2) |
 | They escape | Mystic Slow (+1.9) | Mystic Slow (+2.4) | Mystic Slow (+3.1), it becomes Lightning Scroll |
 
-- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items after Escalating Exposure, in order: Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser. The Scroll does 2.4 points better than Boundless Spirit for exactly these players, not clear at high rank (stats, test in the Seven folder). If you hardly ever ult: Boundless Spirit first. Refresher stays at the very end.
-- They heal: Spirit Burn before Escalating Exposure. They have huge health but no healing: the other way round (judgment).
+- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items in order: Spirit Burn (about 20,000 souls), Indomitable, Lightning Scroll, Boundless Spirit, Escalating Exposure, Transcendent Cooldown. Stuns are what kills you: Indomitable before Spirit Burn. Nobody can stun you: Lightning Scroll or Boundless Spirit before Indomitable. You hardly ever ult: Boundless Spirit before the Scroll. Infuser only when plain damage kills you. Skip Refresher. (reasons and tests: [builds.md](../heroes/seven/builds.md))
+- Healing or huge health: Spirit Burn first, as always. In games against Abrams, Mo & Krill, Warden, Dynamo, Victor or Kelvin it does 3.8 to 5.3 points better than Escalating Exposure (stats, test in the Seven folder).
 
 ### Reading the numbers
 
@@ -260,7 +260,7 @@ Check before saying it:
 | 4 or more spirit heroes | Enchanter's Emblem, then Spirit Resilience. Often both. Haze takes Silencer before Spirit Resilience, unless one of them is fed or spells killed you twice |
 | 3 or more gun heroes | Battle Vest early, then Fortitude or Juggernaut |
 | even split | health first, then the resist against the one who is ahead |
-| 3 or more stuns | the answer from your hero's table comes before the second big damage item: Haze Unstoppable, Wraith Reactive Barrier and Cheat Death, Seven Indomitable |
+| 3 or more stuns | the answer from your hero's table comes before the second big damage item: Haze Unstoppable, Wraith Reactive Barrier and Cheat Death, Seven Indomitable, if stuns kill you even before Spirit Burn |
 | 2 or more healers | Wraith and Seven: the healing cut comes before your first 6,400 item. Haze: Inhibitor is the cut and costs 6,400, so it comes right after Silencer |
 
 (judgment)
@@ -353,14 +353,14 @@ No threat named, so the build itself, in the order that wins more. Bought in the
 One type of threat. The author prefers Unstoppable, the numbers prefer Indomitable, also against many stuns. Unstoppable instead, pressed first, only if you play around your ult or if it is Dynamo's black hole, which Indomitable does not stop.
 
 **"Seven, 16 minutes, Victor and Abrams are unkillable."**
-> Healbane, Spirit Burn, Escalating Exposure. Healbane is cheap and works from any shock. Spirit Burn cuts most of the healing on whoever you keep shocking.
+> Healbane, Spirit Burn, Indomitable. Healbane is cheap and works from any shock. Spirit Burn cuts most of the healing on whoever you keep shocking.
 
-Same way: healing. All three are in the main list of the build. Spirit Burn needs 500 spirit damage on one person within 5 seconds, so stay on one target.
+Same way: healing. All three are in the build. Spirit Burn needs 500 spirit damage on one person within 5 seconds, so stay on one target.
 
 **"Seven, 28 minutes, Haze is twelve and two."**
 > Reactive Barrier, Indomitable, Spirit Burn. The barrier saves you when the sleep lands and upgrades into Indomitable, then go back to damage. Stop farming alone when Haze is missing.
 
-Static Charge takes 3.5 seconds to go off, so it only stops the ult if it was already on Haze. Metal Skin scores below zero on Seven even against Haze. Before you own your big damage item, Escalating Exposure takes the third place.
+Static Charge takes 3.5 seconds to go off, so it only stops the ult if it was already on Haze. Metal Skin scores below zero on Seven even against Haze. Spirit Burn is usually in by this minute. Then Lightning Scroll takes the third place.
 
 **"Seven, 9 minutes, my build says Fleetfoot."**
 > Mystic Expansion, Healbane, Duration Extender. Fleetfoot can wait. It is only worth it after these, if you slide and shoot in every fight.

@@ -20,10 +20,11 @@ For the player of Yamato. The other parts of this page are written for the enemy
 
 - **Start:** Restorative Shot, Melee Lifesteal, Spirit Strike.
 - **Then:** Stalker, Mystic Shot, Spirit Snatch (grows out of Spirit Strike). (stats: bought by at least half of all Yamato players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spirit Resilience +1.1.
+- **Best of all besides these six:** Torment Pulse +1.1, 3,200 souls, around minute 22, bought by 51%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, then Spirit Resilience +1.1, late Spellbreaker +0.9.
 - **Guns kill you:** Battle Vest +2.2. Crimson Slash cuts their fire rate by 30%.
-- **Stuns, sleeps and holds:** Indomitable +1.2.
-- **Burns, slows and marks:** Debuff Reducer +0.7, not proven, later Dispel Magic +0.2, not proven.
+- **Stuns, sleeps and holds:** Late Indomitable +1.2.
+- **Burns, slows and marks:** Debuff Reducer +0.7 (not proven), then Dispel Magic +0.2 (not proven).
 - **They heal:** Healbane +0.8.
 - **Not as a habit:** Compress Cooldown -1.5, Superior Cooldown -1.4, Transcendent Cooldown -1.2. Many buy them and they test badly.
 

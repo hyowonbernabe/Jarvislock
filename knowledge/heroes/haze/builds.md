@@ -159,7 +159,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 | Anti-Spirit | Seven, Infernus, Celeste, Graves, Grey Talon, Mina, Calico, Pocket, Lash, Vindicta | in lane the Vest and Active Reload, later one damage item | lane sustain first, then Emblem once Spirit Resilience is there | Emblem in lane, Spirit Resilience, then Dispel Magic or Spellbreaker |
 | Anti-Gun | Venator, Drifter, Silver, Wraith, Vyper | in lane the Emblem and Active Reload, later one damage item | lane sustain first, then Vest once Inhibitor is there | Vest in lane, Inhibitor late (it sits in the Ricochet group). Metal Skin only for Venator's ult |
 | Utility | Unstoppable: Dynamo, Lash, Mo & Krill, Bebop, Danny, Holliday, Yamato, Solomon, Billy. Armor Piercer: Mirage, or stacked armour | the second damage item | the path item | one item only, for one named problem |
-| Spirit | teams with Metal Skin, or a game where your daggers land | Raw Damage | Titanic Magazine, then the path item | Spiritual Overflow before 20 minutes, or Mercurial Magnum after it. Not both |
+| Spirit | teams with Metal Skin, or a game where your daggers land | Raw Damage | Titanic Magazine, then the path item | Spiritual Overflow with less than 18,000 souls in total (before about 20 minutes), or Mercurial Magnum after that. Not both |
 | Aim Training | nobody in particular. Enduring Speed against many slows | nothing in the core | first things to sell themselves | Enduring Speed only |
 
 - You can mix. A usual full build is Silencer, one defensive answer, and two route items.
@@ -239,7 +239,7 @@ Fine, never special. The build puts both straight after Burst Fire. Hollow Point
 | Item | Cost | Value | Take it when | Skip it when |
 |---|---|---|---|---|
 | Mercurial Magnum | 6,400 | +0.3~ (+1.5) | you max Sleep Dagger, or they use Metal Skin. On Sleep Dagger: it refills the gun and adds spirit damage to bullets. Built from Quicksilver Reload (1,600), which does well on this build | you max Fixation and rarely hit daggers |
-| Spiritual Overflow | 6,400 | +0.2~ (+1.8) | you can have it before 20 minutes (+2.9). After that zero. Built from Spirit Lifesteal | late |
+| Spiritual Overflow | 6,400 | +0.2~ (+1.8) | you can have it with less than 18,000 souls in total, before about 20 minutes (+2.9). After that zero, and behind Silencer. Built from Spirit Lifesteal | late |
 | Rapid Recharge | 3,200 | -0.4~ (+1.2) | Smoke T3 is done and they cover you in debuffs. More smokes, more cleanses | before Smoke T3 |
 | Boundless Spirit | 6,400 | -1.6 (-0.9) | no | always: you do not scale with spirit enough |
 | Echo Shard | 6,400 | -5.9 | no | always. A second dagger is not worth 6,400 |

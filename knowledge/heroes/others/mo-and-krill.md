@@ -20,10 +20,11 @@ For the player of Mo & Krill. The other parts of this page are written for the e
 
 - **Start:** Mystic Burst, Quicksilver Reload, Sprint Boots.
 - **Then:** Trophy Collector (grows out of Sprint Boots), Cold Front, Torment Pulse. (stats: bought by at least half of all Mo & Krill players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.0, later Spellbreaker +1.3.
-- **Guns kill you:** Juggernaut +0.7. Sand Blast takes their guns away for 2.5 seconds.
+- **Best of all besides these six:** Healbane +1.6, 1,600 souls, around minute 15, bought by 58%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.0, then Spirit Resilience +0.8, late Spellbreaker +1.3.
+- **Guns kill you:** Late Juggernaut +0.7. Sand Blast takes their guns away for 2.5 seconds.
 - **Stuns, sleeps and holds:** nothing proven on Mo & Krill, and these test badly: Unstoppable -1.9. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Burns, slows and marks:** Dispel Magic +0.5, not proven.
+- **Burns, slows and marks:** Dispel Magic +0.5 (not proven).
 - **They heal:** Healbane +1.6.
 - **Not as a habit:** Improved Spirit -1.0, Transcendent Cooldown -0.7, Duration Extender -0.7. Many buy them and they test badly.
 

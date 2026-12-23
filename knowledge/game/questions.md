@@ -77,7 +77,7 @@ From: threats.md, step 2, by-problem.md
 
 - **Haze:** "Silencer, Inhibitor, Siphon Bullets." Silencer stays first even then. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price. Both are outside the build.
 - **Wraith:** "Toxic Bullets, Spirit Rend, Crippling Headshot." All in the build.
-- **Seven:** "Healbane, Spirit Burn, Escalating Exposure." All in the build. Huge health without healing: Exposure before Burn.
+- **Seven:** "Healbane, Spirit Burn, Indomitable." All in the build. Against a tank Boundless Spirit instead of Indomitable.
 
 From: by-problem.md, they heal too much
 
@@ -95,7 +95,7 @@ From: by-problem.md, fast or slippery enemies
 
 - **Haze:** "Bullet Resist Shredder, Silencer, Armor Piercer." The build only lists the Shredder on the silence route. Take it on every route.
 - **Wraith:** "Spirit Shredder, Mystic Vulnerability, Escalating Exposure." Much of the damage is spirit already, so go around the bullet resist. The last two are outside the build.
-- **Seven:** "Escalating Exposure, Superior Duration, Greater Expansion." The gun only delivers the shocks, so buy spirit.
+- **Seven:** "Superior Duration, Greater Expansion, Spirit Burn." The gun only delivers the shocks, so buy spirit.
 
 From: mechanics.md, bullets, by-problem.md, tanky enemies
 
@@ -137,7 +137,7 @@ From: economy.md, investment bonus
 
 - **Haze:** Extra Regen or Grit, then Active Reload and Kinetic Dash, then Slowing Hex or Silence Wave once Silencer is up, then Battle Vest or Enchanter's Emblem after 30 minutes.
 - **Wraith:** Extra Regen if you have it, then Monster Rounds, then Headshot Booster, then Bullet Resist Shredder. Mercurial Magnum needs no slot, it upgrades Quicksilver Reload.
-- **Seven:** Extra Regen, then Battle Vest, then Opening Rounds and Arcane Surge, then Enchanter's Emblem once Infuser is in.
+- **Seven:** Monster Rounds, High-Velocity Rounds or Extra Regen, whichever you have, then Battle Vest, then Opening Rounds and Arcane Surge, then Enchanter's Emblem once Indomitable is in.
 
 From: economy.md, objectives.md, item slots
 

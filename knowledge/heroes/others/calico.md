@@ -20,11 +20,12 @@ For the player of Calico. The other parts of this page are written for the enemy
 
 - **Start:** Melee Lifesteal, Spirit Strike, Stalker.
 - **Then:** Close Quarters, Sprint Boots, Cold Front. (stats: bought by at least half of all Calico players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spellbreaker +1.4.
-- **Guns kill you:** Juggernaut +0.6.
+- **Best of all besides these six:** Fleetfoot +1.4, 1,600 souls, around minute 16, bought by 21%.
+- **Spirit damage kills you:** Spirit Resilience +1.2, late Spellbreaker +1.4.
+- **Guns kill you:** Late Juggernaut +0.6.
 - **Stuns, sleeps and holds:** Reactive Barrier +0.8.
-- **Burns, slows and marks:** Debuff Reducer +0.9.
-- **They heal:** Healbane +0.5, not proven.
+- **Burns, slows and marks:** Debuff Reducer +0.9. Against slows only: Fleetfoot +1.4 or Enduring Speed +1.0.
+- **They heal:** Healbane +0.5 (not proven).
 - **Not as a habit:** Extra Spirit -2.5, Improved Spirit -2.3, Transcendent Cooldown -2.1. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

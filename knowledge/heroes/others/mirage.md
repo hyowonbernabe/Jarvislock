@@ -20,11 +20,12 @@ For the player of Mirage. The other parts of this page are written for the enemy
 
 - **Start:** Mystic Regeneration, Suppressor, Healbane.
 - **Then:** Mystic Vulnerability, Titanic Magazine, Toxic Bullets. (stats: bought by at least half of all Mirage players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.0, later Spirit Resilience +1.4.
-- **Guns kill you:** Battle Vest +0.5, not proven, later Inhibitor +0.5, not proven.
-- **Stuns, sleeps and holds:** Indomitable +1.4, rarely bought.
+- **Best of all besides these six:** Escalating Exposure +1.6, 6,400 souls, around minute 28, bought by 63%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.0, then Spirit Resilience +1.4, late Silencer +1.3.
+- **Guns kill you:** Rusted Barrel +0.9.
+- **Stuns, sleeps and holds:** Late Indomitable +1.4 (rarely bought).
 - **Burns, slows and marks:** Dispel Magic +1.4.
-- **They heal:** Healbane +0.9, later Toxic Bullets +0.5.
+- **They heal:** Healbane +0.9, then Toxic Bullets +0.5.
 - **Not as a habit:** Improved Spirit -1.8, Transcendent Cooldown -1.5, Extra Spirit -1.3. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

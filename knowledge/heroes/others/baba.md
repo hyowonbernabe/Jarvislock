@@ -16,14 +16,15 @@
 
 ## If you play this hero
 
-For the player of Baba. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Baba, in all games together, not against one enemy (stats). "Not proven" means it can be chance. Items with 5 points and more are left out, such values come from another build and not from the item.
+For the player of Baba. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Baba, in all games together, not against one enemy (stats). "Not proven" means it can be chance. Items above 5 points are left out, such values come from another build and not from the item.
 
 - **Start:** Extra Charge, Mystic Regeneration, Spirit Strike.
 - **Then:** Mystic Expansion, Reactive Barrier, Duration Extender. (stats: bought by at least half of all Baba players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Spirit Shielding +2.1, later Spirit Resilience +1.0.
+- **Best of all besides these six:** Spirit Snatch +3.9, 3,200 souls, around minute 20, bought by 48%.
+- **Spirit damage kills you:** Spirit Shielding +2.1, then Spirit Resilience +1.0, late Witchmail +1.7.
 - **Guns kill you:** Bullet Resilience +0.8.
-- **Stuns, sleeps and holds:** Reactive Barrier +2.9, later Indomitable +2.7.
-- **Burns, slows and marks:** Debuff Reducer +2.8.
+- **Stuns, sleeps and holds:** Reactive Barrier +2.9, late Indomitable +2.7.
+- **Burns, slows and marks:** Debuff Reducer +2.8. Against slows only: Enduring Speed +2.0.
 - **They heal:** Healbane +3.1.
 - **Not as a habit:** Titanic Magazine -4.4, Rapid Recharge -4.0, Spirit Lifesteal -3.3. Many buy them and they test badly.
 

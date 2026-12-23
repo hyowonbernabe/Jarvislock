@@ -20,10 +20,11 @@ For the player of Infernus. The other parts of this page are written for the ene
 
 - **Start:** Extra Spirit, Rapid Rounds, Extended Magazine.
 - **Then:** Improved Spirit (grows out of Extra Spirit), Swift Striker (grows out of Rapid Rounds), Titanic Magazine (grows out of Extended Magazine). (stats: bought by at least half of all Infernus players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +1.2, later Spellbreaker +1.7. Your burn cuts the spirit damage of whoever burns by 35% after its second upgrade.
-- **Guns kill you:** Battle Vest +0.7, later Juggernaut +1.3.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.0, later Indomitable +1.8.
-- **Burns, slows and marks:** Debuff Reducer +1.3, later Dispel Magic +1.5.
+- **Best of all besides these six:** Dispel Magic +1.5, 3,200 souls, around minute 22, bought by 21%.
+- **Spirit damage kills you:** Enchanter's Emblem +1.2, then Spirit Resilience +1.6, late Spellbreaker +1.7. Your burn cuts the spirit damage of whoever burns by 35% after its second upgrade.
+- **Guns kill you:** Suppressor +1.2, late Juggernaut +1.3.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.0, late Indomitable +1.8.
+- **Burns, slows and marks:** Debuff Reducer +1.3, then Dispel Magic +1.5. Against slows only: Enduring Speed +1.2.
 - **They heal:** Healbane +0.8. Your maxed Napalm cuts healing by 33%.
 - **Not as a habit:** Quicksilver Reload -1.0, Toxic Bullets -1.0, Duration Extender -0.8. Many buy them and they test badly.
 

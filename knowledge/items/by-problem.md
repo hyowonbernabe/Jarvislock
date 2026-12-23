@@ -29,7 +29,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Grey Talon or Ivy in the air | Silence Wave | no item for the flight. Spellbreaker for the owl | no item for the flight. Spellbreaker for the owl |
 | They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Spirit Shredder, then Mystic Vulnerability into Escalating Exposure | not your problem |
 | They stack spirit resist | not your problem | Spirit Shredder, Mystic Vulnerability | Mystic Vulnerability, Escalating Exposure |
-| Huge health | Siphon Bullets | Toxic Bullets, Spirit Rend | Escalating Exposure, Spirit Burn |
+| Huge health | Siphon Bullets | Toxic Bullets, Spirit Rend | Spirit Burn, later Boundless Spirit. Escalating Exposure only late |
 | I just die too fast | Extra Health, Fortitude | Cheat Death | Indomitable, Infuser |
 
 - Indomitable does nothing against Dynamo's or Apollo's ult. Reactive Barrier still gives its shield there (source: deadlock.wiki, read 2026-12-24).

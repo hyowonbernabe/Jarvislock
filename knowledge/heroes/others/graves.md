@@ -20,11 +20,12 @@ For the player of Graves. The other parts of this page are written for the enemy
 
 - **Start:** Restorative Shot, Grit, Extra Spirit.
 - **Then:** Extra Stamina, Mystic Shot, Tesla Bullets. (stats: bought by at least half of all Graves players, not proven bad, in order of the average minute)
+- **Best of all besides these six:** Torment Pulse +2.6, 3,200 souls, around minute 17, bought by 33%.
 - **Spirit damage kills you:** Enchanter's Emblem +1.8.
 - **Guns kill you:** Weapon Shielding +1.9.
-- **Stuns, sleeps and holds:** Indomitable +0.5, not proven.
-- **Burns, slows and marks:** Dispel Magic +0.9, rarely bought.
-- **They heal:** Healbane +1.6, later Spirit Burn +1.0.
+- **Stuns, sleeps and holds:** Late Indomitable +0.5 (not proven).
+- **Burns, slows and marks:** Dispel Magic +0.9 (rarely bought).
+- **They heal:** Healbane +1.6, then Toxic Bullets +0.7, late Spirit Burn +1.0.
 - **Not as a habit:** Capacitor -1.9, Superior Cooldown -1.5, Titanic Magazine -1.3. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

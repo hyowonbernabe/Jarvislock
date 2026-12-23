@@ -20,11 +20,12 @@ For the player of Nurse Harrow. The other parts of this page are written for the
 
 - **Start:** Extra Stamina, Mystic Expansion, Extra Spirit.
 - **Then:** Arcane Surge (grows out of Extra Stamina), Improved Spirit (grows out of Extra Spirit), Superior Duration. (stats: bought by at least half of all Nurse Harrow players, not proven bad, in order of the average minute)
+- **Best of all besides these six:** Mystic Vulnerability +3.0, 1,600 souls, around minute 18, bought by 27%.
 - **Spirit damage kills you:** Enchanter's Emblem +2.0.
-- **Guns kill you:** Battle Vest +5.0, rarely bought.
-- **Stuns, sleeps and holds:** Reactive Barrier +1.0, later Indomitable +1.2.
+- **Guns kill you:** Battle Vest +5.0 (rarely bought).
+- **Stuns, sleeps and holds:** Reactive Barrier +1.0, late Indomitable +1.2.
 - **Burns, slows and marks:** Debuff Reducer +2.9.
-- **They heal:** Healbane +3.1, later Spirit Burn +2.6.
+- **They heal:** Healbane +3.1, late Spirit Burn +2.6.
 - **Not as a habit:** Ricochet -2.8, Healing Booster -1.9, Restorative Shot -1.9. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

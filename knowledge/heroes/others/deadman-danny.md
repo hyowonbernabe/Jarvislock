@@ -20,9 +20,10 @@ For the player of Deadman Danny. The other parts of this page are written for th
 
 - **Start:** High-Velocity Rounds, Extra Spirit, Grit.
 - **Then:** Opening Rounds (grows out of High-Velocity Rounds), Mystic Burst, Improved Spirit (grows out of Extra Spirit). (stats: bought by at least half of all Deadman Danny players, not proven bad, in order of the average minute)
-- **Spirit damage kills you:** Enchanter's Emblem +2.7, later Spirit Resilience +1.2.
+- **Best of all besides these six:** Enchanter's Emblem +2.7, 1,600 souls, around minute 14, bought by 23%.
+- **Spirit damage kills you:** Enchanter's Emblem +2.7, then Spirit Resilience +1.2.
 - **Guns kill you:** nothing proven on Deadman Danny, and these test badly: Plated Armor -1.1. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
-- **Stuns, sleeps and holds:** Reactive Barrier +0.6, later Indomitable +0.6.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.6, late Indomitable +0.6.
 - **Burns, slows and marks:** Dispel Magic +0.5.
 - **They heal:** Healbane +1.5.
 - **Not as a habit:** Transcendent Cooldown -1.6, Compress Cooldown -1.4, Superior Cooldown -0.7. Many buy them and they test badly.

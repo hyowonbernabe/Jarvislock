@@ -48,7 +48,8 @@ Source for the table: deadlock.wiki, late 2026 pages, and the 2026-11-26 patch n
 | Lightning Scroll + Greater Expansion | a wider ult marks more people for the stun |
 | Greater Expansion + Superior Duration | bigger and longer area abilities |
 | Enchanter's Emblem + Improved Spirit, then Boundless Spirit | Boundless adds 15% of all the spirit you already have |
-| Spirit Burn + Escalating Exposure | reaches the 500 damage trigger faster |
+| Spirit Burn + Escalating Exposure | one hurts in short fights, the other in long ones. Whether Exposure also fills the 500 damage trigger faster is not confirmed |
+| Spirit Burn + Superior Duration | more time to collect the 500 damage, about 6.4s instead of 5s, and a longer burn (game file) |
 | Refresher + Diviner's Kevlar | two ults, and the shield again if its 40s have passed |
 | Echo Shard + Mystic Reverb on the same big ability | the ability twice, though Reverb itself has a 6.25s wait |
 | Magic Carpet or Majestic Leap + area ults | gets you above the fight |
