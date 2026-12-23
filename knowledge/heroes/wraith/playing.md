@@ -99,7 +99,7 @@ High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first tw
 - Keep Hearts for when you are hurt. A Heart on your way out is worth more than a bit of damage.
 - Heavy melee gives the most card charge per hit. Use it on troopers you are finishing anyway.
 - Leave to base once rather than die once.
-- Losing lane: Grit, then Spirit Shielding or Battle Vest. Farm under the Guardian.
+- Losing lane: Enchanter's Emblem against spirit or Battle Vest against guns, then Tesla Bullets. Farm under the Guardian. See [builds.md](builds.md#when-you-are-behind).
 
 **Lanes to respect:** Paige, Rat King, Graves, Seven, Haze by plain win rate. Billy and Calico are a little worse than they look. Kelvin, Warden, Shiv and Graves go better than people think. See [matchups.md](matchups.md).
 
@@ -291,7 +291,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 **Behind**
 - Safe waves and your own jungle first. You out farm people if you stop dying.
-- Cheap items: Spirit Shielding, Dispel Magic, Spirit Shredder. No saving for Ricochet.
+- Tesla Bullets first if you do not have it, then Fortitude, Spirit Shredder, Dispel Magic. No saving for Ricochet.
 - Trade: when they push five, take the opposite Walker and teleport out.
 - You still have a real chance as long as you stop giving up Walkers.
 
@@ -313,7 +313,7 @@ Pick one at a time, five games each. (judgment)
 
 1. Never enter a fight with fewer than 3 cards.
 2. Never teleport into a group. Only onto one lonely target.
-3. Cheat Death as your second big item, by about 29,000 souls.
+3. Cheat Death as your second big item, by about 27,000 souls.
 4. More souls than your average teammate at 20 minutes, with 7 or more kills and assists together. That is what won games look like.
 5. No more than 5 deaths.
 

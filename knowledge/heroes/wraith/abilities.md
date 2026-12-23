@@ -165,7 +165,7 @@ Against anything that is not a hero you get only 35% of that, so about 105 body 
 | T3 | +1.5s on the after effect (3.75s), +6m cast range (16m) and +6m throw (19m) |
 
 - The lift holds them helpless in the air first. It is a channel of 1.25s (another number in the files says 2s), after a 0.45s cast. Count on not being able to shoot or throw cards yourself until it ends, and on being an easy target for those two seconds.
-- It stops a running ult that a stun can stop: Seven, Haze, Bebop, McGinnis, Dynamo, Warden while he charges, and more. The list is in `knowledge/items/by-problem.md`. It will not work through Unstoppable.
+- It stops a running ult that a stun can stop: Seven, Haze, Bebop, McGinnis, Dynamo, Warden (while he charges, or right after it once his ult is maxed), and more. The list is in `knowledge/items/by-problem.md`. It will not work through Unstoppable.
 
 ### Who to lift
 

@@ -9,7 +9,7 @@
 ## Buying: the normal game
 
 **What do I buy first?**
-> Monster Rounds, Rapid Rounds, Quicksilver Reload. Faster waves, more bullets, then every charged card reloads your gun. Put Quicksilver on Card Trick.
+> Monster Rounds, Quicksilver Reload, Rapid Rounds. Faster waves, then every charged card reloads your gun, then more bullets. Put Quicksilver on Card Trick.
 
 From: builds.md, core build
 
@@ -29,7 +29,7 @@ From: builds.md, core build
 From: builds.md, core build
 
 **I have Tesla, Swift Striker and Extra Health. Next?**
-> Fortitude, Enduring Speed, Surge of Power. Fortitude upgrades your Extra Health. Swap Enduring Speed for Battle Vest or Spirit Shielding if one kind of damage is hurting you.
+> Fortitude, Enduring Speed, Surge of Power. Fortitude upgrades your Extra Health. Swap Enduring Speed for Battle Vest against guns or Enchanter's Emblem against spirit.
 
 From: builds.md, green slot
 
@@ -39,17 +39,17 @@ From: builds.md, green slot
 From: builds.md, order questions
 
 **I finished Surge of Power, what now?**
-> Mercurial Magnum, Spirit Shredder, Cheat Death. Magnum is the upgrade of Quicksilver and your first big item. If spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before Cheat Death.
+> Mercurial Magnum, Cheat Death, Spirit Shredder. Magnum is the upgrade of Quicksilver and your first big item, and saving for Cheat Death beats buying something small first. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
 
 From: builds.md, next three items
 
 **I have Magnum, what big item is next?**
-> Cheat Death, Spirit Rend, Boundless Spirit. Stay alive first, then more damage. Rend is the upgrade of Spirit Shredder. If one caster runs the game, take Silencer instead of Boundless.
+> Cheat Death, Spirit Shredder, Boundless Spirit. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend later. If one caster runs the game, take Silencer instead of Boundless.
 
 From: builds.md, next three items
 
 **I'm at thirty thousand and nobody is a problem.**
-> Spirit Rend, Boundless Spirit, Spiritual Overflow. Rend upgrades your Spirit Shredder, and Boundless does very well on your build. Add Ricochet only if they always stand together.
+> Boundless Spirit, Spirit Rend, Spellslinger. Boundless does very well on your build, Rend upgrades your Spirit Shredder, and with Spellslinger every card you throw makes your gun faster. Add Ricochet only if they always stand together.
 
 From: builds.md, value tables
 
@@ -89,14 +89,14 @@ From: builds.md, imbue table
 From: builds.md, when you are ahead
 
 **I'm really behind, what do I buy?**
-> Spirit Shielding, Spirit Shredder, Dispel Magic. Cheap and useful right away, and Shielding is only an upgrade if you own Grit. Do not save for a big item now.
+> Tesla Bullets, Fortitude, Spirit Shredder. Tesla is how you farm your way back, and Fortitude upgrades your Extra Health. In the first ten minutes, buy Enchanter's Emblem against spirit or Battle Vest against guns before all of that.
 
 From: builds.md, when you are behind
 
 ## Buying: against something
 
 **Two spirit heroes in lane, I keep dying.**
-> Grit, Spirit Shielding, Extra Health. Spirit Shielding upgrades Grit and gives you a shield on every burst.
+> Enchanter's Emblem, Tesla Bullets, Extra Health. Emblem takes the edge off their spirit damage, then you farm your way back. If you already own Grit, Spirit Shielding is a cheap upgrade, but it's outside your build.
 
 From: builds.md, swap table
 
@@ -106,7 +106,7 @@ From: builds.md, swap table
 From: builds.md, swap table
 
 **Haze keeps sleeping me and killing me.**
-> Reactive Barrier, Cheat Death, Indomitable. You get a shield the moment you fall asleep, and Indomitable is its upgrade later. Stay near a friend, and lift her out of the ult.
+> Reactive Barrier, Cheat Death, Indomitable. You get a shield the moment you fall asleep, and Indomitable is its upgrade later. If you don't have Surge of Power yet, buy it right after the Barrier. Stay near a friend, and lift her out of the ult.
 
 From: matchups.md, Haze
 
@@ -141,7 +141,7 @@ From: builds.md, swap table
 From: matchups.md, Victor
 
 **Abrams jumps me every time.**
-> Reactive Barrier, Toxic Bullets, Cheat Death. The Barrier is a cheap upgrade if you have Grit, and Toxic is only good after ten minutes. Stay off walls, and throw him away with your ult when he starts on you.
+> Reactive Barrier, Toxic Bullets, Cheat Death. The Barrier is a cheap upgrade if you have Grit. In lane, buy Tesla Bullets right after it, Toxic is only good after ten minutes. Stay off walls, and throw him away with your ult when he starts on you.
 
 From: matchups.md, Abrams
 
@@ -151,7 +151,7 @@ From: matchups.md, Abrams
 From: matchups.md, Lady Geist
 
 **One big ability takes my whole health bar.**
-> Spirit Shielding, Spirit Resilience, Spellbreaker. The first is a cheap upgrade if you have Grit, resist comes in the middle, and Spellbreaker cuts the big hit late.
+> Enchanter's Emblem, Spirit Resilience, Spellbreaker. Emblem is cheap resist for lane, Resilience is the real one, and Spellbreaker cuts the big hit late.
 
 From: builds.md, swap table
 
@@ -319,7 +319,7 @@ From: abilities.md, gun
 From: matchups.md, Paige
 
 **How do I play against Graves?**
-> Stay past seventeen metres, her gun does nothing there. She has no escape, so lift her when she walks in front of her skulls.
+> Stay past seventeen metres, her gun only does half damage there. She has no escape, so lift her when she walks in front of her skulls.
 
 From: matchups.md, Graves
 

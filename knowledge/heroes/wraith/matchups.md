@@ -6,6 +6,7 @@
 - **Against expected** takes away how strong both heroes are in general. Below about -1 would be a real counter. Close to 0 with a low win rate just means that hero is strong for everyone.
 - **Lane** is the same, but only for games where you shared a lane with them. It is still the result of the whole match.
 - All ranks, 2026-12-01 to 12-21 (stats).
+- `*` after an item means it is not on the build page of Wraith's Wrath. You find it with the shop search. Say "that's outside your build" when you suggest it.
 - Feel: Hard is under 43%, Uphill under 46%, Normal under 49%, Good above that.
 
 **The big picture**
@@ -69,8 +70,8 @@
 
 | Type | Who | What to remember |
 |---|---|---|
-| Your lift ends their ult | Seven, Haze, Bebop, McGinnis, Dynamo, Lash, Baba, Nurse Harrow, Mo & Krill (while he holds a friend), Warden (while he charges) | hold Telekinesis for it. You need to be within 10m, 16m with T3 |
-| Your lift does nothing | Yamato in shadow form, Warden, Abrams, Rem and Billy during a fully upgraded ult, anyone with Unstoppable on | walk away instead |
+| Your lift ends their ult | Seven, Haze, Bebop, McGinnis, Dynamo, Lash, Baba, Nurse Harrow, Mo & Krill (while he holds a friend), Warden (while he charges, or right after the charge once his ult is maxed) | hold Telekinesis for it. You need to be within 10m, 16m with T3 |
+| Your lift does nothing | Yamato in shadow form, Abrams, Rem and Billy during a fully upgraded ult, Warden during the 2s charge of a fully upgraded ult, anyone with Unstoppable on | walk away instead |
 | Blocks or cuts Project Mind | Silver (bola), Billy (chain, Bashdown), Rem (gaze), Holliday (barrel), Kelvin (beam, reported before it was weakened on 2026-11-29), Paradox (a swap during the cast), Warden (maxed binding word silences), Nurse Harrow (while you look at her ult), any enemy with Slowing Hex | teleport before it lands, or own Dispel Magic |
 | Sends bullets back or dodges them | Rat King (armour), Mirage (after the tornado) | stop firing, throw cards or wait |
 | Stops bullets and cards | Apollo (guard), Paradox and Violet (walls) | Apollo: do nothing for 0.8 seconds. Walls: walk around them |
@@ -88,7 +89,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Regenerates part of what you deal, drains at 8m, and stuns you against walls and from the sky.
 - **Do:** Shoot his lane partner instead. Stay off walls and above him. When the charge misses you have 33 seconds. Throw him away with the lift if he starts on you.
-- **Buy:** Reactive Barrier in lane if his charge keeps catching you, Toxic Bullets after 10 minutes. Rebuttal if you can parry the heavy punch.
+- **Buy:** Reactive Barrier in lane if his charge keeps catching you, Toxic Bullets after 10 minutes. Rebuttal* if you can parry the heavy punch.
 - **Fight when:** the charge missed.
 - **Leave when:** your back is to a wall.
 
@@ -98,7 +99,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Riposte (0.8s) sends **every bullet** back and answers abilities. The sigil hits hard at 6.5m. His ult freezes from 27m.
 - **Do:** The second he raises the guard, stop shooting, throwing and punching for 0.8 seconds. Never bait it with a card: it blocks the card and lets him dash to you (50% slow, no stamina for 2 seconds). Then Full Auto during its cooldown, 20s or 11s upgraded. Never lift into it.
-- **Buy:** Spirit Resilience, Spirit Shielding, Dispel Magic.
+- **Buy:** Enchanter's Emblem in lane, Spirit Resilience, Dispel Magic. Indomitable does nothing against his ult, Reactive Barrier gives its shield (source: deadlock.wiki, 2026-12-24).
 - **Fight when:** Riposte is used.
 - **Leave when:** he charges the ult and you are in the open.
 
@@ -128,7 +129,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** In his pink and black state every bat hit keeps it going. Chain Gang ties you to him, and Project Mind is blocked while chained. Bashdown knocks you out of a teleport.
 - **Do:** Shoot from 18m, his gun is weak past 14m. Back off while the state lasts. If chained, run behind a wall: half a second out of sight snaps it.
-- **Buy:** Rebuttal if you parry. Reactive Barrier. Battle Vest.
+- **Buy:** Rebuttal* if you parry. Reactive Barrier. Battle Vest.
 - **Fight when:** the state has ended.
 - **Leave when:** he starts to glow, and you are within 12m.
 
@@ -138,7 +139,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Bombs, a slash that heals her, then an ult that makes her untouchable and hits twice. Hidden on the map as a cat.
 - **Do:** Fight next to a friend. When she vanishes, stay ready on that spot: she comes back within seconds. Listen for paws, and for boxes broken on your side.
-- **Buy:** Spirit Shielding, then Spellbreaker. Headhunter if you hit heads.
+- **Buy:** Spirit Shielding*, then Spellbreaker. Headhunter* if you hit heads.
 - **Fight when:** the slash and bombs are used.
 - **Leave when:** you are under half health and she is missing.
 
@@ -158,7 +159,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Missiles wait in the ground, fuel strips bullet resist, and he dives when the jetpack overheats. The ult grabs you from 10m.
 - **Do:** Shoot him while he hovers, your gun reaches. When you hear the overheat, go around a corner: if he misses, he stuns himself for over a second. Free kill.
-- **Buy:** Grit in lane (did better than usual here, a hint). Silencer, Spirit Resilience. Knockdown is not worth it on you.
+- **Buy:** Grit* in lane (did better than usual here, a hint). Silencer, Spirit Resilience. Knockdown* is not worth it on you.
 - **Fight when:** he crashed and missed.
 - **Leave when:** you stand on the line of missiles.
 
@@ -178,7 +179,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Knock up, a short teleport, a heal, and a 2.75s black hole with a 7m reach. Big, slow, easy to shoot.
 - **Do:** Stand 10m from your friends and never in a doorway. You will usually be outside the hole: lift him to end it. Double jump over the ground pulse. You do better than expected here.
-- **Buy:** Reactive Barrier or Indomitable if he aims at you. Toxic Bullets for his heal.
+- **Buy:** Reactive Barrier if he aims at you: it gives you a shield in the black hole. Unstoppable late, pressed before he catches you. Not Indomitable, it does nothing against this ult (source: deadlock.wiki, 2026-12-24). Toxic Bullets for his heal.
 - **Fight when:** the ult is used (250s), a long window.
 - **Leave when:** he has disappeared and your team is standing together.
 
@@ -186,7 +187,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 40.7% win (+0.9), lane 40.8% (+1.0). Hard, better than expected. Strongest from minute 25 to 35, slow and short range.
 
-- **Why:** Skulls and ghouls do her work while her gun steals your damage up close. The wall holds you for a moment, and her ult throws a tombstone that knocks people up and slows 64%. Her gun does nothing past 17m.
+- **Why:** Skulls and ghouls do her work while her gun steals your damage up close. The wall holds you for a moment, and her ult throws a tombstone that knocks people up and sends Ghouls, each blast slows 64%. Her gun does only half damage past 17m.
 - **Do:** Stand at 20m and shoot her, not the skulls. Skulls can be shot or punched if they reach you. She has no escape, so she is one of the best lift targets in the game. Two heavy melees break the tombstone (source: Paz, 2026-12-11).
 - **Buy:** Monster Rounds stays useful longer. Spirit Resilience, then Spellbreaker. Dispel Magic for the wall.
 - **Fight when:** she is alone, or walks past her own summons.
@@ -198,7 +199,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Charged arrows, a hover with many arrows, a trap, and an owl that stuns.
 - **Do:** Wait out the charge behind cover. Close to 18m and he folds: 740 health and one escape. Do not walk around hurt while the owl is up.
-- **Buy:** Spirit Shielding in lane, Spirit Resilience, Spellbreaker for the owl.
+- **Buy:** Enchanter's Emblem in lane, Spirit Resilience, Spellbreaker for the owl.
 - **Fight when:** he has just hovered (25s).
 - **Leave when:** you are at 40m in a long street.
 
@@ -218,7 +219,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Barrels that knock up (and can cut your teleport), bounce pads, headshots, and a 20m lasso.
 - **Do:** Push the wave and take the bridge first. Shoot barrels early or step 6m back. Stay out of her Guardian's reach once the lasso is ready.
-- **Buy:** Headshot Booster in lane, Spirit Shielding, Reactive Barrier.
+- **Buy:** Headshot Booster* in lane, Spirit Shielding*, Reactive Barrier.
 - **Fight when:** the barrel is used (28s).
 - **Leave when:** you hear a bounce pad and are alone.
 
@@ -268,7 +269,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Dives with a stomp that hurts more the higher he was, then lifts your whole team from 20m.
 - **Do:** Look up. After the stomp he is stuck next to you: shoot him then. In his ult, step behind a wall or under a roof before 2.3 seconds are over. Your lift can end it.
-- **Buy:** Spellbreaker or Spirit Shielding for the stomp. Indomitable later. Slowing Hex if your team has nobody else to pin him.
+- **Buy:** Spellbreaker or Spirit Shielding* for the stomp. Indomitable later. Slowing Hex* if your team has nobody else to pin him.
 - **Fight when:** he has just landed.
 - **Leave when:** he hangs in the air and you stand in the open.
 
@@ -288,7 +289,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Bites build up from bullets and abilities, a blink, and bats that silence.
 - **Do:** You have more health and range, so shoot first in lane. Step back when the meter is nearly full. After the bite and the rake she has nothing. She gets better in long games too, so press your lead.
-- **Buy:** Spirit Resilience, Spirit Shielding.
+- **Buy:** Enchanter's Emblem in lane, Spirit Resilience.
 - **Fight when:** the blink is used (32s).
 - **Leave when:** the bats come out and you are alone.
 
@@ -297,7 +298,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 52.2% win (+0.1), lane 52.1% (0.0). Good. Good for you.
 
 - **Why:** Marks that pop, beetles that cut your damage 20%, and a tornado after which he dodges 30% of bullets (60% upgraded) for 4 seconds.
-- **Do:** Break sight before many marks stack. Hold fire for 4 seconds after the tornado and use cards instead. His teleport ends if you hit him. Once it is maxed only a stun, root or sleep stops it, so lift him.
+- **Do:** Break sight before many marks stack. Hold fire for 4 seconds after the tornado and use cards instead. His teleport ends if you hit him. Once it is maxed only a stun, root, sleep or Slowing Hex stops it, so lift him.
 - **Buy:** Dispel Magic, Spirit Resilience.
 - **Fight when:** the tornado is used (36s).
 - **Leave when:** you are at long range with marks climbing.
@@ -348,7 +349,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Barrage raises all of their damage, the cloak is an escape, the suitcase explodes, and the ult burns for 10 seconds but cannot kill by itself.
 - **Do:** They take extra spirit damage by nature (source: Paz, 2026-12-11), so cards hurt. Stand 12m from the suitcase. Lift them once the suitcase is used.
-- **Buy:** Spirit Shielding, Spirit Resilience, Dispel Magic for the ult.
+- **Buy:** Enchanter's Emblem in lane, Spirit Resilience. Dispel Magic does not take the ult off, it only removes effects that are not from an ult. Divine Barrier does (source: Paz, 2026-12-11), but that fits a support better than you (judgment).
 - **Fight when:** the suitcase is used (17s).
 - **Leave when:** two or more barrage shots hit you.
 
@@ -458,7 +459,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Tether, flight, and a sniper shot that hurts most under half health.
 - **Do:** Full Auto her in the air. Do not walk in the open at half health. Lift her before she takes off.
-- **Buy:** Spirit Shielding or Spellbreaker for the shot.
+- **Buy:** Spirit Shielding* or Spellbreaker for the shot.
 - **Fight when:** she is flying low or has just landed.
 - **Leave when:** you are under half health in the open.
 
@@ -496,8 +497,8 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 45.3% win (+0.4), lane 46.0% (+1.1). Uphill. Cage, then a walking wall.
 
-- **Why:** The flask cuts gun damage 30% and slows. The binding word roots you unless you leave in time. In the ult he has 50% resist or more and heals from everyone within 11m.
-- **Do:** Keep Project Mind for the binding word: teleport out and he has nothing left. Once it is fully upgraded it silences you first: run 20m in a straight line, or use Dispel Magic. Walk away from the ult for 6 seconds. You can lift him while he charges it (2s), not after T3.
+- **Why:** The flask cuts gun damage 30% and slows. The binding word roots you unless you leave in time. While he charges the ult (2s) he has 50% resist, 80% maxed. Then it hurts everyone within 11m (15m upgraded) for 6 seconds (10 maxed) and heals him.
+- **Do:** Keep Project Mind for the binding word: teleport out and he has nothing left. Once it is fully upgraded it silences you first: run 20m in a straight line, or use Dispel Magic. Walk out of the circle of his ult. A lift ends it: during the 2s charge, or once it is maxed right after the charge, because he is immune while charging then (source: deadlock.wiki, 2026-12-24).
 - **Buy:** Dispel Magic, Silencer (did a bit better than usual here, a hint), Toxic Bullets.
 - **Fight when:** the word is used (34s).
 - **Leave when:** he starts charging and is above a third of his health.
@@ -507,8 +508,8 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 48.9% win (0.0), lane 48.5% (-0.4). Normal. Two dangerous windows.
 
 - **Why:** A charged slash from about 22m (30m maxed), a grapple, and an ult during which nothing holds her.
-- **Do:** Step sideways as the slash charges. Teleport the moment she transforms and come back 5 seconds later. A lift does nothing in that form.
-- **Buy:** Spirit Resilience, Cheat Death, Rebuttal if you parry.
+- **Do:** Step sideways as the slash charges. Teleport the moment she transforms and come back 5 seconds later, 8 late in the game, and 2 more for every kill she gets. A lift does nothing in that form.
+- **Buy:** Spirit Resilience, Cheat Death, Rebuttal* if you parry.
 - **Fight when:** the grapple is used (36s).
 - **Leave when:** she has just transformed.
 
