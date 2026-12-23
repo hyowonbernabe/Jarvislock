@@ -142,7 +142,7 @@ From: matchups.md, Haze
 From: matchups.md, Wraith
 
 **Enemy Seven is out-farming me.**
-> Reactive Barrier, Indomitable, Infuser. The barrier upgrades into Indomitable, for his stun. Stay behind cover when he ults, and when you are marked, step away from your friends.
+> Reactive Barrier, Indomitable, Spirit Burn. The barrier upgrades into Indomitable, for his stun, and Spirit Burn cuts his healing. Stay behind cover when he ults, and when you are marked, step away from your friends.
 
 From: abilities.md, Storm Cloud
 
@@ -177,7 +177,7 @@ From: matchups.md, Bebop
 From: matchups.md, Vindicta and Grey Talon
 
 **I'm against Paige, what do I buy?**
-> Dispel Magic, Indomitable, Infuser. Her knights stun you anywhere on the map, so go in just after they passed.
+> Dispel Magic, Indomitable, Spirit Burn. Her knights stun you anywhere on the map, so go in just after they passed.
 
 From: matchups.md, Paige
 
@@ -209,7 +209,7 @@ From: abilities.md, skill order
 From: abilities.md, Static Charge
 
 **Stun, Surge or ult first?**
-> Stun first, then Power Surge and shoot. Ult instead if three or more stand in the open and their stuns are gone. You can't shoot while you ult.
+> Stun first, then Power Surge and shoot. Ult when Surge runs out. If your ult is maxed and three or more stand in the open without stuns, ult right away.
 
 From: playing.md, the Power Surge fight
 
@@ -296,7 +296,7 @@ From: playing.md, mid game
 From: playing.md, mid game
 
 **When do I use my ult?**
-> When three or more stand in the open and their stuns are gone, even if Power Surge is on. Against one or two, keep shooting. Always good to defend your base, or at the Rift and the Mid Boss.
+> When Power Surge runs out and they are still standing together, or to defend your base, the Rift or the Mid Boss. If it is maxed and three or more are in the open with their stuns gone, don't wait. Against one or two, keep shooting.
 
 From: playing.md, what the ult is for
 

@@ -74,15 +74,16 @@ You cannot shoot during Storm Cloud, so ask which of the two hurts more right no
 
 Damage per second on all of them together (simple math, no resists, ult at full size with everyone in sight):
 
-| When | Power Surge, 60% of bullets hit | Power Surge, every bullet hits | Ult | Ult with its last upgrade |
+| When | Power Surge, 60% of bullets and 85% of bursts hit | Power Surge, every bullet hits | Ult | Ult with its last upgrade |
 |---|---|---|---|---|
 | 20 minutes, one enemy | 156 | 223 | 140 | 205 |
 | 20 minutes, three together | 352 | 453 | 420 | 615 |
 | 30 minutes, three together | 498 | 632 | 519 | 714 |
 
 - **One or two enemies: shoot.**
-- **Three or more in the open and their stuns are used: ult now,** even if Surge has just started. Shoot a burst or two first, then the 15% spirit resist loss from the last Surge upgrade is on them for 10 seconds.
-- **Otherwise ult as Surge ends,** if they are still there.
+- **Three or more in the open and their stuns are used:** ult now if it has its last upgrade, or if your shots are not landing. Shoot a burst or two first, then the 15% spirit resist loss from the last Surge upgrade is on them for 10 seconds.
+- **You hit well and the ult is not maxed: keep shooting,** and ult as Surge ends if they are still there. The cloud also needs time to grow, which the table leaves out.
+- These rules are judgment, made from the table.
 - **They cannot leave** (Rift, Mid Boss, a base), or **you defend your base:** always a good ult.
 - **Caught in a crowd next to a wall edge,** with their stuns used: also good.
 

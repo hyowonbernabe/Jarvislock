@@ -79,7 +79,7 @@ Both items bought in the same few minutes by players who were equally rich. The 
 | Mercurial Magnum against Boundless Spirit | 24 to 40 | level | +0.8 | too few |
 
 - What this cannot see: what else the two players already owned. It is fairest for the late items, which are all bought at about the same time.
-- The buy order below follows it: Emblem before Opening Rounds, Spirit Burn before Infuser, Indomitable before Unstoppable.
+- The buy order below follows it, with one exception: Indomitable comes before Spirit Burn. The reason is given there.
 
 ### If you still have an older version of the build
 
@@ -105,14 +105,16 @@ For the Power Surge carry. BurgerCat's current version with these changes: Fleet
 | 18,400 | Spirit Lifesteal | 1,600 | brings green past 4,800: base health bonus goes from +20% to +38%. Becomes Infuser later |
 | 23,200 | Escalating Exposure | 4,800 more | the biggest jump in damage. The average Seven finishes it at 24 minutes, aim to beat that |
 | 29,600 | Indomitable | 6,400 | removes the first stun by itself, and beats Unstoppable for Sevens in general. Nobody can stun you? Spirit Burn first. Pass through Reactive Barrier if you need help sooner. This is item number ten if you have Cultist: with no Walker down, sell Extra Regen or Opening Rounds |
-| 36,000 | Spirit Burn | 6,400 | your strongest late damage item, and 70% less healing for 7s on people you keep shooting. Slot: sell Healbane, but not against big healers (see [what to sell](#what-to-sell-and-when)) |
-| 37,600 | Mystic Slow | 1,600 | +2.7, the best proven item on Seven, and a step to the next. Slots: sell Emblem or Battle Vest |
-| 42,400 | Lightning Scroll | 4,800 more | the ult now stuns too. Replaces Mystic Slow. Prefer Boundless Spirit first if you rarely ult |
-| 48,800 | Boundless Spirit | 6,400 | reaching 28,800 in purple adds 25 more spirit on top. Sell Cultist or whatever is left from lane. Improved Spirit is its first step |
+| 36,000 | Spirit Burn | 6,400 | your strongest late damage item, and 70% less healing for 7s on people you keep shooting. From here on every new item needs a slot, see [what to sell](#what-to-sell-and-when) |
+| 37,600 | Mystic Slow | 1,600 | +2.7, the best proven item on Seven, and a step to the next |
+| 42,400 | Lightning Scroll | 4,800 more | the ult now stuns too. Replaces Mystic Slow. The direct test puts it before Boundless Spirit, also for people who upgrade Power Surge first. If you hardly ever ult, take Boundless first (judgment) |
+| 48,800 | Boundless Spirit | 6,400 | reaching 28,800 in purple adds 25 more spirit on top. Improved Spirit is its first step |
 | 53,600 | Infuser | 4,800 more | replaces Spirit Lifesteal, so it needs no new slot. Earlier if plain damage, not stuns, is what kills you |
 
+- **Without Cultist Sacrifice** (Monster Rounds and Cultist are 3,200 together) every total after Opening Rounds is 3,200 lower: Greater Expansion at 13,600, Escalating Exposure at 20,000, Indomitable at 26,400. Opening Rounds is then at 4,000.
+- **Why Indomitable before Spirit Burn,** although Spirit Burn wins the direct test by 1 to 2 points: it keeps you alive while you carry the most souls, and dying in a stun is how a rich Seven loses the game. If stuns are not what kills you, swap the two. (judgment)
 - The average Seven ends a match with about 45,000 souls (stats), so most games stop around Spirit Burn or Lightning Scroll.
-- **Mystic Slow earlier:** right after Greater Expansion, at about 18,000 souls, if a slot is free. From 10 to 24 minutes it keeps up with items that cost twice as much, and people you slowed are easier to hit. With Cultist Sacrifice there is no free slot. (stats)
+- **Mystic Slow earlier:** right after Greater Expansion, at about 15,000 souls, if you skipped Cultist Sacrifice. From 10 to 24 minutes it keeps up with items that cost twice as much, and people you slowed are easier to hit. With Cultist there is no free slot for it. (stats)
 - With Transcendent Cooldown or Superior Cooldown next to Superior Duration, Power Surge may never stop. See [how long it is up](abilities.md#how-long-it-is-up).
 - Already bought both Emblem and Battle Vest? Then green is past 4,800 with Healbane, and Spirit Lifesteal can wait until after Escalating Exposure.
 
@@ -238,7 +240,7 @@ Ask: **what stops me from shooting?** In the ult style the question is what stop
 
 **Unstoppable instead, in three cases** (judgment):
 1. You play around the ult.
-2. Dynamo's hole or Apollo's freeze is what kills you. Indomitable does nothing there. Unstoppable must be pressed before Dynamo catches you, and against Apollo the big hit still lands.
+2. Dynamo's hole is what kills you. Indomitable does nothing there, and Unstoppable must be pressed before he catches you. (Neither saves you from Apollo's ult: Spellbreaker softens the hit.)
 3. You own Indomitable and it was already used up in your last two deaths. Then add Unstoppable.
 
 - **A fed Haze and stuns on the same team?** The one who kills you decides. Asleep or caught alone: Indomitable. Dynamo ends every fight: Unstoppable.

@@ -43,7 +43,7 @@ For the Power Surge carry:
 - **Level:** max Power Surge, then one point each in Static Charge and Lightning Ball, then max Static Charge, then Storm Cloud, ball last.
 - **Fight:** Static Charge on the one in the middle, wait a second, Power Surge, slide out and shoot from 15 to 20m. Heads while your aim is steady, bodies in a big pile.
 - **Slide while you shoot:** it uses no ammo.
-- **Ult:** three or more in the open with their stuns used, or for a base, the Rift or the Mid Boss. Against one or two, shoot. You cannot shoot during it.
+- **Ult:** as Power Surge ends, or for a base, the Rift or the Mid Boss. Three or more in the open with their stuns used: at once if the ult is maxed or your shots are not landing. Against one or two, shoot. You cannot shoot during it.
 - **Farm:** every wave, then the camp next to it. High rank Sevens do 64% more damage to camps than the average one (stats).
 - **Standing:** 56.5% wins, 2nd of 44 heroes, picked in 39% of games. High rank 54.7%, also 2nd (stats).
 

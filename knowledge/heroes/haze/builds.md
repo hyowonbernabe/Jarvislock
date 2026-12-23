@@ -154,7 +154,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 |---|---|---|---|---|
 | Ricochet | teams that stand together: Paige, Rem, Celeste, Solomon, Harrow. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Ricochet, Inhibitor |
 | Tank | big health: Mo & Krill, Warden, Dynamo, Kelvin, Rat King, Abrams | Ricochet | Emblem or Vest, then the path item | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
-| Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis. Lucky Shot also into Victor | Ricochet | the path item, then Titanic Magazine | Lucky Shot. Hollow Point only before 20 minutes |
+| Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis | Ricochet | the path item, then Titanic Magazine | Lucky Shot. Hollow Point only before 20 minutes |
 | Anti-Spirit | Seven, Infernus, Celeste, Graves, Grey Talon, Mina, Calico, Pocket, Lash, Vindicta | in lane the Vest and Active Reload, later one damage item | lane sustain first, then Emblem once Spirit Resilience is there | Emblem in lane, Spirit Resilience, then Dispel Magic or Spellbreaker |
 | Anti-Gun | Venator, Drifter, Silver, Wraith, Vyper | in lane the Emblem and Active Reload, later one damage item | lane sustain first, then Vest once Inhibitor is there | Vest in lane, Inhibitor late (it sits in the Ricochet group). Metal Skin only for Venator's ult |
 | Utility | Unstoppable: Dynamo, Lash, Mo & Krill, Bebop, Danny, Holliday, Yamato, Solomon, Billy. Armor Piercer: Mirage, or stacked armour | the second damage item | the path item | one item only, for one named problem |
@@ -165,7 +165,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 - One defensive item before the second damage item. You are fragile.
 - They stand together **and** fights are long: Frenzy if you often live on under half health, Ricochet if you go from 60% to dead at once.
 - No free slot for the next route item? Sell the path item. On the silence and hex paths the first route item takes the ninth and last slot.
-- Nothing fits: Mercurial Magnum if more than half of your daggers hit. Else Frenzy if you often live on low health, else Lucky Shot.
+- Nothing fits: Mercurial Magnum if more than half of your daggers hit. Else Frenzy if you often live on low health, Crippling Headshot if you hit heads (outside the build), else Lucky Shot.
 
 ### Ricochet route
 

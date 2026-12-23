@@ -563,7 +563,7 @@ Mostly for the ult and for farming.
 - **Stops your ult?** Yes: Goo Ball stuns on every hit. His punch knocks up.
 - **Why:** The cube saves the person you nearly killed, the ball bounces through your team.
 - **Do:** Stand behind cover when the ball rolls. Cloud after the ball (150s) and hold the stun until the cube is used (42s).
-- **Buy:** Indomitable, or Unstoppable late. Healbane.
+- **Buy:** Indomitable, or Unstoppable if you play around the ult. Healbane.
 - **Fight when:** cube and ball are both down.
 - **Leave when:** the ball is coming and you are in a narrow street.
 

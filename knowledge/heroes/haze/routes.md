@@ -62,13 +62,13 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 | # | Question | Item | Route it belongs to |
 |---|---|---|---|
 | 1 | Does the same stun, lift or pull end your ult or kill you most fights? | Unstoppable. Indomitable if it catches you alone, not in the ult, and not against Dynamo or Apollo: it does nothing against their ults | Utility, Anti-Spirit |
-| 2 | Is one enemy far ahead, do guns keep killing you, or is healing the reason nobody dies? | Inhibitor. Not against Victor: Lucky Shot | Ricochet group |
+| 2 | Is one enemy far ahead, do guns keep killing you, or is healing the reason nobody dies? | Inhibitor. Not with Victor on their team: Crippling Headshot if you hit heads, else Toxic Bullets for half the price (both outside the build) | Ricochet group |
 | 3 | Do two or more of them stand within 13m of your target in most fights? | Ricochet | Ricochet |
 | 4 | Do two or more have huge health? | Siphon Bullets, then Healing Tempo | Tank |
-| 5 | Do two or more own big bullet armour? | Armor Piercer | Utility |
+| 5 | Do two or more own big bullet armour? | Armor Piercer. Not with Victor on their team | Utility |
 | 6 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
 | 7 | Do more than half of your daggers hit, with Sleep Dagger maxed? | Mercurial Magnum on Sleep Dagger. Also hurts people behind Metal Skin | Spirit |
-| 8 | Nothing fits? | Frenzy, if you often fight on below half health. Else Lucky Shot | Tank, Raw Damage |
+| 8 | Nothing fits? | Frenzy, if you often fight on below half health. Crippling Headshot, if you hit heads but miss daggers (outside the build). Else Lucky Shot | Tank, Raw Damage |
 
 - **One defensive item before the second damage item.** Spirit Resilience, Inhibitor, Unstoppable and Indomitable count as defensive. Fortitude does not, nearly everyone owns it by then. So if row 3 to 8 is your first yes and you own none of the four, buy Spirit Resilience first.
 - **You do not marry a route.** Mixing is normal. A usual full build is Silencer, one defensive answer and two route items.
@@ -82,7 +82,7 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 | they stand together **and** have huge health | you live under half health for a few seconds: Frenzy. You go from 60% to dead at once: Ricochet, Frenzy never switches on |
 | many spirit heroes **and** many stuns | Silencer, Spirit Resilience, Unstoppable, in that order, unless step 3 puts one of them first |
 | guns **and** spirit | buy for whatever killed you last. Fortitude helps against both |
-| healing **and** armour | Inhibitor first. A target that does not heal dies through armour too |
+| healing **and** armour | Inhibitor first, except with Victor on their team (step 4, row 2). A target that does not heal dies through armour too |
 | Silencer **or** Unstoppable first | stopped in every fight: Unstoppable. Otherwise Silencer (step 3) |
 | no free slot for the next route item, Ricochet too | sell the path item first, then the lane item |
 
@@ -146,7 +146,7 @@ What is worth caring about instead: getting Silencer, not saving for a big item 
 
 - **Silencer first** is the safest answer, not the winner of every column. For all Haze players it is on top before 30 minutes. In high rank Mercurial Magnum is about 3 points ahead of it, and Lucky Shot and Glass Cannon are level. Spiritual Overflow is ahead only before 24 minutes, after that Silencer is. We keep Silencer first because it needs no aim, no daggers and no lead to work. In a direct test, players with Silencer and no Ricochet won more than players with Ricochet and no Silencer: 60.3% to 54.2% on this build, and by about 10 points in high rank. Silencer against Lucky Shot was a tie on this build and 2.4 points better in high rank.
 - **Ricochet needs a real reason.** It is behind Lucky Shot in every column, and behind Siphon Bullets in three of five. Buy it when they stand together and you own Silencer. The popular habit of buying it first is not supported.
-- **Lucky Shot is mixed.** Good in this table and in direct tests, but players of this exact build do 2.9 points worse with it than other Hazes. Treat it as equal to Frenzy, not better.
+- **Lucky Shot is mixed.** Good in this table and in direct tests, but players of this exact build do 2.9 points worse with it than other Hazes. The test at the same souls calls it level with Frenzy, the general item value prefers Frenzy (+1.6 against 0.0). So it is the last choice, not the first.
 - **The Spirit route is better than its name.** From minute 24 on, Mercurial Magnum is level with Lucky Shot for all Haze players and 4.8 points better in high rank (noise 1.6). Spiritual Overflow is only good early, before 24 minutes. Take one when most of your daggers land.
 - **Glass Cannon** looks best on this build, but it is bought by people who are already far ahead, and a death takes a stack away. Only when nobody can reach you.
 - **Crippling Headshot is mixed.** Good in the general item value (+1.3, high rank +1.7) and after 30 minutes. But bought in the same minutes at the same souls it is 1.6 points behind Lucky Shot and 1.3 behind Mercurial Magnum from minute 24 on, and 2.1 and 6.3 behind in high rank. Only among players who already own the core and Silencer it came out level with Magnum ([best-build.md](best-build.md)). So it is a pick for people who hit heads and miss daggers, not the default.
@@ -171,7 +171,7 @@ Read the six rows of the match once and you have the whole picture. **Path point
 | Drifter | hex half | gun |  |  |  |
 | Dynamo | silence 1 | spirit | yes | yes | black hole, pulse |
 | Graves | silence half | spirit |  |  |  |
-| Grey Talon | silence 1 | spirit |  |  | trap |
+| Grey Talon | silence 1 | spirit |  |  | trap, owl |
 | Holliday | silence 1 | both |  |  | lasso, barrels |
 | Infernus | none | spirit |  |  | ult |
 | Ivy | silence half | gun |  | yes | stone form |
@@ -219,7 +219,7 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
 - **Route: Ricochet group, but Inhibitor instead of Ricochet.** Big items: Silencer, Inhibitor, Siphon Bullets.
-- **Swap:** nobody on your team has a stun and the cloud wins every fight: Knockdown instead of Siphon Bullets.
+- **Swap:** nobody on your team has a stun and the cloud wins every fight: Knockdown instead of Siphon Bullets (outside the build, weak on average).
 - **Sell:** Silence Wave for Siphon Bullets.
 
 > Silence Wave, Burst Fire, Fortitude. Seven, Geist, Yamato and Warden all win with one cast, so silence them from smoke before they start. Fortitude is the upgrade of your Extra Health.
@@ -247,7 +247,7 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
 - **Route: Tank.** Big items: Silencer, Spirit Resilience, Siphon Bullets.
-- **Swap:** Venator is fed and kills you first: Inhibitor instead of Spirit Resilience. Not Unstoppable, it did a little worse against Vyper.
+- **Swap:** Venator is fed and kills you first: Juggernaut instead of Spirit Resilience (outside the build). Not Inhibitor, it does worse with Victor on their team.
 - **Sell:** the lane item for Siphon Bullets. Healing Tempo comes right after it.
 
 > Burst Fire, Surge of Power, Fortitude. No silence or hex wins you anything here, so spend on damage and health. Surge and Fortitude are upgrades of items you own.
@@ -303,7 +303,7 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Lane item:** Enchanter's Emblem. Extra Health early, it keeps you above half, where her finishing shot does less.
 - **Next three:** Slowing Hex, Burst Fire, Surge of Power.
 - **Route: Anti-Spirit first, then Inhibitor for the one fed gun.** Big items: Spirit Resilience, Silencer, Inhibitor.
-- **Swap:** nobody can bring Vindicta down and your daggers miss: Knockdown instead of Inhibitor.
+- **Swap:** nobody can bring Vindicta down and your daggers miss: Knockdown instead of Inhibitor (outside the build, weak on average).
 - **Sell:** Enchanter's Emblem first. Keep Slowing Hex as long as Vindicta decides fights.
 
 > Slowing Hex, Burst Fire, Surge of Power. Hex stops Vindicta from taking off, and it works on Danny and Mina too. If she is already up there, your dagger brings her down. Surge is the upgrade of your Extra Spirit.
@@ -330,8 +330,8 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Count:** silence 1, hex 3 (Lash counts double). Spirit heroes: 5. **Path: hex.**
 - **Lane item:** Enchanter's Emblem.
 - **Next three:** Slowing Hex, Burst Fire, Surge of Power.
-- **Route: Anti-Spirit, then Inhibitor for the one fed enemy.** Big items: Spirit Resilience, Silencer, Inhibitor.
-- **Swap:** his slam keeps ending your ult: Unstoppable instead of Inhibitor.
+- **Route: Anti-Spirit, then Utility.** Big items: Spirit Resilience, Silencer, Unstoppable.
+- **Swap:** his slam never reaches your ult: Mercurial Magnum instead of Unstoppable if your daggers hit, else Lucky Shot. Not Inhibitor, it does worse with Victor on their team.
 - **Sell:** Slowing Hex as soon as Lash falls behind.
 
 > Slowing Hex, Burst Fire, Surge of Power. Lash is the whole problem, and without his grapple he cannot come from the roofs. Surge is the upgrade of your Extra Spirit.
@@ -400,9 +400,9 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Count:** silence 2, hex 0.5 (Victor counts double). Spirit heroes: 3. **Path: plain.**
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Anti-Spirit, then Raw Damage.** Big items: Spirit Resilience, Silencer, Lucky Shot.
-- **Swap:** he still outheals you: Crippling Headshot instead of Lucky Shot if you hit heads, else Toxic Bullets, half the price (both outside the build). Never Inhibitor, it is proven worse against him.
-- **Sell:** the lane item for Lucky Shot.
+- **Route: Anti-Spirit, then the healing cut that works on Victor.** Big items: Spirit Resilience, Silencer, Crippling Headshot.
+- **Swap:** you hit few heads: Toxic Bullets instead of Crippling Headshot, half the price. Both are outside the build. Never Inhibitor, it is proven worse against him.
+- **Sell:** the lane item for Crippling Headshot.
 
 > Burst Fire, Surge of Power, Fortitude. No tool stops Victor's aura or his second life, so shoot his friends first and stay fifteen metres away from him. Surge and Fortitude are upgrades of items you own.
 
