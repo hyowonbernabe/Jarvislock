@@ -49,7 +49,7 @@ Swaps health levels with an enemy target. There is a minimum health percentage t
 
 - **Numbers:** cooldown 220s, duration 0.25s, cast range 5.5m, cast delay 0.1s, min health received 30%, enemy move speed slow 56%
 - **Upgrades:** 1) Cooldown -50s / 2) Silence enemies within 25m for 3s / 3) On cast, +60 Spirit Power, +40% Fire Rate and +50% Spirit Resistance for 8s
-- She must be within 5.5 metres. You drop to her health level and she takes yours. After the first upgrade it is back every 170 seconds, after the second it silences everyone within 25 metres for 3 seconds. Dispel Magic does not clear that silence, Indomitable does (source: deadlock.wiki, 2026-12-24).
+- She must be within 5.5 metres. You drop to her health level (never below a set minimum, 30% by the game files) and she takes yours. After the first upgrade it is back every 170 seconds, after the second it silences everyone within 25 metres for 3 seconds. Dispel Magic does not clear that silence, Indomitable does (source: deadlock.wiki, 2026-12-24).
 
 ## How they win
 

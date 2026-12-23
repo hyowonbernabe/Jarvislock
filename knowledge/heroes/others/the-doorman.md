@@ -47,7 +47,7 @@ Send out a Luggage Cart that deals spirit damage and pulls enemy heroes along it
 
 Send the target's physical body to be a guest at the Baroness Hotel. The guest is to promptly make their way to the exit elevator, where they'll be sent back to their original position. A stay at the Baroness Hotel is paid for in spirit damage. Failure to check-out on time costs additional spirit damage.
 
-- **Numbers:** cooldown 140s, check-out time 6.5s, cast range 7m, damage 75 (+1 per spirit power)
+- **Numbers:** cooldown 140s, check-out time 6.5s, cast range 7m, damage 75 (+1 per spirit power), extra damage if you are late 125 (+1.5 per spirit power)
 - **Upgrades:** 1) 1 Stamina Drain and -20 Cooldown / 2) +150 Damage +1.5s Stun on Failure to Check Out / 3) Unstoppable while the Baroness is occupied. 15s Cooldown on Failure to Check Out
 - 7 metres, one second. You are in a hotel corridor for up to 6.5 seconds. Reach the elevator and you come back with 75 damage. Too late costs more, 150 extra and a 1.5 second stun when upgraded. With Indomitable or Unstoppable he cannot take you at all (source: deadlock.wiki, 2026-12-24).
 

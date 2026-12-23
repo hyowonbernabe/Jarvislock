@@ -118,7 +118,7 @@ From: economy.md, decisions, buying.md
 **When do I buy defence?**
 > By twenty minutes at the latest, and right now if the same thing killed you twice.
 
-The usual first one, all in the builds: Haze Enchanter's Emblem in lane, then Fortitude. Wraith Fortitude, then Spirit Resilience or Dispel Magic. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
+The usual first one, all in the builds: Haze Enchanter's Emblem in lane, then Fortitude. Wraith Enchanter's Emblem or Battle Vest if you lose lane, then Fortitude, then Spirit Resilience or Dispel Magic. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
 
 From: threats.md, step 5
 
@@ -243,7 +243,9 @@ From: lategame.md, defending the base
 ## Objectives
 
 **Is it time for Mid Boss?**
-> If two or more of them are dead for the next half minute, yes. If everyone's alive, no, push a wave instead.
+> If two or more of them just died and there's no Walker in reach, yes. A Walker with your wave next to it comes first, that's an item slot for everybody. If they're all alive, no, push a wave instead.
+
+They must stay dead for 30 more seconds. A death lasts about 50 seconds at 20 to 25 minutes and longer after that. Before 20 it is shorter, so only right after they died.
 
 From: objectives.md, Mid Boss
 

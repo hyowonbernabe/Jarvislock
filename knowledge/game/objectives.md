@@ -83,6 +83,18 @@ Guardians, Walkers, Base Guardians and Shrines take 65% less damage and heal 65 
 | 2 | 11 |
 | 3 | 12 |
 
+What teams really have (stats, 18,000 matches, 2026-12-03 to 12-20):
+
+| Minute | All teams | Winners | Losers | Teams still on 9 |
+|---|---|---|---|---|
+| 15 | 9.3 | 9.4 | 9.2 | 71% |
+| 20 | 10.0 | 10.3 | 9.8 | 30% |
+| 25 | 10.8 | 11.1 | 10.4 | 8% |
+| 30 | 11.3 | 11.6 | 11.0 | 2% |
+| 35 | 11.6 | 11.9 | 11.4 | under 1% |
+
+So around 25 minutes most players have two free slots and nothing needs to be sold yet.
+
 It is the team that needs to destroy them, you do not have to be there. When your slots are full and you have souls, a Walker is worth more than any farm (judgment).
 
 ## Base Guardians, Shrines, Patron
@@ -120,10 +132,11 @@ Sits in the pit under the middle of the map. Everybody shares it.
 
 | Do it when | Do not do it when |
 |---|---|
-| 2 or more enemies are dead for at least 30 seconds more | everyone is alive and they know where you are |
+| 2 or more enemies are dead for at least 30 seconds more, and no Walker with your wave next to it is in reach | everyone is alive and they know where you are |
 | you are about to push their base and the lanes are pushed in | your own Walker or Shrine is under attack |
 | you are behind and unseen (the roar comes very late) | you are far ahead and hurt, because the roar comes at 60% and gives them time |
 
+- How long a death lasts: about 50 seconds at 20 to 25 minutes, 66 at 25 to 30, 77 and more after that (stats, [matches-by-numbers.md](matches-by-numbers.md)). Shorter before 20 minutes.
 - Your damage dealers hit the boss. Your tankiest hero takes the charges. One person watches the entrance.
 - Spread out for the crystals before it dies: one person per side of the pit. Use a heavy melee, not a gun.
 - Then use the 3 minutes. Go straight to a Walker or the base. Half of all matches that see one are over within 6 minutes of a kill (stats).

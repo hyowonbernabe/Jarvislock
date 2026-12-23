@@ -25,7 +25,7 @@ Spew an incendiary mixture, dealing spirit damage, applying slow, and coating ta
 
 - **Numbers:** cooldown 25s, cast range 20m, cast delay 0.1s, charge delay 6s, damage taken 16%, debuff duration 8s, damage 40 (+0.6 per spirit power), slow duration 4s, move speed slow 28%
 - **Upgrades:** 1) Charges +1 / 2) Napalm Effect: +20% Lifesteal / 3) Napalm Effect: +17% Damage Taken and -33% Healing
-- Napalm covers you: 28% slow, and you take 16% more damage for 8 seconds (33% maxed). After one upgrade he heals from hitting you.
+- Napalm covers you: 28% slow, and you take 16% more damage for 8 seconds (33% maxed). After the second upgrade he heals from hitting you.
 
 ### Flame Dash
 

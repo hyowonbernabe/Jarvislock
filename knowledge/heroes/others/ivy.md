@@ -8,7 +8,7 @@
 - **Escape:** Stone Form (3 seconds untouchable), 4 stamina, and she can fly off with a teammate.
 - **Dangerous when:** She carries a gun ally to your backline, or lands stone on a grouped fight. Her partner is always faster and heals more. (judgment, stats)
 - **Weak to:** Splitting the pair (the tether needs line of sight), and hitting her before she picks up: that locks the grab for 3.5s. In the air only a stun, sleep or root ends it. (judgment)
-- **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
+- **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
 - **Do not:** shoot the statue. Keep moving for 3 seconds and save a dash, she follows you and the slam reaches 6 metres.
 - **Note for Haze:** Even. A Sleep Dagger that hits her in the air cancels Air Drop. Go for her partner, or for her after stone. Bullet Dance into stone is wasted. Haze wins 53.2%, -0.3 vs expected (stats).
 - **Note for Wraith:** Even. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).

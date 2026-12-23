@@ -15,7 +15,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 |---|---|---|---|
 | They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor: Toxic Bullets | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
 | One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
-| Stun after stun, or they stop my ult | Unstoppable | Unstoppable | Unstoppable |
+| Stun after stun, or they stop my ult | Unstoppable | Indomitable. Unstoppable only to press Full Auto through two or more stuns | Unstoppable |
 | Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
 | Slows | Enduring Speed | Enduring Speed | Dispel Magic |
@@ -25,7 +25,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | A fed enemy Haze | you are the only Haze in the match | Reactive Barrier, Cheat Death | Reactive Barrier, Indomitable |
 | A caster decides the fights | Silencer | Silencer | no silence item pays off: Indomitable, Spellbreaker |
 | Someone escapes with a dash ability | Slowing Hex | Club cards slow them. Capacitor only for the one nobody catches | Mystic Slow, Lightning Scroll |
-| Vindicta or Danny in the air | Slowing Hex. Sleep Dagger ends Vindicta's flight | no item for the flight. Spellbreaker for her shot | no item for the flight. Spellbreaker for her shot |
+| Vindicta or Danny flies | Vindicta: Slowing Hex before the take-off, or Sleep Dagger to end the flight. Danny: Slowing Hex any time, it cuts his push in the air too | no item for the flight. Spellbreaker for her shot | no item for the flight. Spellbreaker for her shot |
 | Grey Talon or Ivy in the air | Silence Wave | no item for the flight. Spellbreaker for the owl | no item for the flight. Spellbreaker for the owl |
 | They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Mercurial Magnum, Escalating Exposure | not your problem |
 | They stack spirit resist | not your problem | Spirit Shredder, Mystic Vulnerability | Mystic Vulnerability, Escalating Exposure |
@@ -54,7 +54,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | My resists get stripped | Debuff Reducer | Dispel Magic |
 | They run away | Mystic Slow, Slowing Hex | Vortex Web, Phantom Strike |
 | Invisible enemy | Stalker | area damage and Knockdown |
-| Flying enemy | Slowing Hex | Knockdown, Phantom Strike |
+| Flying enemy | Slowing Hex before the take-off, on Danny also in the air | Knockdown or Phantom Strike once they fly |
 | A big ult | Slowing Hex if it moves them | Knockdown to stop a channel, Silencer before the cast |
 | Tanky enemy, my gun | Bullet Resist Shredder | Crippling Headshot, Armor Piercer |
 | Tanky enemy, my abilities | Mystic Vulnerability | Escalating Exposure, Tankbuster |
@@ -107,7 +107,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 ### Stun
 
 - One stun that starts the kill: Reactive Barrier at 1,600, upgrade to Indomitable.
-- Several stuns in one fight: Unstoppable, pressed before the first one.
+- Several stuns in one fight: Unstoppable if you must finish an ult or a dive, pressed before the first one. Otherwise Indomitable, as on Wraith.
 - Three special ones for Unstoppable. Press it first. If it runs out while the effect is still on you, the rest can still land (source: deadlock.wiki, read 2026-12-24):
   - **Nurse Harrow's fear.** Unstoppable suppresses it. Indomitable names fear too and needs no button.
   - **Apollo's ult.** Unstoppable takes away the slow motion, but then the big hit lands almost at once. It does not save you. Spellbreaker softens the hit, Reactive Barrier gives a shield, Indomitable does nothing.
@@ -124,6 +124,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 
 - Silence means you cannot use abilities. You can still shoot, move and use items.
 - So the press-it items still work: Dispel Magic clears it, Warp Stone gets you out.
+- Dispel Magic does not clear a silence that comes from an ult: Ivy, Lady Geist, Mina, Violet. Indomitable does (source: item text, and deadlock.wiki, read 2026-12-24).
 - Who: Ivy, Mina, Celeste, Grey Talon, Baba, Violet, and anyone with Silencer, Silence Wave or Focus Lens. Drifter, Lady Geist, Paradox and Warden can add it with upgrades.
 - Silence stops you from starting an ult. It does not stop an ult that is already running.
 
@@ -143,7 +144,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 ### Pulls, hooks, lifts and throws
 
 - Who: Bebop's hook, Lash, Dynamo's black hole, Wraith's lift, Billy's chain, Holliday's lasso, Kelvin and Viscous pushing, Danny grabbing you.
-- Reactive Barrier gives its shield on Bebop's hook, Billy's chain, Dynamo's black hole, Holliday's lasso, Lash's Death Slam and Wraith's lift. It softens what follows, it does not stop the pull. Kelvin does not set it off (source: deadlock.wiki, read 2026-12-24).
+- Reactive Barrier gives its shield on Bebop's hook, Billy's chain, Dynamo's black hole, Holliday's lasso, Lash's Death Slam and Wraith's lift. It softens what follows, it does not stop the pull. Nothing from Calico, Kelvin, McGinnis, Nurse Harrow, Pocket, Rat King, Shiv or Yamato sets it off (source: deadlock.wiki, read 2026-12-24).
 - Indomitable takes the hold off Bebop's hook. On Billy's chain it only stops the pull at the end, on Dynamo's black hole nothing (source: deadlock.wiki, read 2026-12-24).
 - Unstoppable works if it runs before the grab, pressing it after changes nothing. The wiki lists Bebop's hook among the effects it suppresses, without saying whether you still get dragged (source: deadlock.wiki, read 2026-12-24).
 - Counterspell or Ethereal Shift stop most of them if used in time.
@@ -229,7 +230,7 @@ Spellbreaker is worth +1.1 and is good on 28 heroes, one of the best late defens
 - Slowing Hex does not take away stamina, so they can still dash. Capacitor is the only one that stops both.
 - Mystic Slow is worth +0.7. Slowing Hex is -0.8 and Capacitor -1.5 (stats). Buy Hex only for a named target.
 - Abilities that Slowing Hex, Vortex Web and Capacitor turn off (source: game files, 2026-12): Abrams charge and ult, Apollo's Disengaging Sigil, Flawless Advance and ult, Billy Rising Ram, Calico Leaping Slash, Ava and ult, Danny Chimera, Dynamo Quantum Entanglement, Grey Talon Rain of Arrows, Holliday Bounce Pad, Infernus Flame Dash, Ivy Air Drop, Kelvin Ice Path, Lash Grapple, Mina Sanguine Retreat, Mirage Dust Devil, Rem Tag Along, Shiv Slice and Dice and ult, Silver Boot Kick, Vindicta Flight, Wraith Project Mind, Yamato Flying Slash.
-- Also turned off (source: deadlock.wiki, 2026-12): Drifter's teleport to a marked target, the teleport of Pocket's cloak and of Sinclair's assistant, Solomon's Kingside Knight when used on himself, Silver's Mauling Leap.
+- Also turned off (source: deadlock.wiki, 2026-12): Drifter's teleport to a marked target, the teleport of Pocket's cloak and of Sinclair's assistant, Solomon's Kingside Knight when used on himself, Silver's Mauling Leap. For the first four it is only the jump itself, not the first cast. Silver's Crushing Leap carries the same mark in the game files, but the wiki does not name it, so do not count on that one.
 - **Not** Vyper's Slither. It looks turned off but keeps working (source: deadlock.wiki, 2026-12). The game files fit that: it is marked as movement, but it is passive, so there is no press to block.
 
 ## Invisible enemies
@@ -254,6 +255,7 @@ Who: Vindicta (Flight), Grey Talon (Rain of Arrows), Ivy (Air Drop), Danny (Chim
 | High-Velocity Rounds | 800 | faster bullets, so moving targets in the air are easier to hit |
 
 - Press Slowing Hex before they fly. Knockdown is the one to press after.
+- Danny is the exception: slows cut his jetpack push in the air, more so while his movement abilities are silenced. Slowing Hex does both (source: [patch notes](../patches/2026-10-30.md), 2026-10-30).
 - Vindicta's Flight also ends if she is stunned, slept or rooted (source: game files, 2026-12).
 - Knockdown has a poor average, -1.5 (stats), so buy it for a real flyer or a long channel only.
 
@@ -279,7 +281,7 @@ Source: game files, 2026-12, checked against ability text.
 | Almost anything, even damage | Mirage's Traveler |
 | Cannot be broken | Infernus once cast, Billy's chains, Viscous ball |
 
-- Some ults make the user immune, so even a stun fails: Yamato after changing form. Warden, Abrams, Rem and Billy only with the last upgrade.
+- Some ults make the user immune, so even a stun fails: Yamato after changing form. Abrams, Rem and Billy only with the last upgrade. Warden too, but only during his 2s charge, after that a stun ends it (source: deadlock.wiki, read 2026-12-24).
 - Ults that are one instant cast (Geist, Pocket, Paradox, Vindicta, Vyper, Solomon, Sinclair) can only be stopped before the cast.
 
 ### What to do about the common ones
@@ -298,7 +300,7 @@ Source: game files, 2026-12, checked against ability text.
 | Grey Talon, Guided Owl | cover; Spellbreaker |
 | Vindicta, Assassinate | stay above low health; Spellbreaker |
 | Shiv, Killing Blow | Slowing Hex on him; stay healthy |
-| Warden, Last Stand | walk away during the 2s charge; anti-heal |
+| Warden, Last Stand | walk away during the 2s charge; a stun after the charge; anti-heal |
 | Rem, Naptime | Unstoppable; Indomitable |
 
 Most of these are judgment built on the item and ability text.

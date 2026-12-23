@@ -8,7 +8,7 @@
 - **Escape:** Ice Path for 8 seconds with 60% slow resist, and the dome itself.
 - **Dangerous when:** He domes his carry on top of you, or you two are locked in with him. Better in long games. (judgment, stats)
 - **Weak to:** Haze and other gun carries. Being shot off his ice road. (judgment)
-- **Buy against them:** Enduring Speed (25% slow resist and speed for Haze and Wraith, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Dispel Magic (clears the slow and fire rate cut) (judgment)
+- **Buy against them:** Enduring Speed (25% slow resist and speed for Haze and Wraith, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Dispel Magic (clears the slow and fire rate cut) (judgment)
 - **Do not:** keep hitting someone inside the dome from outside. It blocks everything. Take the free 5 seconds to fight the ones who are out.
 - **Note for Haze:** One of your two best matchups, and your best lane. Get in the dome with him and Bullet Dance, best before his second ult upgrade. Haze wins 56.8%, +1.4 vs expected (stats).
 - **Note for Wraith:** Good. Shoot him off the ice road, and never chase along it. Wraith wins 47.9%, +0.5 vs expected (stats).

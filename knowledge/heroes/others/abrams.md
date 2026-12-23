@@ -8,7 +8,7 @@
 - **Escape:** Shoulder Charge doubles as an exit, and the leap ult can leave a fight. 20% debuff resist when maxed.
 - **Dangerous when:** You are near a wall, or he has Crushing Fists (around minute 26). His maxed ult makes him Unstoppable for 5s. (judgment, stats)
 - **Weak to:** Kiting, heal reduction, and being parried. Almost everything he does is within 10 metres. (judgment)
-- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (325 barrier when the wall or leap stun lands), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (325 barrier when the wall or leap stun lands), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** fight with your back to a wall, or use everything on him while his damage dealers stand free.
 - **Note for Haze:** Slightly bad for you, more so in lane. Sleep him after the charge, stack Fixation on his big body and strafe in the open, away from walls. Haze wins 52.3%, -0.7 vs expected (stats).
 - **Note for Wraith:** Shoot from max range and keep Project Mind for the charge, not before it. Wraith wins 44.7%, -0.3 vs expected (stats).
@@ -70,7 +70,7 @@ Leap high into the air before crashing into the ground, dealing spirit damage an
 
 - Slightly bad, worst in lane (-0.9). Fixation likes a big body, but he wants to be exactly where your gun works best.
 - Stay at 12 to 20 metres. Sleep Dagger when he starts running at you, then keep shooting as he wakes.
-- Build choice: Slowing Hex path. The build's author names Abrams for it: it stops Shoulder Charge and the leap. Crippling Headshot later for his healing.
+- Build choice: Slowing Hex path. The build's author names Abrams for it: it stops Shoulder Charge and the leap. Inhibitor later for his healing, or Crippling Headshot if you hit heads.
 - Do not dance next to a wall with his charge ready. (judgment)
 
 **As Wraith** (44.7% wins, -0.3 vs expected; same lane 44.9%, -0.1) (stats)

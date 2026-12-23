@@ -112,6 +112,8 @@ Hero kill values between the known ends (200 at the start, 2,200 at 40 minutes) 
 - An orb nobody shoots still goes to its owner in the end.
 - Waves: every 30 seconds, every 25 from 20:00, every 20 from 35:00. From 5:00 a wave is 2 ranged, 1 melee and 1 medic. The medic drops a healing orb.
 
+**What a wave is worth:** four troopers, so about 500 souls at 12 minutes and 560 at 20 if you take it alone. That is as much as a large camp, and faster to clear. One lane alone, every wave: about 1,000 a minute at 12, 1,340 from 20:00. The average player gets only about 420 a minute from troopers between 9 and 20 minutes (stats), so missed and shared waves are the biggest leak.
+
 ### Sharing with teammates
 
 | Heroes near the trooper | Each one gets |

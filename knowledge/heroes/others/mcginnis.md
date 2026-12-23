@@ -62,7 +62,7 @@ Unleashes a volley of rockets that home in on a targeted location. McGinnis is s
 
 - Hit before she builds. She needs about ten seconds for a full nest.
 - Turrets first, from outside 40 metres or with area damage, then her.
-- When rockets start, walk out of the circle and look for her. She is standing still somewhere within 36 metres.
+- When rockets start, walk out of the circle and look for her. She is slowed, but can still dash, somewhere within 36 metres.
 - Two heavy melees break a piece of her wall. Give one person the job of killing turrets before every big fight. (source: Paz, 2026-12-11)
 - Fight somewhere else. The nest cannot move. (judgment)
 

@@ -4,7 +4,7 @@ How to pick the enemy that matters most and turn that into three items. Use this
 
 **In a hurry?** Read the short version, the enemy's row in step 3 and your hero's table in step 4. The rest is for doubt. For opening buys and "what comes next in my build", the hero folder alone is enough.
 
-**When two pages differ:** facts come from `data/`. What to buy as Haze, Wraith or Seven comes from that hero's own folder first (`builds.md`, then the enemy's block in `matchups.md`), then from this page, then from `items/by-problem.md`. What an enemy can do is in `heroes/others/<hero>.md`, but the order of the items there is not made for your build.
+**When two pages differ:** facts come from `data/`. What to buy as Haze, Wraith or Seven comes from that hero's own folder first (Haze against a whole team: `routes.md`. Then `builds.md`, then the enemy's block in `matchups.md`), then from this page, then from `items/by-problem.md`. What an enemy can do is in `heroes/others/<hero>.md`, but the order of the items there is not made for your build.
 
 Item details live in [by-problem.md](../items/by-problem.md). One enemy in detail lives in `knowledge/heroes/others/<hero>.md`, or the folder of Haze, Wraith or Seven.
 
@@ -188,7 +188,7 @@ Spirit Resilience or Silencer first? Four or more of them deal spirit damage, or
 | Healing | shoot someone else | Toxic Bullets (+0.1) | Toxic Bullets (+0.7), Crippling Headshot (+0.9) |
 | A caster runs the fight | none | Silencer (+1.1) | Silencer (+2.0) |
 | Tanky | Bullet Resist Shredder* (+3.1) | Spirit Shredder (+1.6), or Mystic Vulnerability* (+2.5) | Spirit Rend (+0.8, after 30 min +1.0), or Escalating Exposure* (+1.1, then +1.6) |
-| I just die too fast | Grit* (+1.7) | Fortitude, Cheat Death if rich (+3.4) | Cheat Death (+2.7, after 30 min +0.9) |
+| I just die too fast | Enchanter's Emblem (spirit) or Battle Vest (guns). Both kinds: Grit* (+1.7) | Fortitude, Cheat Death if rich (+3.4) | Cheat Death (+2.7, after 30 min +0.9) |
 | They escape | your own lift | your own lift | your own lift |
 
 - Extra Regen is in the build and loses (-1.0). If you hit heads, take Headshot Booster* instead (+2.3 before 10 minutes, bad after). Else Grit* (+1.7).
@@ -325,9 +325,9 @@ They get away with movement abilities. If their stuns were the problem it would 
 ### Wraith
 
 **"Wraith, 18 minutes, Haze sleeps me and I'm dead."**
-> Reactive Barrier, Cheat Death, Indomitable. You get a shield the moment you fall asleep, and it upgrades into the Indomitable your build already has. Stay near a friend, and lift Haze out of the ult.
+> Reactive Barrier, Surge of Power, Cheat Death. You get a shield the moment you fall asleep, and it upgrades into Indomitable later. Stay near a friend, and lift Haze out of the ult.
 
-The sleep starts it, and Haze is the only one who catches you. With three or more of them able to stun you, Indomitable comes before Cheat Death. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
+The sleep starts it, and Haze is the only one who catches you. One answer now, then the core item that is still missing at this minute, then the big one. If Surge is owned: Reactive Barrier, Cheat Death, Indomitable. With three or more of them able to stun you, Indomitable comes before Cheat Death. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
 
 **"Wraith, 12 minutes, two spirit heroes in lane."**
 > Enchanter's Emblem, Fortitude, Surge of Power. Take the Emblem where your build has Enduring Speed, then go on as usual. Get Spirit Resilience next if it isn't enough.
@@ -340,9 +340,9 @@ Same way of killing, one answer, and it is in the 1600 Greens group. With Grit a
 Three or more threats, so general survival. Swap the third one for Juggernaut if they are mostly guns.
 
 **"Wraith, 20 minutes, the build says Ricochet now."**
-> Mercurial Magnum, Spirit Shredder, Cheat Death. Magnum upgrades your Quicksilver, so it's cheaper and takes no new slot. Get Ricochet later, and only if they stand together.
+> Mercurial Magnum, Cheat Death, Spirit Shredder. Magnum upgrades your Quicksilver, so it's cheaper and takes no new slot. Get Ricochet later, and only if they stand together.
 
-No threat named, so the build itself, in the order that wins more. If spirit damage keeps killing you, Spirit Resilience takes the place of the Shredder.
+No threat named, so the build itself, in the order that wins more. Cheat Death before the Shredder wins 7 points more at the same minute and souls (stats, test in the Wraith folder). If spirit damage has killed you twice already, Spirit Resilience comes before Cheat Death (judgment).
 
 ### Seven
 

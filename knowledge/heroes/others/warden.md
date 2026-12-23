@@ -8,7 +8,7 @@
 - **Escape:** Willpower: barrier 125 to 175 and 20 to 40% speed.
 - **Dangerous when:** Early and mid game. He wins 53 to 54% of games shorter than 35 minutes and drops below 49% in long ones. Last Stand has a 2 second warm-up. (judgment, stats)
 - **Weak to:** Being kited, and leaving Last Stand. It only reaches 11 metres (15 upgraded). (judgment)
-- **Buy against them:** Dispel Magic (removes the curse and the flask debuff), Silencer (late for Haze and Wraith, no curse and no ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Healbane (for Seven, cuts healing by 35%) (judgment)
+- **Buy against them:** Dispel Magic (removes the curse and the flask debuff), Silencer (late for Haze and Wraith, no curse and no ult), Toxic Bullets (for Wraith, cuts healing by 40%), Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** stay inside Last Stand hoping to kill him. It heals him 70% or more of what it does, and he takes half damage or less while he charges it. Walk out, come back after 6 to 10 seconds.
 - **Note for Haze:** His flask guts your gun damage, so wait it out (7 seconds) before Bullet Dance. When he binds you, sleep him and run. Haze wins 52.7%, -0.2 vs expected (stats).
 - **Note for Wraith:** Save Project Mind for Binding Word. If you teleport out he has nothing. Once the curse is maxed it silences you first, so then run 20 metres or use Dispel Magic. Wraith wins 45.3%, +0.4 vs expected (stats).

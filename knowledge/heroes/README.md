@@ -125,7 +125,7 @@ Seconds are for the basic ability, then with upgrades.
 
 | Item | How | Works on | Does nothing against |
 |---|---|---|---|
-| **Reactive Barrier** | gives a shield, you stay held | stun, chain, root, sleep, silence, Apollo freeze, Sinclair rabbit, Paradox swap | Baba pigeon, Harrow fear, plain slows |
+| **Reactive Barrier** | gives a shield, you stay held | stun, chain, root, sleep, silence, Bebop hook, Apollo freeze, Sinclair rabbit, Paradox swap | Baba pigeon, Harrow fear, plain slows |
 | **Indomitable** | removes it by itself | the same, plus Baba pigeon, Harrow fear, The Doorman hotel. It cancels the Paradox swap | **Dynamo hole, Apollo freeze.** On the Billy chain it only stops the pull at the end |
 | **Unstoppable** | press it first | all of them, also Dynamo hole, Apollo freeze, Billy chain | damage |
 | **Dispel Magic** | press it | roots, slows, silences of normal abilities, Bebop bomb, Baba bread, The Doorman cart | stun, sleep, and silences from an ult: Mina, Violet, Ivy, Lady Geist |

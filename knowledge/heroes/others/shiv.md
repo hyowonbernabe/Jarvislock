@@ -39,7 +39,7 @@ Perform a dash forward, damaging enemies along the path. Hit Enemies have their 
 
 Take only a portion of incoming damage immediately and defer the rest to be taken over time. Activate to clear a portion of the deferred damage.
 
-- **Numbers:** cooldown 25s, cast delay 0.25s, incoming damage deferred 25%, deferred damage duration 6s, deferred damage cleared 30%
+- **Numbers:** cooldown 25s, cast delay 0.25s, incoming damage deferred 25%, deferred damage duration 6s, deferred damage cleared 30%, more deferred at full rage 15%
 - **Upgrades:** 1) Cooldown -15s / 2) Deferred Damage Cleared +40% / 3) Incoming Damage Deferred +15%
 - A quarter of the damage he takes (40% maxed) comes later, over 6 seconds. Pressing it deletes 30% of that (70% upgraded). He looks half dead but is not, or the other way round.
 

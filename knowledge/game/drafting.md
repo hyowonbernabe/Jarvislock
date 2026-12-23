@@ -40,23 +40,23 @@ Written for the build each hero folder uses. "Route" and group names are the one
 
 ### You are Haze (Renon's Gun Haze)
 
-The build asks one question after lane: silence, hex, or neither. The enemy team answers it.
+The build asks one question after lane: silence, hex, or neither. The enemy team answers it. The points of every hero, the count and 15 worked teams are in [routes.md](../heroes/haze/routes.md), this is the short form.
 
 | If | Then |
 |---|---|
-| they have two or more big casters or many stuns: Seven, Lady Geist, Dynamo, Pocket, Yamato | **Silence Wave path**, then Silencer |
-| they have two or more runners: Calico, Lash, Abrams, Shiv, Mina | **Slowing Hex path**, then Silencer |
-| both kinds | silence. A dash is an ability too |
-| neither: Venator, Vyper, Victor, Kelvin | no path item. Surge of Power, Burst Fire, Fortitude, then Silencer |
+| they have three or more big casters: Seven, Lady Geist, Dynamo, Pocket, Yamato. One who is far ahead counts double | **Silence Wave path**, then Silencer |
+| they have two or more runners: Calico, Lash, Abrams, Shiv, Mina. Counted the same way | **Slowing Hex path**, then Silencer |
+| both kinds | the tool for the enemy who is winning the game. Still equal: silence |
+| neither, which is most games: Venator, Vyper, Victor, Kelvin | no path item. Surge of Power, Burst Fire, Fortitude, then Silencer |
 | your team already has a silence or a hex | no path item, save the souls |
 | your team has holds (Dynamo, Lash, Seven, Solomon) | normal damage. They set up Bullet Dance for you |
 | your team has no front line | Fortitude before Burst Fire, second smoke only for leaving |
 | you are the only gun | Bullet Resist Shredder on every path, Armor Piercer late. They will all buy bullet resist |
 | they stand together | Ricochet route, Silencer first |
-| they are big and fights go long | Tank route: Frenzy, Siphon Bullets, Healing Tempo |
+| they are big and fights go long | Tank route: Siphon Bullets, then Healing Tempo or Frenzy |
 | 3 or more stuns | Unstoppable before the second route item |
 
-Which enemy asks for which path: [matchups.md](../heroes/haze/matchups.md).
+One enemy only: [matchups.md](../heroes/haze/matchups.md).
 
 ### You are Wraith (Wraith's Wrath)
 

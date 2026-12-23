@@ -8,7 +8,7 @@
 - **Escape:** Flies for about 5 seconds, then has to come down. Overheated, he cannot fly for about 21 seconds early, 12 at level 20.
 - **Dangerous when:** Early to mid game: 55% win rate in games under 25 minutes, 48% past 45. You are under half health (ult does 55% more). (judgment, stats)
 - **Weak to:** Range, slows (they work on him in the air), and missed dives: he stuns himself for 1.3s and loses 10% health. (judgment)
-- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack and pulls him down), Spirit Resilience (missiles, marks and half of the dive are spirit), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
+- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack, and cuts its push while he flies), Spirit Resilience (missiles, marks and half of the dive are spirit), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
 - **Do not:** stand on the line of missiles in the ground. Walk around it, they wait 6 seconds.
 - **Note for Haze:** Slightly worse than your usual. He sits above Bullet Dance range, so kill him right after the dive when he is grounded. Haze wins 52.5%, -0.8 vs expected (stats).
 - **Note for Wraith:** Good target: your gun reaches him in the air. Shoot when he hovers. Wraith wins 45.7%, +0.4 vs expected (stats).
@@ -31,7 +31,7 @@ Launch a salvo of spirit missiles that lodge into the ground along a line. The m
 
 Hold Jump / mantle to fly, building up heat. When max heat is reached, your jetpack will begin to overheat. Overheating: After a short delay, dive to the ground. Upon impact, create an explosion that deals damage and launches you and nearby enemies. If no hero is hit, you stun yourself. Press Ability 2 to dive early. Cooling Down: After overheating, the jetpack cannot be used until it fully cools down. Slows affect you while airborne. You always explode on death.
 
-- **Numbers:** cooldown 21s (-0.45 per level), cast delay 0.7s, air dash heat 4%, heat gain 33/s, duration 0.9s, self stun 1.3s, self damage 10% Max Health, explosion damage 70 (+1.5 per spirit power), radius 6.5m
+- **Numbers:** cooldown 21s (-0.45 per level), cast delay 0.7s, air dash heat 4%, heat gain 33/s, duration 0.9s, self stun 1.3s, self damage 10% Max Health, explosion damage 70 (+1.5 per spirit power), gun damage of the explosion 70 (grows with weapon damage), radius 6.5m
 - **Upgrades:** 1) Heat vents faster while grounded / 2) On Hero Hit: Heal and take no self damage; Heal On Hit +125 / 3) On Hero Hit: -50% Cooldown and +120 Spirit Damage
 - He can hover for about 5 seconds before the jetpack overheats. Then he falls, and the crash does damage. If he misses everyone, he stuns himself for 1.3 seconds. Slows work on him in the air.
 
@@ -70,7 +70,7 @@ Grab an enemy and give them a hands-on demonstration, flying high into the air b
 
 - Bad in lane (-1.1), a bit bad overall (-0.8). Bullet Dance reaches 16 metres, he hovers above that.
 - High-Velocity Rounds from your aim group help a lot to hit him up there. Fixation still builds on flying targets.
-- Build choice: Slowing Hex path. It blocks the jetpack and pulls him down, then dagger him. (judgment)
+- Build choice: Slowing Hex path. It blocks the jetpack, and it also works while he flies: slows cut its push, more so while movement abilities are silenced (source: patch notes, 2026-10-30). Then dagger him. (judgment)
 
 **As Wraith** (45.7% wins, +0.4 vs expected; same lane 45.9%, +0.5) (stats)
 

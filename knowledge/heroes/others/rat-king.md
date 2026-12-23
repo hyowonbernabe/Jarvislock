@@ -11,7 +11,7 @@
 - **Buy against them:** Bullet Resilience (his grenade and gun are bullet damage, and the rats strip your bullet resist), Battle Vest (the cheap version in lane), Crippling Headshot (for Haze, 16% of both resists gone on a tank), Toxic Bullets (for Wraith, percent-health bleed on a big health pool), Escalating Exposure (for Seven, already in the build, made for a target that lives long) (judgment)
 - **Do not:** fight under his banner. Back off 12 to 17 seconds and fight when it is gone. Do not empty a magazine into Royal Pestments, some of it comes back at you.
 - **Note for Haze:** Good matchup in the numbers. Sleep him while he raises the banner: no slam and the ult is on cooldown. The banner still drops there, so leave its circle. Wait for Royal Pestments to end before Bullet Dance, reflected bullets hurt you. Haze wins 49.5%, +0.9 vs expected (stats).
-- **Note for Wraith:** Keep over 15 metres away, dash rats off, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
+- **Note for Wraith:** Keep over 15 metres away, dash when rats land on you, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
 - **Note for Seven:** Your fast spirit hits do not care about bullet reflection. Storm Cloud beats his grouped-up banner fight if you cast it from cover. Seven wins 51.0%, +0.5 vs expected (stats).
 
 ## Abilities
@@ -48,7 +48,7 @@ Adorn scrappy armor, gaining barrier based on your max health. As long as the ar
 
 Charge up and summon the banner of Ratannia, granting all nearby allies increased move speed, immunity from slows, and reduced incoming damage while near the banner.
 
-- **Numbers:** cooldown 180s, duration 10s, cast delay 2s, damage 200 (grows with weapon damage), radius 20m, flag duration 12s, move speed 5 m/s, damage reduction 15%, move speed slow 40%, dash distance slow -20%
+- **Numbers:** cooldown 180s, duration 10s, cast delay 2s, damage 200 (grows with weapon damage), radius 20m, flag duration 12s, knock-up time 1.2s, move speed 5 m/s, damage reduction 15%, move speed slow 40%, dash distance slow -20%
 - **Upgrades:** 1) +2m Move Speed -25s Cooldown / 2) +5s Flag Duration +8m Radius / 3) +150 Damage and +10% Damage Reduction
 - Two seconds of raising the banner, then a slam: 200 damage, 40% slow. After that his team has 20 metres of extra speed, no slows and 15% less damage taken (25% maxed) for 12 seconds (17 upgraded).
 

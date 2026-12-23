@@ -8,7 +8,7 @@
 - **Escape:** Vapors on herself. Otherwise soft: 695 health.
 - **Dangerous when:** Late in a fight behind a tanky ally, when she has 10 or more leeches. Leeches eat the time off your buffs. (judgment, stats)
 - **Weak to:** Heal reduction, being jumped, and turning around. She does 50% damage to people facing away. (judgment)
-- **Buy against them:** Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
+- **Buy against them:** Inhibitor (for Haze, cuts healing by 40%, Crippling Headshot is as good if you hit heads), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
 - **Do not:** look at her during the ult. Turn your back, or step behind a wall. Do not blow your burst during vapors, hit when they end.
 - **Note for Haze:** Even. You can kill her fast. Sleep will not stop her ult, turning around will. Haze wins 53.6%, +0.0 vs expected (stats).
 - **Note for Wraith:** Even. Focus her first with Telekinesis, her team melts without her. Wraith wins 45.3%, -0.2 vs expected (stats).
