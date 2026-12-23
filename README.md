@@ -214,6 +214,8 @@ Make a file `knowledge/me/helper.json`. Everything in it is optional:
 - The facts are about half a minute old. Some matches have no broadcast, and then you tell it the teams yourself.
 - It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log.
 
+More detail: [how the one key is built](docs/the-one-key.md).
+
 </details>
 
 ## Make it yours

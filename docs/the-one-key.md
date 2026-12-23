@@ -1,0 +1,53 @@
+# How the one key is built, and why
+
+For people who want to change it. Players only need [the README](../README.md#the-one-key). Checked on 24 December 2026 with Claude Code 2.1.355 on Windows 11.
+
+## The rule
+
+Use what Claude Code, Windows or Valve already offer. Write code only for what is missing.
+
+| Need | What does it | Ours? |
+|---|---|---|
+| Thinking, reading the notes, remembering the match | The Claude Code session itself | no |
+| Coaching rules | `CLAUDE.md` | text only |
+| One key while the game is in front | Windows' global hotkeys. Claude Code has none on Windows | `helper.py` |
+| Typing over the game | A small ordinary window. It gives the keyboard back to the game afterwards | `helper.py` |
+| Microphone | Windows' own recorder, on only while the key is held | `helper.py` |
+| Speech to text | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), on this computer, with hero and item names as hints | library |
+| Spoken answers | Windows' built in voices | `helper.py` |
+| Getting text into the session and answers out | A Claude Code hooks module | `hooks/register.tsx` |
+| Match facts | Valve's public broadcast through [deadlock-api.com](https://deadlock-api.com) | `live.py` |
+
+Everything lives in `.claude/skills/jarvislock/`. Claude Code loads an add-on from there by itself once you trust the folder ([docs](https://code.claude.com/docs/en/plugins/loading#plugins-shared-through-a-repository)). Nothing runs until somebody sends `/jarvis`.
+
+## How a question travels
+
+1. The helper hears the key and gets text, typed or spoken.
+2. It prints one line of JSON. The hooks module reads it and submits the text to the open session as if you had typed it.
+3. With every question, the module adds the newest match facts under "Match right now".
+4. Claude answers. The module hands the finished answer back, and the helper reads it aloud. Only questions asked with the key are read aloud.
+
+## How it finds your match
+
+With `-condebug`, Deadlock writes a text log. It names the match number when a match starts. The helper asks deadlock-api.com once for the address of that match's broadcast, then reads the scoreboard from it every 20 seconds.
+
+- The broadcast starts a little after the match does, and some matches never get one.
+- Facts are about half a minute old.
+- Without a key the server allows 6 new matches an hour, so the address is fetched once per match.
+- Only what the scoreboard shows is passed on. Unspent souls are private in the game, so they are passed on for the player alone.
+
+## Tried and rejected
+
+- **Claude's "Talk to Claude" voice call.** It is good, but it listens all the time, hears you talk to your team, and has no key. It stays an option for people who like it.
+- **Windows voice typing (Win+H).** No download, but it types into the window in front, which is the game, and has no hold to talk.
+- **Overwolf.** A second program with ads, and a fee for developers.
+- **Reading the screen.** Slow, and wrong whenever the scoreboard is closed.
+- **Reading the game's memory.** Never. That is what cheats do.
+
+## Test it without a match
+
+```bash
+python .claude/skills/jarvislock/live.py <match id>
+```
+
+This prints the facts of any running match. Match numbers of running games are on the Watch page in Deadlock.
