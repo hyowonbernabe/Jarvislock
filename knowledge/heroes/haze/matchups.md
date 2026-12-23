@@ -38,9 +38,9 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Enemy | Win | Against expected | Lane win | Lane against expected | Feel | Path | Later, from the build |
 |---|---|---|---|---|---|---|---|
 | Graves | 48.4% | +0.7 | 48.2% | +0.5 | Hard | silence, light | Silencer, Spirit Resilience. Ricochet is fine but not first: some bounces go into skulls |
-| Paige | 48.5% | +0.4 | 48.5% | +0.5 | Hard | **Silence** | Silencer, then Ricochet |
+| Paige | 48.5% | +0.4 | 48.5% | +0.5 | Hard | **Silence** | Silencer, then Mercurial Magnum if your daggers hit, then Ricochet |
 | Seven | 48.8% | +0.7 | 48.9% | +0.9 | Hard | **Silence** | Silencer, Spirit Resilience, Unstoppable against the stun |
-| Rat King | 49.5% | +0.9 | 49.8% | +1.2 | Hard | plain | Siphon Bullets, Unstoppable, Silencer |
+| Rat King | 49.5% | +0.9 | 49.8% | +1.2 | Hard | plain | Silencer, Unstoppable, Siphon Bullets late |
 | Baba | 50.8% | -0.4 | 50.8% | -0.4 | Hard | silence, light | Silencer |
 | Victor | 51.2% | -0.5 | 51.1% | -0.6 | Uphill | plain | Silencer, Lucky Shot. No Inhibitor, no Armor Piercer (proven worse here) |
 | Dynamo | 51.6% | -0.4 | 51.5% | -0.5 | Uphill | **Silence** | Unstoppable before Silencer if the black hole or the lift stops you every fight, else Silencer first |
@@ -98,7 +98,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 
 ## Every enemy
 
-**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. Spirit Resilience moves before Silencer if this enemy hits with spirit and is fed, or killed you the last two times ([routes.md](routes.md), step 3). **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
+**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. Siphon Bullets and Ricochet come after Mercurial Magnum if your daggers hit. Spirit Resilience moves before Silencer if this enemy hits with spirit and is fed, or killed you the last two times ([routes.md](routes.md), step 3). **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
 
 ### Abrams
 
@@ -410,7 +410,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** She shields whoever you shoot, holds you in place for 1s, and her ult comes from across the map and stuns for 1s (1.5s maxed).
 - **Do:** Shoot the one without the barrier. If she shields a teammate, turn on her. Smoke behind the team: she has 650 health and no escape.
 - **Path:** Silence Wave path: it stops the shield, the hold and the ult, and reaches Paige through the team.
-- **Later:** Silencer, then Ricochet.
+- **Later:** Silencer, then Mercurial Magnum if your daggers hit, then Ricochet.
 - **Buy:** Silencer. Spirit Resilience. Unstoppable against her knights.
 - **Ult:** after her knights, or with Unstoppable.
 - **Fight when:** she has just used Plot Armor (28s).
@@ -449,7 +449,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Rats strip your bullet resist, his armour sends bullets back at you, and the banner gives his team speed and less damage.
 - **Do:** Stop shooting while the scrappy armour is on (6s) or shoot someone else. A sleep while he raises the banner takes away the slam, but the banner still lands.
 - **Path:** plain path, neither tool is worth it here: the bullets and the banner are the problem, and neither tool stops the shooting.
-- **Later:** Siphon Bullets, Unstoppable, Silencer.
+- **Later:** Silencer, Unstoppable, Siphon Bullets late.
 - **Buy:** Siphon Bullets for the health pool. Unstoppable is fine.
 - **Ult:** not while his armour is on or the banner comes down.
 - **Fight when:** the armour has just run out (22s).

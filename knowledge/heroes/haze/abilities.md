@@ -8,7 +8,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 - **Sleep Dagger starts kills and stops chases.** It does not stop most running ults.
 - **Smoke Bomb is for arriving, leaving, and later for cleaning debuffs off yourself.**
 - **Bullet Dance is a channel.** A stun ends it. Silence before it means you never get to press it.
-- Points: Fixation first, one point each in Dagger and Smoke, then Dagger or Fixation to the end, ult last. See [Skill order](#skill-order).
+- Points: Fixation first, one point each in Dagger and Smoke, then max Dagger, Fixation, Smoke, ult last. See [Skill order](#skill-order).
 
 ## Base body and gun
 
@@ -196,12 +196,12 @@ Then choose what to max:
 
 (stats, `data/stats/skill_orders.json`, 2026-12-01 to 12-21)
 
-- The gap between Dagger first and Fixation first is about one point, so treat it as a choice, not a rule.
+- **Fairer test:** same first seven points, same number of points spent, same souls. Finishing Dagger before Fixation T3 is 1.7 points better, 2.3 in high rank. Fixation T3 before Smoke T1 is 2.3 better, 4.1 in high rank. (stats, [best-build.md](best-build.md))
 - Do not trust orders that show 59% or more: they include the expensive third upgrade early, which only happens in games that were already going well.
-- In games where all 16 upgrades were bought, the order Dagger, Smoke, Fixation, ult won 72.0%, Dagger, Fixation, Smoke, ult 72.3%, and Fixation, Dagger, Smoke, ult 73.1%. That is a tie. What did lose was ult before Smoke (69.9% to 70.7%). (stats, our own count from the same data source)
-- **What the main build does:** Fixation, Dagger, Smoke, ult (one point each), Fixation T1 and T2, Dagger T1 and T2, ult T1, Dagger T3, Smoke T1, Fixation T3, ult T2 and T3, Smoke T2 and T3. It ends up as a Dagger max. Two small changes from the numbers: take Fixation T1 as your second point, like nearly everyone, and leave ult T1 until Dagger T3 is done. (stats, judgment)
-- **Full order to follow:** Fixation, Fixation T1, Dagger, Smoke, Fixation T2, Dagger T1, ult, Dagger T2, Dagger T3, Smoke T1, Fixation T3, Smoke T2, Smoke T3, ult T1, T2, T3. The usual order in the stats has Fixation T3 before Smoke T1, which is the same within the noise.
-- Take Smoke T1 and T2 earlier if you gank a lot or keep getting caught. They cost only 3 points together. (judgment)
+- Ult upgrades before Smoke lost in games where all 16 upgrades were bought: 69.9% to 70.7% wins, against 72.0% to 73.1% for the orders with the ult last. (stats, our own count from the same data source)
+- **What the main build does:** Fixation, Dagger, Smoke, ult (one point each), Fixation T1 and T2, Dagger T1 and T2, ult T1, Dagger T3, Smoke T1, Fixation T3, ult T2 and T3, Smoke T2 and T3. It ends up as a Dagger max. Two small changes from the numbers: take Fixation T1 as your second point, like nearly everyone, and leave ult T1 until Dagger T3 is done. Taking it earlier is 2.1 points worse, in high rank not clear. (stats)
+- **Full order to follow:** Fixation, Fixation T1, Dagger, Smoke, Fixation T2, Dagger T1, ult, Dagger T2, Dagger T3, Fixation T3, Smoke T1, Smoke T2, Smoke T3, ult T1, T2, T3.
+- Only if you really keep getting caught: Smoke T1 between Dagger T2 and Dagger T3. It costs one point and is level with the full order over all Hazes, but 1.8 points worse for those who own Silencer, as you will (high rank 5.1, just over the noise). Do not put it between Dagger T3 and Fixation T3, that is the spot that lost. (stats)
 
 ## Sources
 

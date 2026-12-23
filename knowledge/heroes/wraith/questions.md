@@ -54,7 +54,7 @@ From: builds.md, next three items
 From: builds.md, value tables
 
 **When do I buy Cheat Death?**
-> First big item, as soon as you own Fortitude, Surge of Power, Tesla Bullets and Swift Striker. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
+> First big item, as soon as you own Fortitude, Surge of Power, Tesla Bullets and Swift Striker. It has the best results of all your late items, so do not leave it for the end.
 
 From: builds.md, the fairer test
 

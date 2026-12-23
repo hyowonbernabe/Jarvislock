@@ -11,7 +11,7 @@ The main build is **Renon's Gun Haze** (id 239009), version 308 of 2026-12-09. E
 3. **Path:** Bullet Resist Shredder, then Silence Wave, or Slowing Hex, or most often neither
 4. **Core:** Burst Fire, Surge of Power, Fortitude (on the silence path Surge comes last)
 5. **First big item:** Silencer
-6. **Then a route:** Ricochet, Tank, Raw Damage, or an answer from Anti-Spirit, Anti-Gun or Utility
+6. **Then a route:** the answer to what kills you, then Mercurial Magnum if your daggers hit, then Ricochet, Tank or Raw Damage
 
 Whole enemy team known? [routes.md](routes.md) picks the path and the route, with 19 worked teams.
 
@@ -55,7 +55,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 - Slowing Hex bought in the first 10 minutes won 57.2%. That is no worse than its neighbours, so change 4 rests on the general numbers only.
 - Enchanter's Emblem: only about 1,800 players of this build bought it, mostly late, and won 52.0%. Its good number comes from all Haze games in lane.
 - First big buys between 20 and 30 minutes: Silencer 66.1%, Lucky Shot 59.2%, Ricochet 58.9%. Part of this gap is that richer players get to Silencer.
-- **After lane, order matters little.** Silencer or Lucky Shot first, Silencer or Ricochet first, and any order of Surge of Power, Burst Fire and Fortitude: all within about one point in games that had both. The fairer test, same minutes and same souls, puts Burst Fire first by 1 to 2 points.
+- **After lane, at the same souls:** which of the three 3,200 items you buy first hardly matters (within 0.6 points). As the second one, Burst Fire is 1.0 ahead of Surge of Power and 1.9 ahead of Fortitude, in high rank 2.7 and 6.0. As first 6,400 item Silencer is ahead of Ricochet by 2.9 and Lucky Shot by 1.5, in high rank 4.2 and level. (stats, [best-build.md](best-build.md))
 
 What the author's order does better: Active Reload and Kinetic Dash bring you to 4,800 in orange at about 8 minutes, which is +46% weapon damage much earlier than here. If you win every lane that way and always hit the reload, keep Active Reload and only skip Kinetic Dash. What it misses: with the listed core you never reach 4,800 in green, so you stay at +20% health instead of +38%. One Emblem or Vest fixes that. (judgment from the shop bonus table)
 
@@ -130,7 +130,7 @@ Decide around 9 minutes, when you have the Shredder. Count points with the "Path
 | Later | sell it for Silencer or Cursed Relic | sell it for a big item or Cursed Relic | |
 
 - **"They have lots of crowd control":** silence if the count allows it, never hex. A stun is an ability, and hex does not stop it. Add Unstoppable late.
-- **"They have lots of spirit users":** plain or silence, then **Silencer and Ricochet**. The bounces silence the people next to your target and make their spirit damage 25% softer, which helps your whole team.
+- **"They have lots of spirit users":** plain or silence, then **Silencer**, and Ricochet after Mercurial Magnum if they stand together. The bounces silence the people next to your target and make their spirit damage 25% softer, which helps your whole team.
 - **Both kinds:** the enemy who is winning the game decides. Still equal: silence, because a hero's own dash is an ability too. Their normal stamina dash and items like Warp Stone still work.
 - **Never both items.** Together they cost 4,800 for two tools that both score under average.
 - **When to press it:** silence before they start, from smoke or right before the dagger wakes them. Hex when they turn to leave, or as they jump at you.
@@ -141,8 +141,8 @@ After Silencer, look at how fights go. The full list of questions, the order to 
 
 | The game looks like this | Route | Order |
 |---|---|---|
-| Two or more stand near your target in most fights | **Ricochet** | Silencer, Ricochet, Inhibitor. One fed hero or much healing: Inhibitor before Ricochet |
-| Long fights, enemies with 2,500 health or more, you often live at low health | **Tank** | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
+| Two or more stand near your target in most fights | **Ricochet** | Silencer, Mercurial Magnum, Ricochet. Most of your daggers miss: skip Magnum. One fed hero or much healing: Inhibitor right after Silencer |
+| Long fights, enemies with 2,500 health or more, you often live at low health | **Tank**, after Mercurial Magnum | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
 | You are ahead, they have little armour, you win by picking people | **Raw Damage** | Lucky Shot. Hollow Point only before 20 minutes |
 | You die to spells | **Anti-Spirit** first | Spirit Resilience, then back to a route |
 | You die to guns | **Anti-Gun** first | Inhibitor, then back to a route |
@@ -153,8 +153,8 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 
 | Group | Against | It takes the place of | Sell for it when full | Order inside |
 |---|---|---|---|---|
-| Ricochet | teams that stand together: Paige, Rem, Celeste, Solomon, Harrow. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Ricochet, Inhibitor |
-| Tank | big health: Mo & Krill, Warden, Dynamo, Kelvin, Rat King, Abrams | Ricochet | Emblem or Vest, then the path item | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
+| Ricochet | teams that stand together: Paige, Rem, Celeste, Solomon, Harrow. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Mercurial Magnum, Ricochet. Skip Magnum if most daggers miss. Inhibitor right after Silencer against one fed hero or much healing |
+| Tank | big health: Mo & Krill, Warden, Dynamo, Kelvin, Rat King, Abrams. After Mercurial Magnum | Ricochet | the path item, then Emblem or Vest | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
 | Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis | Ricochet | the path item, then Titanic Magazine | Lucky Shot. Hollow Point only before 20 minutes |
 | Anti-Spirit | Seven, Infernus, Celeste, Graves, Grey Talon, Mina, Calico, Pocket, Lash, Vindicta | in lane the Vest and Active Reload, later one damage item | lane sustain first, then Emblem once Spirit Resilience is there | Emblem in lane, Spirit Resilience, then Dispel Magic or Spellbreaker |
 | Anti-Gun | Venator, Drifter, Silver, Wraith, Vyper | in lane the Emblem and Active Reload, later one damage item | lane sustain first, then Vest once Inhibitor is there | Vest in lane, Inhibitor late (it sits in the Ricochet group). Metal Skin only for Venator's ult |
@@ -164,7 +164,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 
 - You can mix. A usual full build is Silencer, one defensive answer, and two route items.
 - One defensive item before the second damage item. You are fragile.
-- They stand together **and** fights are long: Frenzy if you often live on under half health, Ricochet if you go from 60% to dead at once.
+- They stand together **and** are big: Mercurial Magnum, then Ricochet, then Siphon Bullets. You miss most daggers? Start with Ricochet.
 - No free slot for the next route item? Sell the path item. On the silence and hex paths the first route item takes the ninth and last slot.
 - Nothing fits: Mercurial Magnum if more than half of your daggers hit. Else Frenzy if you often live on low health, Crippling Headshot if you hit heads (outside the build), else Lucky Shot.
 
@@ -316,7 +316,7 @@ So with good aim: skip the magazines, skip the headshot bonus items, and spend o
 
 ## Skill order for this build
 
-The build takes one point in every ability, then Fixation T1 and T2, Dagger T1 and T2, ult T1, Dagger T3. That is a Dagger max, the most common and best scoring choice (55.6% against 54.5% for Fixation first). Two small changes: take Fixation T1 before the third ability, as nearly everyone does, and leave ult T1 until after Dagger T3. More in [abilities.md](abilities.md). (stats, judgment)
+The build takes one point in every ability, then Fixation T1 and T2, Dagger T1 and T2, ult T1, Dagger T3. That is a Dagger max, the most common and best scoring choice (55.6% against 54.5% for Fixation first). Two small changes: take Fixation T1 before the third ability, as nearly everyone does, and leave ult T1 until after Dagger T3 (earlier is 2.1 points worse). After Dagger T3: Fixation T3, then Smoke, ult upgrades last. More in [abilities.md](abilities.md). (stats)
 
 ## By game stage
 
@@ -379,7 +379,7 @@ Watch the bonus table: selling the item that keeps a colour at 4,800 costs you 2
 | Grey Talon or Ivy in the air | Silence Wave | Slowing Hex | silence stops the flight and also the trap, owl or stone form |
 | Runners whose dash is the whole problem (Calico, Mina, Lash, Shiv, Abrams) | Slowing Hex | Silence Wave | see the next section |
 | Casters who kill with one combo | Silencer first, Silence Wave if you need it before 6,400 | Ricochet | see the next section |
-| They always fight as five | Silencer, then Ricochet | Armor Piercer | bounces carry the silence build up |
+| They always fight as five | Silencer, Mercurial Magnum if your daggers hit, then Ricochet | Armor Piercer | bounces carry the silence build up |
 | They split up and farm | faster Smoke, Frenzy | Ricochet | you want picks, not spread |
 
 ## Silence, hex, curse or knockdown?
@@ -409,7 +409,7 @@ They feel the same (you die to abilities) but the answer is different.
 | Path | plain or silence | **silence, not hex**: a stun is an ability, hex does not stop it |
 | In lane | Enchanter's Emblem. Spirit Shielding (-0.8 on Haze) only against one big burst | Reactive Barrier |
 | Middle | Spirit Resilience | Silence Wave |
-| Big items | Silencer, then Ricochet to spread it, then Spellbreaker | Silencer, then Unstoppable if you want to ult in, Indomitable if you get caught out |
+| Big items | Silencer, Mercurial Magnum if your daggers hit, then Ricochet to spread the silence. One huge hit kills you: Spellbreaker right after Silencer | Silencer, then Unstoppable if you want to ult in, Indomitable if you get caught out |
 | Skills | Dagger max, kill the caster first | Smoke T2 and T3 earlier, ult last |
 | How to play | come from the side, silence the one who hurts most | wait. Count the stuns used on others, then go |
 

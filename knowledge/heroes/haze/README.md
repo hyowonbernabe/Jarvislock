@@ -1,5 +1,7 @@
 # Haze
 
+The Quick block is for people who play **against** Haze, also its times. You play Haze yourself? Go to [the 60 second version](#if-you-play-haze-the-60-second-version).
+
 ## Quick
 - **What they do:** Turns invisible, puts one person to sleep, and shoots them with bullets that hurt more with every hit.
 - **Damage:** Gun, sustained. About a quarter is spirit. Terrible in the first second, deadly after three. The ult is 3.5s of perfect aim in a 16m cone.
@@ -33,9 +35,9 @@
 - **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then Burst Fire, Surge of Power, Fortitude, Silencer. Then a route.
 - **Path, at about 9 minutes:** count the names. Silence Wave from four points of casters, Slowing Hex from three points of runners, else neither. Most games are neither. One enemy who beat you twice in the same way is enough too. Surge of Power on Sleep Dagger in all three.
 - **Before Silencer goes only:** the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, Spirit Resilience against a fed enemy who hits with spirit. In that order.
-- **Route, after Silencer:** the answer to whatever keeps killing you, then Ricochet if they stand together, Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Mercurial Magnum when more than half of your daggers hit (the normal ending), Lucky Shot when ahead. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
+- **Route, after Silencer:** the answer to whatever keeps killing you, then Mercurial Magnum when more than half of your daggers hit, then Ricochet if they stand together in most fights, then Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Lucky Shot when ahead. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
 - **Skip from the build:** Active Reload, Kinetic Dash, Echo Shard, Boundless Spirit.
-- **Level:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then max Dagger, one point in Smoke, max Fixation, rest of Smoke, ult upgrades last.
+- **Level:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then max Dagger, max Fixation, max Smoke, ult upgrades last. You keep getting caught? One point in Smoke before the last Dagger upgrade.
 - **Fight:** second in, one target, dagger then reload then shoot. Ult when the stuns are gone.
 - **Standing:** 54.6% wins, 5th of 44 heroes, picked in 45% of games. High rank 52.1%, 10th (stats).
 - **Often banned:** in 31% of ranked matches in December, the most of any hero (stats, counted by the `game` notes). Have a second hero ready.

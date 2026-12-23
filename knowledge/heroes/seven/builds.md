@@ -95,7 +95,7 @@ Most builds, the main one too, buy Escalating Exposure first. We buy Spirit Burn
 - **The other measure is much smaller:** in the item values for 10 to 20 minutes Spirit Burn is only about 1 point ahead. So the direction is safe, the size is not. Think of 1 to 4 points.
 - **Why it can be true although Exposure looks bigger on paper:** Exposure needs about 12 seconds of hits to fill. With three enemies together Spirit Burn adds more damage for about the first 8 seconds, after that Exposure is ahead, and in a full 20 seconds it adds about four times as much. Most fights at 20 minutes are short, and the burn also cuts healing by 70%. (simple math, judgment)
 - **How to set it off:** one enemy must take 500 spirit damage from you in 5 seconds. A jump hurts more than the shock on your target, so **the people next to your target burn first**. With this build at 20,000 souls, 5 seconds of Power Surge do about 590 to the target and 790 to each neighbour if every burst lands. So the neighbours burn when you land 7 of 10 bursts. The target needs 9 of 10, or the stun or the ball on top. (simple math, before resists)
-- **Not Escalating Exposure first against tanks either.** Counting only games against that hero, Spirit Burn stays ahead: Dynamo and Kelvin by about 5 points, Abrams, Mo & Krill, Warden and Victor by about 4. Exposure is also behind Lightning Scroll and Boundless Spirit there. (stats, our own count, bought between 13,000 and 30,000 souls) So on paper it fits tanks, in matches it is a late item. Two tanks who stand and fight: buy it right after Indomitable and Lightning Scroll. (judgment)
+- **Not Escalating Exposure first against tanks either.** Counting only games against that hero, Spirit Burn stays ahead: Dynamo and Kelvin by about 5 points, Abrams, Mo & Krill, Warden and Victor by about 4. Exposure is also behind Lightning Scroll and Boundless Spirit there. (stats, our own count, bought between 13,000 and 30,000 souls) So on paper it fits tanks, in matches it is a late item.
 - **A lone tank** hardly ever burns from shocks alone. Put the stun on them first, then four bursts. (simple math)
 
 ### If you still have an older version of the build
@@ -119,7 +119,7 @@ For the Power Surge carry. BurgerCat's build with changes that tests support. No
 | 13,600 | Spirit Lifesteal | 1,600 | brings green to 4,800: base health bonus goes from +20% to +38%. Becomes Infuser later |
 | 20,000 | Spirit Burn | 6,400 | first big item, see [above](#spirit-burn-or-escalating-exposure-first). About minute 21 for a normal Seven |
 | 26,400 | Indomitable | 6,400 | removes the first stun by itself. Nobody can stun you? Lightning Scroll or Boundless Spirit first. Pass through Reactive Barrier if you need help sooner |
-| 31,200 | Lightning Scroll | 4,800 more | the ult now stuns too. Replaces Mystic Slow, so no new slot. If you hardly ever ult, take Boundless Spirit first |
+| 31,200 | Lightning Scroll | 4,800 more | the ult now stuns too. Replaces Mystic Slow, so no new slot. If you hardly ever ult, buy Boundless Spirit instead and keep Mystic Slow as it is |
 | 37,600 | Boundless Spirit | 6,400 | 30 spirit and 15% more of all you have. From here on you may need a slot, see [what to sell](#what-to-sell-and-when) |
 | 44,000 | Escalating Exposure | 6,400 | through Mystic Vulnerability. Late fights are long enough to fill it |
 | 50,400 | Transcendent Cooldown | 6,400 | Power Surge ready after 24s and running for 26. As last item 3.4 points better than Infuser. Few games get this far |
@@ -200,7 +200,7 @@ These are the author's side groups. The value is for all Sevens. Where it differ
 | Spirit Rend | 3,200 | -2.1 (-1.8) | no. Escalating Exposure and Power Surge T3 already cut spirit resist | |
 | Slowing Bullets | 1,600 | -4.9 | never. Mystic Slow does the same job far better | Mystic Slow |
 | Quicksilver Reload | 1,600 | -2.1 | no. Same reason as Mercurial Magnum, its upgrade | |
-| Mercurial Magnum | 6,400 | -2.0 (-2.9~) | no. A reload when you press Surge, which sliding gives for free | |
+| Mercurial Magnum | 6,400 | -2.0 (-2.9~) | no, except as the very last item with good aim. A reload when you press Surge, which sliding gives for free | |
 | Silencer | 6,400 | -3.5 | no | |
 | Ethereal Shift | 6,400 | -4.5 | no. The author says after 60,000 souls if everyone jumps you | |
 
@@ -301,7 +301,7 @@ Titanic Magazine -1.6 (22% buy it), Extended Magazine -0.8, Intensifying Magazin
 
 ### When you are ahead
 
-- Superior Duration straight away, then Spirit Burn by minute 16 to 18. If nobody heals, skip Healbane for now to get there sooner.
+- Superior Duration straight away, Greater Expansion, then Spirit Burn by about minute 18. If nobody heals, skip Healbane for now to get there sooner.
 - Then your anti stun item: a fed Seven who dies in a stun hands the game back.
 - Late: Lightning Scroll before Boundless Spirit.
 
@@ -321,7 +321,7 @@ Selling gives half back, or all of it within 12 seconds. You have 9 item slots, 
 3. Opening Rounds and Arcane Surge if you bought them, after 15 to 20 minutes.
 4. Cultist Sacrifice, by 35,000 souls at the latest.
 5. Enchanter's Emblem, once Indomitable is in and you need the slot. With the buy order above that is for Escalating Exposure at the latest, if no Walker is down.
-6. Healbane, once you own Spirit Burn, but not against Abrams, Victor, Mo & Krill, Kelvin or Nurse Harrow. Spirit Burn can burn each enemy only once every 20s, Healbane works all the time, and the two add up. Sell something else there.
+6. Healbane, once you own Spirit Burn, but not against a healer (all named in the row "Healers" of the swap table below). Spirit Burn can burn each enemy only once every 20s, Healbane works all the time, and the two add up. Sell something else there.
 
 Never sell Superior Duration, Greater Expansion or Spirit Burn.
 
@@ -340,7 +340,7 @@ Never sell Superior Duration, Greater Expansion or Spirit Burn.
 | One stun or grab that catches you farming | Reactive Barrier, then Indomitable | Unstoppable | automatic. Good for Sevens in general, about average on this build |
 | Two or more stuns or grabs | Reactive Barrier, then Indomitable. Unstoppable if you play for the ult or Dynamo's hole is what kills you | Spirit Burn waits, if you cannot finish one Power Surge | Indomitable takes the first one. Unstoppable gives about 7s of free shooting with Superior Duration, or most of a base ult |
 | Knockdown bought for you | Indomitable, or Unstoppable if you ult a lot | nothing, it is in the order | on the ground it hurts little. In the ult you have 2s from the mark to the stun |
-| Big healers (Abrams, Victor, Mo & Krill, Kelvin, Nurse Harrow) | Healbane as second 1,600 item, Spirit Burn at 20,000 souls, both kept to the end | nothing, both are in the order | 35% less healing cheap, then 70% |
+| Healers (Abrams, Victor, Lady Geist, Mo & Krill, Kelvin, Nurse Harrow, Ivy, Dynamo, Warden) | Healbane as second 1,600 item, Spirit Burn at 20,000 souls, both kept to the end | nothing, both are in the order | 35% less healing cheap, then 70% |
 | Mostly spirit damage | Enchanter's Emblem kept, then Infuser. Spirit Resilience if two of them still kill you | Healbane | 18% and 30% resist. Resilience does clearly worse than usual on this build |
 | One huge spirit hit (Lash, Danny, Warden, Lady Geist) | Spellbreaker | Boundless Spirit waits | cuts one big hit by 65% every 9s |
 | A fed Haze | Reactive Barrier, then Indomitable, then your next damage item | Unstoppable | they take the sleep that starts her kill. Bullet Resilience only if her gun still kills you after that, Metal Skin last |

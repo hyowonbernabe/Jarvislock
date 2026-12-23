@@ -30,7 +30,7 @@ From: builds.md, buy order by souls
 From: builds.md, buy order by souls
 
 **What do I finish with?**
-> Lightning Scroll, Boundless Spirit, Escalating Exposure. The Scroll upgrades Mystic Slow, and Exposure upgrades Mystic Vulnerability. If you hardly ever ult, take Boundless before the Scroll, it makes every shock stronger.
+> Lightning Scroll, Boundless Spirit, Escalating Exposure. The Scroll upgrades Mystic Slow, and Exposure upgrades Mystic Vulnerability. If you hardly ever ult, leave the Scroll out and start with Boundless, it makes every shock stronger.
 
 From: builds.md, buy order by souls
 
@@ -40,7 +40,7 @@ From: builds.md, buy order by souls
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
 **Should I go Cultist Sacrifice?**
-> Only if you have it before ten minutes and use it every time it is ready. If you are later than that, skip it and buy Mystic Expansion.
+> Only if you have it before ten minutes and use it every time it is ready. If you are later than that, skip it and go for Superior Duration.
 
 From: builds.md, Cultist Sacrifice or not
 
@@ -100,7 +100,7 @@ From: builds.md, worth leaving the build for
 From: builds.md, what to sell
 
 **I'm way ahead, what do I buy?**
-> Superior Duration, Spirit Burn, Indomitable. Get the big damage early while it counts most, then make sure one stun can't throw the game.
+> Superior Duration, Greater Expansion, Spirit Burn. Get the big damage early while it counts most. Indomitable right after, so one stun can't throw the game.
 
 From: builds.md, when you are ahead
 

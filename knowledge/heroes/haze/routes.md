@@ -63,10 +63,10 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 |---|---|---|---|
 | 1 | Does the same stun, lift or pull end your ult or kill you most fights? | Unstoppable. Indomitable if it catches you alone, not in the ult, and not against Dynamo or Apollo: it does nothing against their ults | Utility, Anti-Spirit |
 | 2 | Is one enemy far ahead, do guns keep killing you, or is healing the reason nobody dies? | Inhibitor. Not with Victor on their team: Crippling Headshot if you hit heads, else Toxic Bullets for half the price (both outside the build) | Ricochet group |
-| 3 | Do two or more of them stand within 13m of your target in most fights? | Ricochet | Ricochet |
-| 4 | Do two or more have huge health? | Siphon Bullets, then Healing Tempo | Tank |
+| 3 | Do more than half of your daggers hit, with Sleep Dagger maxed? | Mercurial Magnum on Sleep Dagger. Quicksilver Reload is its first quarter: buy that on the way, but not before 20 minutes. Also hurts people behind Metal Skin. You hit heads better than daggers? Crippling Headshot first (outside the build) | Spirit |
+| 4 | Do two or more of them stand within 13m of your target in most fights? | Ricochet | Ricochet |
 | 5 | Do two or more own big bullet armour? | Armor Piercer. Not with Victor on their team | Utility |
-| 6 | Do more than half of your daggers hit, with Sleep Dagger maxed? | Mercurial Magnum on Sleep Dagger. Quicksilver Reload is its first quarter: buy that on the way, but not before 20 minutes. Also hurts people behind Metal Skin | Spirit |
+| 6 | Do two or more have huge health? | Siphon Bullets, then Healing Tempo | Tank |
 | 7 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
 | 8 | Nothing fits? | Frenzy, if you often fight on below half health. Crippling Headshot, if you hit heads but miss daggers (outside the build). Else Lucky Shot | Tank, Raw Damage |
 
@@ -79,7 +79,7 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 |---|---|
 | silence and hex both reached | the enemy who is winning decides. Never buy both |
 | names say one thing, your deaths say another | your deaths win |
-| they stand together **and** have huge health | you live under half health for a few seconds: Frenzy. You go from 60% to dead at once: Ricochet, Frenzy never switches on |
+| they stand together **and** have huge health | the order of step 4: Mercurial Magnum, then Ricochet, then Siphon Bullets. Huge health is the weakest reason of the three |
 | many spirit heroes **and** many stuns | Silencer, Spirit Resilience, Unstoppable, in that order, unless step 3 puts one of them first |
 | guns **and** spirit | buy for whatever killed you last. Fortitude helps against both |
 | healing **and** armour | Inhibitor first, except with Victor on their team (step 4, row 2). A target that does not heal dies through armour too |
@@ -93,7 +93,7 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 | someone is 20% richer than normal for the minute, and kills with it | count again with that enemy double. If the result is the other tool, do not buy it: go on to Silencer and the answer in step 4 |
 | you died twice in a row to the same thing | its answer is your next item, whatever the route says |
 | the enemy you bought hex or silence for fell behind | sell the tool for the next big item |
-| they start moving as five, usually from 25 minutes | Ricochet moves up, if you own Silencer |
+| they start moving as five, usually from 25 minutes | Ricochet is your next big item, once you own Silencer and Mercurial Magnum (skip Magnum if you miss most daggers) |
 | they split up to push lanes | Ricochet moves down |
 | two of them bought Plated Armor, Juggernaut or Bullet Resilience | Armor Piercer, after 20 minutes |
 | one of them uses Metal Skin on you | buy nothing. Change target for 5 seconds |
@@ -145,7 +145,8 @@ What is worth caring about instead: getting Silencer, not saving for a big item 
 (stats, 2026-12-08 to 12-21, deadlock-api.com. "This build's early items": Active Reload in lane and Hollow Point before 20 minutes. Those players were mostly winning already, so their whole column is high)
 
 - **Silencer first** is the safest answer, not the winner of every column. For all Haze players it is on top before 30 minutes. In high rank Mercurial Magnum is about 3 points ahead of it, and Lucky Shot and Glass Cannon are level. Spiritual Overflow is ahead only if you buy it with less than 18,000 souls in total, before about 20 minutes (3.4 points among owners of Burst Fire and Surge of Power). At 18,000 to 23,000 it is 1.6 behind Silencer. We keep Silencer first because it needs no aim, no daggers and no lead to work. In a direct test, players with Silencer and no Ricochet won more than players with Ricochet and no Silencer: 60.3% to 54.2% on this build, and by about 10 points in high rank. Silencer against Lucky Shot was a tie on this build and 2.4 points better in high rank.
-- **Ricochet needs a real reason.** It is behind Lucky Shot in every column, and behind Siphon Bullets in three of five. Buy it when they stand together and you own Silencer. The popular habit of buying it first is not supported.
+- **Ricochet needs a real reason.** It is behind Lucky Shot in every column, and behind Siphon Bullets in three of five. Buy it when they stand together and you own Silencer and, if your daggers hit, Mercurial Magnum. The popular habit of buying it first is not supported. Bought in the same minutes at the same souls, from minute 24 on, it is 2.0 points behind Mercurial Magnum, 7.5 in high rank.
+- **Siphon Bullets are for later.** From minute 24 on they are 0.5 behind Mercurial Magnum, 6.3 in high rank, and big health on the enemy team does not make them better. They do beat Ricochet on average (1.6), so take Ricochet only when they really stand together.
 - **Lucky Shot is mixed.** Good in this table and in direct tests, but players of this exact build do 2.9 points worse with it than other Hazes. The test at the same souls calls it level with Frenzy, the general item value prefers Frenzy (+1.6 against 0.0). So it is the last choice, not the first.
 - **The Spirit route is better than its name.** From minute 24 on, Mercurial Magnum is level with Lucky Shot for all Haze players and 4.8 points better in high rank (noise 1.6). Spiritual Overflow is only good early, with less than 18,000 souls in total. Take one when most of your daggers land.
 - **Glass Cannon** looks best on this build, but it is bought by people who are already far ahead, and a death takes a stack away. Only when nobody can reach you.
@@ -208,7 +209,7 @@ Read the six rows of the match once and you have the whole picture. **Path point
 
 ## Worked teams
 
-Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot, Mercurial Magnum takes that place if more than half of your daggers hit (step 4, row 6). All of them assume a normal game where you own the first six buys (Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, the lane item, Bullet Resist Shredder) at about 9 minutes, unless it says something else. **Next three** is what to say at that moment. **Big items** is the order after Burst Fire and Fortitude. The picks are judgment, made with the rules above.
+Each one is a full enemy team. **"If your daggers hit"** means more than half of them (step 4, row 3). If Mercurial Magnum is what fills your slots, make the sale named under **Sell** for Magnum. All of them assume a normal game where you own the first six buys (Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, the lane item, Bullet Resist Shredder) at about 9 minutes, unless it says something else. **Next three** is what to say at that moment. **Big items** is the order after Burst Fire and Fortitude. The picks are judgment, made with the rules above.
 
 ### 1. Four casters, two of them heal
 
@@ -218,7 +219,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 4, hex 1. Spirit heroes: 3. **Path: silence.**
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
-- **Route: Ricochet group, but Inhibitor instead of Ricochet.** Big items: Silencer, Inhibitor, Siphon Bullets.
+- **Route: Ricochet group, but Inhibitor instead of Ricochet.** Big items: Silencer, Inhibitor, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** nobody on your team has a stun and the cloud wins every fight: Knockdown instead of Siphon Bullets (outside the build, weak on average).
 - **Sell:** Silence Wave for Siphon Bullets.
 
@@ -246,7 +247,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 0, hex 0. Spirit heroes: 3. **Path: plain.**
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Tank.** Big items: Silencer, Spirit Resilience, Siphon Bullets.
+- **Route: Tank.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** Venator is fed and kills you first: Juggernaut instead of Spirit Resilience (outside the build). Not Inhibitor, it does worse with Victor on their team.
 - **Sell:** the lane item for Siphon Bullets. Healing Tempo comes right after it.
 
@@ -260,7 +261,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 4.5, hex 0.5. Spirit heroes: 3. **Path: silence.**
 - **Lane item:** Enchanter's Emblem. Reactive Barrier instead if Bebop's hook or Holliday's lasso starts every death.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
-- **Route: Utility.** Big items: Silencer, Unstoppable, Siphon Bullets.
+- **Route: Utility.** Big items: Silencer, Unstoppable, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** you get caught alone more often than you get stopped: Indomitable instead of Unstoppable. If the ult is stopped in every fight, Unstoppable even before Silencer.
 - **Sell:** Silence Wave for Siphon Bullets.
 
@@ -274,7 +275,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 0.5, hex 1.5. Spirit heroes: 0. **Path: plain.**
 - **Lane item:** Battle Vest.
 - **Next three:** Fortitude, Burst Fire, Surge of Power.
-- **Route: Anti-Gun first.** Big items: Silencer, Inhibitor, Frenzy.
+- **Route: Anti-Gun first.** Big items: Silencer, Inhibitor, Mercurial Magnum if your daggers hit, then Frenzy.
 - **Swap:** two of them always shoot you at once: Juggernaut instead of Frenzy (outside the build). If guns kill you in every fight, Inhibitor before Silencer.
 - **Sell:** Battle Vest after 30 minutes, never the item that keeps green at 4,800.
 
@@ -288,11 +289,11 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 5, hex 0. Spirit heroes: 5. **Path: silence.**
 - **Lane item:** Enchanter's Emblem.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
-- **Route: Ricochet.** Big items: Silencer, Spirit Resilience, Ricochet.
+- **Route: Ricochet.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Ricochet.
 - **Swap:** you do your damage and they heal it back: Inhibitor instead of Ricochet.
 - **Sell:** Silence Wave for Ricochet, then Enchanter's Emblem.
 
-> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several of them. Later Silencer and Ricochet do the same with your bullets. Fortitude is the upgrade of your Extra Health.
+> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several of them. Later Silencer does the same with your bullets, and after Mercurial Magnum you add Ricochet to spread it. Fortitude is the upgrade of your Extra Health.
 
 ### 7. Two flyers, one of them fed
 
@@ -344,7 +345,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 2, hex 1. Spirit heroes: 2. **Path: plain.**
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Burst Fire, Surge of Power, Silencer.
-- **Route: Raw Damage.** Big items: Silencer, Spirit Resilience, Lucky Shot.
+- **Route: Raw Damage.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Lucky Shot.
 - **Swap:** two of them buy bullet armour: Armor Piercer instead of Lucky Shot.
 - **Sell:** the lane item for Lucky Shot. Buy Fortitude as soon as you start dying.
 
@@ -372,7 +373,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 4, hex 1. Spirit heroes: 3. **Path: plain, because a teammate already owns Silence Wave.**
 - **Lane item:** Enchanter's Emblem against the casters, Battle Vest against Warden and Venator together.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Utility, then Tank.** Big items: Silencer, Unstoppable, Frenzy.
+- **Route: Utility, then Tank.** Big items: Silencer, Unstoppable, Mercurial Magnum if your daggers hit, then Frenzy.
 - **Swap:** Yamato becomes the richest: Spirit Resilience instead of Frenzy.
 - **Sell:** the lane item for Frenzy.
 
@@ -386,7 +387,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 2.5, hex 1. Spirit heroes: 3. **Path: plain.**
 - **Lane item:** Enchanter's Emblem. Battle Vest only if both lane enemies hurt you mostly with guns.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Ricochet group for Inhibitor, then Tank.** Big items: Silencer, Inhibitor, Siphon Bullets.
+- **Route: Ricochet group for Inhibitor, then Tank.** Big items: Silencer, Inhibitor, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** you hit a lot of heads: Crippling Headshot instead of Inhibitor (outside the build, same price).
 - **Sell:** the lane item for Siphon Bullets.
 
@@ -414,7 +415,7 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 1, hex 3.5. Spirit heroes: 3. **Path: hex.**
 - **Lane item:** Enchanter's Emblem, or Battle Vest against Drifter and Silver.
 - **Next three:** Slowing Hex, Burst Fire, Surge of Power.
-- **Route: Tank without Siphon Bullets. Not Ricochet, there is nothing to bounce to.** Big items: Silencer, Spirit Resilience, Frenzy.
+- **Route: Tank without Siphon Bullets. Not Ricochet, there is nothing to bounce to.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Frenzy.
 - **Swap:** after 25 minutes they start standing together at objectives: Ricochet instead of Frenzy.
 - **Sell:** Slowing Hex for Frenzy.
 
@@ -428,11 +429,11 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 3.5, hex 0.5. Spirit heroes: 3. **Path: plain, half a point short of silence.**
 - **Lane item:** Enchanter's Emblem. Reactive Barrier if Bebop or Mo & Krill catches you in lane.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Tank.** Big items: Silencer, Spirit Resilience, Siphon Bullets.
+- **Route: Tank.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** one of the three casters gets far ahead: Silence Wave instead of Surge of Power. Combo or the black hole ends your ult in every fight: Unstoppable instead of Spirit Resilience.
 - **Sell:** the lane item for Siphon Bullets. Healing Tempo comes right after it.
 
-> Burst Fire, Surge of Power, Fortitude. They are big and slow, so damage that keeps running beats any trick. After Silencer you go tank, because these fights last long. Surge and Fortitude are upgrades of items you own.
+> Burst Fire, Surge of Power, Fortitude. They are big and slow, so damage that keeps running beats any trick. After Silencer and Mercurial Magnum you go tank, because these fights last long. Surge and Fortitude are upgrades of items you own.
 
 ### 17. They block or armour up
 
@@ -442,8 +443,8 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 2.5, hex 0. Spirit heroes: 4. **Path: plain.**
 - **Lane item:** Enchanter's Emblem.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Anti-Spirit right after Silencer, then Utility for the armour.** Big items: Silencer, Spirit Resilience, Armor Piercer.
-- **Swap:** one carry answers your ult with Metal Skin: Mercurial Magnum instead of Armor Piercer, which does nothing against it.
+- **Route: Anti-Spirit right after Silencer, then Utility for the armour.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Armor Piercer.
+- **Swap:** one carry answers your ult with Metal Skin: skip Armor Piercer, it does nothing against it. The spirit damage of Mercurial Magnum still gets through.
 - **Sell:** Enchanter's Emblem for Armor Piercer.
 
 > Burst Fire, Surge of Power, Fortitude. Most of them can block your bullets for a moment, so wait that out and then unload. Armor Piercer comes later. Surge and Fortitude are upgrades of items you own.
@@ -470,8 +471,8 @@ Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot
 - **Count:** silence 4, hex 0.5. Spirit heroes: 3. **Path: silence.**
 - **Lane item:** Enchanter's Emblem.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
-- **Route: starts as Ricochet, turns into Anti-Gun.** Big items: Silencer, Inhibitor, Ricochet.
-- **Swap:** Inhibitor instead of Ricochet as second big item, from the moment Wraith is the problem. Before that it was the other way round.
+- **Route: starts as Ricochet, turns into Anti-Gun.** Big items: Silencer, Inhibitor, Mercurial Magnum if your daggers hit, then Ricochet.
+- **Swap:** Wraith falls behind again: Spirit Resilience instead of Inhibitor, because the four casters are the problem then.
 - **Sell:** Silence Wave for Inhibitor. The casters are not the ones killing you any more, and Silencer covers them.
 
 > Silence Wave, Burst Fire, Fortitude. Seven, Rem, Paige and Holliday each start a fight with one cast. That is for now, we look again when somebody gets rich. Fortitude is the upgrade of your Extra Health.

@@ -3,7 +3,7 @@
 76 questions a Haze player really asks mid match, with an answer that can be read out as it is.
 
 - The quoted line is the whole answer. It follows the coaching rules: items first and in order, then a short why. No percentages, no lists.
-- They assume the main build ([builds.md](builds.md)) and an average game. **Change the answer when the match says so:** skip items the player owns, check the enemy team against [builds.md](builds.md) (swap table), and check slots and buttons.
+- They assume the main build and an average game. **The answer fits the player's souls, items and slots? Say it, no other page needed.** Skip items the player owns. Only if it does not fit, open the swap table in [builds.md](builds.md).
 - "From" shows where the facts are, for a follow up question.
 
 ## Buying: the normal game
@@ -39,7 +39,7 @@ From: builds.md, late routes
 From: builds.md, smallest changes
 
 **Should I buy Ricochet?**
-> Yes if they stand together, but after Silencer. Ricochet only spreads what your bullets already do, so on its own it's weak.
+> Yes if they stand together, but after Silencer and Mercurial Magnum. If you miss most daggers, skip Magnum. Ricochet only spreads what your bullets already do, so on its own it's weak.
 
 From: builds.md, Ricochet route
 
@@ -96,12 +96,12 @@ From: builds.md, decision 1
 From: builds.md, buy order
 
 **Which route after Silencer?**
-> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Mercurial Magnum if more than half your daggers hit, Lucky Shot if you're ahead. If nothing fits, Frenzy.
+> First the answer to whatever keeps killing you. Then Mercurial Magnum if more than half your daggers hit, Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead. If nothing fits, Frenzy.
 
 From: routes.md, step 4
 
 **When do I go tank route?**
-> When fights are long and you often live on low health, then Frenzy first. If two of them are huge, Siphon Bullets first and Healing Tempo right after, because Tempo needs Siphon.
+> After Mercurial Magnum, when fights are long. Frenzy first if you often live on low health. If two of them are huge, Siphon Bullets and then Healing Tempo, because Tempo needs Siphon.
 
 From: builds.md, tank route
 
@@ -138,7 +138,7 @@ From: builds.md, how good is this build
 ## Buying: against their team
 
 **They have lots of spirit users, what do I buy?**
-> Silencer, Spirit Resilience, Ricochet. Silencer already makes their spells softer, the second keeps you alive, and Ricochet spreads the silence if they stand together. If one of them is fed or spells killed you twice, Spirit Resilience goes first.
+> Silencer, Spirit Resilience, Mercurial Magnum. Silencer already makes their spells softer, the second keeps you alive, and Ricochet comes after Magnum if they stand together. If one of them is fed or spells killed you twice, Spirit Resilience goes first.
 
 From: builds.md, decision 2
 
@@ -183,7 +183,7 @@ From: builds.md, swap table; abilities.md, Fixation
 From: builds.md, swap table
 
 **They heal too much.**
-> Silencer, Inhibitor, Siphon Bullets. Inhibitor is the healing cut in your build, and it comes right after Silencer. If the healer is Victor, take Crippling Headshot instead, that's outside your build.
+> Silencer, Inhibitor, Mercurial Magnum. Inhibitor is the healing cut in your build, and it comes right after Silencer. If the healer is Victor, take Crippling Headshot instead, that's outside your build.
 
 From: builds.md, swap table
 
@@ -193,7 +193,7 @@ From: builds.md, swap table
 From: matchups.md, Vindicta
 
 **They always group as five.**
-> Silencer, Ricochet, Unstoppable. The bounces carry the silence to the people next to your target.
+> Silencer, Mercurial Magnum, Ricochet. The bounces carry the silence to the people next to your target. If you miss most daggers, skip Magnum and go straight to Ricochet.
 
 From: builds.md, Ricochet route
 
@@ -208,7 +208,7 @@ From: abilities.md, Bullet Dance
 From: routes.md, steps 2 to 4
 
 **They have Paige, Rem, Celeste, Solomon, Harrow and Warden.**
-> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Fortitude is the upgrade of your Extra Health. Later Silencer, Spirit Resilience and Ricochet.
+> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Fortitude is the upgrade of your Extra Health. Later Silencer, Spirit Resilience, Mercurial Magnum and then Ricochet.
 
 From: routes.md, example 6
 
@@ -319,12 +319,12 @@ From: abilities.md, Fixation
 From: abilities.md, skill order
 
 **Max dagger or max Fixation?**
-> Dagger, if you're hunting people. Fixation if they're tanks and fights are long. It's close, so either is fine.
+> Dagger, it does better in most games. Fixation first only if they're all big and you mostly stand and shoot.
 
 From: abilities.md, skill order
 
 **When do I put points in smoke?**
-> One cheap point right after dagger is done, the rest after Fixation. Take it earlier if they cover you in burns and slows or you keep getting caught.
+> After dagger and Fixation are done. If you keep getting caught, put one cheap point in smoke before the last dagger upgrade.
 
 From: abilities.md, skill order
 

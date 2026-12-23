@@ -8,7 +8,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 - **Static Charge sets up your shots.** 3.5 seconds of warning, then a stun of up to 2 seconds.
 - **Lightning Ball blocks the way out.** Throw it where they want to run.
 - **Storm Cloud is a channel you cannot shoot in.** A stun ends it and a wall blocks it.
-- Points: max Power Surge, one point each in Static Charge and Lightning Ball, then max Static Charge, then Storm Cloud, Lightning Ball last. See [Skill order](#skill-order).
+- Points: two upgrades in Power Surge, then one cheap upgrade each in Static Charge, Lightning Ball and Storm Cloud, then the last Power Surge upgrade, then max Static Charge, then Storm Cloud, ball last. The order in the build, Power Surge maxed first, is also fine. See [Skill order](#skill-order).
 
 ## Three ways to play Seven
 
@@ -350,7 +350,7 @@ When each one is ready, if you put every point there (simple math from the level
 - **Proof:** compared at the same souls after minute 14, when both orders own Power Surge T3. For all players the two are level (0.4 points ahead, noise 0.3). In high rank ours is 2.7 ahead (noise 1.3). (stats, our own count)
 - **When to rush Power Surge T3 instead:** nobody hunts you and you mostly want to farm. It comes 2,400 souls sooner, doubles the time you can shoot with shocks and adds the resist loss. (judgment)
 - **Not the middle way.** Stun and ball upgraded first but not the ult tests 2 to 4 points worse than all three. (stats, our own count)
-- **Static Charge second, not the ball or the ult.** Players who max Power Surge first and the stun second win 59.3%, ball second 58.6%, ult second 58.4%. (stats, our own count) The 2 second stun gives you four still bursts, and it is your only safety. (judgment)
+- **Static Charge second, but the ball is just as good on paper.** Stun second tests 0.7 points better for all players (noise 0.4), in high rank 2.2 worse (noise 1.8), and for owners of Superior Duration there it is level. (stats, our own count) We keep the stun: 2 seconds give you four still bursts, and it is your only safety. (judgment)
 
 ### Ball style
 

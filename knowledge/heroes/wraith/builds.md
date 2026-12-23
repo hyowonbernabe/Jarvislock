@@ -56,7 +56,7 @@ Ten changes to the written build, each backed by numbers further down:
 | 12,800 | 16 min | Surge of Power on Card Trick | 3,200 | 28 spirit on cards, 20% fire rate, no slowdown while shooting. Purple goes past 4,800 |
 | 16,000 | 18 min | Tesla Bullets | 3,200 | clears waves and camps much faster |
 | 16,800 | 19 min | Swift Striker | 800 more | 20% fire rate, and orange reaches 4,800. All three colours are done |
-| 23,200 | 24 min | **Cheat Death** | 6,400 | your best first big item. Not against Victor, take Silencer there. If the same thing has killed you twice and Cheat Death does not stop it, Spirit Resilience or Dispel Magic (3,200) goes here first (judgment) |
+| 23,200 | 24 min | **Cheat Death** | 6,400 | your best first big item, also with Victor on their team. If the same thing has killed you twice and Cheat Death does not stop it, Spirit Resilience or Dispel Magic (3,200) goes here first (judgment) |
 | 24,800 | 25 min | Spirit Shredder. Sell Monster Rounds only if your slots are full | 1,600 | cheap, and turns into Spirit Rend |
 | 26,400 | 26 min | Spirit Rend | 1,600 more | stack it with headshots. The whole team benefits |
 | 32,800 | 30 min | Spellslinger. Boundless Spirit if you live from picks | 6,400 | 11% fire rate for every ability you cast, up to 6 times. Whether every single card counts is not tested in a match. Boundless works from the first card and adds more to one quick kill |
@@ -153,8 +153,9 @@ The table above has a weak spot: people who own both late items already had a lo
 
 - "Not clear" means the gap is smaller than what chance can make.
 - **Is Cheat Death only good because calm players buy it?** Probably not. Between minute 16 and 24 it does *worse* than nearly every other big item on Haze and Seven, by the same test. It is good on Wraith, not everywhere.
+- **Victor on their team? Still Cheat Death first.** It does 1.4 worse than usual in games against him, but Silencer does 0.7 worse there too. Take that off its normal lead and Cheat Death stays 2.5 ahead of Silencer (noise 1.3) and 2.8 ahead of Spiritual Overflow (noise 1.0) for all Wraiths, minute 16 to 28. On this build it is ahead too, but not clear. Worked out from two tests, not measured in Victor games alone.
 - **Tesla Bullets stays, but not first.** Next to Fortitude, Surge of Power and Spirit Rend it is level with Burst Fire or Toxic Bullets in its place (+1.1 and -0.1, noise 1.9) and 5.9 ahead of Dispel Magic (noise 3.8). It stays because it clears waves (judgment). It loses when it is bought in place of Fortitude or before Surge of Power. The other end of the test says the same: at 15,000 to 20,000 souls the ones still buying Surge of Power win about 1 less than the ones still buying Tesla Bullets (all Wraiths, not clear on this build).
-- **Far behind is the exception.** Under 8,000 souls after minute 12, Tesla Bullets does 1.1 better than Surge of Power for all Wraiths (not clear on this build), and Fortitude is level with it.
+- **Far behind is a small exception.** At minute 16 to 20 with only 9,000 to 12,000 souls, Tesla Bullets does 0.6 better than Surge of Power for all Wraiths (noise 0.5), and Fortitude is level with it. On this build both are level.
 - It is still not proof. Someone who buys Cheat Death may be a calmer player, and someone who buys a defensive item may be losing already. A gap of 5 in every group is hard to explain that way, a gap of 1 is not.
 
 ## The build's items, one by one
@@ -217,7 +218,7 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Fleetfoot | Early | 0.0~ (-0.3) | almost never: Surge of Power already removes the shooting slowdown | Enduring Speed |
 | Bullet Resilience | Anti gun | -1.4 | two or more fed gun heroes and you are already full on damage. Weak on average | Dispel Magic |
 | Metal Skin | Anti gun | -3.3 (-2.4) | a fed Haze, for her ult, and nobody else. Even there it only about breaks even | Ricochet |
-| Cheat Death | Late | +1.4 (+2.1) | **nearly every game, as first big item.** Best result of all late items in every test. Not against Victor | Ricochet or Mercurial Magnum |
+| Cheat Death | Late | +1.4 (+2.1) | **nearly every game, as first big item.** Best result of all late items in every test. Against Victor it loses 1.4 of its lead and is still first | Ricochet or Mercurial Magnum |
 | Spirit Rend | Late | +0.8 (0.0) | after 20 minutes, always fine, best if you hit heads. The whole team benefits | Burst Fire |
 | Silencer | Late | +1.5 (+1.7) | team fights, in any game. About a dozen hits silence the target (source: deadlock.wiki, read 2026-12-24). It does not do better than usual against casters, but the silence does stop Seven, Lady Geist, Rat King, Warden and Danny from starting something | Boundless Spirit |
 | Inhibitor | Late | +0.3~ (-0.7) | one gun carry who also heals. Cuts their damage 30% and healing 40% | Toxic Bullets |
@@ -286,7 +287,7 @@ Assumes the build above. Skip what you own.
 3. Tesla Bullets. It is how you farm your way back, so here it goes before Surge of Power.
 4. Surge of Power, or Dispel Magic if silences, roots or slows hold you.
 
-Why: at minute 12 to 16 with only 5,000 to 8,000 souls, Fortitude and Tesla Bullets are level, and Tesla is 1.1 better than Surge of Power. From 8,000 souls on Fortitude is 2 ahead and Surge catches up, so go back to the normal order. In lane, minute 3 to 12, Emblem and Tesla are even and Tesla is 1.8 better than Battle Vest, so take the Vest first only when you cannot farm at all. With Grit in hand Spirit Shielding is as good as Emblem and cheaper. (stats, all Wraiths, not clear at high rank)
+Why: someone far behind buys Tesla Bullets at about minute 16 to 20 with 9,000 to 12,000 souls. There it is 0.6 better than Surge of Power (noise 0.5), so nearly a tie, and the farm decides it (judgment). If you have 8,000 souls or more before minute 16, you are not far behind: Surge of Power is 1 to 1.5 better there, so keep the normal order. In lane, minute 3 to 12, Emblem and Tesla are even and Tesla is 1.8 better than Battle Vest, so take the Vest first only when you cannot farm at all. With Grit in hand Spirit Shielding is as good as Emblem and cheaper. (stats, all Wraiths, not clear at high rank)
 
 - Do not save for a 6,400 item before you have those.
 - Skip Ricochet, Boundless Spirit and Capacitor. They need a team fight you are not winning.

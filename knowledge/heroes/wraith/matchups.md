@@ -449,7 +449,7 @@ These blocks are judgment from the ability numbers in `data/heroes.json`, checke
 
 - **Why:** Hurting him charges his shock, his aura drains everyone inside 8m, and he comes back to life once with an 18m stun.
 - **Do:** Shoot someone else first. Kite him: he is slow and short range. Keep 10m away. When he dies with his ult up, move 18m away, reload, and kill him again.
-- **Buy:** Toxic Bullets, then Crippling Headshot. Spirit Rend. Cheat Death and Inhibitor do **worse** than usual against him (proven, stats).
+- **Buy:** Cheat Death first, as always: a little weaker against him than usual, still ahead of every other big item. Then Toxic Bullets, later Crippling Headshot. Spirit Rend. No Inhibitor, it does **worse** than usual against him (proven, stats).
 - **Fight when:** his team is dead and yours is not.
 - **Leave when:** the aura is on you, or his body starts to glow.
 

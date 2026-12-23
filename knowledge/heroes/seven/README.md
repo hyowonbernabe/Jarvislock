@@ -19,6 +19,7 @@
 | Question | File |
 |---|---|
 | What do I buy, sell, swap | [builds.md](builds.md) |
+| The whole build from first buy to last, and when I am strong | [best-build.md](best-build.md) |
 | How do I beat this enemy, can they stop my ult | [matchups.md](matchups.md) |
 | How Power Surge works, what an ability does, what stops it, what do I level | [abilities.md](abilities.md) |
 | How do I lane, farm, fight with Power Surge, ult | [playing.md](playing.md) |
