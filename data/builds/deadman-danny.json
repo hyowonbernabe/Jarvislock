@@ -430,92 +430,6 @@
   ]
  },
  {
-  "name": "DEADMAN DANNY [ LIGHTBRINGER ]",
-  "id": 895206,
-  "updated": "2026-11-07",
-  "outdated": true,
-  "matches": 38683,
-  "win": 48.8,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Extra Spirit",
-     "High-Velocity Rounds",
-     "Mystic Burst",
-     "Grit",
-     "Mystic Expansion",
-     "Improved Spirit",
-     "Compress Cooldown",
-     "Reactive Barrier",
-     "Toxic Bullets"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Strix Salvo",
-     "Compress Cooldown": "Strix Salvo"
-    }
-   },
-   {
-    "title": "burgerbox",
-    "optional": true,
-    "items": [
-     "Close Quarters",
-     "Rebuttal"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Dispel Magic",
-     "Stamina Mastery",
-     "Greater Expansion",
-     "Superior Cooldown",
-     "Boundless Spirit",
-     "Tankbuster"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "pick 1",
-    "optional": true,
-    "items": [
-     "Mystic Shot",
-     "Split Shot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Ethereal Shift",
-     "Spirit Burn",
-     "Phantom Strike",
-     "Indomitable",
-     "Express Shot",
-     "Transcendent Cooldown"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "defensive/utility",
-    "optional": true,
-    "items": [
-     "Healbane",
-     "Warp Stone",
-     "Metal Skin",
-     "Counterspell",
-     "Divine Barrier",
-     "Cheat Death"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "Lavabolt The Prelude To North Ixian Nightmares",
   "id": 900368,
   "updated": "2026-12-15",
@@ -609,6 +523,92 @@
      "Bullet Resist Shredder",
      "Healbane",
      "Rebuttal"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DEADMAN DANNY [ LIGHTBRINGER ]",
+  "id": 895206,
+  "updated": "2026-11-07",
+  "outdated": true,
+  "matches": 38683,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "High-Velocity Rounds",
+     "Mystic Burst",
+     "Grit",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Reactive Barrier",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Strix Salvo",
+     "Compress Cooldown": "Strix Salvo"
+    }
+   },
+   {
+    "title": "burgerbox",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Stamina Mastery",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Split Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Spirit Burn",
+     "Phantom Strike",
+     "Indomitable",
+     "Express Shot",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "defensive/utility",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Warp Stone",
+     "Metal Skin",
+     "Counterspell",
+     "Divine Barrier",
+     "Cheat Death"
     ],
     "imbue": {}
    }

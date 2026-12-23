@@ -97,77 +97,6 @@
   ]
  },
  {
-  "name": "The big catling gun theory [ fully annotated ]",
-  "id": 791157,
-  "updated": "2026-09-14",
-  "outdated": true,
-  "matches": 74015,
-  "win": 50.4,
-  "groups": [
-   {
-    "title": "core",
-    "optional": false,
-    "items": [
-     "Melee Lifesteal",
-     "Stalker",
-     "Close Quarters",
-     "Sprint Boots",
-     "Extended Magazine",
-     "Swift Striker",
-     "Enduring Speed",
-     "Fleetfoot",
-     "Dispel Magic",
-     "Titanic Magazine",
-     "Hunter's Aura",
-     "Burst Fire"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "",
-    "optional": true,
-    "items": [
-     "Rebuttal",
-     "Extra Health",
-     "Healbane",
-     "Spirit Resilience",
-     "Fortitude",
-     "Monster Rounds",
-     "Shadow Weave",
-     "Weighted Shots",
-     "Hollow Point",
-     "Escalating Resilience"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "full build",
-    "optional": false,
-    "items": [
-     "Bullet Lifesteal",
-     "Glass Cannon",
-     "Split Shot",
-     "Point Blank",
-     "Vampiric Burst",
-     "Lucky Shot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "",
-    "optional": true,
-    "items": [
-     "Spellslinger",
-     "Unstoppable",
-     "Silencer",
-     "Inhibitor",
-     "Cursed Relic"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "ABL  (TWITCH ABLKZ)",
   "id": 340342,
   "updated": "2026-11-29",
@@ -603,6 +532,77 @@
      "Mercurial Magnum": "Gloom Bombs",
      "Compress Cooldown": "Return to Shadows"
     }
+   }
+  ]
+ },
+ {
+  "name": "The big catling gun theory [ fully annotated ]",
+  "id": 791157,
+  "updated": "2026-09-14",
+  "outdated": true,
+  "matches": 74015,
+  "win": 50.4,
+  "groups": [
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Close Quarters",
+     "Sprint Boots",
+     "Extended Magazine",
+     "Swift Striker",
+     "Enduring Speed",
+     "Fleetfoot",
+     "Dispel Magic",
+     "Titanic Magazine",
+     "Hunter's Aura",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Extra Health",
+     "Healbane",
+     "Spirit Resilience",
+     "Fortitude",
+     "Monster Rounds",
+     "Shadow Weave",
+     "Weighted Shots",
+     "Hollow Point",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "full build",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Glass Cannon",
+     "Split Shot",
+     "Point Blank",
+     "Vampiric Burst",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Unstoppable",
+     "Silencer",
+     "Inhibitor",
+     "Cursed Relic"
+    ],
+    "imbue": {}
    }
   ]
  }

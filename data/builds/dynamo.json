@@ -1,141 +1,5 @@
 [
  {
-  "name": "BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS",
-  "id": 625258,
-  "updated": "2026-11-16",
-  "outdated": true,
-  "matches": 160790,
-  "win": 54.1,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Headshot Booster",
-     "Extra Charge",
-     "Mystic Expansion",
-     "Mystic Burst",
-     "Trophy Collector",
-     "Headhunter",
-     "Recharging Rush",
-     "Rapid Recharge",
-     "Enchanter's Emblem"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Kinetic Pulse"
-    }
-   },
-   {
-    "title": "Optional Early",
-    "optional": true,
-    "items": [
-     "Extra Regen",
-     "Healing Rite",
-     "Arcane Surge"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Improved Spirit",
-     "Tankbuster",
-     "Greater Expansion",
-     "Spirit Resilience",
-     "Superior Cooldown",
-     "Superior Duration"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Mid/Late Gun Items",
-    "optional": true,
-    "items": [
-     "Weighted Shots",
-     "Spirit Rend",
-     "Silencer",
-     "Spiritual Overflow",
-     "Crippling Headshot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Boundless Spirit",
-     "Mystic Reverb",
-     "Refresher",
-     "Transcendent Cooldown",
-     "Unstoppable"
-    ],
-    "imbue": {
-     "Mystic Reverb": "Kinetic Pulse"
-    }
-   },
-   {
-    "title": "Counter Buys",
-    "optional": true,
-    "items": [
-     "Dispel Magic",
-     "Counterspell",
-     "Metal Skin",
-     "Bullet Resilience"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Mid Optionals",
-    "optional": true,
-    "items": [
-     "Reactive Barrier",
-     "Healbane"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Other viable items",
-    "optional": true,
-    "items": [
-     "Scourge",
-     "Indomitable",
-     "Echo Shard",
-     "Plated Armor",
-     "Spellbreaker",
-     "Healing Tempo",
-     "Divine Barrier",
-     "Juggernaut"
-    ],
-    "imbue": {
-     "Echo Shard": "Quantum Entanglement"
-    }
-   },
-   {
-    "title": "Big Belly Extras",
-    "optional": true,
-    "items": [
-     "Witchmail",
-     "Spirit Burn"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Disables",
-    "optional": true,
-    "items": [
-     "Slowing Hex",
-     "Silence Wave",
-     "Knockdown",
-     "Disarming Hex",
-     "Cursed Relic",
-     "Suppressor"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "Dynamo - Spirit Build [60% WR] [tracklock.gg]",
   "id": 317829,
   "updated": "2026-12-23",
@@ -321,114 +185,6 @@
      "Juggernaut",
      "Crippling Headshot"
     ],
-    "imbue": {}
-   }
-  ]
- },
- {
-  "name": "THE BIGGEST THE LARGEST (Halloween Edition)",
-  "id": 663674,
-  "updated": "2026-11-01",
-  "outdated": true,
-  "matches": 63468,
-  "win": 52.9,
-  "groups": [
-   {
-    "title": "Laning!!",
-    "optional": false,
-    "items": [
-     "Extra Stamina",
-     "Arcane Surge",
-     "Sprint Boots",
-     "Trophy Collector",
-     "Compress Cooldown",
-     "Duration Extender",
-     "Mystic Expansion",
-     "Healing Booster"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Singularity",
-     "Duration Extender": "Singularity",
-     "Mystic Expansion": "Singularity"
-    }
-   },
-   {
-    "title": "In Case of emergencies",
-    "optional": false,
-    "items": [
-     "Extra Regen",
-     "Rebuttal"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Post-Laning",
-    "optional": false,
-    "items": [
-     "Warp Stone",
-     "Refresher",
-     "Greater Expansion",
-     "Superior Duration",
-     "Superior Cooldown"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "EndGame!",
-    "optional": false,
-    "items": [
-     "Unstoppable",
-     "Witchmail",
-     "Plated Armor",
-     "Healing Tempo",
-     "Transcendent Cooldown"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "The G U N",
-    "optional": true,
-    "items": [
-     "High-Velocity Rounds",
-     "Opening Rounds",
-     "Headshot Booster",
-     "Headhunter",
-     "Recharging Rush",
-     "Ballistic Enchantment",
-     "Close Quarters",
-     "Point Blank"
-    ],
-    "imbue": {
-     "Ballistic Enchantment": "Singularity"
-    }
-   },
-   {
-    "title": "Situationals",
-    "optional": true,
-    "items": [
-     "Spirit Resilience",
-     "Bullet Resilience",
-     "Indomitable",
-     "Counterspell",
-     "Knockdown",
-     "Magic Carpet",
-     "Escalating Exposure",
-     "Cheat Death",
-     "Cursed Relic",
-     "Divine Barrier"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Tips and Tricks: You want to be able to ult as soon as posible during lane to be able to have it back for the first rift fight, after that you should have a timer to ult once before and during every rift fight so keep that tempo going until refresher",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   },
-   {
-    "title": "Check: https://www.twitch.tv/leafar_odk_ To see me in action! also Check my YT Channel if you want to see some tips and short form content at: https://www.youtube.com/@Leafar_ODK  :)",
-    "optional": false,
-    "items": [],
     "imbue": {}
    }
   ]
@@ -656,6 +412,250 @@
      "Cultist Sacrifice",
      "Crippling Headshot"
     ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS",
+  "id": 625258,
+  "updated": "2026-11-16",
+  "outdated": true,
+  "matches": 160790,
+  "win": 54.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Trophy Collector",
+     "Headhunter",
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Optional Early",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Arcane Surge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Tankbuster",
+     "Greater Expansion",
+     "Spirit Resilience",
+     "Superior Cooldown",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid/Late Gun Items",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Spirit Rend",
+     "Silencer",
+     "Spiritual Overflow",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Mystic Reverb",
+     "Refresher",
+     "Transcendent Cooldown",
+     "Unstoppable"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Counter Buys",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Optionals",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other viable items",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Indomitable",
+     "Echo Shard",
+     "Plated Armor",
+     "Spellbreaker",
+     "Healing Tempo",
+     "Divine Barrier",
+     "Juggernaut"
+    ],
+    "imbue": {
+     "Echo Shard": "Quantum Entanglement"
+    }
+   },
+   {
+    "title": "Big Belly Extras",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Disables",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Disarming Hex",
+     "Cursed Relic",
+     "Suppressor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "THE BIGGEST THE LARGEST (Halloween Edition)",
+  "id": 663674,
+  "updated": "2026-11-01",
+  "outdated": true,
+  "matches": 63468,
+  "win": 52.9,
+  "groups": [
+   {
+    "title": "Laning!!",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Arcane Surge",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Mystic Expansion",
+     "Healing Booster"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Singularity",
+     "Duration Extender": "Singularity",
+     "Mystic Expansion": "Singularity"
+    }
+   },
+   {
+    "title": "In Case of emergencies",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Post-Laning",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Refresher",
+     "Greater Expansion",
+     "Superior Duration",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EndGame!",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Witchmail",
+     "Plated Armor",
+     "Healing Tempo",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The G U N",
+    "optional": true,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Headshot Booster",
+     "Headhunter",
+     "Recharging Rush",
+     "Ballistic Enchantment",
+     "Close Quarters",
+     "Point Blank"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Singularity"
+    }
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Indomitable",
+     "Counterspell",
+     "Knockdown",
+     "Magic Carpet",
+     "Escalating Exposure",
+     "Cheat Death",
+     "Cursed Relic",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Tips and Tricks: You want to be able to ult as soon as posible during lane to be able to have it back for the first rift fight, after that you should have a timer to ult once before and during every rift fight so keep that tempo going until refresher",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Check: https://www.twitch.tv/leafar_odk_ To see me in action! also Check my YT Channel if you want to see some tips and short form content at: https://www.youtube.com/@Leafar_ODK  :)",
+    "optional": false,
+    "items": [],
     "imbue": {}
    }
   ]

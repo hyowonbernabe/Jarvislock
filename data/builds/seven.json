@@ -1000,107 +1000,6 @@
   ]
  },
  {
-  "name": "ДЛЯ НОВИЧКОВ (И НЕ ТОЛЬКО!) | МОЛНИИ И ШАРИКИ",
-  "id": 757442,
-  "updated": "2026-10-05",
-  "outdated": true,
-  "matches": 23069,
-  "win": 58.6,
-  "groups": [
-   {
-    "title": "Начало игры!",
-    "optional": false,
-    "items": [
-     "Extra Spirit",
-     "Sprint Boots",
-     "Trophy Collector",
-     "Mystic Expansion",
-     "Extra Charge",
-     "Compress Cooldown",
-     "Improved Spirit",
-     "Duration Extender"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Lightning Ball",
-     "Compress Cooldown": "Lightning Ball",
-     "Duration Extender": "Lightning Ball"
-    }
-   },
-   {
-    "title": "Живите",
-    "optional": true,
-    "items": [
-     "Restorative Shot",
-     "Extra Regen",
-     "Enchanter's Emblem"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Начинаем фармить \"лес\"!",
-    "optional": false,
-    "items": [
-     "Rapid Recharge",
-     "Greater Expansion",
-     "Spirit Lifesteal",
-     "Mystic Slow",
-     "Superior Duration",
-     "Superior Cooldown",
-     "Mystic Vulnerability",
-     "Boundless Spirit",
-     "Escalating Exposure",
-     "Unstoppable"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Заканчиваем шоу!",
-    "optional": false,
-    "items": [
-     "Refresher",
-     "Leech",
-     "Spirit Burn",
-     "Transcendent Cooldown",
-     "Diviner's Kevlar",
-     "Lightning Scroll"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Ситуативные",
-    "optional": true,
-    "items": [
-     "Monster Rounds",
-     "Arcane Surge",
-     "Quicksilver Reload",
-     "Suppressor",
-     "Mercurial Magnum",
-     "Ballistic Enchantment",
-     "Infuser"
-    ],
-    "imbue": {
-     "Quicksilver Reload": "Power Surge",
-     "Mercurial Magnum": "Power Surge"
-    }
-   },
-   {
-    "title": "Активки",
-    "optional": true,
-    "items": [
-     "Metal Skin",
-     "Disarming Hex",
-     "Slowing Hex",
-     "Cursed Relic",
-     "Dispel Magic",
-     "Knockdown",
-     "Cultist Sacrifice",
-     "Golden Goose Egg"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "СТАВЛЮ ДУШУ СВОЕЙ МАТЕРИ НА УЛЬТУ 3.0",
   "id": 217713,
   "updated": "2026-12-05",
@@ -1364,6 +1263,107 @@
      "Transcendent Cooldown",
      "Diviner's Kevlar",
      "Lightning Scroll"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ДЛЯ НОВИЧКОВ (И НЕ ТОЛЬКО!) | МОЛНИИ И ШАРИКИ",
+  "id": 757442,
+  "updated": "2026-10-05",
+  "outdated": true,
+  "matches": 23069,
+  "win": 58.6,
+  "groups": [
+   {
+    "title": "Начало игры!",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Mystic Expansion",
+     "Extra Charge",
+     "Compress Cooldown",
+     "Improved Spirit",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Lightning Ball",
+     "Compress Cooldown": "Lightning Ball",
+     "Duration Extender": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Живите",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Начинаем фармить \"лес\"!",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Greater Expansion",
+     "Spirit Lifesteal",
+     "Mystic Slow",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Mystic Vulnerability",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Заканчиваем шоу!",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Leech",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ситуативные",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Suppressor",
+     "Mercurial Magnum",
+     "Ballistic Enchantment",
+     "Infuser"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Power Surge",
+     "Mercurial Magnum": "Power Surge"
+    }
+   },
+   {
+    "title": "Активки",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Disarming Hex",
+     "Slowing Hex",
+     "Cursed Relic",
+     "Dispel Magic",
+     "Knockdown",
+     "Cultist Sacrifice",
+     "Golden Goose Egg"
     ],
     "imbue": {}
    }

@@ -258,6 +258,135 @@
   ]
  },
  {
+  "name": "APZ Carry Vindicta - Twitch.tv/Aypeasy",
+  "id": 668001,
+  "updated": "2026-11-27",
+  "outdated": false,
+  "matches": 41308,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Rapid Rounds",
+     "Extra Charge",
+     "Bullet Resist Shredder",
+     "Rapid Recharge",
+     "Active Reload",
+     "Long Range",
+     "Swift Striker",
+     "Fleetfoot",
+     "Fury Trance"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stacks",
+    "optional": true,
+    "items": [
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Sharpshooter",
+     "Burst Fire",
+     "Counterspell",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Common Situational",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Enduring Speed",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Debuffs",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Spirit Sap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Unstoppable",
+     "Silencer",
+     "Leech",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Frenzy"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The Forbidden Fruit",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Larp Larp Support",
+    "optional": true,
+    "items": [
+     "Guardian Ward",
+     "Rescue Beam",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Indomitable",
+     "Juggernaut",
+     "Vampiric Burst",
+     "Inhibitor",
+     "Toxic Bullets",
+     "Ricochet",
+     "Focus Lens",
+     "Cursed Relic",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Hack",
+    "optional": true,
+    "items": [
+     "Headshot Booster"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
   "name": "ju vindicta",
   "id": 608133,
   "updated": "2026-11-09",
@@ -424,135 +553,6 @@
      "Reactive Barrier",
      "Spirit Shielding",
      "Battle Vest"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
-  "name": "APZ Carry Vindicta - Twitch.tv/Aypeasy",
-  "id": 668001,
-  "updated": "2026-11-27",
-  "outdated": false,
-  "matches": 41308,
-  "win": 48.8,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Restorative Shot",
-     "Battle Vest",
-     "Rapid Rounds",
-     "Extra Charge",
-     "Bullet Resist Shredder",
-     "Rapid Recharge",
-     "Active Reload",
-     "Long Range",
-     "Swift Striker",
-     "Fleetfoot",
-     "Fury Trance"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Stacks",
-    "optional": true,
-    "items": [
-     "Improved Spirit"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Sharpshooter",
-     "Burst Fire",
-     "Counterspell",
-     "Spellslinger"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Common Situational",
-    "optional": true,
-    "items": [
-     "Enchanter's Emblem",
-     "Spirit Shielding",
-     "Enduring Speed",
-     "Dispel Magic"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Debuffs",
-    "optional": true,
-    "items": [
-     "Healbane",
-     "Rusted Barrel",
-     "Slowing Hex",
-     "Spirit Sap"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": true,
-    "items": [
-     "Armor Piercer",
-     "Unstoppable",
-     "Silencer",
-     "Leech",
-     "Siphon Bullets",
-     "Crippling Headshot",
-     "Frenzy"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "The Forbidden Fruit",
-    "optional": true,
-    "items": [
-     "Shadow Weave",
-     "Escalating Exposure"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Larp Larp Support",
-    "optional": true,
-    "items": [
-     "Guardian Ward",
-     "Rescue Beam",
-     "Divine Barrier"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Situational",
-    "optional": true,
-    "items": [
-     "Warp Stone",
-     "Spirit Resilience",
-     "Spellbreaker",
-     "Indomitable",
-     "Juggernaut",
-     "Vampiric Burst",
-     "Inhibitor",
-     "Toxic Bullets",
-     "Ricochet",
-     "Focus Lens",
-     "Cursed Relic",
-     "Ethereal Shift"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Lane Hack",
-    "optional": true,
-    "items": [
-     "Headshot Booster"
     ],
     "imbue": {}
    }

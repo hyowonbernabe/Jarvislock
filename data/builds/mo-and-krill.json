@@ -257,125 +257,6 @@
   ]
  },
  {
-  "name": "Falcon's Lightspeed Mauler (Annotations)",
-  "id": 157419,
-  "updated": "2026-11-14",
-  "outdated": true,
-  "matches": 47137,
-  "win": 48.7,
-  "groups": [
-   {
-    "title": "Early Lane",
-    "optional": false,
-    "items": [
-     "Mystic Burst",
-     "Quicksilver Reload",
-     "Extra Spirit",
-     "Cold Front",
-     "Trophy Collector"
-    ],
-    "imbue": {
-     "Quicksilver Reload": "Scorn"
-    }
-   },
-   {
-    "title": "Lane Counter-Buys",
-    "optional": true,
-    "items": [
-     "Rebuttal",
-     "Monster Rounds",
-     "Enduring Speed"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Alternative Vitality Spikes",
-    "optional": true,
-    "items": [
-     "Return Fire",
-     "Guardian Ward",
-     "Spirit Shielding",
-     "Reactive Barrier"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Healbane",
-     "Warp Stone",
-     "Torment Pulse",
-     "Compress Cooldown",
-     "Superior Duration",
-     "Arctic Blast",
-     "Boundless Spirit"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Combo"
-    }
-   },
-   {
-    "title": "Armors",
-    "optional": true,
-    "items": [
-     "Spirit Resilience",
-     "Metal Skin",
-     "Plated Armor",
-     "Witchmail",
-     "Unstoppable"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Superior Cooldown",
-     "Tankbuster",
-     "Spirit Burn",
-     "Scourge",
-     "Transcendent Cooldown",
-     "Phantom Strike"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Counter Items",
-    "optional": true,
-    "items": [
-     "Dispel Magic",
-     "Juggernaut",
-     "Colossus",
-     "Divine Barrier",
-     "Disarming Hex",
-     "Slowing Hex"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Testing",
-    "optional": true,
-    "items": [
-     "Alchemical Fire",
-     "Fortitude",
-     "Majestic Leap",
-     "Cheat Death",
-     "Indomitable",
-     "Duration Extender",
-     "Radiant Regeneration",
-     "Greater Expansion",
-     "Magic Carpet",
-     "Cursed Relic",
-     "Escalating Exposure"
-    ],
-    "imbue": {
-     "Duration Extender": "Combo"
-    }
-   }
-  ]
- },
- {
   "name": "Mo & Krill - Spirit Build [54% WR] [tracklock.gg]",
   "id": 317836,
   "updated": "2026-12-23",
@@ -677,6 +558,125 @@
      "Refresher"
     ],
     "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Falcon's Lightspeed Mauler (Annotations)",
+  "id": 157419,
+  "updated": "2026-11-14",
+  "outdated": true,
+  "matches": 47137,
+  "win": 48.7,
+  "groups": [
+   {
+    "title": "Early Lane",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Cold Front",
+     "Trophy Collector"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Scorn"
+    }
+   },
+   {
+    "title": "Lane Counter-Buys",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Monster Rounds",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Alternative Vitality Spikes",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Guardian Ward",
+     "Spirit Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Warp Stone",
+     "Torment Pulse",
+     "Compress Cooldown",
+     "Superior Duration",
+     "Arctic Blast",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Combo"
+    }
+   },
+   {
+    "title": "Armors",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Metal Skin",
+     "Plated Armor",
+     "Witchmail",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Tankbuster",
+     "Spirit Burn",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter Items",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Juggernaut",
+     "Colossus",
+     "Divine Barrier",
+     "Disarming Hex",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Fortitude",
+     "Majestic Leap",
+     "Cheat Death",
+     "Indomitable",
+     "Duration Extender",
+     "Radiant Regeneration",
+     "Greater Expansion",
+     "Magic Carpet",
+     "Cursed Relic",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Duration Extender": "Combo"
+    }
    }
   ]
  }

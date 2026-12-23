@@ -453,7 +453,7 @@ def main():
                                        "imbue": {iname.get(m["ability_id"], "?"): ab.get(m["imbue_target_ability_id"], "?")
                                                  for m in c["mods"] if m.get("imbue_target_ability_id")}}
                                       for c in hb["details"]["mod_categories"]]})
-        save(f"builds/{h['slug']}.json", builds)
+        save(f"builds/{h['slug']}.json", sorted(builds, key=lambda b: b["outdated"]))       # most played first, old ones last
     save("stats/skill_orders.json", {"window": [STATS_FROM, STATS_TO], "heroes": orders})
     if FAILED:
         raise SystemExit(f"Missing downloads, run again to fill: {', '.join(FAILED)}")

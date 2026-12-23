@@ -312,6 +312,96 @@
   ]
  },
  {
+  "name": "Warden - Gun Build [57% WR] [tracklock.gg]",
+  "id": 317839,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 54546,
+  "win": 52.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Battle Vest",
+     "Opening Rounds",
+     "Rapid Rounds",
+     "Titanic Magazine",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Fleetfoot",
+     "Mercurial Magnum",
+     "Spirit Resilience",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Juggernaut",
+     "Boundless Spirit",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Plated Armor",
+     "Witchmail",
+     "Spellbreaker",
+     "Unstoppable",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Bullet Resist Shredder",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Improved Spirit",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Berserker",
+     "Silencer",
+     "Siphon Bullets",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
   "name": "Renon's Rank 1 Warden (Twitch.tv/Renon)",
   "id": 706685,
   "updated": "2026-09-04",
@@ -409,96 +499,6 @@
      "Inhibitor",
      "Witchmail",
      "Phantom Strike"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
-  "name": "Warden - Gun Build [57% WR] [tracklock.gg]",
-  "id": 317839,
-  "updated": "2026-12-23",
-  "outdated": false,
-  "matches": 54546,
-  "win": 52.8,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "High-Velocity Rounds",
-     "Battle Vest",
-     "Opening Rounds",
-     "Rapid Rounds",
-     "Titanic Magazine",
-     "Swift Striker",
-     "Quicksilver Reload",
-     "Fortitude"
-    ],
-    "imbue": {
-     "Quicksilver Reload": "Alchemical Flask"
-    }
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Enduring Speed",
-     "Fleetfoot",
-     "Mercurial Magnum",
-     "Spirit Resilience",
-     "Toxic Bullets"
-    ],
-    "imbue": {
-     "Mercurial Magnum": "Alchemical Flask"
-    }
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Spiritual Overflow",
-     "Juggernaut",
-     "Boundless Spirit",
-     "Armor Piercer"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Defensives",
-    "optional": true,
-    "items": [
-     "Dispel Magic",
-     "Plated Armor",
-     "Witchmail",
-     "Spellbreaker",
-     "Unstoppable",
-     "Diviner's Kevlar"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Early Options",
-    "optional": true,
-    "items": [
-     "Restorative Shot",
-     "Bullet Resist Shredder",
-     "Healbane",
-     "Spirit Lifesteal",
-     "Improved Spirit",
-     "Slowing Hex"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Late Options",
-    "optional": true,
-    "items": [
-     "Warp Stone",
-     "Berserker",
-     "Silencer",
-     "Siphon Bullets",
-     "Vampiric Burst"
     ],
     "imbue": {}
    }

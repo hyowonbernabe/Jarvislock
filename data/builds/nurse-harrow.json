@@ -422,6 +422,89 @@
   ]
  },
  {
+  "name": "NA #1 NURSE - Shmuck",
+  "id": 880632,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 36618,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Arcane Surge",
+     "Healbane",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Healing Booster",
+     "Improved Spirit",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy"
+    }
+   },
+   {
+    "title": "Lane Extras",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Blood Tribute",
+     "Superior Duration",
+     "Spirit Resilience",
+     "Greater Expansion",
+     "Healing Tempo",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Juggernaut",
+     "Spellbreaker",
+     "Indomitable",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Boundless Spirit",
+     "Spiritual Overflow",
+     "Echo Shard",
+     "Leech",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Refresher",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
   "name": "Nurse Joyless | Heal Max (Dr. Spooki von S.)",
   "id": 919461,
   "updated": "2026-10-27",
@@ -612,89 +695,6 @@
     "imbue": {
      "Mystic Reverb": "Leech Therapy"
     }
-   }
-  ]
- },
- {
-  "name": "NA #1 NURSE - Shmuck",
-  "id": 880632,
-  "updated": "2026-12-08",
-  "outdated": false,
-  "matches": 36618,
-  "win": 50.0,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Extra Charge",
-     "Extended Magazine",
-     "Titanic Magazine",
-     "Arcane Surge",
-     "Healbane",
-     "Swift Striker",
-     "Quicksilver Reload",
-     "Healing Booster",
-     "Improved Spirit",
-     "Enchanter's Emblem"
-    ],
-    "imbue": {
-     "Quicksilver Reload": "Leech Therapy"
-    }
-   },
-   {
-    "title": "Lane Extras",
-    "optional": true,
-    "items": [
-     "Extra Regen",
-     "Grit"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Blood Tribute",
-     "Superior Duration",
-     "Spirit Resilience",
-     "Greater Expansion",
-     "Healing Tempo",
-     "Escalating Exposure",
-     "Superior Cooldown",
-     "Cheat Death"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Counters",
-    "optional": true,
-    "items": [
-     "Dispel Magic",
-     "Counterspell",
-     "Metal Skin",
-     "Juggernaut",
-     "Spellbreaker",
-     "Indomitable",
-     "Plated Armor"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Ricochet",
-     "Boundless Spirit",
-     "Spiritual Overflow",
-     "Echo Shard",
-     "Leech",
-     "Transcendent Cooldown",
-     "Ethereal Shift",
-     "Refresher",
-     "Silencer"
-    ],
-    "imbue": {}
    }
   ]
  }

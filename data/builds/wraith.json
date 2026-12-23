@@ -508,136 +508,6 @@
   ]
  },
  {
-  "name": "Renon's Rank #1 Wraith (Twitch.tv/Renon)",
-  "id": 271880,
-  "updated": "2026-10-25",
-  "outdated": true,
-  "matches": 38874,
-  "win": 45.7,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Monster Rounds",
-     "Quicksilver Reload",
-     "Extra Spirit",
-     "Extra Health",
-     "Tesla Bullets",
-     "Rapid Rounds",
-     "Fortitude"
-    ],
-    "imbue": {
-     "Quicksilver Reload": "Card Trick"
-    }
-   },
-   {
-    "title": "Sustain",
-    "optional": true,
-    "items": [
-     "Extra Regen",
-     "Healing Rite",
-     "Golden Goose Egg",
-     "Grit"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Surge of Power",
-     "Swift Striker",
-     "Dispel Magic",
-     "Mercurial Magnum"
-    ],
-    "imbue": {
-     "Surge of Power": "Card Trick",
-     "Mercurial Magnum": "Card Trick"
-    }
-   },
-   {
-    "title": "Utility Options",
-    "optional": true,
-    "items": [
-     "Shadow Weave",
-     "Suppressor",
-     "Improved Spirit",
-     "Spirit Lifesteal",
-     "Healbane",
-     "Spirit Shredder",
-     "Slowing Hex",
-     "Enduring Speed"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Ricochet",
-     "Spiritual Overflow",
-     "Boundless Spirit",
-     "Capacitor"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Key Options",
-    "optional": true,
-    "items": [
-     "Colossus",
-     "Unstoppable",
-     "Spirit Rend",
-     "Crippling Headshot",
-     "Armor Piercer",
-     "Escalating Exposure"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Anti Spirit",
-    "optional": true,
-    "items": [
-     "Spirit Shielding",
-     "Reactive Barrier",
-     "Enchanter's Emblem",
-     "Spirit Resilience",
-     "Counterspell",
-     "Silencer",
-     "Indomitable",
-     "Spellbreaker",
-     "Divine Barrier"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Anti Gun",
-    "optional": true,
-    "items": [
-     "Metal Skin",
-     "Plated Armor",
-     "Escalating Resilience",
-     "Juggernaut",
-     "Bullet Resilience",
-     "Return Fire",
-     "Weapon Shielding",
-     "Battle Vest"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Anti-Heal",
-    "optional": true,
-    "items": [
-     "Toxic Bullets",
-     "Inhibitor"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "Wraith - Hybrid Build [55% WR] [tracklock.gg]",
   "id": 317826,
   "updated": "2026-12-23",
@@ -1185,6 +1055,136 @@
      "Ethereal Shift",
      "Divine Barrier",
      "Lucky Shot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Renon's Rank #1 Wraith (Twitch.tv/Renon)",
+  "id": 271880,
+  "updated": "2026-10-25",
+  "outdated": true,
+  "matches": 38874,
+  "win": 45.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Extra Health",
+     "Tesla Bullets",
+     "Rapid Rounds",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "Sustain",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Golden Goose Egg",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Swift Striker",
+     "Dispel Magic",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Utility Options",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Suppressor",
+     "Improved Spirit",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Spirit Shredder",
+     "Slowing Hex",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Key Options",
+    "optional": true,
+    "items": [
+     "Colossus",
+     "Unstoppable",
+     "Spirit Rend",
+     "Crippling Headshot",
+     "Armor Piercer",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Spirit",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Counterspell",
+     "Silencer",
+     "Indomitable",
+     "Spellbreaker",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Gun",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Plated Armor",
+     "Escalating Resilience",
+     "Juggernaut",
+     "Bullet Resilience",
+     "Return Fire",
+     "Weapon Shielding",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Heal",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Inhibitor"
     ],
     "imbue": {}
    }

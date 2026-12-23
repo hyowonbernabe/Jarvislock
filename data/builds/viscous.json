@@ -1,164 +1,5 @@
 [
  {
-  "name": "AndrewChicken's NEW Fistcous Build (Annotated)",
-  "id": 275231,
-  "updated": "2026-11-25",
-  "outdated": true,
-  "matches": 54635,
-  "win": 50.2,
-  "groups": [
-   {
-    "title": "Early Setup",
-    "optional": false,
-    "items": [
-     "High-Velocity Rounds",
-     "Close Quarters",
-     "Melee Lifesteal",
-     "Mystic Burst",
-     "Trophy Collector",
-     "Extra Charge",
-     "Mystic Expansion",
-     "Spirit Strike",
-     "Opening Rounds",
-     "Melee Charge"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Puddle Punch"
-    }
-   },
-   {
-    "title": "Mid-Late Game",
-    "optional": false,
-    "items": [
-     "Point Blank",
-     "Rapid Recharge",
-     "Lifestrike",
-     "Spirit Snatch",
-     "Crushing Fists",
-     "Greater Expansion",
-     "Tankbuster"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Extra Options",
-    "optional": true,
-    "items": [
-     "Recharging Rush",
-     "Weighted Shots",
-     "Stalker",
-     "Express Shot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Situational",
-    "optional": true,
-    "items": [
-     "Bullet Resilience",
-     "Spirit Resilience",
-     "Counterspell",
-     "Dispel Magic",
-     "Healbane",
-     "Stamina Mastery",
-     "Colossus"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Late Upgrades",
-    "optional": true,
-    "items": [
-     "Scourge",
-     "Cursed Relic",
-     "Spellslinger",
-     "Frenzy",
-     "Transcendent Cooldown",
-     "Crippling Headshot",
-     "Silencer"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
-  "name": "Goober Ball Hybrid",
-  "id": 861807,
-  "updated": "2026-11-09",
-  "outdated": true,
-  "matches": 51359,
-  "win": 44.8,
-  "groups": [
-   {
-    "title": "Early Game ***ONLY GO ONE BARRIER***",
-    "optional": false,
-    "items": [
-     "High-Velocity Rounds",
-     "Mystic Burst",
-     "Express Shot",
-     "Mystic Shot",
-     "Spirit Shielding",
-     "Weapon Shielding",
-     "Arcane Surge",
-     "Tankbuster",
-     "Warp Stone",
-     "Compress Cooldown"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Goo Ball"
-    }
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Superior Cooldown",
-     "Greater Expansion",
-     "Spirit Snatch",
-     "Transcendent Cooldown",
-     "Boundless Spirit",
-     "Diviner's Kevlar",
-     "Superior Duration",
-     "Phantom Strike",
-     "Scourge",
-     "Spirit Burn"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "option",
-    "optional": false,
-    "items": [
-     "Return Fire",
-     "Escalating Exposure",
-     "Arctic Blast",
-     "Colossus",
-     "Indomitable",
-     "Dispel Magic",
-     "Plated Armor",
-     "Unstoppable",
-     "Witchmail",
-     "Mystic Reverb",
-     "Spirit Resilience",
-     "Juggernaut",
-     "Divine Barrier",
-     "Rescue Beam",
-     "Bullet Resilience",
-     "Infuser",
-     "Magic Carpet",
-     "Refresher",
-     "Decay",
-     "Disarming Hex",
-     "Knockdown",
-     "Silence Wave",
-     "Mystic Vulnerability",
-     "Slowing Hex"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "Lomein VISCOUS MadAnn0_0 edit",
   "id": 773705,
   "updated": "2026-12-12",
@@ -251,191 +92,6 @@
     ],
     "imbue": {
      "Echo Shard": "The Cube"
-    }
-   }
-  ]
- },
- {
-  "name": "Concerns of The Deep? I'm Punchin'",
-  "id": 5756,
-  "updated": "2026-11-04",
-  "outdated": true,
-  "matches": 38446,
-  "win": 51.4,
-  "groups": [
-   {
-    "title": "Welcome to Deadlock!",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Mystic Burst",
-     "Close Quarters",
-     "Grit",
-     "Melee Lifesteal",
-     "Spirit Strike",
-     "Melee Charge"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Lane Extras",
-    "optional": true,
-    "items": [
-     "Healing Rite",
-     "Rebuttal",
-     "Extra Regen",
-     "Extra Health",
-     "Monster Rounds",
-     "Rusted Barrel"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Spirit Snatch",
-     "Point Blank",
-     "Mystic Expansion",
-     "Extra Charge",
-     "Healbane",
-     "Lifestrike",
-     "Tankbuster",
-     "Greater Expansion",
-     "Compress Cooldown",
-     "Rapid Recharge",
-     "Crushing Fists",
-     "Superior Cooldown"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Puddle Punch",
-     "Compress Cooldown": "Puddle Punch"
-    }
-   },
-   {
-    "title": "Survival - Mid-Game",
-    "optional": true,
-    "items": [
-     "Spirit Shielding",
-     "Weapon Shielding",
-     "Reactive Barrier",
-     "Restorative Locket",
-     "Battle Vest",
-     "Enchanter's Emblem",
-     "Spirit Resilience",
-     "Counterspell",
-     "Warp Stone",
-     "Metal Skin",
-     "Dispel Magic",
-     "Fortitude"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": true,
-    "items": [
-     "Transcendent Cooldown",
-     "Phantom Strike",
-     "Diviner's Kevlar",
-     "Witchmail",
-     "Cursed Relic",
-     "Scourge",
-     "Colossus",
-     "Silencer",
-     "Inhibitor"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Survival - Late Game",
-    "optional": true,
-    "items": [
-     "Witchmail",
-     "Indomitable",
-     "Unstoppable",
-     "Plated Armor",
-     "Spellbreaker",
-     "Juggernaut",
-     "Divine Barrier",
-     "Cheat Death",
-     "Ethereal Shift",
-     "Echo Shard"
-    ],
-    "imbue": {
-     "Echo Shard": "The Cube"
-    }
-   },
-   {
-    "title": "Counter Actives",
-    "optional": true,
-    "items": [
-     "Spirit Sap",
-     "Slowing Hex",
-     "Disarming Hex",
-     "Knockdown",
-     "Decay",
-     "Silence Wave",
-     "Focus Lens",
-     "Vortex Web",
-     "Cursed Relic"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Optionals & Situationals",
-    "optional": true,
-    "items": [
-     "Headshot Booster",
-     "High-Velocity Rounds",
-     "Weakening Headshot",
-     "Opening Rounds",
-     "Recharging Rush",
-     "Fleetfoot",
-     "Mystic Shot",
-     "Slowing Bullets",
-     "Kinetic Dash",
-     "Heroic Aura",
-     "Shadow Weave",
-     "Hunter's Aura",
-     "Weighted Shots",
-     "Toxic Bullets",
-     "Ballistic Enchantment",
-     "Hollow Point",
-     "Express Shot",
-     "Berserker",
-     "Crippling Headshot",
-     "Frenzy",
-     "Spellslinger",
-     "Sprint Boots",
-     "Extra Stamina",
-     "Debuff Reducer",
-     "Enduring Speed",
-     "Return Fire",
-     "Guardian Ward",
-     "Trophy Collector",
-     "Healing Booster",
-     "Rescue Beam",
-     "Stamina Mastery",
-     "Bullet Resilience",
-     "Healing Tempo",
-     "Bullet Resist Shredder",
-     "Cold Front",
-     "Arcane Surge",
-     "Torment Pulse",
-     "Boundless Spirit",
-     "Spirit Burn",
-     "Mystic Reverb",
-     "Arctic Blast"
-    ],
-    "imbue": {
-     "Ballistic Enchantment": "Puddle Punch",
-     "Mystic Reverb": "Splatter"
     }
    }
   ]
@@ -646,6 +302,350 @@
      "Phantom Strike"
     ],
     "imbue": {
+     "Mystic Reverb": "Splatter"
+    }
+   }
+  ]
+ },
+ {
+  "name": "AndrewChicken's NEW Fistcous Build (Annotated)",
+  "id": 275231,
+  "updated": "2026-11-25",
+  "outdated": true,
+  "matches": 54635,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "Early Setup",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Close Quarters",
+     "Melee Lifesteal",
+     "Mystic Burst",
+     "Trophy Collector",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Spirit Strike",
+     "Opening Rounds",
+     "Melee Charge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Puddle Punch"
+    }
+   },
+   {
+    "title": "Mid-Late Game",
+    "optional": false,
+    "items": [
+     "Point Blank",
+     "Rapid Recharge",
+     "Lifestrike",
+     "Spirit Snatch",
+     "Crushing Fists",
+     "Greater Expansion",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Extra Options",
+    "optional": true,
+    "items": [
+     "Recharging Rush",
+     "Weighted Shots",
+     "Stalker",
+     "Express Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Counterspell",
+     "Dispel Magic",
+     "Healbane",
+     "Stamina Mastery",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Upgrades",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Cursed Relic",
+     "Spellslinger",
+     "Frenzy",
+     "Transcendent Cooldown",
+     "Crippling Headshot",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Goober Ball Hybrid",
+  "id": 861807,
+  "updated": "2026-11-09",
+  "outdated": true,
+  "matches": 51359,
+  "win": 44.8,
+  "groups": [
+   {
+    "title": "Early Game ***ONLY GO ONE BARRIER***",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Mystic Burst",
+     "Express Shot",
+     "Mystic Shot",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Arcane Surge",
+     "Tankbuster",
+     "Warp Stone",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Goo Ball"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Spirit Snatch",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Diviner's Kevlar",
+     "Superior Duration",
+     "Phantom Strike",
+     "Scourge",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "option",
+    "optional": false,
+    "items": [
+     "Return Fire",
+     "Escalating Exposure",
+     "Arctic Blast",
+     "Colossus",
+     "Indomitable",
+     "Dispel Magic",
+     "Plated Armor",
+     "Unstoppable",
+     "Witchmail",
+     "Mystic Reverb",
+     "Spirit Resilience",
+     "Juggernaut",
+     "Divine Barrier",
+     "Rescue Beam",
+     "Bullet Resilience",
+     "Infuser",
+     "Magic Carpet",
+     "Refresher",
+     "Decay",
+     "Disarming Hex",
+     "Knockdown",
+     "Silence Wave",
+     "Mystic Vulnerability",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Concerns of The Deep? I'm Punchin'",
+  "id": 5756,
+  "updated": "2026-11-04",
+  "outdated": true,
+  "matches": 38446,
+  "win": 51.4,
+  "groups": [
+   {
+    "title": "Welcome to Deadlock!",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Close Quarters",
+     "Grit",
+     "Melee Lifesteal",
+     "Spirit Strike",
+     "Melee Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Extras",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Rebuttal",
+     "Extra Regen",
+     "Extra Health",
+     "Monster Rounds",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Spirit Snatch",
+     "Point Blank",
+     "Mystic Expansion",
+     "Extra Charge",
+     "Healbane",
+     "Lifestrike",
+     "Tankbuster",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Rapid Recharge",
+     "Crushing Fists",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Puddle Punch",
+     "Compress Cooldown": "Puddle Punch"
+    }
+   },
+   {
+    "title": "Survival - Mid-Game",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Restorative Locket",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Counterspell",
+     "Warp Stone",
+     "Metal Skin",
+     "Dispel Magic",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Transcendent Cooldown",
+     "Phantom Strike",
+     "Diviner's Kevlar",
+     "Witchmail",
+     "Cursed Relic",
+     "Scourge",
+     "Colossus",
+     "Silencer",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Survival - Late Game",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Indomitable",
+     "Unstoppable",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut",
+     "Divine Barrier",
+     "Cheat Death",
+     "Ethereal Shift",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "The Cube"
+    }
+   },
+   {
+    "title": "Counter Actives",
+    "optional": true,
+    "items": [
+     "Spirit Sap",
+     "Slowing Hex",
+     "Disarming Hex",
+     "Knockdown",
+     "Decay",
+     "Silence Wave",
+     "Focus Lens",
+     "Vortex Web",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optionals & Situationals",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "High-Velocity Rounds",
+     "Weakening Headshot",
+     "Opening Rounds",
+     "Recharging Rush",
+     "Fleetfoot",
+     "Mystic Shot",
+     "Slowing Bullets",
+     "Kinetic Dash",
+     "Heroic Aura",
+     "Shadow Weave",
+     "Hunter's Aura",
+     "Weighted Shots",
+     "Toxic Bullets",
+     "Ballistic Enchantment",
+     "Hollow Point",
+     "Express Shot",
+     "Berserker",
+     "Crippling Headshot",
+     "Frenzy",
+     "Spellslinger",
+     "Sprint Boots",
+     "Extra Stamina",
+     "Debuff Reducer",
+     "Enduring Speed",
+     "Return Fire",
+     "Guardian Ward",
+     "Trophy Collector",
+     "Healing Booster",
+     "Rescue Beam",
+     "Stamina Mastery",
+     "Bullet Resilience",
+     "Healing Tempo",
+     "Bullet Resist Shredder",
+     "Cold Front",
+     "Arcane Surge",
+     "Torment Pulse",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Puddle Punch",
      "Mystic Reverb": "Splatter"
     }
    }

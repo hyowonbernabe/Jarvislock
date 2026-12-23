@@ -204,143 +204,6 @@
   ]
  },
  {
-  "name": "FIRST I STICK EM THEN I FINISH EM (marky v4)",
-  "id": 196212,
-  "updated": "2026-11-22",
-  "outdated": true,
-  "matches": 229972,
-  "win": 48.0,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Restorative Shot",
-     "Extra Charge",
-     "Enchanter's Emblem",
-     "Mystic Vulnerability",
-     "Decay",
-     "Healbane",
-     "Spirit Lifesteal"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Early-Mid Optionals",
-    "optional": true,
-    "items": [
-     "Rebuttal",
-     "Suppressor",
-     "Battle Vest",
-     "Spirit Shielding",
-     "Return Fire"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Rapid Recharge",
-     "Torment Pulse",
-     "Dispel Magic",
-     "Counterspell",
-     "Escalating Exposure",
-     "Compress Cooldown",
-     "Superior Cooldown",
-     "Ethereal Shift"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Serrated Knives"
-    }
-   },
-   {
-    "title": "Mid-Late Optionals",
-    "optional": true,
-    "items": [
-     "Radiant Regeneration",
-     "Bullet Resilience",
-     "Spirit Resilience",
-     "Metal Skin"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Plated Armor",
-     "Transcendent Cooldown",
-     "Witchmail",
-     "Mystic Reverb",
-     "Spellbreaker",
-     "Scourge",
-     "Unstoppable",
-     "Greater Expansion",
-     "Arctic Blast"
-    ],
-    "imbue": {
-     "Mystic Reverb": "Slice and Dice"
-    }
-   },
-   {
-    "title": "Great Options",
-    "optional": true,
-    "items": [
-     "Spirit Snatch",
-     "Tankbuster"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Other Late / Luxury Optionals",
-    "optional": true,
-    "items": [
-     "Indomitable",
-     "Infuser",
-     "Leech",
-     "Boundless Spirit",
-     "Juggernaut",
-     "Spirit Burn",
-     "Crippling Headshot",
-     "Colossus",
-     "Divine Barrier"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Gun (ew)",
-    "optional": true,
-    "items": [
-     "Express Shot",
-     "Berserker",
-     "Hunter's Aura"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Situational Preferences",
-    "optional": true,
-    "items": [
-     "Extra Regen",
-     "Debuff Reducer",
-     "Healing Booster",
-     "Slowing Hex",
-     "Trophy Collector",
-     "Weapon Shielding",
-     "Reactive Barrier",
-     "Restorative Locket",
-     "Spirit Sap",
-     "Cold Front",
-     "Warp Stone",
-     "Fortitude",
-     "Stamina Mastery"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER)",
   "id": 377503,
   "updated": "2026-12-18",
@@ -666,6 +529,143 @@
      "Inhibitor",
      "Cheat Death",
      "Indomitable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "FIRST I STICK EM THEN I FINISH EM (marky v4)",
+  "id": 196212,
+  "updated": "2026-11-22",
+  "outdated": true,
+  "matches": 229972,
+  "win": 48.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extra Charge",
+     "Enchanter's Emblem",
+     "Mystic Vulnerability",
+     "Decay",
+     "Healbane",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early-Mid Optionals",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Suppressor",
+     "Battle Vest",
+     "Spirit Shielding",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Torment Pulse",
+     "Dispel Magic",
+     "Counterspell",
+     "Escalating Exposure",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Ethereal Shift"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Serrated Knives"
+    }
+   },
+   {
+    "title": "Mid-Late Optionals",
+    "optional": true,
+    "items": [
+     "Radiant Regeneration",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Transcendent Cooldown",
+     "Witchmail",
+     "Mystic Reverb",
+     "Spellbreaker",
+     "Scourge",
+     "Unstoppable",
+     "Greater Expansion",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Slice and Dice"
+    }
+   },
+   {
+    "title": "Great Options",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Late / Luxury Optionals",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Infuser",
+     "Leech",
+     "Boundless Spirit",
+     "Juggernaut",
+     "Spirit Burn",
+     "Crippling Headshot",
+     "Colossus",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun (ew)",
+    "optional": true,
+    "items": [
+     "Express Shot",
+     "Berserker",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational Preferences",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Debuff Reducer",
+     "Healing Booster",
+     "Slowing Hex",
+     "Trophy Collector",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Restorative Locket",
+     "Spirit Sap",
+     "Cold Front",
+     "Warp Stone",
+     "Fortitude",
+     "Stamina Mastery"
     ],
     "imbue": {}
    }

@@ -312,92 +312,6 @@
   ]
  },
  {
-  "name": "lomein  victor",
-  "id": 847995,
-  "updated": "2026-10-06",
-  "outdated": true,
-  "matches": 71734,
-  "win": 50.0,
-  "groups": [
-   {
-    "title": "ᴄᴏʀᴇ",
-    "optional": false,
-    "items": [
-     "Extra Spirit",
-     "Extra Regen",
-     "Improved Spirit",
-     "Radiant Regeneration",
-     "Healing Booster",
-     "Spirit Lifesteal",
-     "Enduring Speed",
-     "Extra Charge",
-     "Mystic Vulnerability",
-     "Mystic Expansion",
-     "Rapid Recharge"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Aura of Suffering"
-    }
-   },
-   {
-    "title": "ᴍɪᴅ ɢᴀᴍᴇ",
-    "optional": false,
-    "items": [
-     "Greater Expansion",
-     "Superior Cooldown",
-     "Infuser",
-     "Escalating Exposure",
-     "Suppressor",
-     "Transcendent Cooldown",
-     "Metal Skin",
-     "Ethereal Shift",
-     "Plated Armor",
-     "Compress Cooldown"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Shocking Reanimation"
-    }
-   },
-   {
-    "title": "",
-    "optional": true,
-    "items": [
-     "Debuff Reducer",
-     "Healbane"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "ʟᴀᴛᴇ",
-    "optional": true,
-    "items": [
-     "Spirit Burn",
-     "Spirit Resilience",
-     "Bullet Resilience",
-     "Spellbreaker",
-     "Unstoppable",
-     "Refresher",
-     "Witchmail",
-     "Frenzy",
-     "Indomitable",
-     "Counterspell",
-     "Scourge"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Slot Capped",
-    "optional": true,
-    "items": [
-     "Juggernaut",
-     "Boundless Spirit",
-     "Healing Tempo"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "the victor mpreg build",
   "id": 623721,
   "updated": "2026-12-16",
@@ -759,6 +673,92 @@
     "optional": true,
     "items": [
      "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "lomein  victor",
+  "id": 847995,
+  "updated": "2026-10-06",
+  "outdated": true,
+  "matches": 71734,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "ᴄᴏʀᴇ",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Improved Spirit",
+     "Radiant Regeneration",
+     "Healing Booster",
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Extra Charge",
+     "Mystic Vulnerability",
+     "Mystic Expansion",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "ᴍɪᴅ ɢᴀᴍᴇ",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Infuser",
+     "Escalating Exposure",
+     "Suppressor",
+     "Transcendent Cooldown",
+     "Metal Skin",
+     "Ethereal Shift",
+     "Plated Armor",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Shocking Reanimation"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ʟᴀᴛᴇ",
+    "optional": true,
+    "items": [
+     "Spirit Burn",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Spellbreaker",
+     "Unstoppable",
+     "Refresher",
+     "Witchmail",
+     "Frenzy",
+     "Indomitable",
+     "Counterspell",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slot Capped",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Boundless Spirit",
+     "Healing Tempo"
     ],
     "imbue": {}
    }

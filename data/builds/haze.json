@@ -244,98 +244,6 @@
   ]
  },
  {
-  "name": "420 JAMSIDE MLG BLAZE IT DOUBLE QUICKSCOPE ANNIHIL",
-  "id": 951864,
-  "updated": "2026-11-05",
-  "outdated": true,
-  "matches": 145440,
-  "win": 57.9,
-  "groups": [
-   {
-    "title": "Early Game",
-    "optional": false,
-    "items": [
-     "Extra Spirit",
-     "Rapid Rounds",
-     "Battle Vest",
-     "Enchanter's Emblem",
-     "Bullet Lifesteal",
-     "Swift Striker",
-     "Tesla Bullets"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "shit",
-    "optional": false,
-    "items": [
-     "Extra Regen"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Mid Game",
-    "optional": false,
-    "items": [
-     "Bullet Resist Shredder",
-     "Surge of Power",
-     "Burst Fire",
-     "Capacitor",
-     "Spirit Lifesteal",
-     "Spiritual Overflow",
-     "Extra Charge"
-    ],
-    "imbue": {
-     "Surge of Power": "Sleep Dagger"
-    }
-   },
-   {
-    "title": "Late Game",
-    "optional": false,
-    "items": [
-     "Rapid Recharge",
-     "Mercurial Magnum",
-     "Boundless Spirit",
-     "Echo Shard",
-     "Leech"
-    ],
-    "imbue": {
-     "Mercurial Magnum": "Sleep Dagger",
-     "Echo Shard": "Sleep Dagger"
-    }
-   },
-   {
-    "title": "dasdasdasadasdsdadadadadaddaddddadd",
-    "optional": false,
-    "items": [
-     "Siphon Bullets",
-     "Unstoppable",
-     "Transcendent Cooldown",
-     "Silencer",
-     "Armor Piercer",
-     "Crippling Headshot",
-     "Ricochet"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "4 liberal sissies",
-    "optional": false,
-    "items": [
-     "Spirit Resilience",
-     "Escalating Resilience",
-     "Indomitable",
-     "Juggernaut",
-     "Spellbreaker",
-     "Plated Armor",
-     "Slowing Hex",
-     "Inhibitor"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "THE DEMON BUILD - deadlocked.gg",
   "id": 722327,
   "updated": "2026-12-23",
@@ -942,6 +850,207 @@
   ]
  },
  {
+  "name": "b3 | NEW META'S HAZE t.tv/qtarsis",
+  "id": 516841,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 26385,
+  "win": 51.1,
+  "groups": [
+   {
+    "title": "1-Tier | Eearly Game",
+    "optional": false,
+    "items": [
+     "Active Reload",
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Extra Health",
+     "Kinetic Dash",
+     "Surge of Power",
+     "Slowing Hex",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Heall <3",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Battle Vest",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2-Tier | Mid Game",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Tesla Bullets",
+     "Capacitor",
+     "Burst Fire",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Vampiric Burst",
+     "Unstoppable",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armor",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3-Tier | Late Game/End Game",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Spiritual Overflow",
+     "Inhibitor",
+     "Lucky Shot",
+     "Siphon Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Warp Stone",
+     "Dispel Magic",
+     "Fury Trance",
+     "Veil Walker",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Toxic Bullets",
+     "Blood Tribute",
+     "Armor Piercer",
+     "Glass Cannon",
+     "Frenzy",
+     "Bullet Resilience",
+     "Lightning Scroll",
+     "Transcendent Cooldown",
+     "Focus Lens",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "420 JAMSIDE MLG BLAZE IT DOUBLE QUICKSCOPE ANNIHIL",
+  "id": 951864,
+  "updated": "2026-11-05",
+  "outdated": true,
+  "matches": 145440,
+  "win": 57.9,
+  "groups": [
+   {
+    "title": "Early Game",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Bullet Lifesteal",
+     "Swift Striker",
+     "Tesla Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "shit",
+    "optional": false,
+    "items": [
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Surge of Power",
+     "Burst Fire",
+     "Capacitor",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Extra Charge"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Mercurial Magnum",
+     "Boundless Spirit",
+     "Echo Shard",
+     "Leech"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Sleep Dagger",
+     "Echo Shard": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "dasdasdasadasdsdadadadadaddaddddadd",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Unstoppable",
+     "Transcendent Cooldown",
+     "Silencer",
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4 liberal sissies",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Escalating Resilience",
+     "Indomitable",
+     "Juggernaut",
+     "Spellbreaker",
+     "Plated Armor",
+     "Slowing Hex",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
   "name": "Chrome's Advanced Rapid Haze",
   "id": 3166,
   "updated": "2026-11-02",
@@ -1234,115 +1343,6 @@
     "imbue": {
      "Mercurial Magnum": "Smoke Bomb"
     }
-   }
-  ]
- },
- {
-  "name": "b3 | NEW META'S HAZE t.tv/qtarsis",
-  "id": 516841,
-  "updated": "2026-11-28",
-  "outdated": false,
-  "matches": 26385,
-  "win": 51.1,
-  "groups": [
-   {
-    "title": "1-Tier | Eearly Game",
-    "optional": false,
-    "items": [
-     "Active Reload",
-     "Extra Spirit",
-     "Rapid Rounds",
-     "Swift Striker",
-     "Extra Health",
-     "Kinetic Dash",
-     "Surge of Power",
-     "Slowing Hex",
-     "Fortitude"
-    ],
-    "imbue": {
-     "Surge of Power": "Sleep Dagger"
-    }
-   },
-   {
-    "title": "Heall <3",
-    "optional": true,
-    "items": [
-     "Extra Regen",
-     "Battle Vest",
-     "Enchanter's Emblem"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "2-Tier | Mid Game",
-    "optional": false,
-    "items": [
-     "Bullet Lifesteal",
-     "Tesla Bullets",
-     "Capacitor",
-     "Burst Fire",
-     "Ricochet",
-     "Mercurial Magnum",
-     "Vampiric Burst",
-     "Unstoppable",
-     "Cursed Relic"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Armor",
-    "optional": true,
-    "items": [
-     "Spirit Resilience",
-     "Spellbreaker",
-     "Plated Armor"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "3-Tier | Late Game/End Game",
-    "optional": false,
-    "items": [
-     "Silencer",
-     "Spiritual Overflow",
-     "Inhibitor",
-     "Lucky Shot",
-     "Siphon Bullets",
-     "Crippling Headshot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "if need",
-    "optional": true,
-    "items": [
-     "Counterspell",
-     "Warp Stone",
-     "Dispel Magic",
-     "Fury Trance",
-     "Veil Walker",
-     "Indomitable"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Optional",
-    "optional": true,
-    "items": [
-     "Rapid Recharge",
-     "Recharging Rush",
-     "Toxic Bullets",
-     "Blood Tribute",
-     "Armor Piercer",
-     "Glass Cannon",
-     "Frenzy",
-     "Bullet Resilience",
-     "Lightning Scroll",
-     "Transcendent Cooldown",
-     "Focus Lens",
-     "Boundless Spirit"
-    ],
-    "imbue": {}
    }
   ]
  },

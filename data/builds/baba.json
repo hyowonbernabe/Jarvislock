@@ -1,66 +1,5 @@
 [
  {
-  "name": "lomein build",
-  "id": 930889,
-  "updated": "2026-11-16",
-  "outdated": true,
-  "matches": 28240,
-  "win": 63.7,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Extra Charge",
-     "Spirit Strike",
-     "Torment Pulse",
-     "Spirit Snatch",
-     "Weapon Shielding",
-     "Healbane",
-     "Reactive Barrier",
-     "Mystic Expansion"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Threadsap"
-    }
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Duration Extender",
-     "Compress Cooldown",
-     "Superior Duration",
-     "Bullet Resilience",
-     "Superior Cooldown",
-     "Greater Expansion",
-     "Escalating Exposure",
-     "Debuff Reducer"
-    ],
-    "imbue": {
-     "Duration Extender": "Granny Long Legs",
-     "Compress Cooldown": "Granny Long Legs"
-    }
-   },
-   {
-    "title": "#Citadel_HeroBuilds_LateGame",
-    "optional": false,
-    "items": [
-     "Alchemical Fire",
-     "Transcendent Cooldown",
-     "Boundless Spirit",
-     "Indomitable",
-     "Plated Armor",
-     "Unstoppable",
-     "Metal Skin",
-     "Restorative Locket",
-     "Spirit Shielding"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "ttvcrayon gun babababababa",
   "id": 859407,
   "updated": "2026-12-22",
@@ -371,6 +310,67 @@
      "Indomitable",
      "Metal Skin",
      "Dispel Magic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "lomein build",
+  "id": 930889,
+  "updated": "2026-11-16",
+  "outdated": true,
+  "matches": 28240,
+  "win": 63.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Spirit Strike",
+     "Torment Pulse",
+     "Spirit Snatch",
+     "Weapon Shielding",
+     "Healbane",
+     "Reactive Barrier",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Threadsap"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Compress Cooldown",
+     "Superior Duration",
+     "Bullet Resilience",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Escalating Exposure",
+     "Debuff Reducer"
+    ],
+    "imbue": {
+     "Duration Extender": "Granny Long Legs",
+     "Compress Cooldown": "Granny Long Legs"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Alchemical Fire",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Indomitable",
+     "Plated Armor",
+     "Unstoppable",
+     "Metal Skin",
+     "Restorative Locket",
+     "Spirit Shielding"
     ],
     "imbue": {}
    }

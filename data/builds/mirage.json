@@ -1,100 +1,5 @@
 [
  {
-  "name": "ttvcrayon_fps spirit mirage",
-  "id": 513534,
-  "updated": "2026-11-20",
-  "outdated": true,
-  "matches": 73001,
-  "win": 45.2,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Mystic Regeneration",
-     "Monster Rounds",
-     "Suppressor",
-     "Healbane",
-     "Compress Cooldown",
-     "Mystic Vulnerability",
-     "Mystic Shot"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Djinn's Mark"
-    }
-   },
-   {
-    "title": "pick one for 4.8",
-    "optional": false,
-    "items": [
-     "Counterspell",
-     "Dispel Magic"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Toxic Bullets",
-     "Titanic Magazine",
-     "Escalating Exposure",
-     "Ricochet",
-     "Superior Cooldown",
-     "Diviner's Kevlar",
-     "Inhibitor"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "buy 1 or 2 of these to not die probably every game",
-    "optional": true,
-    "items": [
-     "Bullet Resilience",
-     "Spirit Resilience",
-     "Debuff Reducer",
-     "Indomitable"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_Late",
-    "optional": false,
-    "items": [
-     "Silencer",
-     "Spirit Rend",
-     "Spiritual Overflow",
-     "Crippling Headshot",
-     "Transcendent Cooldown",
-     "Siphon Bullets",
-     "Boundless Spirit",
-     "Leech",
-     "Mercurial Magnum",
-     "Ethereal Shift"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "random game stuff",
-    "optional": true,
-    "items": [
-     "Unstoppable",
-     "Guardian Ward",
-     "Divine Barrier",
-     "Warp Stone",
-     "Spellbreaker",
-     "Witchmail",
-     "Cheat Death",
-     "Juggernaut",
-     "Plated Armor",
-     "Armor Piercer",
-     "Metal Skin"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "SN|P3R: Djinn’s Devastation v2",
   "id": 401649,
   "updated": "2026-12-03",
@@ -396,59 +301,6 @@
   ]
  },
  {
-  "name": "mirage",
-  "id": 959463,
-  "updated": "2026-11-04",
-  "outdated": true,
-  "matches": 33129,
-  "win": 46.0,
-  "groups": [
-   {
-    "title": "1",
-    "optional": false,
-    "items": [
-     "Mystic Regeneration",
-     "Healbane",
-     "Suppressor",
-     "Mystic Vulnerability",
-     "Extra Spirit",
-     "Dispel Magic",
-     "Titanic Magazine"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "2",
-    "optional": false,
-    "items": [
-     "Toxic Bullets",
-     "Spirit Shredder",
-     "Escalating Exposure",
-     "Ricochet",
-     "Superior Cooldown",
-     "Diviner's Kevlar",
-     "Spirit Rend"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "3",
-    "optional": false,
-    "items": [
-     "Transcendent Cooldown",
-     "Improved Spirit",
-     "Boundless Spirit",
-     "Inhibitor",
-     "Radiant Regeneration",
-     "Spiritual Overflow",
-     "Rebuttal",
-     "Burst Fire"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "THE DJINN CARRY [NEW PATCH] - deadlocked.gg",
   "id": 722340,
   "updated": "2026-12-23",
@@ -536,6 +388,154 @@
      "Indomitable",
      "Spellbreaker",
      "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttvcrayon_fps spirit mirage",
+  "id": 513534,
+  "updated": "2026-11-20",
+  "outdated": true,
+  "matches": 73001,
+  "win": 45.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Monster Rounds",
+     "Suppressor",
+     "Healbane",
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Mystic Shot"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "pick one for 4.8",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Escalating Exposure",
+     "Ricochet",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "buy 1 or 2 of these to not die probably every game",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Debuff Reducer",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Spirit Rend",
+     "Spiritual Overflow",
+     "Crippling Headshot",
+     "Transcendent Cooldown",
+     "Siphon Bullets",
+     "Boundless Spirit",
+     "Leech",
+     "Mercurial Magnum",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "random game stuff",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Guardian Ward",
+     "Divine Barrier",
+     "Warp Stone",
+     "Spellbreaker",
+     "Witchmail",
+     "Cheat Death",
+     "Juggernaut",
+     "Plated Armor",
+     "Armor Piercer",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "mirage",
+  "id": 959463,
+  "updated": "2026-11-04",
+  "outdated": true,
+  "matches": 33129,
+  "win": 46.0,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Healbane",
+     "Suppressor",
+     "Mystic Vulnerability",
+     "Extra Spirit",
+     "Dispel Magic",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Spirit Shredder",
+     "Escalating Exposure",
+     "Ricochet",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Inhibitor",
+     "Radiant Regeneration",
+     "Spiritual Overflow",
+     "Rebuttal",
+     "Burst Fire"
     ],
     "imbue": {}
    }

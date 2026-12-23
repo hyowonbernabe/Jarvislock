@@ -373,67 +373,6 @@
   ]
  },
  {
-  "name": "ABL SPIRIT TALON (twitch ablkz)",
-  "id": 949996,
-  "updated": "2026-11-09",
-  "outdated": true,
-  "matches": 56873,
-  "win": 47.0,
-  "groups": [
-   {
-    "title": "#Citadel_HeroBuilds_EarlyGame",
-    "optional": false,
-    "items": [
-     "Mystic Burst",
-     "Rusted Barrel",
-     "Extra Charge",
-     "Long Range",
-     "High-Velocity Rounds",
-     "Sharpshooter",
-     "Rapid Rounds",
-     "Swift Striker",
-     "Battle Vest",
-     "Extra Stamina",
-     "Stamina Mastery"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "can rush tank buster",
-    "optional": false,
-    "items": [
-     "Rapid Recharge",
-     "Recharging Rush",
-     "Extra Spirit",
-     "Improved Spirit",
-     "Boundless Spirit",
-     "Tankbuster",
-     "Superior Cooldown",
-     "Spirit Burn",
-     "Mystic Shot",
-     "Mystic Reverb"
-    ],
-    "imbue": {
-     "Mystic Reverb": "Charged Shot"
-    }
-   },
-   {
-    "title": "",
-    "optional": true,
-    "items": [
-     "Indomitable",
-     "Diviner's Kevlar",
-     "Crippling Headshot",
-     "Spirit Rend",
-     "Ethereal Shift",
-     "Scourge",
-     "Transcendent Cooldown"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "salty's spirit talon 12/10",
   "id": 126856,
   "updated": "2026-12-10",
@@ -614,6 +553,67 @@
      "Surge of Power": "Charged Shot",
      "Mercurial Magnum": "Charged Shot"
     }
+   }
+  ]
+ },
+ {
+  "name": "ABL SPIRIT TALON (twitch ablkz)",
+  "id": 949996,
+  "updated": "2026-11-09",
+  "outdated": true,
+  "matches": 56873,
+  "win": 47.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Rusted Barrel",
+     "Extra Charge",
+     "Long Range",
+     "High-Velocity Rounds",
+     "Sharpshooter",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Battle Vest",
+     "Extra Stamina",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "can rush tank buster",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Mystic Shot",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Diviner's Kevlar",
+     "Crippling Headshot",
+     "Spirit Rend",
+     "Ethereal Shift",
+     "Scourge",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
    }
   ]
  }

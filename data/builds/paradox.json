@@ -100,121 +100,6 @@
   ]
  },
  {
-  "name": "Sniper Mommy [Fully annotated]",
-  "id": 697940,
-  "updated": "2026-11-04",
-  "outdated": true,
-  "matches": 155875,
-  "win": 46.5,
-  "groups": [
-   {
-    "title": "Core",
-    "optional": false,
-    "items": [
-     "High-Velocity Rounds",
-     "Mystic Shot",
-     "Mystic Burst",
-     "Sharpshooter",
-     "Tankbuster",
-     "Battle Vest",
-     "Fortitude",
-     "Compress Cooldown",
-     "Express Shot",
-     "Hollow Point"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Kinetic Carbine"
-    }
-   },
-   {
-    "title": "Optional",
-    "optional": true,
-    "items": [
-     "Veil Walker",
-     "Shadow Weave"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_Late",
-    "optional": false,
-    "items": [
-     "Stamina Mastery",
-     "Mystic Reverb",
-     "Glass Cannon",
-     "Spirit Burn",
-     "Crippling Headshot",
-     "Lucky Shot",
-     "Mercurial Magnum"
-    ],
-    "imbue": {
-     "Mystic Reverb": "Kinetic Carbine",
-     "Mercurial Magnum": "Kinetic Carbine"
-    }
-   },
-   {
-    "title": "Components",
-    "optional": true,
-    "items": [
-     "Extra Health",
-     "Extra Stamina",
-     "Sprint Boots",
-     "Long Range"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Survivability",
-    "optional": true,
-    "items": [
-     "Restorative Shot",
-     "Extra Regen",
-     "Rebuttal",
-     "Reactive Barrier",
-     "Warp Stone",
-     "Dispel Magic",
-     "Counterspell",
-     "Divine Barrier",
-     "Indomitable"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Last Purchases",
-    "optional": true,
-    "items": [
-     "Superior Cooldown",
-     "Transcendent Cooldown"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "Notes - Early/Mid game",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   },
-   {
-    "title": "Notes - Late Game",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   },
-   {
-    "title": "Notes - Miscellaneous",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   },
-   {
-    "title": "And Lastly",
-    "optional": false,
-    "items": [],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "Paradox - Hybrid Build [55% WR] [tracklock.gg]",
   "id": 317828,
   "updated": "2026-12-23",
@@ -463,6 +348,121 @@
      "Diviner's Kevlar",
      "Cheat Death"
     ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Sniper Mommy [Fully annotated]",
+  "id": 697940,
+  "updated": "2026-11-04",
+  "outdated": true,
+  "matches": 155875,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Mystic Shot",
+     "Mystic Burst",
+     "Sharpshooter",
+     "Tankbuster",
+     "Battle Vest",
+     "Fortitude",
+     "Compress Cooldown",
+     "Express Shot",
+     "Hollow Point"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Mystic Reverb",
+     "Glass Cannon",
+     "Spirit Burn",
+     "Crippling Headshot",
+     "Lucky Shot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Carbine",
+     "Mercurial Magnum": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Components",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Extra Stamina",
+     "Sprint Boots",
+     "Long Range"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Survivability",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen",
+     "Rebuttal",
+     "Reactive Barrier",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Divine Barrier",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Last Purchases",
+    "optional": true,
+    "items": [
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Early/Mid game",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Late Game",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Miscellaneous",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "And Lastly",
+    "optional": false,
+    "items": [],
     "imbue": {}
    }
   ]

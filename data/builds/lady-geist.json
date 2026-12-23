@@ -191,90 +191,6 @@
   ]
  },
  {
-  "name": "ttvcrayon_fps x lightbringer nuclear bomb geist",
-  "id": 972411,
-  "updated": "2026-11-17",
-  "outdated": true,
-  "matches": 88929,
-  "win": 55.4,
-  "groups": [
-   {
-    "title": "/build",
-    "optional": false,
-    "items": [
-     "Monster Rounds",
-     "Extra Regen",
-     "Mystic Burst",
-     "Mystic Expansion",
-     "Arcane Surge",
-     "Mystic Vulnerability",
-     "Enchanter's Emblem",
-     "Spirit Lifesteal",
-     "Healbane",
-     "Compress Cooldown",
-     "Tankbuster"
-    ],
-    "imbue": {
-     "Mystic Expansion": "Essence Bomb",
-     "Compress Cooldown": "Essence Bomb"
-    }
-   },
-   {
-    "title": "instead of healbane",
-    "optional": false,
-    "items": [
-     "Restorative Locket"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "#Citadel_HeroBuilds_MidGame",
-    "optional": false,
-    "items": [
-     "Mystic Reverb",
-     "Warp Stone",
-     "Spirit Burn",
-     "Greater Expansion",
-     "Boundless Spirit",
-     "Superior Cooldown",
-     "Refresher",
-     "Escalating Exposure",
-     "Transcendent Cooldown",
-     "Ethereal Shift",
-     "Infuser"
-    ],
-    "imbue": {
-     "Mystic Reverb": "Essence Bomb"
-    }
-   },
-   {
-    "title": "",
-    "optional": true,
-    "items": [
-     "Diviner's Kevlar",
-     "Cheat Death",
-     "Counterspell",
-     "Dispel Magic",
-     "Spirit Resilience",
-     "Vortex Web",
-     "Superior Duration",
-     "Slowing Hex",
-     "Plated Armor",
-     "Spellbreaker"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "if need",
-    "optional": true,
-    "items": [
-     "Suppressor"
-    ],
-    "imbue": {}
-   }
-  ]
- },
- {
   "name": "MEGA BOMB CARRY - deadlocked.gg",
   "id": 722321,
   "updated": "2026-12-23",
@@ -538,6 +454,90 @@
      "Unstoppable",
      "Indomitable",
      "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttvcrayon_fps x lightbringer nuclear bomb geist",
+  "id": 972411,
+  "updated": "2026-11-17",
+  "outdated": true,
+  "matches": 88929,
+  "win": 55.4,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Mystic Vulnerability",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Compress Cooldown",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb",
+     "Compress Cooldown": "Essence Bomb"
+    }
+   },
+   {
+    "title": "instead of healbane",
+    "optional": false,
+    "items": [
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Warp Stone",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Refresher",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Infuser"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Essence Bomb"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Cheat Death",
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Vortex Web",
+     "Superior Duration",
+     "Slowing Hex",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Suppressor"
     ],
     "imbue": {}
    }

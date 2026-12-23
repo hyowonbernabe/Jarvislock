@@ -201,6 +201,87 @@
   ]
  },
  {
+  "name": "cosmetical",
+  "id": 745642,
+  "updated": "2026-12-14",
+  "outdated": false,
+  "matches": 40168,
+  "win": 43.2,
+  "groups": [
+   {
+    "title": "main build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Close Quarters",
+     "Battle Vest",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Warp Stone",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Majestic Leap",
+     "Spirit Burn",
+     "Mystic Expansion",
+     "Duration Extender",
+     "Superior Duration",
+     "Greater Expansion",
+     "Ethereal Shift",
+     "Transcendent Cooldown",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flying Cloak",
+     "Mystic Expansion": "Barrage",
+     "Duration Extender": "Flying Cloak"
+    }
+   },
+   {
+    "title": "t4 options",
+    "optional": true,
+    "items": [
+     "Boundless Spirit",
+     "Cheat Death",
+     "Spiritual Overflow",
+     "Divine Barrier",
+     "Diviner's Kevlar",
+     "Unstoppable",
+     "Indomitable",
+     "Refresher",
+     "Vortex Web",
+     "Crippling Headshot",
+     "Spellslinger",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "options",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Spirit Lifesteal",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Metal Skin",
+     "Counterspell",
+     "Grit",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
   "name": "eid o pocket",
   "id": 768157,
   "updated": "2026-08-16",
@@ -451,87 +532,6 @@
      "Mystic Expansion": "Barrage",
      "Compress Cooldown": "Barrage"
     }
-   }
-  ]
- },
- {
-  "name": "cosmetical",
-  "id": 745642,
-  "updated": "2026-12-14",
-  "outdated": false,
-  "matches": 40168,
-  "win": 43.2,
-  "groups": [
-   {
-    "title": "main build",
-    "optional": false,
-    "items": [
-     "Restorative Shot",
-     "Mystic Burst",
-     "Close Quarters",
-     "Battle Vest",
-     "Monster Rounds",
-     "Cultist Sacrifice",
-     "Rapid Rounds",
-     "Swift Striker",
-     "Warp Stone",
-     "Compress Cooldown",
-     "Superior Cooldown",
-     "Tankbuster",
-     "Majestic Leap",
-     "Spirit Burn",
-     "Mystic Expansion",
-     "Duration Extender",
-     "Superior Duration",
-     "Greater Expansion",
-     "Ethereal Shift",
-     "Transcendent Cooldown",
-     "Arctic Blast"
-    ],
-    "imbue": {
-     "Compress Cooldown": "Flying Cloak",
-     "Mystic Expansion": "Barrage",
-     "Duration Extender": "Flying Cloak"
-    }
-   },
-   {
-    "title": "t4 options",
-    "optional": true,
-    "items": [
-     "Boundless Spirit",
-     "Cheat Death",
-     "Spiritual Overflow",
-     "Divine Barrier",
-     "Diviner's Kevlar",
-     "Unstoppable",
-     "Indomitable",
-     "Refresher",
-     "Vortex Web",
-     "Crippling Headshot",
-     "Spellslinger",
-     "Lucky Shot"
-    ],
-    "imbue": {}
-   },
-   {
-    "title": "options",
-    "optional": true,
-    "items": [
-     "Dispel Magic",
-     "Reactive Barrier",
-     "Debuff Reducer",
-     "Enchanter's Emblem",
-     "Spirit Shielding",
-     "Weapon Shielding",
-     "Spirit Lifesteal",
-     "Extra Spirit",
-     "Improved Spirit",
-     "Metal Skin",
-     "Counterspell",
-     "Grit",
-     "Rebuttal"
-    ],
-    "imbue": {}
    }
   ]
  }
