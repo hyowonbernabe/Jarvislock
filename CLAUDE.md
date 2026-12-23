@@ -35,7 +35,7 @@ Read as little as answers the question, in this order, and stop when you have it
 |---|---|
 | This player | `knowledge/me/profile.md`, if it exists, before the first answer of a match. Their build and playstyle decide between options that are close, and rule out advice written for another style of the same hero |
 | My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then `builds.md`, then the enemy's block in `matchups.md` |
-| My hero: any other | `knowledge/heroes/others/<hero>.md` |
+| My hero: any other | `knowledge/heroes/others/<hero>.md`, then what is in their builds in `data/builds/<hero>.json` |
 | Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
 | The whole build from start to end, when am I strong | `best-build.md` in the hero's folder |
 | Both teams are known | The `## Quick` block of every hero in the match, one time |

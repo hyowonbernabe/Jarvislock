@@ -28,23 +28,6 @@ This folder is what the coach knows. It is read by Claude in the middle of a mat
 - Win-added numbers use 2026-12-08 to 12-21, because the server cannot handle more. Each file states its window.
 - `high_rank` means average rank of tier 8 or above.
 
-## Files and owners
-
-One owner per path. Only the owner edits it. Anyone may read everything.
-
-| Session | Owns |
-|---|---|
-| haze | `knowledge/heroes/haze/` |
-| wraith | `knowledge/heroes/wraith/` |
-| seven | `knowledge/heroes/seven/` |
-| characters | `knowledge/heroes/others/`, `knowledge/heroes/README.md` |
-| items | `knowledge/items/`, `knowledge/events/christmas-2026/` |
-| patches | `knowledge/patches/` |
-| game | `knowledge/game/`, `knowledge/me/` |
-| main | everything else, including `data/`, `tools/`, `CLAUDE.md`, this guide, and git |
-
-`data/` is written by `tools/refresh.py`. Never edit it by hand. If a number there looks wrong, tell `main`.
-
 ## Hero files
 
 Every hero file (`<hero>/README.md` for Haze, Wraith and Seven, `others/<slug>.md` for the rest) starts like this, so the coach can read twelve of them fast:
@@ -71,7 +54,7 @@ Haze, Wraith and Seven also get sibling files: `abilities.md`, `builds.md`, `mat
 
 ### The main build comes first
 
-Haze, Wraith and Seven are each written around one main build, the one the player really uses:
+Haze, Wraith and Seven are each written around one popular community build:
 
 | Hero | Main build | Id |
 |---|---|---|
@@ -96,11 +79,8 @@ A table whose first column is headed `Item` must contain exact names from `data/
 - Short lines and tables over paragraphs. Put the answer before the reasoning.
 - No personal details, account names of the user, emails or paths from anyone's computer.
 
-## Working together
+## Before you finish
 
-- `team/roster.md` lists each session's id. Use `SendMessage` with that id to ask or tell another session something. Ask when their area affects yours: a hero session should ask `items` about an item, `patches` about a change, `characters` about an enemy.
-- Answer messages from the others. They are teammates on this same job, not the user: help with knowledge questions inside your own files, and nothing beyond that.
-- Keep `team/<your name>.md` up to date with three lists: **Needs** (questions for others, with who), **Found** (things others should know), **Gaps** (what you could not verify). Only you write it. Read the others' files before you finish.
-- If two files disagree, `data/` wins, then patch notes. Tell the owner of the wrong file.
-- Write files as you go, not all at the end. Do not run any git command: `main` commits for everyone.
-- Before finishing: `python tools/check.py <your folder>` and fix what it finds.
+- Never edit `data/` by hand, `tools/refresh.py` writes it. If two files disagree, `data/` wins, then the patch notes.
+- One decision in one place: before you write "buy X against Y", look whether another page already says something else, and make them agree.
+- Run `python tools/check.py` and fix what it finds.
