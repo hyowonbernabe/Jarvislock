@@ -4,14 +4,15 @@ The one build to follow when nothing special is going on, with every place where
 
 ## Quick
 
-- **In one breath:** Win lane with cheap items, get all three colours to 4,800 by about 14,400 souls, buy Silencer first and Crippling Headshot second, then one defensive answer, then damage that fits the game.
+- **In one breath:** Win lane with cheap items, get all three colours to 4,800 by about 14,400 souls, buy Silencer as the first big item, then one answer to whatever kills you, then Mercurial Magnum or Crippling Headshot, whichever fits your hands.
 - **First three buys:** Extra Spirit, Rapid Rounds, Swift Striker.
 - **Early, to 6,400 souls, about minute 9:** then Extra Health, Enchanter's Emblem (Battle Vest if guns are hurting you), Bullet Resist Shredder.
 - **Mid, to 20,800 souls, about minute 22:** Burst Fire, Surge of Power on Sleep Dagger, Fortitude, Silencer.
-- **Mid-late, to 30,400 souls, about minute 28:** Weakening Headshot, Crippling Headshot, Spirit Resilience.
-- **Late, after 30,400 souls:** Mercurial Magnum in place of Enchanter's Emblem, Siphon Bullets, Healing Tempo.
+- **Mid-late, to 30,400 souls, about minute 28:** Spirit Resilience (or the answer to what kills you), Quicksilver Reload, Mercurial Magnum on Sleep Dagger.
+- **Late, after 30,400 souls:** Crippling Headshot, Frenzy, Siphon Bullets.
+- **You hit heads better than daggers:** Crippling Headshot before Mercurial Magnum. The two are level.
 - **Points:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then Sleep Dagger to the end.
-- **Weak:** the first 9 minutes, and any fight you start in the open. **First spike:** Burst Fire at 9,600. **Real spike:** Silencer at 20,800. **Peak:** three big items, about 36,000 to 45,000 souls, minute 32 to 40.
+- **Weak:** the first 9 minutes, and any fight you start in the open. **First spike:** Burst Fire at 9,600. **Real spike:** Silencer at 20,800. **Peak:** three big items, about 37,000 to 48,000 souls, minute 32 to 40.
 - **Start farming:** from minute 8, when your wave is pushed in. **Start hunting:** with Burst Fire and Smoke. **Start grouping:** when Silencer is in.
 - **21,000 souls:** that is not where mid game starts, it is where it ends. Mid game starts at about 6,400.
 - **Do not buy:** Active Reload, Kinetic Dash. Do not buy Ricochet first.
@@ -19,7 +20,7 @@ The one build to follow when nothing special is going on, with every place where
 
 ## The whole build in one line
 
-`Extra Spirit > Rapid Rounds > Swift Striker > Extra Health > Enchanter's Emblem > Bullet Resist Shredder > Burst Fire > Surge of Power > Fortitude > Silencer > Weakening Headshot > Crippling Headshot > Spirit Resilience > Mercurial Magnum > Siphon Bullets > Healing Tempo`
+`Extra Spirit > Rapid Rounds > Swift Striker > Extra Health > Enchanter's Emblem > Bullet Resist Shredder > Burst Fire > Surge of Power > Fortitude > Silencer > Spirit Resilience > Quicksilver Reload > Mercurial Magnum > Crippling Headshot > Frenzy > Siphon Bullets`
 
 ## Stages
 
@@ -27,14 +28,14 @@ The one build to follow when nothing special is going on, with every place where
 |---|---|---|---|---|---|---|
 | Early | 0 to 6,400 | 0 to 9 | Swift Striker, Extra Health, Extra Spirit, Enchanter's Emblem, Bullet Resist Shredder | 5 of 9 | every soul in lane, no deaths | the Shredder is bought and your lane tower is down, or you no longer gain anything by standing there |
 | Mid | 6,400 to 20,800 | 9 to 22 | Burst Fire, Surge of Power, Fortitude, Silencer on top | 7 of 9 | get rich, pick off people who are alone, help take Walkers | Silencer is in. Orange, green and purple are all at 4,800 or more |
-| Mid-late | 20,800 to 30,400 | 22 to 28 | Crippling Headshot and Spirit Resilience on top | 9 of 9 | win the fights that decide Walkers, the Rift and Shrines | all nine slots are full and the next buy means selling something |
-| Late | 30,400 and up | 28 to the end | Mercurial Magnum, Siphon Bullets and Healing Tempo in place of the cheap items | 9, plus 1 for every enemy Walker your team destroyed | one good fight, then the base | the game is over. Half of all games end before 36:30 |
+| Mid-late | 20,800 to 30,400 | 22 to 28 | Spirit Resilience and Mercurial Magnum on top | 9 of about 11 | win the fights that decide Walkers, the Rift and Shrines | two big items and one defensive answer are in |
+| Late | 30,400 and up | 28 to the end | Crippling Headshot, Frenzy and Siphon Bullets on top, Enchanter's Emblem sold | 9, plus 1 for every enemy Walker your team destroyed, up to 12 | one good fight, then the base | the game is over. Half of all games end before 36:30 |
 
 **Where these limits come from**
 
 - **6,400:** until about here players hardly buy anything for 3,200 or more. Only one in twenty of all 3,200 buys on Haze happens before 6,300 souls. It is also the price of the six cheap items, and a normal Haze reaches it a little after 9 minutes, just after the first Guardians fall (half of all games see one fall by 7:35).
 - **20,800:** the price of the core plus one 6,400 item. In real games a quarter of all 6,400 buys on Haze happen before 21,000 souls, half before 28,000. All three shop bonuses have made their big jump at 4,800 by then.
-- **30,400:** the souls at which this list fills nine slots. From there every buy pushes something out, so you play a different game: replacing, not adding.
+- **30,400:** two big items, one defensive answer and nine items in all. Without a single enemy Walker down you are full here and every buy pushes something out. In a normal game you have about 11 slots by then, because the first Walker falls at 14:55 and the fifth of the six at 27:50.
 - **About 21,000 souls as the start of mid game:** a build that calls its first group "early, 21k" is adding up the price of everything in the group. By then a normal game is at minute 22. For playing decisions use 6,400 as the end of early and 20,800 as the end of mid.
 
 (stats: about 2 million Haze games, 2026-12-01 to 12-21)
@@ -68,7 +69,7 @@ The one build to follow when nothing special is going on, with every place where
 - **Why now:** Around 3 to 4 minutes the first real trades start. This is what makes one full magazine hurt.
 - **Skip when:** You are being killed in lane. Then Extra Health and the green item come first, and this right after.
 - **Instead:** Nothing at this price does the same.
-- **Sell it:** Late, for Healing Tempo (step 16), or when you are full and need the slot for a 6,400 item. You have Burst Fire by then.
+- **Sell it:** Only when your slots are full and the lane item is already gone. You have Burst Fire by then.
 
 #### 4. Extra Health
 - **Facts:** 800 souls, total 3,200 at about minute 5, green, 3 slots used. Green now 800: +9% base health. Grows into Fortitude or Colossus.
@@ -82,20 +83,20 @@ The one build to follow when nothing special is going on, with every place where
 #### 5. Enchanter's Emblem
 - **Facts:** 1,600 souls, total 4,800 at about minute 7, green, 4 slots used. Green now 2,400: +15% base health. Does not grow into anything.
 - **What:** 18% spirit resist and health regeneration, always. Above 65% health also 15 spirit and 5% shorter cooldowns, so a stronger dagger and more bullets.
-- **Why here:** The best 1,600 item a Haze can buy in lane: 4.7 points better than Active Reload at the same souls, 6.6 in high rank, and 2.2 better than Battle Vest over all games.
+- **Why here:** The best first 1,600 item a Haze can buy after Swift Striker: 4.7 points better than Active Reload, 2.4 better than Battle Vest and 2.1 better than the Shredder at the same souls.
 - **Why now:** Before 10 minutes it is excellent, after 20 it is average. It is also the 1,600 green that brings green to 4,800 once Fortitude is in.
-- **Skip when:** Both people in your lane hurt you mainly with their guns.
+- **Skip when:** Both people in your lane hurt you mainly with their guns. Nobody hurts you at all? It is still the better first 1,600 item, and the Shredder the better second one.
 - **Instead:** Battle Vest: 18% bullet resist, and above 65% health 22% weapon damage and 7% fire rate. In a lane that hurts, buy both and take the Shredder one step later.
-- **Sell it:** At step 14, when the nine slots are full. By then Spirit Resilience does its job.
+- **Sell it:** At step 16, or earlier if your slots are full. By then Spirit Resilience does its job.
 
 #### 6. Bullet Resist Shredder
 - **Facts:** 1,600 souls, total 6,400 at about minute 9, purple, 5 slots used. Purple now 2,400: +15 spirit power. Does not grow into anything.
 - **What:** Your spirit damage takes 10% bullet resist off the target for 8 seconds. Also 9% weapon damage and 9% bullet resist for you. The dagger and the Fixation burst both switch it on.
 - **Why here:** The strongest 1,600 item in the whole build. Between 5 and 16 minutes it beats every other one at the same souls: Active Reload by 4.7 points, Kinetic Dash by 5.8, Titanic Magazine by 3.3, Slowing Hex by 2.5, Battle Vest by 2.2.
-- **Why now:** Most players buy it at 16 minutes. That is seven minutes too late. It helps your whole team, and it is the last cheap step before the 3,200 items.
+- **Why now:** As second 1,600 item it beats Emblem by 2.0 and Battle Vest by 3.7. Most players buy it at 16 minutes. That is seven minutes too late. It helps your whole team, and it is the last cheap step before the 3,200 items.
 - **Skip when:** Never. Delay it by one item if you still die in lane.
 - **Instead:** Nothing.
-- **Sell it:** Not before the very end. It keeps purple at 4,800 together with Surge of Power.
+- **Sell it:** Late. Until Mercurial Magnum is in, it keeps purple at 4,800. After that you keep it for the 10% cut.
 
 ### Mid
 
@@ -110,7 +111,7 @@ The one build to follow when nothing special is going on, with every place where
 
 #### 8. Surge of Power
 - **Facts:** 2,400 souls more (full price 3,200, uses up Extra Spirit), total 12,000 at about minute 15, purple, 6 slots used. Purple now 4,800: +38 spirit power. Does not grow into anything.
-- **What:** Put it on Sleep Dagger: 28 more spirit for the dagger, about 62 more damage each. After every dagger 20% fire rate, more speed and no slowdown while shooting for 8 seconds.
+- **What:** Put it on Sleep Dagger: 28 more spirit for the dagger, about 62 more damage each. After a dagger 20% fire rate, more speed and no slowdown while shooting for 8 seconds, once every 14 seconds.
 - **Why here:** Purple reaches 4,800, so 38 spirit instead of 15. It turns "dagger, then shoot" into your normal way to fight.
 - **Why now:** With the dagger maxed first it is ready almost every fight. Costs only 2,400 more because you own Extra Spirit.
 - **Skip when:** You miss most daggers, or a silence keeps you from throwing them.
@@ -120,7 +121,7 @@ The one build to follow when nothing special is going on, with every place where
 #### 9. Fortitude
 - **Facts:** 2,400 souls more (full price 3,200, uses up Extra Health), total 14,400 at about minute 17, green, 6 slots used. Green now 4,800: +38% base health. Does not grow into anything.
 - **What:** 375 health, regeneration after 10 seconds without damage, and 1.5m speed while above 75% health.
-- **Why here:** Green reaches 4,800: 38% more base health instead of 12%. All three colours are done now, at about minute 17.
+- **Why here:** Green reaches 4,800: 38% more base health instead of 15%. All three colours are done now, at about minute 17.
 - **Why now:** The regeneration lets you stay on the map instead of walking home, which is worth a wave each time.
 - **Skip when:** You are clearly ahead, you hunt from smoke and nobody reaches you. Then Silencer first, this after it. One of the best Haze players does exactly that and warns that it is for experienced hunters only.
 - **Instead:** Spirit Resilience first if one spirit hero is already deciding the game.
@@ -128,72 +129,73 @@ The one build to follow when nothing special is going on, with every place where
 
 #### 10. Silencer
 - **Facts:** 6,400 souls, total 20,800 at about minute 22, orange, 7 slots used. Orange now 11,200: +74% weapon damage. Does not grow into anything.
-- **What:** Your bullets build up a silence: about a second of steady hits, then 2.5 seconds without abilities. Hit targets also deal 25% less spirit damage for 6 seconds. You get 12% spirit resist.
+- **What:** Your bullets build up a silence: about a second of steady hits, then 2.5 seconds without abilities. After that the same target cannot be silenced for 10 seconds. Hit targets also deal 25% less spirit damage for 6 seconds. You get 12% spirit resist.
 - **Why here:** The best first big item. At the same souls and minute it beats Ricochet by 2 to 3 points, Lucky Shot by 1, Crippling Headshot by 2, Inhibitor by 4 to 5. In high rank the same, only Lucky Shot is a tie there before 24 minutes.
 - **Why now:** It is worth more before 20 minutes than after. It also makes an early Silence Wave unnecessary.
-- **Skip when:** Nobody on their team casts anything that matters. That is rare.
+- **Skip when:** Nobody on their team casts anything that matters. That is rare. Before about 20 minutes Spiritual Overflow is as good if you shoot one target for long, after 24 minutes it is clearly worse.
 - **Instead:** Unstoppable first when one single stun or lift ends every ult you press, for example Dynamo.
 - **Sell it:** Never.
 
 ### Mid-late
 
-#### 11. Weakening Headshot
-- **Facts:** 1,600 souls, total 22,400 at about minute 23, orange, 8 slots used. Orange now 12,800: +74% weapon damage. Grows into Crippling Headshot.
-- **What:** A headshot takes 12% bullet resist off the target for 12 seconds. 60 health.
-- **Why here:** 1,600 souls for about 17% more damage from you and everyone who shoots the same target. It is the first quarter of the next item, so it is free in the long run.
-- **Why now:** You reach it one or two waves after Silencer. Already have the souls at 14,400 and a fight is starting? Buy it before Silencer, nothing is lost.
-- **Skip when:** You hit few heads. Then go to the routes after step 10.
-- **Instead:** Quicksilver Reload, if you go Mercurial Magnum as your second big item.
-- **Sell it:** Never. It turns into Crippling Headshot.
-
-#### 12. Crippling Headshot
-- **Facts:** 4,800 souls more (full price 6,400, uses up Weakening Headshot), total 27,200 at about minute 26, orange, 8 slots used. Orange now 17,600: +86% weapon damage. Does not grow into anything.
-- **What:** A headshot takes 16% bullet and 16% spirit resist off the target and cuts their healing by 40%, for 12 seconds. 125 health.
-- **Why here:** The pick that rewards aim. Haze players with the core, Silencer and this win about 1 point more than with Lucky Shot, 3 more than with Ricochet and 4 more than with Inhibitor, at the same souls. Mercurial Magnum is equal.
-- **Why now:** From 25 minutes on people carry resist items and healers. This beats both, for the whole team.
-- **Skip when:** You mostly hit bodies. One headshot is enough to switch it on, but you need one on every new target.
-- **Instead:** Mercurial Magnum if your daggers are better than your headshots. The tests call them equal.
-- **Sell it:** Never.
-
-#### 13. Spirit Resilience
-- **Facts:** 3,200 souls, total 30,400 at about minute 28, green, 9 slots used. Green now 8,000: +46% base health. Does not grow into anything.
-- **What:** 30% spirit resist, 45% while under half health, and regeneration.
-- **Why here:** This is the slot for one defensive answer, and spirit is the most common thing that kills a Haze at this time. It is the only defensive item that tests well at every stage of the game (about +1 all ranks, +1.5 high rank).
-- **Why now:** After two big damage items your death is worth a lot to them. One answer now is worth more than a third gun item.
-- **Skip when:** You die to guns or to being held. Then take the branch after step 12.
-- **Instead:** Inhibitor against guns, Unstoppable against stuns, Indomitable against hooks and holds, Spellbreaker against one huge spirit hit.
+#### 11. Spirit Resilience
+- **Facts:** 3,200 souls, total 24,000 at about minute 24, green, 8 slots used. Green now 8,000: +46% base health. Does not grow into anything.
+- **What:** 30% spirit resist, 15% more while under half health, and regeneration.
+- **Why here:** This is the slot for one answer to whatever killed you the last two times. Spirit is the most common thing. Against other buys in the same spot it does well at every stage (about +1 all ranks, +1.5 high rank). At the same souls it is only average, 1.5 behind Fortitude, so its place here is a judgment.
+- **Why now:** With Silencer in you are the one they look for. One 3,200 item now is worth more than the first half of the next damage item, because your death pays them more than anyone's.
+- **Skip when:** Nothing has killed you twice. Then it can wait until after step 13.
+- **Instead:** Inhibitor against guns, Unstoppable against stuns, Indomitable against hooks and holds, Spellbreaker against one huge spirit hit. If the same thing already killed you twice before 20,800 souls, buy the answer before Silencer.
 - **Sell it:** Only if their spirit heroes stop mattering.
+
+#### 12. Quicksilver Reload
+- **Facts:** 1,600 souls, total 25,600 at about minute 25, purple, 9 slots used. Purple now 6,400: +45 spirit power. Grows into Mercurial Magnum.
+- **What:** Put it on Sleep Dagger. Every 18 seconds a dagger hits harder, refills the magazine and gives 10% fire rate for 12 seconds.
+- **Why here:** Only as the first quarter of the next item. Alone and early it is one of the weaker 1,600 items on Haze (-1.4 before 20 minutes, about +0.4 after).
+- **Why now:** You get something for 1,600 souls while you save the other 4,800.
+- **Skip when:** You can pay for Mercurial Magnum in one go.
+- **Instead:** Weakening Headshot, if you go for Crippling Headshot first.
+- **Sell it:** Never. It turns into Mercurial Magnum.
+
+#### 13. Mercurial Magnum
+- **Facts:** 4,800 souls more (full price 6,400, uses up Quicksilver Reload), total 30,400 at about minute 28, purple, 9 slots used. Purple now 11,200: +59 spirit power. Does not grow into anything.
+- **What:** On Sleep Dagger. A dagger refills the whole magazine, gives 22% fire rate for 12 seconds and adds spirit damage to every bullet until your next reload. 20% more ammo.
+- **Why here:** With the dagger maxed it is up nearly every fight, it needs no headshots, and its spirit damage still hurts people behind Metal Skin. Bought in the same minutes at the same souls it is 1.3 points ahead of Crippling Headshot for all Haze players and 6.3 in high rank. Among players who own the core and Silencer the two are level.
+- **Why now:** From 25 minutes on fights are long enough to need a second magazine.
+- **Skip when:** They silence you before you can throw, or more than half of your daggers miss.
+- **Instead:** Crippling Headshot. Siphon Bullets for long fights against big bodies.
+- **Sell it:** Never.
 
 ### Late
 
-#### 14. Mercurial Magnum
-- **Facts:** 6,400 souls, total 36,000 at about minute 32, purple, 9 slots used. Purple now 11,200: +59 spirit power. Does not grow into anything.
+#### 14. Crippling Headshot
+- **Facts:** 6,400 souls, total 36,800 at about minute 32, orange, 10 slots used. Orange now 17,600: +86% weapon damage. Does not grow into anything.
+- **What:** A headshot takes 16% bullet and 16% spirit resist off the target and cuts their healing by 40%, for 12 seconds. 125 health.
+- **Why here:** The pick that rewards aim: about a fifth more damage against soft targets, up to a third against heavy armour, and your whole team profits. Players with the core, Silencer and this win about 1 point more than with Lucky Shot, 3 more than with Ricochet and 4 more than with Inhibitor, at the same souls.
+- **Why now:** Late enemies carry resist items and healers. This beats both. It is also better after 30 minutes than before. The tests do not all agree: over all Haze players Lucky Shot is 1.6 ahead, on the main build it is level, and Lucky Shot does worse than usual there.
+- **Skip when:** You mostly hit bodies. One headshot is enough to switch it on, but you need one on every new target.
+- **Instead:** Frenzy, or Lucky Shot if you want plain damage.
+- **Sell it:** Never.
+
+#### 15. Frenzy
+- **Facts:** 6,400 souls, total 43,200 at about minute 37, orange, 11 slots used. Orange now 24,000: +100% weapon damage. Does not grow into anything.
+- **What:** 160 health, 15% fire rate, 10% healing from bullets. Under half health another 40% fire rate, 4m of speed and shorter slows and holds for 10 seconds.
+- **Why here:** The best late item that works alone: +1.6 against other buys in the same spot, proven. Half of all games end before you can afford one more item after this, so it must not need a partner.
+- **Why now:** Needs the eleventh slot, so two enemy Walkers have to be down. Fewer? Sell Enchanter's Emblem now.
+- **Skip when:** You are killed from full health in one go. Then it never switches on.
+- **Instead:** Lucky Shot for plain damage, Armor Piercer against stacked armour.
+- **Sell it:** Never.
+
+#### 16. Siphon Bullets
+- **Facts:** 6,400 souls, total 48,800 at about minute 40, green, 11 slots used. Green now 12,800: +50% base health. Does not grow into anything.
 - **Sells:** Enchanter's Emblem
-- **What:** Put it on Sleep Dagger. A dagger refills the whole magazine, gives 22% fire rate for 12 seconds and adds spirit damage to every bullet. 20% more ammo.
-- **Why here:** For owners of Silencer and Crippling Headshot it does 2 points better than Lucky Shot and 4 better than Ricochet at the same souls. With the dagger maxed it is up nearly every fight, and its spirit damage still hurts people behind Metal Skin.
-- **Why now:** Slots are full. Emblem stopped being good about 10 minutes ago, so it goes first and pays back 800.
-- **Skip when:** They silence you before you can throw, or you miss daggers.
-- **Instead:** Frenzy if you win fights at low health. See the routes after step 13.
+- **What:** Every 1.2 seconds a bullet steals 2.5% of the target's max health for 17 seconds. 15% weapon damage, 10% bullet resist. Kills make it stronger for the rest of the game, every death takes two stacks away.
+- **Why here:** Late enemies have 2,500 health and more, so each theft is big, and it makes a fragile hero hard to finish.
+- **Why now:** The game is long now, and it is the first half of the pair with Healing Tempo. Emblem stopped being good 20 minutes ago.
+- **Skip when:** They are all fragile and fights are over in three seconds.
+- **Instead:** Ricochet if they always stand together.
 - **Sell it:** Never.
 
-#### 15. Siphon Bullets
-- **Facts:** 6,400 souls, total 42,400 at about minute 36, green, 10 slots used. Green now 12,800: +50% base health. Does not grow into anything.
-- **What:** Every 1.2 seconds a bullet steals 2.5% of the target's max health for 17 seconds. 15% weapon damage, 10% bullet resist. Kills make it stronger for the rest of the game.
-- **Why here:** Late enemies have 2,500 health and more, so each theft is big, and it makes a fragile hero hard to finish. It is also what switches on the next item.
-- **Why now:** Needs the tenth slot, so one enemy Walker has to be down. By now that is normal.
-- **Skip when:** Fights are over in three seconds, or they are all fragile.
-- **Instead:** Armor Piercer against stacked armour, Ricochet if they always stand together.
-- **Sell it:** Never.
-
-#### 16. Healing Tempo
-- **Facts:** 6,400 souls, total 48,000 at about minute 40, green, 10 slots used. Green now 19,200: +54% base health. Does not grow into anything.
-- **Sells:** Swift Striker
-- **What:** Every heal gives 35% fire rate and speed for 7 seconds. The health stolen by Siphon Bullets counts as a heal, normal lifesteal does not.
-- **Why here:** The pair Siphon Bullets and Healing Tempo is the best ending in the tests: 3 points over the core with Silencer alone, at the same souls. Few people play it.
-- **Why now:** Only after Siphon Bullets. Alone it does almost nothing on Haze.
-- **Skip when:** You did not take Siphon Bullets.
-- **Instead:** Frenzy.
-- **Sell it:** The game is over before that.
+**Slots full earlier than this?** Sell in this order: Silence Wave or Slowing Hex if you bought one, then the lane item (Enchanter's Emblem or Battle Vest), then Swift Striker, then the Shredder. Selling pays back half.
 
 ## Routes
 
@@ -221,49 +223,50 @@ Both cost you time: Silence Wave does about 3 points worse than Surge of Power a
 |---|---|---|---|
 | Hunter | you have 12,000 souls before minute 13, you kill from smoke and nobody catches you | Silencer, Fortitude | step 11 |
 
-### What is the second big item? (after step 10)
+### What killed you the last two times? (after step 10)
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Dagger hands | your daggers land more often than your headshots, or they use Metal Skin | Quicksilver Reload, Mercurial Magnum | step 13. Crippling Headshot moves to step 14 |
-| Long fights | big health on their side: Abrams, Mo & Krill, Kelvin, Rat King, Viscous | Siphon Bullets, Healing Tempo | step 13 |
-| They stand together | three or more within 13m of each other in most fights, and you own a bullet effect already | Ricochet | step 13. It is 3 points worse than Crippling Headshot on average, so it needs this reason |
-| One stun ends every ult | Dynamo, Lash, Bebop, Danny, Mo & Krill, Holliday | Unstoppable | step 11 |
+| Guns | one or two gun carries kill you: they deal 30% less and heal 40% less while you shoot them. Not against Victor | Inhibitor | step 12 |
+| Being held | a stun or lift ends every ult you press: Dynamo, Lash, Bebop, Mo & Krill. If that is already so at 14,400 souls, buy it before Silencer | Unstoppable | step 12 |
+| Being caught | hooks, sleeps and holds when you are alone. Does nothing against Dynamo's or Apollo's ult | Indomitable | step 12 |
+| One huge hit | Lady Geist, Pocket, Vindicta | Spellbreaker | step 12 |
 
-### What kills you now? (after step 12)
+These cost 6,400 instead of 3,200, so Mercurial Magnum comes about two minutes later.
 
-| Branch | Take it when | Buy, in order | Joins again |
-|---|---|---|---|
-| Guns | one or two gun carries kill you: they deal 30% less and heal 40% less while you shoot them | Inhibitor | step 14 |
-| Being held | a stun or lift ends the ult, and you want to go in | Unstoppable | step 14 |
-| Being caught | hooks, sleeps and holds when you are alone | Indomitable | step 14 |
-| One huge hit | Lady Geist, Pocket, Vindicta | Spellbreaker | step 14 |
-
-### How do you finish? (after step 13)
+### What is the second big item? (after step 11)
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Brawler | you often win with a third of your health left | sell Enchanter's Emblem, Frenzy | step 15 |
-| They stacked armour | two or more own bullet armour items | sell Enchanter's Emblem, Armor Piercer | step 15 |
-| Far ahead | you are the richest player on the map and they cannot reach you | sell Enchanter's Emblem, Glass Cannon | step 15. Each death takes stacks away |
+| Headshots | you hit heads better than you hit daggers, or they live from healing | Weakening Headshot, Crippling Headshot | step 14, which is then Mercurial Magnum |
+| Long fights | big health on their side: Abrams, Mo & Krill, Kelvin, Rat King, Viscous | Siphon Bullets, Healing Tempo | step 14 |
+| They stand together | three or more within 13m of each other in most fights | Ricochet | step 14. It is 3 points worse than the main line on average, so it needs this reason |
+
+### How do you finish? (after step 14)
+
+| Branch | Take it when | Buy, in order | Joins again |
+|---|---|---|---|
+| Very long game | past minute 38, big bodies on their side. The stolen health should count as a heal for Healing Tempo: 35% fire rate and speed for 7 seconds (source: Renon's build notes, not tested in a match) | Siphon Bullets, Healing Tempo | the end |
+| They stacked armour | two or more own bullet armour items. Not against Victor | Armor Piercer | step 16 |
+| Far ahead | you are the richest player on the map and they cannot reach you | Glass Cannon | step 16. Each death takes stacks away |
 
 ## Optional items
 
 | Item | Stage | Take it when | Instead of |
 |---|---|---|---|
-| Extra Regen | Early | you are poked out of lane and Extra Health is already in | nothing, it delays the Shredder by one wave. Sell first |
+| Extra Regen | Early | you are poked out of lane and Extra Health is already in | nothing, it delays the Shredder by one wave. Sell it first |
 | Rusted Barrel | Early | one strong gun hero in lane: 32% slower fire rate for them | Extra Health goes one step later. Bad after 10 minutes |
 | Reactive Barrier | Early | a hook, lasso, swap or lift gets you every time: Bebop, Holliday, Paradox, Wraith | Battle Vest. Turns into Indomitable |
-| Weakening Headshot | Mid | you hit heads and have 1,600 spare after Fortitude | nothing, you need it later anyway |
+| Weakening Headshot | Mid | you hit heads and have 1,600 spare after Fortitude. About 17% more damage for everyone who shoots the same target | nothing, it is the first quarter of Crippling Headshot |
 | Tesla Bullets | Mid | they stand together early, or somebody lives behind Metal Skin | Fortitude goes one step later. Equal to Fortitude overall, a little better in high rank |
 | Hollow Point | Mid | you are ahead and shoot from 20m with high health | Fortitude goes one step later |
 | Dispel Magic | Mid | burns, bleeds, marks: Infernus, Shiv, Violet, Mirage. Smoke T3 does the same for free later | nothing in the core, it delays Silencer by one wave or two |
-| Toxic Bullets | Mid-late | one huge healer and you do not hit heads. Best against Victor | Weakening Headshot |
-| Cheat Death | Late | you die first in every fight. Not against Victor | Siphon Bullets |
-| Juggernaut | Late | two or more guns on you | Healing Tempo |
-| Cursed Relic | Late | one fed carry decides everything, or Metal Skin is up every fight. Weak on average | Healing Tempo |
-| Lucky Shot | Late | you want simple damage and have all of the above | Healing Tempo |
-| Ricochet | Late | they fight as five in narrow streets | Healing Tempo |
+| Toxic Bullets | Mid-late | one huge healer and you do not hit heads. The cheap answer to Victor | Quicksilver Reload goes one step later |
+| Cheat Death | Late | you die first in every fight. Not against Victor | Frenzy |
+| Juggernaut | Late | two or more guns on you | Siphon Bullets |
+| Cursed Relic | Late | one fed carry decides everything, or Metal Skin is up every fight. Weak on average | Siphon Bullets |
+| Lucky Shot | Late | you want simple damage and have all of the above | Siphon Bullets |
+| Ricochet | Late | they fight as five in narrow streets | Siphon Bullets |
 
 ## Ability order
 
@@ -295,12 +298,12 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 | Souls | Minute | Strength | What it feels like | What to do |
 |---|---|---|---|---|
 | 0 | 0 to 9 | Weak | one full magazine hurts, then you must hide | trade in short bursts, take every trooper, do not chase |
-| 6,400 | 9 to 12 | Growing | you clear a wave in one magazine | leave lane, farm the two lanes and camps near you |
-| 9,600 | 12 to 17 | Strong | first spike: Burst Fire and orange at 4,800. One dagger is one kill on a lone hero | hunt between waves, one kill then back to farm |
+| 6,400 | 9 to 13 | Growing | you clear a wave in one magazine | leave when their Guardian in your lane is down, usually minute 10 to 13. Then farm the two lanes and camps near you |
+| 9,600 | 13 to 17 | Strong | first spike: Burst Fire and orange at 4,800. One dagger is one kill on a lone hero | hunt between waves, one kill then back to farm |
 | 14,400 | 17 to 22 | Strong | all three colours done, you are fast and hard to pin down | keep farming at full speed. 6,400 souls until the item that matters |
 | 20,800 | 22 to 32 | Strong | real spike: Silencer. You switch people off by shooting them | join every fight that has a prize |
-| 36,000 | 32 to 40 | Peak | three big items and full slots | force the fight you want: Shrines, Mid Boss, base |
-| 45,000 | 40 on | Holding | everybody has a full build now, your lead in items is gone | do not give them time. Win the next fight and end it |
+| 36,800 | 32 to 40 | Peak | three big items and full slots | force the fight you want: Shrines, Mid Boss, base |
+| 48,000 | 40 on | Holding | everybody has a full build now, your lead in items is gone | do not give them time. Win the next fight and end it |
 
 - Haze wins 50% of games that end before 25 minutes, 54% of those that end by 35, 56% of those that end between 35 and 45, and 54% after that. (stats) So your best window is 35 to 45 minutes.
 - You do not fall off, the others catch up.
@@ -332,9 +335,9 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 - **Best order of things:** wave, then small camp, then large camp, then machines and crates on the way. Skip trips across the whole map for one camp.
 - **Urn:** good for you, you are one of the fastest heroes. At 10:00 it is worth 950, at 15:00 1,300, at 20:00 1,650. Not when three enemies are missing.
 - **Stop farming and go when:** a Walker (yours or theirs) is being fought over, the Rift opens (about minute 12, then every 7 minutes or so), two of them are dead, or you just finished a big item. A new item is worth the most in the two minutes after you buy it.
-- **Stop farming for good:** at about 20,800 souls. From then on you farm only on the way to the next fight.
-- **Behind:** only your own side, catch waves under your towers, no hunting alone. Buy cheap things: Shredder, Extra Health, the green 1,600 item. The game pays the losing team more for kills and camps, so time helps you.
-- **Ahead:** take their camps after pushing, not yours. Every enemy Walker gives your whole team an item slot, and you need the tenth one at 42,400 souls.
+- **Turn it round at about 20,800 souls:** fights and buildings first, but catch every wave in between. Between minute 25 and 30 waves, camps and crates still bring 61% of all souls, kills and assists only 26%. (stats, all heroes)
+- **Behind:** only your own side, catch waves under your towers, no hunting alone. Buy cheap things: Shredder, Extra Health, the green 1,600 item. The game pays the losing team more for kills and camps, so a pick is worth more to you than to them.
+- **Ahead:** take their camps after pushing, not yours. Every enemy Walker gives your whole team an item slot, and you need the eleventh one at 43,200 souls.
 
 ## Game plan
 
@@ -359,9 +362,9 @@ Points: `Fixation, Fixation T1, Sleep Dagger, Smoke Bomb, Fixation T2, Sleep Dag
 
 ### Late: minute 28 to the end
 - Never walk past your own half alone while their picks are alive (Bebop, Mo & Krill, Holliday, Drifter, Paradox, Wraith).
-- **Closing a won game:** kill one person from the dark, then go straight for the base or Mid Boss while it is five against six. Do not chase a second kill.
+- **Closing a won game:** kill one person from the dark, then take the nearest building and leave. Mid Boss when two are dead for 30 seconds or more, the base when three are dead. Do not chase.
 - **Coming back:** stay on your half, defend Walkers with a wave dead, and look for one pick on their richest player. Down 10% at 20 minutes still wins about one game in four.
-- Save souls for a buyback only if you have your full build. (judgment)
+- The team that is richer wins more often until about minute 40. Do not wait for time to help you, take the pick when it is there.
 
 ## Heroes that counter you
 
@@ -369,22 +372,22 @@ Points against expected are in brackets: how much worse Haze does than both hero
 
 | Enemy | Why it hurts | What to buy, and when | How to play it |
 |---|---|---|---|
-| Vyper (-1.5) | out-damages you up close, slides past your aim, Petrify stops the ult | Battle Vest at step 5, Inhibitor at step 13. Skip Unstoppable | fight past 20m, go in while she reloads, ult only after Petrify |
-| Venator (-1.2) | strong close gun, traps hold and show you, the ult kills fragile heroes | Battle Vest at step 5, Inhibitor at step 13. Metal Skin only if a fed one ults you every fight | never near a wall, watch the floor in smoke, walk away from the ult |
-| Mina (-1.1) | cannot be hit for a moment, her bats silence you | Slowing Hex after the Shredder, Spirit Resilience at step 13 | win the lane hard, dagger after Sanguine Retreat |
-| Calico (-1.0) | jumps on you, turns untouchable and wastes your stacks | Slowing Hex after the Shredder, Emblem in lane | keep the dagger until she lands, ult after Return to Shadows |
-| Deadman Danny (-0.8) | grabs you out of the ult | Slowing Hex, later Unstoppable | stay out of his reach until the grab is used |
-| Abrams, Drifter (-0.7) | stuns or bursts at close range | Abrams: Slowing Hex, later Siphon Bullets. Drifter: Battle Vest, later Inhibitor | keep 15m and do not stand near walls |
+| Vyper (-1.5) | out-damages you up close, slides past your aim, Petrify stops the ult | Battle Vest at step 5, Inhibitor at step 11 | fight past 20m, go in while she reloads, ult only after Petrify |
+| Venator (-1.2) | strong close gun, traps hold and show you, the ult kills fragile heroes | Battle Vest at step 5, Inhibitor at step 11. Metal Skin only if a fed one ults you every fight | never near a wall, watch the floor in smoke, walk away from the ult |
+| Mina (-1.1) | cannot be hit for a moment, her bats silence you | Spirit Resilience at step 11. Slowing Hex only if she got away from you twice | win the lane hard, dagger after Sanguine Retreat |
+| Calico (-1.0) | jumps on you, turns untouchable and wastes your stacks | Emblem in lane. Slowing Hex after the Shredder only if she got away twice | keep the dagger until she lands, ult after Return to Shadows |
+| Deadman Danny (-0.8) | grabs you out of the ult | Unstoppable at step 11 if the grab ends your ults | stay out of his reach until the grab is used |
+| Abrams, Drifter (-0.7) | stuns or bursts at close range | Abrams: Unstoppable if the charge keeps catching you, later Siphon Bullets. Drifter: Battle Vest, later Inhibitor | keep 15m and do not stand near walls |
 
 **Strong against everyone, so you lose to them more often:**
 
 | Enemy | Your win rate | What to buy, and when | How to play it |
 |---|---|---|---|
 | Graves | 48.4% | Emblem in lane, Spirit Resilience before Silencer if fed | fight from 20m in the open, never on her wall of hands |
-| Paige | 48.5% | Silence Wave after the Shredder, or straight to Silencer | shoot the one without the barrier, then turn on her: 650 health and no escape |
-| Seven | 48.8% | Silence Wave after the Shredder, Spirit Resilience before Silencer against three or more spirit heroes, Unstoppable late | hunt him before 20 minutes. Charged? Step away from friends and do not ult |
+| Paige | 48.5% | straight to Silencer. Silence Wave after the Shredder only if her root and shield beat you twice | shoot the one without the barrier, then turn on her: 650 health and no escape |
+| Seven | 48.8% | Silencer. Spirit Resilience right after Silencer, before it only if he is fed or killed you twice, Unstoppable late | hunt him before 20 minutes. Charged? Step away from friends and do not ult |
 | Rat King | 49.5% | Siphon Bullets as second big item | stop shooting while his armour is on (6 seconds) |
-| Victor | 51.2% | Silencer, then Lucky Shot or Mercurial Magnum. No Inhibitor, no Cheat Death, no Armor Piercer: all three do clearly worse here | kill his team first, walk 18m away after he falls |
+| Victor | 51.2% | Silencer, then Crippling Headshot if you hit heads, else Toxic Bullets for half the price. Both cut his healing. No Inhibitor, no Cheat Death, no Armor Piercer: all three do clearly worse here | kill his team first, walk 18m away after he falls |
 | Dynamo | 51.6% | Unstoppable before Silencer if the black hole catches you every fight | never next to teammates while his ult is up |
 
 The other enemies: [matchups.md](matchups.md).
@@ -408,7 +411,7 @@ The other enemies: [matchups.md](matchups.md).
 | Buying the Shredder at 16 minutes | before the first 3,200 item |
 | Ricochet as the first big item | Silencer. Ricochet spreads bullet effects, so it needs one first |
 | Silence Wave or Slowing Hex because it is in the build | only for a name |
-| Two damage items in a row while you die first | step 13 is there for that |
+| Two damage items in a row while you die first | step 11 is there for that |
 | Using both smokes to go in | keep one to leave |
 | Ult as the opening move | wait for the stuns |
 | Changing target every second | one person until dead or gone for 6 seconds |
@@ -426,12 +429,12 @@ The main build is Renon's Gun Haze, 239009, version 308. To put this into the ga
 
 | Change | From | To | Proof (same souls, same minutes) |
 |---|---|---|---|
-| 1 | Active Reload | Enchanter's Emblem or Battle Vest | +4.7 or +2.7 points, high rank +6.6 or +3.6. Among players of this very build +7.6 or +2.0 |
+| 1 | Active Reload | Enchanter's Emblem, or Battle Vest in a gun lane | +4.7 or +2.7 points, high rank +6.6 or +3.6. Among players of this very build +7.6 or +2.0 |
 | 2 | Kinetic Dash | Bullet Resist Shredder | +5.8, high rank +7.8, in this build +3.5 |
 | 3 | both together | Emblem and Shredder, without the other two | +7.0, high rank +8.9 when the 3,200 items are bought |
 | 4 | Surge of Power only on the hex path | on every path, on Sleep Dagger | core with Surge and without it are equal for everyone, +1.3 in high rank |
 | 5 | Silencer in an optional group | first 6,400 item | beats Lucky Shot by 1 to 2.7 and Ricochet by 2 to 3 |
-| 6 | Lucky Shot, Ricochet | Crippling Headshot (add it, the build does not list it) | the full set wins 5.2 points more than Active Reload, Kinetic Dash, Lucky Shot and Ricochet, high rank +8.5 |
+| 6 | Lucky Shot, Ricochet as the big damage items | Mercurial Magnum (in the build) and Crippling Headshot (not in the build, add it) | Silencer with either of them wins about 5 points more than Active Reload, Kinetic Dash, Lucky Shot and Ricochet, high rank +8.5 |
 | 7 | Silence Wave or Slowing Hex in every game | only against a named enemy | -3 and -2.5 against what you would buy in that spot |
 | 8 | Bullet Dance T1 before Sleep Dagger T3 | after it | see Ability order |
 
@@ -451,7 +454,8 @@ The main build is Renon's Gun Haze, 239009, version 308. To put this into the ga
 - **The main test:** two items, bought in the same minutes by players who had the same souls at that moment. That takes out "bought by people who were already winning". A star of doubt stays: it does not know the enemy team, so items people buy because they are losing (Unstoppable, Metal Skin, Dispel Magic) look worse than they are. For those the second measure counts more: win chance added compared with other buys in the same spot (`data/stats/items/haze.json`).
 - **Differences under about 1 point are a tie.** The order of steps 1 to 4, Surge before or after Fortitude, and Crippling Headshot against Mercurial Magnum are ties. Pick what fits you.
 - **Clear:** Shredder early, no Active Reload, no Kinetic Dash, Silencer first, Ricochet not first, dagger maxed first.
-- **Not proven, judgment:** Spirit Resilience as the default answer, the order of steps 14 to 16 (few games get that far), the exact sell order.
+- **Views differ on the second big item.** Mercurial Magnum is ahead of Crippling Headshot among all Haze players (1.3, high rank 6.3). Among owners of the core and Silencer they are level (0.3, noise 0.7). Magnum goes first here because it needs no headshots and is part of the main build. If your aim is good, trust your hands.
+- **Not proven, judgment:** Spirit Resilience as the default answer and its place before the second big item, the order of steps 14 to 16 (few games get that far, and Siphon Bullets with Healing Tempo beat the plain core by 3 points in a small sample), the exact sell order.
 - **Weak spot of all of this:** nobody has played this exact list from step 1 to 16 often enough to count. The parts were tested, and the core with Silencer and Crippling Headshot was tested as a set.
 
 ## Sources

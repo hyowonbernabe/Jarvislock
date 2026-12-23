@@ -24,12 +24,12 @@ From: builds.md, smallest changes and buy order
 From: builds.md, buy order
 
 **I'm done with the cheap stuff, what big item?**
-> Silencer, Spirit Resilience, Frenzy. Silencer is your safest big item, then one thing that keeps you alive, then damage. If they always stand together take Ricochet instead of Frenzy, and if guns are killing you take Inhibitor instead of Spirit Resilience.
+> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is your safest big item, then one thing that keeps you alive, then damage that goes on your dagger. If guns are killing you take Inhibitor instead of Spirit Resilience, and if you miss most daggers take Frenzy instead of Magnum.
 
 From: builds.md, late routes
 
 **I can afford a big item and nobody is a problem.**
-> Silencer, Spirit Resilience, Frenzy. Silencer is good in every game, the second keeps you alive, and Frenzy is your ending when nothing special is asked.
+> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is good in every game, the second keeps you alive, and Magnum goes on your dagger and refills your gun. If you hit heads better than daggers, take Crippling Headshot instead of Magnum, that's outside your build.
 
 From: builds.md, late routes
 
@@ -96,7 +96,7 @@ From: builds.md, decision 1
 From: builds.md, buy order
 
 **Which route after Silencer?**
-> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead, Mercurial Magnum if more than half your daggers hit. If nothing fits, Frenzy.
+> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Mercurial Magnum if more than half your daggers hit, Lucky Shot if you're ahead. If nothing fits, Frenzy.
 
 From: routes.md, step 4
 
@@ -235,7 +235,7 @@ From: builds.md, if your aim is good
 ## Ahead and behind
 
 **I'm fed, what do I rush?**
-> Silencer, Spirit Resilience, Lucky Shot. Silencer is worth even more early. Get one defensive item before the second big gun item, your death pays them the most. If most of your daggers land, take Mercurial Magnum instead of Lucky Shot.
+> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is worth even more early. Get one defensive item before the second big damage item, your death pays them the most. If you miss most daggers, take Lucky Shot instead of Magnum.
 
 From: builds.md, when you are ahead
 

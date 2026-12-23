@@ -1,6 +1,6 @@
 # Haze: pick the path and the route
 
-For when the whole enemy team is known. One enemy only: [matchups.md](matchups.md). What each item does: [builds.md](builds.md). One fixed list from first buy to last: [best-build.md](best-build.md). That list takes Crippling Headshot as second big item, which fits people who hit heads. The numbers for high rank do not agree on it, see the end of this page.
+For when the whole enemy team is known. One enemy only: [matchups.md](matchups.md). What each item does: [builds.md](builds.md). One fixed list from first buy to last: [best-build.md](best-build.md). That list is the answer when nobody on their team forces you. This page is for when somebody does.
 
 ## The short version
 
@@ -66,8 +66,8 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 | 3 | Do two or more of them stand within 13m of your target in most fights? | Ricochet | Ricochet |
 | 4 | Do two or more have huge health? | Siphon Bullets, then Healing Tempo | Tank |
 | 5 | Do two or more own big bullet armour? | Armor Piercer. Not with Victor on their team | Utility |
-| 6 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
-| 7 | Do more than half of your daggers hit, with Sleep Dagger maxed? | Mercurial Magnum on Sleep Dagger. Also hurts people behind Metal Skin | Spirit |
+| 6 | Do more than half of your daggers hit, with Sleep Dagger maxed? | Mercurial Magnum on Sleep Dagger. Quicksilver Reload is its first quarter: buy that on the way, but not before 20 minutes. Also hurts people behind Metal Skin | Spirit |
+| 7 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
 | 8 | Nothing fits? | Frenzy, if you often fight on below half health. Crippling Headshot, if you hit heads but miss daggers (outside the build). Else Lucky Shot | Tank, Raw Damage |
 
 - **One defensive item before the second damage item.** Spirit Resilience, Inhibitor, Unstoppable and Indomitable count as defensive. Fortitude does not, nearly everyone owns it by then. So if row 3 to 8 is your first yes and you own none of the four, buy Spirit Resilience first.
@@ -149,7 +149,7 @@ What is worth caring about instead: getting Silencer, not saving for a big item 
 - **Lucky Shot is mixed.** Good in this table and in direct tests, but players of this exact build do 2.9 points worse with it than other Hazes. The test at the same souls calls it level with Frenzy, the general item value prefers Frenzy (+1.6 against 0.0). So it is the last choice, not the first.
 - **The Spirit route is better than its name.** From minute 24 on, Mercurial Magnum is level with Lucky Shot for all Haze players and 4.8 points better in high rank (noise 1.6). Spiritual Overflow is only good early, before 24 minutes. Take one when most of your daggers land.
 - **Glass Cannon** looks best on this build, but it is bought by people who are already far ahead, and a death takes a stack away. Only when nobody can reach you.
-- **Crippling Headshot is mixed.** Good in the general item value (+1.3, high rank +1.7) and after 30 minutes. But bought in the same minutes at the same souls it is 1.6 points behind Lucky Shot and 1.3 behind Mercurial Magnum from minute 24 on, and 2.1 and 6.3 behind in high rank. Only among players who already own the core and Silencer it came out level with Magnum ([best-build.md](best-build.md)). So it is a pick for people who hit heads and miss daggers, not the default.
+- **Crippling Headshot is mixed.** Good in the general item value (+1.3, high rank +1.7) and after 30 minutes. But bought in the same minutes at the same souls it is 1.6 points behind Lucky Shot and 1.3 behind Mercurial Magnum from minute 24 on, and 2.1 and 6.3 behind in high rank. Among players who already own the core and Silencer the two are level ([best-build.md](best-build.md)). So Magnum is the default because it needs no headshots, and Crippling Headshot goes first if you hit heads better than daggers.
 - **Tank ends strongest** for all Haze players after 30 minutes, with Healing Tempo on top of Siphon Bullets. Few people play it, so be a little careful.
 - Inhibitor and Unstoppable look weak because people buy them when they are already in trouble. Players of this build do 1.9 points better with Inhibitor than other Hazes.
 - Direct tests between big items compare games with the same length and the same final souls. They still favour items that need no farm, so read them as a direction, not as exact numbers.
@@ -208,7 +208,7 @@ Read the six rows of the match once and you have the whole picture. **Path point
 
 ## Worked teams
 
-Each one is a full enemy team. All of them assume a normal game where you own the first six buys (Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, the lane item, Bullet Resist Shredder) at about 9 minutes, unless it says something else. **Next three** is what to say at that moment. **Big items** is the order after Burst Fire and Fortitude. The picks are judgment, made with the rules above.
+Each one is a full enemy team. Where the big items end with Frenzy or Lucky Shot, Mercurial Magnum takes that place if more than half of your daggers hit (step 4, row 6). All of them assume a normal game where you own the first six buys (Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, the lane item, Bullet Resist Shredder) at about 9 minutes, unless it says something else. **Next three** is what to say at that moment. **Big items** is the order after Burst Fire and Fortitude. The picks are judgment, made with the rules above.
 
 ### 1. Four casters, two of them heal
 
@@ -456,9 +456,9 @@ Each one is a full enemy team. All of them assume a normal game where you own th
 - **Count:** silence 1.5, hex 1.5. Spirit heroes: 2. **Path: plain.**
 - **Lane item:** Battle Vest if both lane enemies shoot, else Enchanter's Emblem.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
-- **Route: Tank, the normal ending when nothing else asks.** Big items: Silencer, Spirit Resilience, Frenzy.
-- **Swap:** you always die from more than half health: Lucky Shot instead of Frenzy, which would never switch on.
-- **Sell:** the lane item for Frenzy.
+- **Route: Spirit, the normal ending when nothing else asks.** Big items: Silencer, Spirit Resilience, Mercurial Magnum.
+- **Swap:** most of your daggers miss: Frenzy instead of Mercurial Magnum if you often live on low health, else Lucky Shot.
+- **Sell:** the lane item for Mercurial Magnum.
 
 > Burst Fire, Surge of Power, Fortitude. Nobody on their team needs a special answer, so just get strong. Surge and Fortitude are upgrades of items you own.
 

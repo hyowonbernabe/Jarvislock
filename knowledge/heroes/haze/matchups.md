@@ -594,7 +594,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Do:** Break line of sight during the sketch. Keep one dash for it. Sleep her as she walks up, before she starts.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the sketch and the ink.
 - **Later:** Dispel Magic, Silencer.
-- **Buy:** Dispel Magic takes the sketch off you.
+- **Buy:** Dispel Magic takes the sketch off you (source: Paz, 2026-12-11). Press it before she finishes, it does not work while you are stunned.
 - **Ult:** not while she draws you.
 - **Fight when:** the sketch failed (35s).
 - **Leave when:** you are inside the ink with your ult not used: leave and be silenced, or fight her inside.

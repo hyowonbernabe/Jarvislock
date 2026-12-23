@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best builds for Haze, Wraith and Seven</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #E6EEF0; --sheet: #FBFDFD; --zone: #DCE8EB; --ink: #15294A; --soft: #48627A; --rule: #B9CBD1;
+  --line: #15294A; --branch: #5E8794; --lamp: #B4650A; --focus: #0B63C5;
+  --weapon: #D9822B; --vitality: #4E9A5B; --spirit: #8A63C7;
+  --display: "Century Gothic", Futura, "Avenir Next", "URW Gothic", "Trebuchet MS", sans-serif;
+  --body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0F1F39; --sheet: #15294A; --zone: #1D3558; --ink: #FBE6A9; --soft: #A9C1CC; --rule: #35527A;
+    --line: #F0A63F; --branch: #7FA9B6; --lamp: #F0A63F; --focus: #8FC7FF;
+    --weapon: #F0A04B; --vitality: #7CC98A; --spirit: #B796EC;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.55 var(--body); }
+a { color: var(--lamp); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.wrap { max-width: 84rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header.wrap { padding-top: 2.5rem; padding-bottom: 1.25rem; }
+h1 { font: 700 clamp(1.9rem, 5vw, 3.25rem)/1.05 var(--display); letter-spacing: -.02em; margin: 0 0 .75rem; text-wrap: balance; }
+header p { max-width: 62ch; margin: 0 0 .5rem; color: var(--soft); }
+nav { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 2px solid var(--line); }
+nav .wrap { display: flex; gap: 1.5rem; }
+nav a { font: 700 1.1rem/1 var(--display); color: var(--ink); text-decoration: none; padding: .9rem 0; }
+nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.key { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: .92rem; color: var(--soft); }
+.key i { display: inline-block; width: .95em; height: .95em; border-radius: 50%; border: 4px solid var(--c); background: var(--sheet); vertical-align: -.1em; margin-right: .4em; }
+.weapon { --c: var(--weapon); } .vitality { --c: var(--vitality); } .spirit { --c: var(--spirit); }
+
+.hero { padding: 2.5rem 0 1rem; scroll-margin-top: 3rem; }
+.hero h2 { font: 700 2rem/1.1 var(--display); margin: 0 0 .4rem; }
+.lead { max-width: 75ch; margin: 0 0 1.25rem; }
+
+/* the map: one line per hero, left to right, with branch lines underneath */
+.map { position: relative; overflow-x: auto; background: var(--sheet); scrollbar-color: var(--branch) transparent;
+  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px); }
+.board { position: relative; }
+.board svg { position: absolute; inset: 0; }
+.zone { position: absolute; top: 0; bottom: 0; padding: .9rem .9rem 0; }
+.zone:nth-of-type(even) { background: var(--zone); }
+.zone b { display: block; font: 700 1.15rem/1.2 var(--display); }
+.zone span { display: block; font-size: .85rem; line-height: 1.35; color: var(--soft); }
+.stop { position: absolute; transform: translateX(-50%); width: 6.4rem; border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; padding: 0 .1rem;
+  display: flex; flex-direction: column; align-items: center; text-align: center; }
+.stop .dot { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 7px solid var(--c); background: var(--sheet); }
+.stop .name { font-weight: 650; font-size: .86rem; line-height: 1.15; }
+.stop .num { font-size: .78rem; line-height: 1.25; color: var(--soft); font-variant-numeric: tabular-nums; }
+.main { justify-content: flex-end; }
+.main .dot { margin-top: .45rem; }
+.side .dot { width: 22px; height: 22px; border-width: 5px; margin-bottom: .3rem; }
+.side .name { font-size: .8rem; font-weight: 600; background: var(--sheet); }
+.stop:hover .name, .way:hover, .chip:hover { text-decoration: underline; text-underline-offset: .2em; }
+.stop[aria-pressed=true] .dot { background: var(--c); box-shadow: 0 0 0 4px var(--sheet), 0 0 0 7px var(--ink); }
+.way { position: absolute; border: 0; background: var(--sheet); color: var(--ink); font: 700 .84rem/1.2 var(--display); cursor: pointer; padding: .1rem .3rem; text-align: left; white-space: nowrap; }
+.way[aria-pressed=true], .chip[aria-pressed=true] { background: var(--ink); color: var(--sheet); }
+.options { position: absolute; display: flex; flex-wrap: wrap; align-content: flex-start; gap: .35rem; padding: 0 .9rem; }
+.options p { width: 100%; margin: 0; font-size: .82rem; color: var(--soft); }
+.chip { border: 2px solid var(--c); border-radius: 1rem; background: var(--sheet); color: var(--ink); font: 600 .8rem/1.2 var(--body); padding: .25rem .6rem; cursor: pointer; }
+.power { position: absolute; display: flex; align-items: flex-end; }
+.power div { flex: none; border-top: 5px solid var(--lamp); background: color-mix(in srgb, var(--lamp) 22%, transparent); font-size: .8rem; line-height: 1.2; padding: .25rem .5rem; overflow: hidden; }
+
+/* stays in view at the bottom while the map scrolls behind it */
+.panel { position: sticky; bottom: 0; z-index: 3; max-height: 44vh; overflow-y: auto; background: var(--sheet); margin: .75rem 0 1.5rem; padding: 1rem 1.5rem 1.2rem; border-left: 8px solid var(--c, var(--branch)); box-shadow: 0 0 0 2px var(--ink); }
+.panel article[hidden] { display: none; }
+.panel h3 { font: 700 1.5rem/1.15 var(--display); margin: 0 0 .2rem; }
+.panel .facts { margin: 0 0 .6rem; font-size: .92rem; color: var(--soft); max-width: 90ch; }
+.panel dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .6rem 1.75rem; font-size: .95rem; line-height: 1.45; }
+.panel dt { font-weight: 700; }
+.panel dd { margin: 0; }
+
+.more details { border-top: 1px solid var(--rule); }
+.more details:last-child { border-bottom: 1px solid var(--rule); }
+.more summary { font: 700 1.1rem/1.3 var(--display); padding: .8rem 0; cursor: pointer; }
+.more .text { padding: 0 0 1.25rem; }
+.text > p, .text > ul, .text > ol { max-width: 80ch; }
+.text h3, .text h4 { font: 700 1.05rem/1.3 var(--display); margin: 1.2rem 0 .3rem; }
+.text li { margin: .2rem 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-size: .93rem; line-height: 1.45; min-width: 40rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem 1rem .5rem 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 700; }
+code { font-family: inherit; font-weight: 600; }
+footer.wrap { padding-top: 2rem; padding-bottom: 3rem; color: var(--soft); font-size: .92rem; }
+@media (max-width: 40rem) { .panel { padding: 1rem; } nav .wrap { gap: 1.1rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Three heroes, first buy to last</h1>
+  <p>Read each line from left to right. Every stop is one item, with the souls you need in total to own everything up to there. Lines that split off below are the other ways to go, and they show where you come back.</p>
+  <p>Press any stop, branch or option to see what it does, why it is there and when to skip it. Arrow keys walk along the line.</p>
+  <ul class="key">
+    <li class="weapon"><i></i>orange, weapon</li>
+    <li class="vitality"><i></i>green, vitality</li>
+    <li class="spirit"><i></i>purple, spirit</li>
+    <li>Souls are the number on the scoreboard. Minutes are a normal game, not a good one.</li>
+  </ul>
+</header>
+<nav aria-label="Heroes"><div class="wrap"><!--NAV--></div></nav>
+<main class="wrap">
+<!--HEROES-->
+</main>
+<footer class="wrap">Made by <code>tools/best_builds.py</code> from the three <code>best-build.md</code> files in <code>knowledge/heroes/</code>. <!--STAMP--></footer>
+<script>
+for (const hero of document.querySelectorAll('.hero')) {
+  const keys = [...hero.querySelectorAll('[data-show]')], panel = hero.querySelector('.panel');
+  const show = key => {
+    for (const k of keys) k.setAttribute('aria-pressed', k === key);
+    for (const a of panel.children) a.hidden = a.id !== key.dataset.show;
+    panel.style.setProperty('--c', getComputedStyle(key).getPropertyValue('--c') || 'var(--branch)');
+  };
+  for (const k of keys) k.addEventListener('click', () => show(k));
+  const line = keys.filter(k => k.classList.contains('main'));
+  hero.querySelector('.board').addEventListener('keydown', e => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key], next = line[line.indexOf(e.target) + step];
+    if (step && line.includes(e.target) && next) { e.preventDefault(); next.focus(); show(next); }
+  });
+  show(line[0]);
+}
+</script>
+</body>
+</html>

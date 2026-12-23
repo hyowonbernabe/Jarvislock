@@ -28,14 +28,14 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 | # | Change | Why |
 |---|---|---|
 | 1 | Enchanter's Emblem or Battle Vest instead of Active Reload | +2.6 (+3.8) or +1.0 (+1.0) against -1.5 (-2.8). Same price |
-| 2 | A lean, not a must: skip Kinetic Dash, buy Bullet Resist Shredder there, on every path | +1.5 (+1.3) against -3.0 (-3.2). The build has the Shredder only on the silence path. For players of this exact build the two are much closer, see below |
+| 2 | Skip Kinetic Dash, buy Bullet Resist Shredder there, on every path | +1.5 (+1.3) against -3.0 (-3.2). The build has the Shredder only on the silence path. For players of this exact build the gap is smaller but still there from minute 10 on, see below |
 | 3 | Silencer in the core, as the first 6,400 item | +1.5 (+1.6) against 0.0~ (-0.4) for Lucky Shot and -0.2~ (-1.2) for Ricochet. The build keeps it in an optional group |
 | 4 | No path at all when nobody asks for it | Silence Wave -0.7 (-1.6), Slowing Hex -0.8 (-1.4). They need a name |
 
 **Tested on this build itself** (our own count, only games played with build 239009, 2026-12-01 to 12-21, deadlock-api.com):
 
 - Bought in the first 10 minutes, at the same price and about the same minute: Battle Vest 56.5% wins, Active Reload 53.8%. Bullet Resist Shredder 58.2%, Kinetic Dash 56.0%. That speaks for changes 1 (with the Vest) and 2.
-- Not everything agrees. In games with **both** items, Kinetic Dash first did better than Shredder first (52.3% to 46.9% in this build, 52.8% to 50.7% over all Haze games), and Active Reload first did better than Vest first over all Haze games (55.0% to 54.1%), but not in this build (52.4% to 54.7%). These games only cover people who bought both, so they do not test skipping one, but they are a reason to call this mixed evidence.
+- At the same souls and in the same minutes the gap holds: the Shredder is 4.3 points ahead of Kinetic Dash in minutes 5 to 10 and 6.9 in minutes 10 to 16 (high rank 7.8 and 7.9). For players of this exact build it is 1.0 (not proven) and 4.2 (proven). Emblem is 4.7 ahead of Active Reload in minutes 5 to 10, Battle Vest 2.6 (high rank 6.9 and 3.6), and in this build the Vest 2.4. (stats)
 - **How items do for players of this exact build**, compared with all Hazes. Add it to the item's own value. Only proven rows:
 
 | Better on this build | | Worse on this build | |
@@ -50,7 +50,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 | Inhibitor | +1.9 | | |
 | Bullet Lifesteal | +1.8 | | |
 
-- What to take from it: **Inhibitor or a tank item before Lucky Shot**, and Vampiric Burst is a real option if you have a free button. Kinetic Dash (-3.0 and +2.2) and the Shredder (+1.5 and -1.8) end up only half a point apart, so change 2 is a lean. The numbers say little about items that nearly everyone buys. (stats, `data/stats/style/haze.json`)
+- What to take from it: **Inhibitor or a tank item before Lucky Shot**, and Vampiric Burst is a real option if you have a free button. Kinetic Dash (-3.0 and +2.2) and the Shredder (+1.5 and -1.8) end up only half a point apart by this count, but at the same souls the Shredder is clearly ahead from minute 10 on (see above). The numbers say little about items that nearly everyone buys. (stats, `data/stats/style/haze.json`)
 - Direct test of skipping: with Shredder and without Kinetic Dash 55.2% wins (10,122 games), the other way round 52.9% (32,325). Battle Vest without Active Reload 54.6% (1,712), Active Reload without Emblem or Vest 53.0% (60,857), Emblem without Active Reload 58.1% (only 489). The Shredder is usually bought later than Kinetic Dash, so some short lost games land in the group without it and make that gap look bigger than it is.
 - Slowing Hex bought in the first 10 minutes won 57.2%. That is no worse than its neighbours, so change 4 rests on the general numbers only.
 - Enchanter's Emblem: only about 1,800 players of this build bought it, mostly late, and won 52.0%. Its good number comes from all Haze games in lane.
@@ -175,7 +175,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 | Ricochet | 6,400 | -0.2~ (-1.2) | two or more enemies stand within 13m of your target, and you already carry a bullet effect. 60% of players buy it and the average gain is zero | they split up, or you mostly shoot objectives: no bounce off those |
 | Inhibitor | 6,400 | +0.2~ (+1.6) | one or two people decide their fights. They deal 30% less and heal 40% less for 5s | against Victor (proven worse, -2.1). Best against Lady Geist (proven better, +1.2) |
 
-Ricochet only spreads what your bullets already carry. Bought first and alone it is just 18% fire rate. That is why Silencer comes first here, although the build lists Ricochet first. The gain from the order alone is small: 66.4% against 65.3% over all Haze games with both items, and nothing in high rank. Parzelion agrees on the idea: rushing Ricochet only fits a Haze who farms and does not fight. (stats, judgment; source: Parzelion, video of about 2026-12-18)
+Ricochet only spreads what your bullets already carry. Bought first and alone it is just 18% fire rate. That is why Silencer comes first here, although the build lists Ricochet first. As the first 6,400 item, at the same souls, Silencer does 2.9 points better than Ricochet, 4.2 in high rank ([best-build.md](best-build.md)). Parzelion agrees on the idea: rushing Ricochet only fits a Haze who farms and does not fight. (stats, judgment; source: Parzelion, video of about 2026-12-18)
 
 ### Tank route
 
@@ -194,7 +194,7 @@ Few people play this route, and it tests best after 30 minutes. If you like stay
 | Hollow Point | 3,200 | +0.1~ (-1.0) | you shoot from range and stay healthy: 35% weapon damage and 10% armour shred, only above 65% health | they dive you: then it is off most of the time |
 | Lucky Shot | 6,400 | 0.0~ (-0.4) | you have all your fire rate already. A quarter of your bullets hit twice as hard, plus 30% ammo | you still miss a defensive item |
 
-Fine, never special. The build puts both straight after Burst Fire. Hollow Point there is all right when you are ahead: players who had it before Silencer did not do worse. Lucky Shot is mixed evidence: it holds up well in tests at equal souls, but players of this exact build do 2.9 points worse with it than other Hazes. Silencer first, then Inhibitor or a tank item, then Lucky Shot. (stats)
+Fine, never special. The build puts both straight after Burst Fire. Hollow Point there is all right when you are ahead: players who had it before Silencer did not do worse in a rough test. Lucky Shot is mixed evidence: it holds up well in tests at equal souls, but players of this exact build do 2.9 points worse with it than other Hazes. Silencer first, then Inhibitor or a tank item, then Lucky Shot. (stats)
 
 ### Utility options
 

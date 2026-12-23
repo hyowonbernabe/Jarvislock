@@ -17,7 +17,7 @@ The player is in a match and is usually listening, not reading.
 
 ### How to answer
 
-1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. If the three are the same every game (the opening), say what they do instead. One more short sentence is allowed for "that is an upgrade", "that is outside your build", "sell this" or what you assumed. Then stop. A ready answer in `questions.md` does not know my souls: leave out what I own, and put missing core items of my build before a second 6,400 item.
+1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. If the three are the same every game (the opening), say what they do instead. One more short sentence is allowed for "that is an upgrade", "that is outside your build", "sell this", "you are far behind, so cheap items first" or what you assumed. Then stop. A ready answer in `questions.md` does not know my souls: leave out what I own, and put missing core items of my build before a second 6,400 item.
 2. For any other question: answer in the first sentence. That goes for "X or Y" too: say which one first, then why. Add detail only if it changes what the player does.
 3. A message without a question:
    - Only "next": the same as "what do I buy".
@@ -36,7 +36,7 @@ Read as little as answers the question, in this order, and stop when you have it
 |---|---|
 | This player | `knowledge/me/profile.md`, if it exists, before the first answer of a match. Their build and playstyle decide between options that are close, and rule out advice written for another style of the same hero |
 | My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then only the part of `builds.md` you need (search for the heading), then the enemy's block in `matchups.md` |
-| My hero: any other | `knowledge/heroes/others/<hero>.md`, then what is in their builds in `data/builds/<hero>.json` |
+| My hero: any other | `knowledge/heroes/others/<hero>.md`, first "If you play this hero". Only if that is not enough: search one item's name in `data/stats/items/<hero>.json` (`wpa` is win chance added, `grade` says whether it is proven), or look into their builds in `data/builds/<hero>.json` |
 | Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
 | The whole build from start to end, when am I strong | `best-build.md` in the hero's folder. Long, so not for a single "what do I buy" |
 | Both teams are named | The `## Quick` block of the six enemies, one time. For a single question only the enemy it is about |
@@ -75,6 +75,7 @@ When two files disagree: `data/` for facts, then the player's hero folder, then 
 python tools/check.py          # dead item names, missing parts, personal details
 python tools/test_refresh.py   # checks the statistics maths and the stamp
 python tools/test_live.py      # checks the live match facts
+python tools/best_builds.py    # checks the best-build pages, --write also redraws docs/best-builds.html
 python tools/refresh.py        # rebuild data/ from downloads already on disk, --fresh downloads again
 python tools/stamp.py          # write the "Last updated" line, needs internet
 ```
