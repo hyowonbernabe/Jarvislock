@@ -40,7 +40,7 @@ With `-condebug`, Deadlock writes a text log. It names the match number when a m
 
 - **Claude's "Talk to Claude" voice call.** It is good, but it listens all the time, hears you talk to your team, and has no key. It stays an option for people who like it.
 - **Windows voice typing (Win+H).** No download, but it types into the window in front, which is the game, and has no hold to talk.
-- **Overwolf.** A second program with ads, and a fee for developers.
+- **Overwolf.** A second program to install, and a sign-up fee for developers.
 - **Reading the screen.** Slow, and wrong whenever the scoreboard is closed.
 - **Reading the game's memory.** Never. That is what cheats do.
 
@@ -50,4 +50,4 @@ With `-condebug`, Deadlock writes a text log. It names the match number when a m
 python .claude/skills/jarvislock/live.py <match id>
 ```
 
-This prints the facts of any running match. Match numbers of running games are on the Watch page in Deadlock.
+This prints the facts of any running match. The numbers of public matches running now are at <https://api.deadlock-api.com/v1/matches/active>, field `match_id`.
