@@ -81,7 +81,7 @@ Two patches in a row cut her: less healing, slower cards, slower legs, slower te
 | Teleporting into groups | one way out every 50 seconds | walk in, teleport out. Teleport in only for a clean pick |
 | Capacitor as a big item, Cheat Death as the last one | Capacitor is the weakest, Cheat Death the best, in the fair item test in [builds.md](builds.md#the-fairer-test-same-minute-same-souls) | Mercurial Magnum, then Cheat Death |
 | Extra Regen first | worse than what else 800 buys | Grit or Headshot Booster |
-| Project Mind before the last Card Trick point | later burst | Card Trick T3 right after Full Auto T3 |
+| Project Mind before the last Card Trick point | weaker cards for longer. Results are close to even, so this is a small one | Card Trick T3 right after Full Auto T3, unless you get dived |
 | No green item before 30 minutes | one death late is a lost Walker | Cheat Death by 27, or a 3,200 one before it if one thing keeps killing you |
 
 High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first two rows come from the match sample, the item and skill rows from the stats in the other files, the rest is judgment.
@@ -95,7 +95,7 @@ High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first tw
 - Stand at 15 to 18m with cover next to you. Past 18m your bullets fade.
 - Trade right after a throw with charged Quicksilver Reload: it reloads the gun, so you shoot twice as long as they expect.
 - Do not start a trade with an empty hand. If your hand is empty, only shoot the wave.
-- Wraith does best when she holds a full stack and then gets aggressive. One extra enemy beats her (source: Paz, 2026-12-11).
+- You do best when you hold a full stack and then get aggressive. One extra enemy beats you (source: Paz, 2026-12-11).
 - Keep Hearts for when you are hurt. A Heart on your way out is worth more than a bit of damage.
 - Heavy melee gives the most card charge per hit. Use it on troopers you are finishing anyway.
 - Leave to base once rather than die once.

@@ -4,7 +4,7 @@
 
 ## The short answer
 
-- **Best real partners:** Drifter, Haze, Silver, Warden, Venator, Billy. All of them jump on people. They make the enemy look the other way while your stun ticks and your cloud grows.
+- **Best real partners:** Drifter, Haze, Silver, Warden, Venator, Billy. All of them jump on people. They make the enemy look the other way while your stun ticks and you shoot.
 - **Best win rate:** Graves, Haze, Paige, Rat King, mostly because they are strong with anyone.
 - **What you want from a teammate:** someone who goes in first, and someone who keeps you company in the jungle.
 - **Slightly worse than it looks:** Rat King, Celeste, Kelvin. Still fine to play with.
@@ -27,6 +27,21 @@
 | Mo & Krill | 55.7% | +0.6 | Combo holds one target for 2.4s, the stun finishes them |
 
 (reasons are judgment from the ability numbers)
+
+### Who helps the Power Surge carry most
+
+Partners who hold a group together, or make your shots better. (judgment, from `data/heroes.json`)
+
+| Teammate | What it does for your shooting |
+|---|---|
+| Billy, Dynamo, Lash | pull or drop several people in one spot. Press Power Surge just before, every shock then jumps to all of them |
+| Paradox | bullets that go through the wall hit 30% harder. Stand behind it |
+| Ivy | her tether gives fire rate and removes the slowdown while you shoot |
+| Paige | her shield adds weapon damage, fire rate once upgraded, and keeps you in the open longer |
+| Vindicta, Shiv, Wraith | lower the target's spirit resist, so every shock hurts more |
+| Warden, Mo & Krill, Venator | hold one person in place: heads |
+
+For a **ball or ult player** the best are the ones who block the way out: Dynamo, Billy, Venator, Drifter.
 
 ## Good with everyone, including you
 
@@ -56,8 +71,8 @@
 
 ## Playing with them
 
-- **Say what you do.** "Ult in ten seconds" or "I am farming, do not start". Seven is often far away when a fight breaks out, and a five against six is lost before you arrive.
-- **Order of a team fight:** someone goes in, you mark the person standing in the middle, the stun lands, your team unloads, then you ult. If the ult is what starts the fight, everyone else should block the ways out.
+- **Say what you do.** "Stun and Surge in ten seconds" or "I am farming, do not start". Seven is often far away when a fight breaks out, and a five against six is lost before you arrive.
+- **Order of a team fight:** someone goes in, you mark the person standing in the middle, you press Power Surge, the stun lands, everybody shoots. The ult comes when three or more of them stand in the open and their stuns are used, otherwise as Surge ends. If the ult is what starts the fight, everyone else should block the ways out.
 - **With another farmer** (Haze, Wraith, Infernus, Mina): take opposite sides. Two heroes at one wave get 54% each.
 - **With a diver** (Drifter, Billy, Lash, Abrams): follow three seconds behind, that is exactly your charge time.
 - **With a healer** (Kelvin, Ivy, Nurse Harrow, Paige): you can delay Infuser and buy damage or Indomitable first.

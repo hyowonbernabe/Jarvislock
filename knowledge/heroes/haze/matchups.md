@@ -19,8 +19,9 @@
 The main build ([builds.md](builds.md)) makes you choose after lane: **Silence Wave path**, **Slowing Hex path**, or the **plain path** with neither. Count it like this:
 
 1. Count the names. A bold one is one point, a light one half a point. The one who is far ahead or keeps killing you counts double.
-2. **Silence Wave** from three points of silence names.
-3. **Slowing Hex** from two points of hex names.
+2. **Silence Wave** from four points of silence names.
+3. **Slowing Hex** from three points of hex names.
+   One name can be enough: the same enemy killed you twice with the same cast, or got away every time.
 4. Both reached: follow the enemy who is winning the game. Still equal: silence, because their hero dash is an ability too (the stamina dash still works).
 5. Neither reached: **plain path**. In games with this exact build plain wins 53.4%, hex 53.2%, silence 52.5%. In high rank, with any Haze build, plain 53.2%, silence 52.7%, hex 50.7%. So a tool needs a real reason. (stats)
 6. Never both. Silencer later does most of the silence job by itself.
@@ -57,7 +58,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Vindicta | 55.1% | -0.4 | 55.3% | -0.2 | Normal | **Hex** | Silencer, Spirit Resilience |
 | Billy | 55.2% | -0.5 | 54.9% | -0.8 | Normal | hex, light | Unstoppable against the chain |
 | Apollo | 55.3% | +0.3 | 55.3% | +0.3 | Normal | silence, light | Silencer |
-| Infernus | 55.3% | 0.0 | 55.3% | 0.0 | Normal | plain | Dispel Magic, Spirit Resilience, Silencer |
+| Infernus | 55.3% | 0.0 | 55.3% | 0.0 | Normal | plain | Spirit Resilience, Silencer, Dispel Magic if the burn is what kills you |
 | Vyper | 55.3% | -1.5 | 54.9% | -2.0 | Normal, counters you a bit | plain | Battle Vest early, Inhibitor late. Skip Unstoppable |
 | Mo & Krill | 56.0% | 0.0 | 56.0% | +0.1 | Normal | **Silence** | Unstoppable, then the tank route for the huge health |
 | Solomon | 56.0% | -0.1 | 55.7% | -0.4 | Normal | silence, light | Silencer, Unstoppable for the queen |
@@ -91,7 +92,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Runs away, and that is the main problem | Abrams, Calico, Danny, Drifter, Lash, Mina, Mirage, Shiv, Silver, Vindicta, Wraith | Slowing Hex, or save the dagger for after the escape |
 | Runs away, but casts worse things too | Apollo, Dynamo, Ivy, Pocket, Rem, Sinclair, Yamato | Silence Wave, it stops the escape as well |
 | Runs away, neither tool pays | Infernus, Kelvin, Vyper | save the dagger for after the escape |
-| Heals a lot | Abrams, Dynamo, Harrow, Ivy, Kelvin, Lady Geist, Mo & Krill, Paige, Rem, Victor, Warden | Inhibitor (in the build). Crippling Headshot is as good if you hit heads. Against Victor Toxic Bullets, Inhibitor is worse there |
+| Heals a lot | Abrams, Dynamo, Harrow, Ivy, Kelvin, Lady Geist, Mo & Krill, Paige, Rem, Victor, Warden | Inhibitor (in the build). Crippling Headshot is as good if you hit heads. Against Victor Crippling Headshot, or Toxic Bullets as the cheap version, Inhibitor is worse there |
 
 (kits from `data/heroes.json`, the pairing with your kit is judgment)
 
@@ -278,8 +279,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Burn needs time to build, Fixation does not. He slides away with Flame Dash, and his ult stuns 1.25s (2.15s maxed) in a wide circle.
 - **Do:** Trade in short bursts, leave when the burn bar is over half. When he turns into a bomb, run: it cannot be stopped once cast. The burn also shows you through Smoke Bomb, unless you have Smoke T3 to clean it.
 - **Path:** plain path, neither tool is worth it here: burn is already on you when you silence, and hex only stops the dash.
-- **Later:** Dispel Magic, Spirit Resilience, Silencer.
-- **Buy:** Debuff Reducer in lane. Dispel Magic or Smoke T3 clears the burn.
+- **Later:** Spirit Resilience, Silencer, Dispel Magic if the burn is what kills you.
+- **Buy:** Enchanter's Emblem in lane. Later Dispel Magic or Smoke T3 clears the burn.
 - **Ult:** free until he turns into a bomb.
 - **Fight when:** before the burn bar fills.
 - **Leave when:** he presses his ult next to you.
@@ -475,7 +476,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Do:** Hunt him early and often in his jungle: he is weak before his items. When charged, step away from friends and do not ult: the stun comes 3.5s later and cuts it short. Charged after you started dancing, you usually finish first. Kill or sleep him before he presses the ult. Once it runs, sleep and silence do nothing: break sight. Headshots do little extra to him, aim for the body.
 - **Path:** Silence Wave path: the only path that helps before the cloud goes up. Hex does nothing to Seven.
 - **Later:** Silencer, Spirit Resilience, Unstoppable against the stun.
-- **Buy:** Silence Wave, then Silencer. Four or more spirit heroes: Spirit Resilience between the two. Knockdown for the ult only if nobody else has a stun. Slowing Hex does nothing to him.
+- **Buy:** Silence Wave, then Silencer. If he is far ahead or killed you twice: Spirit Resilience before Silencer. Knockdown for the ult only if nobody else has a stun. Slowing Hex does nothing to him.
 - **Ult:** free if you are not charged.
 - **Fight when:** his stun is used (42s) and you come from the side.
 - **Leave when:** the cloud is up and there is no wall, or he farmed freely for 20 minutes.
@@ -566,7 +567,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Do:** Kill his team first. If you must fight him, do it from 15m or more. After he falls, walk 18m away or reload and get ready: he returns after 3s with half health.
 - **Path:** plain path, neither tool is worth it here: the aura and the revive do not care about either tool.
 - **Later:** Silencer, Lucky Shot. No Inhibitor, no Armor Piercer (proven worse here).
-- **Buy:** Silencer. For his healing Toxic Bullets, not Inhibitor: do not try to outlast him.
+- **Buy:** Silencer. For his healing Crippling Headshot if you hit heads, else Toxic Bullets as the cheap version. Never Inhibitor. Do not try to outlast him.
 - **Numbers:** Armor Piercer -1.0, proven; Inhibitor -2.1, proven; Cheat Death -2.5, proven.
 - **Ult:** free, but be 18m away when he comes back.
 - **Fight when:** early in lane, he is weak before items.

@@ -2,14 +2,14 @@
 
 ## Quick
 - **What they do:** Farms fast, stuns a whole group with a charge you can see coming, then floats up and shocks everyone in sight.
-- **Damage:** Spirit, in an area, over time. Little burst. The gun only delivers the shocks. The ult does 95 a second at first, 160 maxed, plus spirit.
+- **Damage:** Spirit, in an area, over time, with a good gun on top. Little burst. With Power Surge on, every burst of the gun that hits also shocks up to four people nearby. In good hands the gun is half of the damage on one target. The ult does 95 a second at first, 160 maxed, plus spirit.
 - **Crowd control:** Static Charge: 3.5s warning, then a 0.9s stun (2s maxed) in 5m (12m upgraded). Lightning Ball slows by 28% once upgraded.
 - **Healing:** None of his own. Late he heals a lot in his ult with Infuser.
 - **Escape:** No escape skill. Power Surge gives 3m of speed once upgraded, and the stun keeps people off. 695 health at the start.
 - **Dangerous when:** Your team stands together in the open. From about 24 minutes with Escalating Exposure. Strongest in games that end at 25 to 35 minutes.
 - **Weak to:** Walls (the ult needs to see you), any stun or lift during the ult, being hunted alone in the jungle, and weak damage in lane.
 - **Buy against them:** Spirit Resilience (30% spirit resist), Reactive Barrier (325 barrier when stunned), Dispel Magic (takes the charge off before it stuns), Knockdown (stuns him out of the ult from 45m), Healbane or Toxic Bullets late against Infuser.
-- **Do not:** Stand next to friends with the charge on you, or fight under the cloud. Walk behind a wall. Silence does not stop an ult that is already running.
+- **Do not:** Stand next to friends or troopers while Power Surge is on, keep the charge on you in a group, or fight under the cloud. Walk behind a wall, or stay past 30m. Silence does not stop an ult that is already running.
 - **Note for Haze:** 48.8%, but slightly better than expected (+0.7). Hunt him in his jungle. Do not dance while his charge is ticking near you (stats).
 - **Note for Wraith:** Raw 41.4%, yet better than expected (+1.2). Outrange him in lane, save Telekinesis for his ult (stats).
 - **Note for Seven:** Mirror: fight behind cover, step away from friends when marked. Whoever ults second, after the other stun is used, wins.
@@ -20,18 +20,30 @@
 |---|---|
 | What do I buy, sell, swap | [builds.md](builds.md) |
 | How do I beat this enemy, can they stop my ult | [matchups.md](matchups.md) |
-| What does an ability do, what stops it, what do I level | [abilities.md](abilities.md) |
-| How do I lane, farm, fight, ult | [playing.md](playing.md) |
+| How Power Surge works, what an ability does, what stops it, what do I level | [abilities.md](abilities.md) |
+| How do I lane, farm, fight with Power Surge, ult | [playing.md](playing.md) |
 | Who do I want on my team | [synergies.md](synergies.md) |
 | Short spoken answers to common questions | [questions.md](questions.md) |
 
 ## If you play Seven: the 60 second version
 
-- **Buy** (BurgerCat's | Electricity Storm, with small changes): Extra Regen, Opening Rounds, Enchanter's Emblem or Battle Vest, Mystic Expansion, Healbane, Duration Extender, Mystic Vulnerability, Superior Duration, Greater Expansion, Spirit Lifesteal, Escalating Exposure, Indomitable, Infuser, Spirit Burn, Lightning Scroll, Boundless Spirit.
-- **Skip from the older version of the build:** Surge of Power, Enduring Speed, Sprint Boots, Toxic Bullets, Spiritual Overflow.
-- **Anti stun item:** Indomitable by default. Unstoppable when two or more of them can stop the ult.
-- **Level:** Power Surge first, one early point each in Static Charge and Lightning Ball, then Static Charge, then Storm Cloud, ball last.
-- **Fight:** Static Charge on the one in the middle, wait about a second, then items, then the ult.
+**There are three styles.** This folder is written for the first, the other two have their own marked parts.
+
+| Style | In short | Where |
+|---|---|---|
+| **Power Surge carry** (main) | press Power Surge, slide, shoot people from 20m | everything not marked otherwise |
+| Ball | Lightning Ball in doorways, ball maxed first | "Ball style" in builds, playing, abilities |
+| Ult | farm, then one big Storm Cloud | "Ult style" in builds, playing, abilities |
+
+For the Power Surge carry:
+
+- **Buy** (BurgerCat's | Electricity Storm, with small changes): Extra Regen, Enchanter's Emblem or Battle Vest, Opening Rounds, Mystic Expansion, Healbane, Duration Extender, Mystic Vulnerability, Superior Duration, Greater Expansion, Spirit Lifesteal, Escalating Exposure, Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser.
+- **Optional:** Fleetfoot if you slide and shoot all the time. **Skip:** Surge of Power (below average even for shooters), magazines, Spiritual Overflow, Refresher.
+- **Anti stun item:** Indomitable, however many stuns they have. Unstoppable only for ult play or against Dynamo's hole.
+- **Level:** max Power Surge, then one point each in Static Charge and Lightning Ball, then max Static Charge, then Storm Cloud, ball last.
+- **Fight:** Static Charge on the one in the middle, wait a second, Power Surge, slide out and shoot from 15 to 20m. Heads while your aim is steady, bodies in a big pile.
+- **Slide while you shoot:** it uses no ammo.
+- **Ult:** three or more in the open with their stuns used, or for a base, the Rift or the Mid Boss. Against one or two, shoot. You cannot shoot during it.
 - **Farm:** every wave, then the camp next to it. High rank Sevens do 64% more damage to camps than the average one (stats).
 - **Standing:** 56.5% wins, 2nd of 44 heroes, picked in 39% of games. High rank 54.7%, also 2nd (stats).
 
@@ -51,6 +63,7 @@ Base: 695 health (+43 per boon), 6.7m speed, 11.23 bullet damage in bursts of 3,
 ## How they win
 
 - **Souls.** One of the fastest wave and camp clears in the game, all match long.
+- **Shocks through a group.** Each burst hits one person with bullets and shocks up to four more around them.
 - **Stun in the middle.** One marked tank walking into his own team stuns everyone.
 - **One ult they cannot leave,** at a Rift, a Mid Boss or a base.
 - **Time, up to a point.** Wins peak in games of 25 to 35 minutes (60%) and fall to 53% past 45 (stats, our own count by match length, 2026-12-01 to 12-21).
@@ -59,6 +72,7 @@ Base: 695 health (+43 per boon), 6.7m speed, 11.23 bullet damage in bursts of 3,
 
 - **Lane:** pressure early. Damage is low before Power Surge is upgraded. Do not stand next to troopers, the shock jumps off them.
 - **After lane:** find him in the jungle, alone, right after he used the stun. No escape skill.
+- **When Power Surge is on** (10 to 20s, faster on his feet once upgraded): spread out, get past 30m or behind a corner, and slow his gun with Suppressor or Juggernaut. Bullet armour does not stop the shocks.
 - **When marked:** walk away from your friends and behind cover. Dispel Magic takes it off. Then punish: 42s cooldown, 22s upgraded.
 - **When the ult starts:** break sight at once. A wall, a pillar, a door. Then stun, lift or Knockdown. Wait for the landing and jump on him.
 - **Items by price:** Reactive Barrier 1,600, Spirit Shielding 1,600, Spirit Resilience 3,200, Dispel Magic 3,200, Knockdown 3,200, Spellbreaker 6,400, Unstoppable 6,400.
@@ -71,7 +85,8 @@ Base: 695 health (+43 per boon), 6.7m speed, 11.23 bullet damage in bursts of 3,
 | Balls into ult (most played) | Extra Charge, Mystic Expansion on Lightning Ball, big ult late | 57.3% |
 | Carry or ult finish | Superior Duration, Escalating Exposure, then gun or Indomitable and Infuser | 58.9% |
 | Ball first | Mystic Expansion, Rapid Recharge, ball maxed first | 58.4% |
-| BurgerCat, the one this folder follows | Superior Duration, Greater Expansion, Escalating Exposure, Infuser, Spirit Burn | 58.2% |
+| Power Surge carry: BurgerCat, the one this folder follows | Superior Duration, Greater Expansion, Escalating Exposure, Infuser, Spirit Burn | 58.2% |
+| Power Surge with more gun: Renon | duration, Ballistic Enchantment, Escalating Exposure, Leech | 60.6%, few games |
 | Pure ult | everything for one big Storm Cloud | 56.2% |
 
 (stats, `data/builds/seven.json`, 2026-12.) Expect spirit damage every time.
@@ -94,6 +109,6 @@ Base: 695 health (+43 per boon), 6.7m speed, 11.23 bullet damage in bursts of 3,
 ## Sources
 
 - `data/heroes.json`, `data/items.json`, `data/stats/`, `data/builds/seven.json`, refreshed 2026-12-23.
-- BurgerCat's | Electricity Storm, build id 267109, versions of 2026-11-26 and 2026-12-17.
+- BurgerCat's | Electricity Storm, build id 267109, version of 2026-12-17. Renon's Eternus Seven, id 270816, 2026-11-16. Item results per style: `data/stats/style/seven.json`.
 - [deadlock.wiki, Seven](https://deadlock.wiki/Seven), read 2026-12-24. [Paz, how to counter every hero](https://www.youtube.com/watch?v=X5KmzW3tbYI), 2026-12-11.
 - Other sources are listed at the end of each file.

@@ -7,7 +7,7 @@
 - **Lane** is the same, but only for games where you shared a lane with them. It is still the result of the whole match.
 - All ranks, 2026-12-01 to 12-21 (stats).
 - `*` after an item means it is not on the build page of Wraith's Wrath. You find it with the shop search. Say "that's outside your build" when you suggest it.
-- Feel: Hard is under 43%, Uphill under 46%, Normal under 49%, Good above that.
+- Feel: Hard is under 43%, Uphill under 46%, Normal under 49%, Good from 49% up.
 
 **The big picture**
 

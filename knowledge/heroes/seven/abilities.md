@@ -8,7 +8,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 - **Static Charge sets up your shots.** 3.5 seconds of warning, then a stun of up to 2 seconds.
 - **Lightning Ball blocks the way out.** Throw it where they want to run.
 - **Storm Cloud is a channel you cannot shoot in.** A stun ends it and a wall blocks it.
-- Points: Power Surge, then Static Charge, then Storm Cloud, Lightning Ball last. See [Skill order](#skill-order).
+- Points: max Power Surge, one point each in Static Charge and Lightning Ball, then max Static Charge, then Storm Cloud, Lightning Ball last. See [Skill order](#skill-order).
 
 ## Three ways to play Seven
 
@@ -32,6 +32,7 @@ Most Sevens upgrade Power Surge first (60% max it first, stats), but many only u
 | Magazine | 29 bullets, 2.35s reload | about ten bursts, empty after 5 seconds |
 | Range | full damage to 20m, then falling to 10% at 58m | medium |
 | Bullet speed | 635m per second | aim almost straight at them |
+| Damage per second | 65 while firing, 45 with reloads | 6th best of 44 before levels and items. Sliding keeps you at the 65 (simple math) |
 | Headshot | 1.65 times bullet damage | full on 40 of the other 43 heroes. Mo & Krill takes less, Rem and Viscous a bit less |
 | Being headshot | you take 55% less extra headshot damage than others | nobody else has this. Good for a gun duel |
 | Move speed while shooting | 75% | Fleetfoot removes this, Surge of Power for 8s |
@@ -80,14 +81,16 @@ Per burst with all three bullets on target, after T2 (simple math, before resist
 | 40 minutes | 190 | 87 | 144 | 88 | 122 |
 
 **What this teaches**
-- **One enemy alone: your gun is more than half of the damage.** Go for heads. All headshots add about 35 to 40% to the total.
-- **Two or more close together: the jumps are the biggest part.** Go for the body of whoever has the most others within 10m. A steady hit matters more than a head.
+- **One enemy alone: your gun is half to two thirds of the damage.** Go for heads. All headshots add about 35 to 40% to the total.
+- **Three or more close together: the jumps are the biggest part.** Shoot whoever has the most others within 10m.
+- **Head or body?** It depends on how many bursts you lose by aiming high. Heads pay if you still land 7 of the 10 bursts you would land on the body when they are alone, 8 of 10 with one other enemy near, a bit more with two, 9 of 10 with four. (simple math, 20 minutes) So with steady aim go for heads up to about three enemies, and for the body in a big pile or when they dance.
+- **The jump does not replace a direct hit.** A jump hurts more than the shock on the target, but the target also takes the bullets. So hit the hero you want dead, and use a neighbour only when you cannot.
 - **Missing a whole burst costs everything,** missing one bullet of it costs little. When they dance, aim at the body.
 - Spirit helps the shock, the stun, the ball and the ult. Gun items help only the bullets. That is why spirit still wins on Seven even with great aim.
 
 ### Slide and shoot: the biggest free upgrade
 
-- **While you slide you have infinite ammo.** (source: deadlock.wiki, 2026-12, and four Power Surge builds)
+- **While you slide you have infinite ammo.** (source: deadlock.wiki, 2026-12, and several build authors)
 - A magazine lasts 5 seconds and the reload takes 2.35. In a 20 second Power Surge you fire about 30 bursts standing still, and up to 39 if you always slide. That is up to 30% more damage for free. (simple math)
 - Slide in the rhythm of the bursts, on every bit of slope and curb. (source: Natan's ZapzapPewpew, 2026-11-10) A slide needs speed (about 8.9m a second) or a ramp. A dash or a landing lets it run longest. (source: deadlock.wiki, 2026-12)
 - T2 gives 3m of speed, so with Surge on you reach slide speed much more easily.
@@ -114,12 +117,14 @@ Per burst with all three bullets on target, after T2 (simple math, before resist
 
 | Situation | Shoot | Why |
 |---|---|---|
-| Enemy hero near a wave | the trooper closest to the hero | the jump hurts the hero more than a direct shock, and they cannot shoot back at an angle |
+| Enemy hero in the open, next to a wave | **the hero** | bullets and shock hit the hero, and the jumps clear the wave for you. In lane that is about 53 damage a burst on the hero, against 15 through a trooper (simple math) |
+| Enemy hero behind cover or too far, next to a wave | the trooper closest to the hero | the jump reaches where your bullets do not |
 | A group behind a tank | the tank | easy to hit, and everyone near him takes the bigger jump |
 | One hero alone | the hero, heads if they stand still | the gun does most of the work |
-| Somebody evading bullets (Haze in her ult, Mirage after his tornado, Grey Talon after his glide) | someone next to them | evaded bullets pass through, so they should carry no shock (judgment). A jump needs no bullet |
+| Somebody evading bullets (Haze in her ult, Mirage after his tornado, Grey Talon while he glides) | someone next to them | evaded bullets pass through, so they should carry no shock (judgment). A jump needs no bullet |
 | Someone behind a corner, a friend of theirs in view | the friend | the shock jumps within 10m. Whether it passes walls is not confirmed |
-| Turrets, skulls, rats, stolen troopers | the nearest one | they conduct to the owner |
+| Turrets, skulls, rats | the owner if you see them, otherwise the nearest one | it conducts to an owner within 10m |
+| Two heroes side by side | the one who is easier to hit | the total is the same either way |
 
 ### What multiplies it
 
@@ -130,7 +135,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 | Escalating Exposure, full | +26% | +47% | core. About 12s of hits on one person for all 12 stacks |
 | Boundless Spirit | +15% | +29% | good late |
 | Improved Spirit | +6% | +11% | good, cheap, and a step to Boundless |
-| Surge of Power | +18% | +27% | only early, see [builds.md](builds.md#surge-of-power-fleetfoot-and-the-other-surge-items) |
+| Surge of Power (28 spirit on it, 20% fire rate for the first 8 seconds of every Surge) | +18% | +27% | only early, see [builds.md](builds.md#surge-of-power-fleetfoot-and-the-other-surge-items) |
 | Mystic Vulnerability | +3% | +6% | a step to Escalating Exposure |
 | 20% fire rate from any item | +20% | +20% | looks great, but fire rate items test badly on every kind of Seven |
 | Spiritual Overflow, charged | +40% | +55% | needs about 93 bullet hits on heroes to fill, 16 seconds without a miss. Tests badly |
@@ -144,10 +149,10 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 
 | Problem | Who or what | What to do |
 |---|---|---|
-| **Out of range** | Vindicta, Grey Talon, Holliday, anyone past 30m | do not trade. Use cover to get to 20 to 25m, or farm elsewhere |
+| **Out of range** | Vindicta, Violet, Grey Talon's charged shot, anyone past 30m | do not trade. Use cover to get to 20 to 25m, or farm elsewhere |
 | **Bullets do not land** | Haze's ult (30%, maxed 70% evasion), Mirage after the tornado (30%, later 60%), Grey Talon's glide (30% maxed) | shoot a neighbour, or wait it out |
 | **Bullets are stopped or sent back** | Paradox's wall, Apollo's guard (0.8s), Rat King's armour, Kelvin's dome | change angle, shoot someone else, stop firing at the guard |
-| **You cannot shoot** | Mo & Krill's sand and Grey Talon's trap (disarm), Sinclair's rabbit, any stun or sleep, Disarming Hex, Phantom Strike | Reactive Barrier, later Indomitable. Dispel Magic |
+| **You cannot shoot** | Mo & Krill's sand, Grey Talon's trap and Silver's wolf tail (disarm), Sinclair's rabbit, any stun or sleep, Disarming Hex, Phantom Strike | Reactive Barrier, later Indomitable, for stuns, sleep and the rabbit. Not for a disarm: keep your distance |
 | **You shoot slower** | Suppressor (28%), Juggernaut (40%), Kelvin (20 to 45%), Nurse Harrow (30 to 50%), Pocket (40%), Rem (35%), Lash, Warden and Yamato (30%), Sinclair and Solomon (25%), Bebop | fewer bursts means fewer shocks. Shoot into groups, use the ball |
 | **Your spirit damage is cut** | Infernus' burn, Mirage's scarabs, Baba's thread | wait it out or Dispel Magic. Your bullets still hurt |
 | **Plated Armor** | 30% of bullets bounce off, 50% lose their effects | about two of three full bursts still shock. (simple math, if any of the three can carry it) Shoot someone else |
@@ -192,7 +197,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 |---|---|
 | Dispel Magic, Counterspell, any cleanse during the 3.5s | the charge comes off, no stun |
 | Walking away from their friends | only one person is stunned |
-| Reactive Barrier | they get a 325 barrier instead of dying in the stun |
+| Reactive Barrier | they get a barrier of 325 or more instead of dying in the stun |
 | Indomitable | the stun is removed, one time every 55s |
 | Unstoppable pressed before it lands | no stun |
 | Ethereal Shift, Cube, Frozen Shelter with T3 | dodges or cleans it |
@@ -242,7 +247,7 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 
 **Style:** the plan of the ult style. In the Power Surge style it is a second weapon for when you cannot shoot, see [playing.md](playing.md#what-the-ult-is-for-in-this-style).
 
-**You cannot shoot while it runs.** The fire button calls the lightning strike instead. So an ult pressed at the start of Power Surge throws the Surge away. Shoot first, then ult as Surge ends: the 15% resist loss from T3 stays on them for 10s. (simple reading of the ability text)
+**You cannot shoot while it runs.** The fire button calls the lightning strike instead. So an ult pressed at the start of Power Surge throws the Surge away. Shoot first, then ult as Surge ends: the 15% resist loss from T3 stays on them for 10s. (judgment, from the ability text)
 
 | | |
 |---|---|
@@ -262,9 +267,9 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 - The cloud reaches up and down without limit, so floating high costs you no range. (source: deadlock.wiki, 2026-12) Height helps you see over walls, but also makes Knockdown stun longer.
 - It hits every 0.3s and does half damage to towers and the Patron. (source: deadlock.wiki, 2026-12)
 - You cannot use your other abilities while channelling. **Static Charge first, then the ult:** the 3.5s delay on the stun ends as the cloud reaches full size, so the stun holds them inside. (judgment)
-- Press Unstoppable or Infuser just before you press the ult. (source: BurgerCat and other build notes, 2026-12) With Superior Duration, Unstoppable lasts about 7s: the whole base ult, or the first half of a T2 one. (simple math)
+- Press Unstoppable or Infuser just before you press the ult. (source: BurgerCat and other build notes, 2026-12) With Superior Duration, Unstoppable lasts about 7s: most of a base ult, which then runs 9s, or the first 40% of a T2 one. (simple math)
 - Save the lightning strike to push a diver off you, or to throw someone out of cover. It fires once, so do not waste it on the first person in range. (judgment)
-- Escalating Exposure adds a stack every 0.7s, up to 12, so it is full after about 8.4s. That is why T2 (14s) and Escalating Exposure belong together in the ult style. (simple math)
+- Escalating Exposure adds a stack about every 0.9s in the ult, up to 12, so it is full after about 10s. That is why T2 (14s) and Escalating Exposure belong together in the ult style. (simple math)
 - The strongest use late is on a base push or a Mid Boss fight, when they cannot leave. (source: BasimZB, 2026-12-13)
 
 **Total damage to one person who stays in it** (simple math, before resists, no Escalating Exposure)
@@ -286,15 +291,15 @@ At 20 minutes, on paper, with a normal spirit item set (simple math, the item's 
 - **Before** you press it, silence, sleep and curse do stop you, because you cannot press anything. So the danger is the second before the ult.
 - Some websites say silence cancels it. The game text says it does not. Go with the game text.
 - Knockdown is the item enemies buy for you: 2s warning, then a stun that is longer the higher you are, from 45m away. When you see its mark, land behind a wall or press Unstoppable in time.
-- Enemies whose own kit can stop it: Lash, Dynamo, Mo & Krill, Wraith, Holliday, Grey Talon, Infernus, Viscous, Vyper, Solomon, Violet, Ivy, Abrams, Danny, Venator near a wall, The Doorman's cart into a wall, another Seven. Paige from anywhere on the map. See `matchups.md`.
-- Unstoppable suppresses all stuns if pressed first. Against curse (Cursed Relic, Grey Talon's trap) it probably works too, but that is not confirmed. When it runs out mid ult, you are open again.
+- Enemies whose own kit can stop it: Lash, Dynamo, Mo & Krill, Wraith, Holliday, Grey Talon, Infernus, Viscous, Vyper, Solomon, Violet, Ivy, Abrams, Danny, Venator near a wall, The Doorman's cart into a wall, another Seven. Late also Silver (wolf form, maxed Crushing Leap) and Mirage (maxed marks). Paige from anywhere on the map. See `matchups.md`.
+- Unstoppable suppresses all stuns if pressed first. It also holds against Cursed Relic. (source: deadlock.wiki, 2026-12) Grey Talon's trap is the same kind of effect, but we have no source for it. When it runs out mid ult, you are open again.
 - Indomitable removes the first stun by itself. We could not confirm whether the channel survives that first stun.
 
 ## Items: which part of your kit they help
 
 | Bought item | Power Surge | Stun | Ball | Ult |
 |---|---|---|---|---|
-| Escalating Exposure | yes, a stack about every second | a little | yes, fastest: a stack every 0.7s | yes, a stack every 0.7s |
+| Escalating Exposure | yes, a stack about every second | a little | yes, fastest: a stack every 0.7s | yes, a stack about every 0.9s |
 | Boundless Spirit, Improved Spirit, Enchanter's Emblem | yes | yes | yes | yes |
 | Superior Duration | yes, 25.6s | no | yes | yes, and Infuser and Unstoppable |
 | Duration Extender | put it here | | ball style | ult style |
@@ -339,9 +344,9 @@ When each one is ready, if you put every point there (simple math from the level
 | Storm Cloud T3 | 26,900 |
 | Lightning Ball T2, T3 | 32,100 and 48,600 |
 
-- **The order holds up.** In games where all upgrades were bought, "Power Surge, Static Charge, ult, ball" won 70.5% and "Power Surge, ult, stun, ball" 70.8%, against 69.0% for the most common "Power Surge, ball, ult, stun". (stats, our own count, fewer games on the first two)
+- **The order is at least as good as any other.** Players who finish Power Surge first and the stun second win 59.3%, ball second 58.6%, ult second 58.4%. (stats, our own count)
 - **Power Surge T3 as early as you can (6,000 souls).** It doubles the time you can shoot with shocks and adds the resist loss. This is the first big jump of this style.
-- **When to take Static Charge T1 and Lightning Ball T1 first:** a lane with lots of kills, or one where you get dived. Two cheap points give a stun every 22s and a second ball, and push Power Surge T3 back to 7,600 souls. The most played opening of all does this (59.5% wins, stats). (judgment)
+- **One early point elsewhere?** Of the players who finish Power Surge first, those with only Lightning Ball T1 before it win 59.9%, with neither 58.4%, with only Static Charge T1 58.1%, with both 57.8%. (stats, 2026-12) The gaps are small and different players choose different orders. So follow the order in the build. If you want one early point, take the ball. The early stun is only for lanes where divers keep jumping on you. (judgment)
 - **Static Charge second, not the ball or the ult.** The 2 second stun gives you four still bursts, and it is your only safety. (judgment)
 
 ### Ball style

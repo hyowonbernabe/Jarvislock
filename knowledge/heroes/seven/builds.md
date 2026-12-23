@@ -8,11 +8,11 @@ The main build is **BurgerCat's | Electricity Storm** (id 267109): 58.2% wins ov
 
 ## The short answer
 
-1. **Lane:** Extra Regen, Opening Rounds, Enchanter's Emblem (Battle Vest instead if they are gun heroes)
+1. **Lane:** Extra Regen, Enchanter's Emblem (Battle Vest instead if both are gun heroes), Opening Rounds
 2. **Farm:** Mystic Expansion on Static Charge, Healbane, Duration Extender on Power Surge, Mystic Vulnerability
 3. **First jump in power:** Superior Duration and Greater Expansion before 20 minutes, then Spirit Lifesteal, then Escalating Exposure
-4. **Then stay alive:** Indomitable or Unstoppable, Infuser
-5. **Finish:** Spirit Burn, Lightning Scroll (through Mystic Slow), Boundless Spirit
+4. **Then stay alive:** Indomitable (Unstoppable only in [three cases](#indomitable-or-unstoppable))
+5. **Finish:** Spirit Burn, Lightning Scroll (through Mystic Slow), Boundless Spirit. Infuser when you are full, or earlier if plain damage kills you
 
 Power Surge damage comes from spirit, and your gun gets its damage from levels without buying anything. So spirit, duration and range come first even for a great shooter. Gun items help only the bullets. (the math is in [abilities.md](abilities.md#gun-or-shock-what-does-the-work))
 
@@ -24,6 +24,7 @@ Power Surge damage comes from spirit, and your gun gets its damage from levels w
 
 - **Main build** is `data/stats/style/seven.json`: matches played with BurgerCat's build, 2026-12-01 to 12-21.
 - **Other Surge builds** is our own count of eight other builds made for shooting with Power Surge, same dates, about 60,000 games.
+- Just upgrading Power Surge first changes almost nothing (60% of all Sevens do it). Only one item is proven better there: Fortitude, which goes from -0.3 to +1.2.
 - Both columns are the item's own value plus the difference for that group. A `~` means the difference is not proven, so trust the "All" column more.
 
 | Item | All Sevens | Main build | Other Surge builds | For this style |
@@ -33,7 +34,7 @@ Power Surge damage comes from spirit, and your gun gets its damage from levels w
 | Mystic Slow | +2.7 | +5.4~ | +3.4~ | good: everyone you shock is easier to hit |
 | Lightning Scroll | +2.3 | +3.1~ | +3.3~ | still a fine late buy, though it helps the ult |
 | Spirit Burn | +1.4 | +1.5~ | +2.1~ | good. Surge alone can trigger it |
-| Transcendent Cooldown | 0.0~ | 0.0~ | **+2.9** | a real late option here: more Surge, stun and item uses |
+| Transcendent Cooldown | 0.0~ | 0.0~ | **+2.9** | mixed: good here, but behind Boundless Spirit in a direct test. Not a must |
 | Improved Spirit | +0.3~ | +0.3~ | **+1.8** | good filler, and a step to Boundless Spirit |
 | Boundless Spirit | 0.0~ | -0.1~ | **+1.3** | good last item |
 | Infuser | +0.2~ | +0.7~ | +0.9~ | fine: heals you while you shoot into a group |
@@ -42,20 +43,43 @@ Power Surge damage comes from spirit, and your gun gets its damage from levels w
 | Surge of Power | -2.9 | **-0.9** | **-1.4** | **less bad than for others, still below average.** If you love it, buy it before 10 minutes, never at 15 |
 | Enduring Speed | -1.9 | -0.4~ | -0.9~ | skip unless they are full of slows |
 | Spiritual Overflow | -1.6 | -1.1~ | -2.6~ | skip. See below |
-| Mercurial Magnum | -2.0 | -2.3~ | 0.0~ | no. Sliding already saves the reload |
+| Mercurial Magnum | -2.0 | -2.3~ | 0.0~ | not before 24 minutes. As a last item for good aim it is fine, see below |
 | Titanic Magazine | -1.6 | -5.9~ | -0.6~ | no. Sliding is your big magazine |
+| Quicksilver Reload | -2.1 | -4.2~ | -1.4~ | no, for the same reason |
 | Refresher | +0.7 | -1.0~ | **-1.9** | skip. It is for the ult style |
 | Spirit Resilience | +0.8 | **-2.4** | -0.1~ | only when two spirit heroes keep killing you, not by habit |
 | Reactive Barrier | +1.2 | -1.3~ | **-1.6** | only against a stun you can name, not by habit |
 | Indomitable | +1.8 | +0.4~ | +0.4~ | still the default anti stun item |
-| Unstoppable | -0.9 | +0.6~ | -1.9~ | about level with Indomitable on the main build |
+| Unstoppable | -0.9 | +0.6~ | -1.9~ | behind Indomitable in a direct test, except perhaps on the main build |
 
 **What this teaches**
 
-- **Surge of Power looks made for you and still loses.** On paper it adds 18 to 27% to your Surge damage. But it costs 3,200 at the time when Greater Expansion, Superior Duration and Mystic Vulnerability are waiting, and those help the stun too. (judgment)
+- **Surge of Power looks made for you and still loses.** It gives 28 spirit to Power Surge, 20% fire rate for the first 8 seconds of every Power Surge and full speed while shooting. On paper that is 18 to 27% more Surge damage. But it costs 2,400 on top of Extra Spirit (3,200 without it) at the time when Greater Expansion, Superior Duration and Mystic Vulnerability are waiting, and those help the stun too. (judgment)
 - **Fleetfoot** removes the slowdown while shooting (you normally walk at 75%), makes slides 35% longer and gives a short burst of speed. That is worth 1,600 only if you use it every fight. Buy it after Mystic Expansion and Healbane, never before.
 - **Spiritual Overflow** is the biggest Surge boost on paper: 25% fire rate and 38 spirit. But it needs about 93 bullet hits on heroes to fill, and drains after 5 seconds without one. In matches it stays under average for every kind of Seven. Good players like it, the numbers do not. (stats, judgment)
+- **Good aim is no reason to buy gun items.** Heads already give you 65% more bullet damage for free. One exception at the very end: Mercurial Magnum is a fair last item in place of Boundless Spirit if you hit your shots. After 24 minutes the two are level. Before that Magnum is clearly worse. (stats; source: BurgerCat build notes, 2026-12-17, allows the same swap)
 - **Fire rate and magazines** do not pay here. The slide gives free ammo, and a spirit item makes the stun and the ball stronger as well.
+
+### Item against item
+
+Both items bought in the same few minutes by players who were equally rich. The number is how many points more often the first one wins. "Not clear" means the difference is smaller than the noise. (stats, our own count from deadlock-api.com, 2026-12-01 to 12-21)
+
+| Test | Minutes | All Sevens | Power Surge upgraded first | Main build |
+|---|---|---|---|---|
+| Enchanter's Emblem against Opening Rounds | 0 to 10 | +1.3 | +2.8 | +3.1 |
+| Superior Duration against Surge of Power | 5 to 24 | +4.6 | +5.2 | not clear |
+| Greater Expansion against Surge of Power | 5 to 24 | +4.7 | +5.0 | not clear |
+| Healbane against Fleetfoot | 5 to 24 | +1.5 | +1.8 | not clear |
+| Indomitable against Unstoppable | 16 to 40 | +2.7 | +2.7 | not clear |
+| Indomitable against Infuser | 16 to 40 | +1.8 | +1.4 | not clear |
+| Spirit Burn against Infuser | 24 to 40 | +3.4 | +2.5 | not clear |
+| Spirit Burn against Indomitable | 24 to 40 | +1.8 | +1.2 | not clear |
+| Lightning Scroll against Boundless Spirit | 24 to 40 | +2.0 | +2.4 | not clear |
+| Boundless Spirit against Transcendent Cooldown | 24 to 40 | +1.2 | +0.7 | not clear |
+| Mercurial Magnum against Boundless Spirit | 24 to 40 | level | +0.8 | too few |
+
+- What this cannot see: what else the two players already owned. It is fairest for the late items, which are all bought at about the same time.
+- The buy order below follows it: Emblem before Opening Rounds, Spirit Burn before Infuser, Indomitable before Unstoppable.
 
 ### If you still have an older version of the build
 
@@ -63,14 +87,14 @@ The author rebuilt the early game on 2026-12-02. The current version is from 202
 
 ## Buy order by souls
 
-For the Power Surge carry. BurgerCat's current version with four changes: Fleetfoot is optional, Greater Expansion and Spirit Lifesteal come earlier, and Indomitable is the usual anti stun item. (judgment, from the numbers above)
+For the Power Surge carry. BurgerCat's current version with these changes: Fleetfoot is optional, Emblem comes before Opening Rounds, Greater Expansion and Spirit Lifesteal come earlier, Indomitable is the usual anti stun item, and Infuser moves to the end. (judgment, from the numbers above)
 
 | Total souls | Buy | Pay now | Why now |
 |---|---|---|---|
 | 800 | Extra Regen | 800 | stay in lane without going home |
 | 1,600 | Monster Rounds | 800 | only if you will take Cultist Sacrifice. Otherwise go straight on |
-| 3,200 | Opening Rounds | 1,600 | your only early gun damage that tests well (+1.0 in lane) |
-| 4,800 | Enchanter's Emblem, or Battle Vest against guns | 1,600 | Emblem is +1.2 in lane, 18% spirit resist, 15 spirit |
+| 3,200 | Enchanter's Emblem, or Battle Vest if both lane enemies shoot | 1,600 | the best lane item you have. 18% spirit resist, and 15 spirit while you are above 65% health. The Vest against two guns is judgment |
+| 4,800 | Opening Rounds | 1,600 | your only early gun damage that tests well (+1.0 in lane) |
 | 7,200 | Cultist Sacrifice | 2,400 more | before 10 minutes or skip. Brings orange to 4,800 |
 | 8,000 | Mystic Expansion on Static Charge | 800 | +1.0 early, +2.0 at 10 to 20 minutes |
 | 9,600 | Healbane | 1,600 | first if they have healers. Every shock applies it |
@@ -80,14 +104,15 @@ For the Power Surge carry. BurgerCat's current version with four changes: Fleetf
 | 16,800 | Greater Expansion | 2,400 more | wider stun, and shocks jump 13m instead of 10m |
 | 18,400 | Spirit Lifesteal | 1,600 | brings green past 4,800: base health bonus goes from +20% to +38%. Becomes Infuser later |
 | 23,200 | Escalating Exposure | 4,800 more | the biggest jump in damage. The average Seven finishes it at 24 minutes, aim to beat that |
-| 29,600 | Indomitable (or Unstoppable, see below) | 6,400 | removes the first stun by itself, and tests very well. Pass through Reactive Barrier if you need help sooner |
-| 34,400 | Infuser | 4,800 more | sell Emblem, Vest or Healbane for the slot |
-| 40,800 | Spirit Burn | 6,400 | 70% less healing on people you keep shooting |
-| 42,400 | Mystic Slow | 1,600 | +2.7, the best proven item on Seven, and a step to the next |
-| 47,200 | Lightning Scroll | 4,800 more | the ult now stuns too. Prefer Boundless Spirit first if you rarely ult |
-| 53,600 | Boundless Spirit | 6,400 | reaching 28,800 in purple adds 25 more spirit on top |
+| 29,600 | Indomitable | 6,400 | removes the first stun by itself, and beats Unstoppable for Sevens in general. Nobody can stun you? Spirit Burn first. Pass through Reactive Barrier if you need help sooner. This is item number ten if you have Cultist: with no Walker down, sell Extra Regen or Opening Rounds |
+| 36,000 | Spirit Burn | 6,400 | your strongest late damage item, and 70% less healing for 7s on people you keep shooting. Slot: sell Healbane, but not against big healers (see [what to sell](#what-to-sell-and-when)) |
+| 37,600 | Mystic Slow | 1,600 | +2.7, the best proven item on Seven, and a step to the next. Slots: sell Emblem or Battle Vest |
+| 42,400 | Lightning Scroll | 4,800 more | the ult now stuns too. Replaces Mystic Slow. Prefer Boundless Spirit first if you rarely ult |
+| 48,800 | Boundless Spirit | 6,400 | reaching 28,800 in purple adds 25 more spirit on top. Sell Cultist or whatever is left from lane. Improved Spirit is its first step |
+| 53,600 | Infuser | 4,800 more | replaces Spirit Lifesteal, so it needs no new slot. Earlier if plain damage, not stuns, is what kills you |
 
 - The average Seven ends a match with about 45,000 souls (stats), so most games stop around Spirit Burn or Lightning Scroll.
+- **Mystic Slow earlier:** right after Greater Expansion, at about 18,000 souls, if a slot is free. From 10 to 24 minutes it keeps up with items that cost twice as much, and people you slowed are easier to hit. With Cultist Sacrifice there is no free slot. (stats)
 - With Transcendent Cooldown or Superior Cooldown next to Superior Duration, Power Surge may never stop. See [how long it is up](abilities.md#how-long-it-is-up).
 - Already bought both Emblem and Battle Vest? Then green is past 4,800 with Healbane, and Spirit Lifesteal can wait until after Escalating Exposure.
 
@@ -158,6 +183,7 @@ These are the author's side groups. The value is for all Sevens. Where it differ
 | Transcendent Cooldown | 6,400 | 0.0~ (-0.6~) | you live through fights: Power Surge can then run almost without a break. Superior Cooldown at 3,200 (+0.6) is most of it | Boundless Spirit |
 | Spirit Rend | 3,200 | -2.1 (-1.8) | no. Escalating Exposure and Power Surge T3 already cut spirit resist | |
 | Slowing Bullets | 1,600 | -4.9 | never. Mystic Slow does the same job far better | Mystic Slow |
+| Quicksilver Reload | 1,600 | -2.1 | no. Same reason as Mercurial Magnum, its upgrade | |
 | Mercurial Magnum | 6,400 | -2.0 (-2.9~) | no. A reload when you press Surge, which sliding gives for free | |
 | Silencer | 6,400 | -3.5 | no | |
 | Ethereal Shift | 6,400 | -4.5 | no. The author says after 60,000 souls if everyone jumps you | |
@@ -173,6 +199,7 @@ Not in BurgerCat's list, but proven on Seven. Say "this is outside your build" w
 | Mystic Slow | 1,600 | +2.7 (+2.3~) | good at every stage from lane on. Mostly as a step to Lightning Scroll, but fine to buy early and keep |
 | Diviner's Kevlar | 6,400 | +2.4 (+2.9~) | *ult style:* after 25 minutes, 1,000 barrier when you press the ult |
 | Trophy Collector | 1,600 | +2.3 (-5.0~, almost nobody) | bought in lane, only if your team is getting many kills early |
+| Fortitude | 3,200 | -0.3, but +1.2 for players who upgrade Power Surge first. Few people buy it in high rank, and there is a hint that it does badly there | 375 health, and 1.5m of speed above 75% health. For keeping your distance when guns wear you down |
 | Bullet Resist Shredder | 1,600 | +1.0 (-0.8~) | 10 to 20 minutes, for a gun heavy team of yours |
 | Superior Cooldown | 3,200 | +0.6 (+0.1~) | more Surge, more stuns and balls. A step to Transcendent Cooldown |
 
@@ -187,31 +214,35 @@ After Escalating Exposure the author leaves this open. Value for all Sevens when
 | Unstoppable | -1.0 | -1.0 | -0.8 | -1.2 |
 | Spiritual Overflow | -2.3 | -1.5 | -1.7 | -0.5~ |
 
-- **Default: Indomitable, then Infuser.** Indomitable is good even when rushed.
-- **Infuser first** when nobody on their team can stop you, or when plain damage kills you instead of stuns. Press it with Power Surge on and shoot into a group: every shock heals you. You already own its first step, Spirit Lifesteal.
-- **Unstoppable first** when two or more of them can stun or grab you as you walk in.
+- **Default: Indomitable, then Spirit Burn.** Indomitable is good even when rushed. Of these four Infuser is second, but Spirit Burn, Lightning Scroll and Boundless Spirit all beat it, so it waits until you are full.
+- **Nobody on their team can stop you:** Spirit Burn right after Escalating Exposure.
+- **Infuser first** when plain damage kills you instead of stuns. Press it with Power Surge on and shoot into a group: every shock heals you. You already own its first step, Spirit Lifesteal.
+- **Unstoppable first** only in the three cases in the next section.
 - **Not Spiritual Overflow first,** in any style. It needs a long gun fight to charge up, and it uses up the Spirit Lifesteal that Infuser is built from. If you want its spirit, Boundless Spirit tests better.
-- Do any of these before Escalating Exposure? Only the cheap first step, Reactive Barrier at 1,600, when stuns are killing you.
+- Do any of these before Escalating Exposure? Only the cheap first step, Reactive Barrier at 1,600, when stuns are killing you. Against a fed Haze go on to Indomitable at once.
 
 ## Indomitable or Unstoppable
 
 Ask: **what stops me from shooting?** In the ult style the question is what stops the ult, the answer is the same.
 
-The author calls Unstoppable core and "much better". For all Sevens the match numbers say the opposite, at every rank. For players of this build the two are about level, and neither difference is proven. So choose by their team.
+**Indomitable, however many stuns they have.** Bought at the same time by equally rich players it wins 2.7 points more often, also for people who upgrade Power Surge first. Unstoppable does not get better against teams with many stuns. (stats) To be honest about it: the author calls Unstoppable core and "much better", and on this exact build the numbers cannot tell the two apart.
 
 | | Indomitable | Unstoppable |
 |---|---|---|
 | Value, all Sevens | +1.8 (+3.0) | -0.9 (-1.2) |
 | Value, main build | +0.4~ | +0.6~ |
 | How | automatic: removes the next stun, chain, root, sleep, silence or fear, once every 55s | you press it first: 5.5s (about 7s with Superior Duration) of no stuns at all |
-| Also gives | 325 barrier, 20% off every ability cooldown, 10% of both resists | 125 health, 25% shorter debuffs |
-| Fails when | they have two stuns, or it was already used up | you press it late, or while stunned or asleep |
-| First step | Reactive Barrier 1,600, good alone | Debuff Reducer 1,600, weak alone |
+| Also gives | a barrier of 325 plus 2 per spirit, so about 475 at 20 minutes and 585 at 30, and 20% off every ability cooldown, both when it removes something. Always 10% of both resists | 125 health, 25% shorter debuffs |
+| Fails when | they have two stuns, or it was already used up. It does nothing against Dynamo's hole and Apollo's ult | you press it late, or while stunned or asleep |
+| First step | Reactive Barrier 1,600, useful against a stun you can name | Debuff Reducer 1,600, weak alone |
 
-**Rule:**
-- **They have one thing that stops you, or they catch you while farming: Indomitable.** It works while you look the other way.
-- **They have two or more (say Lash and Dynamo, or Knockdown plus a stun): Unstoppable,** pressed as you walk in with Power Surge on, or a moment before the ult.
-- Very long game against many stuns: both. Start with Indomitable.
+**Unstoppable instead, in three cases** (judgment):
+1. You play around the ult.
+2. Dynamo's hole or Apollo's freeze is what kills you. Indomitable does nothing there. Unstoppable must be pressed before Dynamo catches you, and against Apollo the big hit still lands.
+3. You own Indomitable and it was already used up in your last two deaths. Then add Unstoppable.
+
+- **A fed Haze and stuns on the same team?** The one who kills you decides. Asleep or caught alone: Indomitable. Dynamo ends every fight: Unstoppable.
+- Press Unstoppable as you walk in with Power Surge on, or a moment before the ult.
 - We could not confirm that a channel survives the stun Indomitable removes. If your ult keeps getting stopped with Indomitable, switch to Unstoppable.
 
 ## The best tested items on Seven
@@ -247,9 +278,9 @@ Titanic Magazine -1.6 (22% buy it), Extended Magazine -0.8, Intensifying Magazin
 
 **Lane (first 8 to 10 minutes).** Weak kill power, strong wave clear. Regen, one gun item, one 1,600 defence that fits the lane. Skip a second defence item unless you are dying.
 
-**Mid (10 to 25 minutes).** You want to be the richest player in the match. Superior Duration and Greater Expansion before Escalating Exposure, because together they cost less than it and test higher at this stage. Buy Reactive Barrier here if anyone is hunting you in the jungle.
+**Mid (10 to 25 minutes).** You want to be the richest player in the match. Superior Duration and Greater Expansion before Escalating Exposure, because together they need 4,000 more souls and it needs 4,800, and they test higher at this stage. Buy Reactive Barrier here if anyone is hunting you in the jungle.
 
-**Late (25 minutes on).** One anti stun item, one that heals, then damage. Ask "what stopped me last time" and buy that answer.
+**Late (25 minutes on).** One anti stun item, then damage. Infuser when you are full, or when plain damage kills you. Ask "what stopped me last time" and buy that answer.
 
 ### When you are ahead
 
@@ -259,7 +290,7 @@ Titanic Magazine -1.6 (22% buy it), Extended Magazine -0.8, Intensifying Magazin
 
 ### When you are behind
 
-- No Cultist, no Escalating Exposure yet. Buy the cheap steps: Mystic Expansion, Healbane, Duration Extender, Mystic Slow, Reactive Barrier. Every one of them works alone.
+- No Cultist, no Escalating Exposure yet. Buy the cheap steps: Mystic Expansion, Healbane, Duration Extender, Mystic Slow. Every one of them works alone. Reactive Barrier only against a stun you can name.
 - Spirit Resilience for 3,200 only if spirit damage is what keeps killing you.
 - Stay on waves and boxes under your own towers. Your wave clear is as good behind as ahead.
 - Your ult still wins a base defence, in every style. Save it for that. (judgment)
@@ -273,7 +304,7 @@ Selling gives half back, or all of it within 12 seconds. You have 9 item slots, 
 3. Opening Rounds and Arcane Surge, after 15 to 20 minutes. Both turn clearly negative.
 4. Cultist Sacrifice, by 35,000 souls at the latest.
 5. Enchanter's Emblem, when Infuser or a 3,200 green item is in.
-6. Healbane, once you own Spirit Burn.
+6. Healbane, once you own Spirit Burn, but not against Abrams, Victor, Mo & Krill, Kelvin or Nurse Harrow. Spirit Burn can burn each enemy only once every 20s, Healbane works all the time, and the two add up. Sell something else there.
 
 Never sell Superior Duration, Greater Expansion or Escalating Exposure.
 
@@ -289,20 +320,20 @@ Never sell Superior Duration, Greater Expansion or Escalating Exposure.
 |---|---|---|---|
 | Gun heroes in lane | Battle Vest, then Suppressor | Enchanter's Emblem | 18% bullet resist, then 28% slower shooting on them |
 | Spirit heroes in lane | Enchanter's Emblem, then Spirit Shielding | Battle Vest | 18% spirit resist, then a 300 barrier on burst |
-| One stun or grab that catches you farming | Reactive Barrier, then Indomitable | Unstoppable | automatic, and both test well |
-| Two or more stuns or grabs | Unstoppable | Indomitable | about 7s of free shooting with Superior Duration, or one safe base ult |
+| One stun or grab that catches you farming | Reactive Barrier, then Indomitable | Unstoppable | automatic. Good for Sevens in general, about average on this build |
+| Two or more stuns or grabs | Reactive Barrier, then Indomitable. Unstoppable if you play for the ult or Dynamo's hole is what kills you | Spirit Burn waits | Indomitable takes the first one. Unstoppable gives about 7s of free shooting with Superior Duration, or most of a base ult |
 | Knockdown bought for you | Indomitable, or Unstoppable if you ult a lot | Spirit Burn | on the ground it hurts little. In the ult you have 2s from the mark to the stun |
 | Big healers (Abrams, Victor, Mo & Krill, Kelvin, Nurse Harrow) | Healbane first, Spirit Burn at 20,000 souls | Mystic Vulnerability, later Boundless Spirit | 35% less healing cheap, then 70% |
 | Mostly spirit damage | Enchanter's Emblem kept, then Infuser. Spirit Resilience if two of them still kill you | Healbane | 18% and 30% resist. Resilience does clearly worse than usual on this build |
 | One huge spirit hit (Lash, Danny, Warden, Lady Geist) | Spellbreaker | Spirit Burn | cuts one big hit by 65% every 9s |
-| A fed Haze | Reactive Barrier, then Indomitable, then Bullet Resilience | Unstoppable | they take the sleep that starts her kill. Metal Skin only if her ult still kills you after that |
-| Infernus carrying | Dispel Magic, Spirit Resilience | Spirit Burn waits | takes the burn off, and with it his 35% cut to your damage. Plated Armor only when rich |
-| Tanks who walk through your damage | Escalating Exposure sooner, then Spirit Burn | Crippling Headshot, Siphon Bullets | you do not hit enough heads for the gun version |
+| A fed Haze | Reactive Barrier, then Indomitable, then your next damage item | Unstoppable | they take the sleep that starts her kill. Bullet Resilience only if her gun still kills you after that, Metal Skin last |
+| Infernus carrying | Suppressor, Dispel Magic, Indomitable | Spirit Burn waits | takes the burn off, and with it his 35% cut to your damage. Plated Armor only when rich |
+| Tanks who walk through your damage | Huge health without healing: Escalating Exposure, then Spirit Burn. With healing: Spirit Burn first | Crippling Headshot, Siphon Bullets | the gun versions test badly on every kind of Seven |
 | Runners, or people who dodge your shots | Mystic Slow, Greater Expansion | Boundless Spirit | every shock slows by 24%. For the ult style add Lightning Scroll |
-| Heroes who shoot further than you (Vindicta, Grey Talon, Holliday, Violet) | nothing special: play corners | | past 30m a quarter of your damage is gone, and no item fixes that |
+| Heroes who shoot further than you (Vindicta, Violet, Grey Talon) | nothing special: play corners | | past 30m a quarter of your damage is gone, and no item fixes that |
 | People who evade bullets (Haze, Mirage) | Greater Expansion | gun items | shoot the one next to them, the jump needs no bullet |
 | Spirit resist stacked | Escalating Exposure, Power Surge T3, Mystic Vulnerability | Boundless Spirit | cut resist before adding spirit |
-| Dispel Magic or Counterspell on your stun target | nothing: mark someone else, or bait it first | | a cleanse has a 52s cooldown |
+| Dispel Magic or Counterspell on your stun target | nothing: mark someone else, or bait it first | | Dispel Magic takes 52s to come back, Counterspell only 23s |
 | They split up and farm | Superior Cooldown | Lightning Scroll | more Surge, stuns and balls, fewer big ults |
 
 For problems not in this table see `knowledge/items/by-problem.md`.
@@ -315,7 +346,7 @@ Mystic Vulnerability from two players does not add up, so check whether a teamma
 |---|---|---|
 | How you die | from half health to dead in one combo | held in place, Surge or ult wasted |
 | First buy | Enchanter's Emblem, Spirit Shielding | Reactive Barrier |
-| Middle | Infuser, or Spirit Resilience if you still die | Indomitable, or Unstoppable against two or more |
+| Middle | Infuser, or Spirit Resilience if you still die | Indomitable. Unstoppable for ult play or against Dynamo's hole |
 | Big item | Spellbreaker against one huge hit | Spirit Burn after the anti stun item |
 | Skills | Static Charge T2 and T3 early, to keep them off | Storm Cloud later, Power Surge and stun first |
 | How to play | hit first from 20m, heal with Infuser while you shoot | wait until two of their stuns are used, then walk in with Surge |
@@ -363,12 +394,13 @@ Win rates are of whole builds, so good players picking a build can lift it. (sta
 1. Is a cheap core step still missing (Mystic Expansion, Healbane, Duration Extender, Mystic Vulnerability)? Buy it.
 2. What killed me or stopped me from shooting the last two times? Buy that row of the swap table if I have no answer yet.
 3. Under 20 minutes and nobody is killing me: Superior Duration, Greater Expansion, Spirit Lifesteal, Escalating Exposure in that order.
-4. After that: anti stun item, Infuser, Spirit Burn, Lightning Scroll, Boundless Spirit.
+4. After that: Indomitable, Spirit Burn, Lightning Scroll, Boundless Spirit, Infuser.
 5. Check slots, buttons and what they already own before saying it.
 
 ## What other good players say
 
 - **Xeratricky graded BurgerCat's older version B-,** from a ball player's view: the ball is maxed last and Surge of Power is weak. The numbers agree on Surge of Power. On the ball they do not: maxing it second or last wins about the same. (source: 2026-12-16)
+- **Gamer Guides picks a spirit carry around Power Surge as its main build,** not the gun version: Power Surge maxed first, Mystic Vulnerability, Duration Extender, Escalating Exposure, Spirit Burn. It differs from this page on Cultist Sacrifice, Unstoppable and Spiritual Overflow, which it likes more. (source: Gamer Guides, 2026-11-26, before the balance patch of 2026-11-30)
 - **Slide for ammo** is the habit build authors repeat most: BurgerCat, Classic Seven, Natan. Natan adds: slide in the rhythm of the bursts, and take Fleetfoot so shooting does not slow you. (source: build notes, 2026-11 and 2026-12)
 - **Greater Expansion is only "decent" for Power Surge,** says BurgerCat. For the jumps alone that is true. The numbers like it because it also makes the stun much bigger. (source: build notes, 2026-12-17)
 - **2bStron9er and GVS on order:** a green item before the big orange or purple one, so you do not drop dead, and no expensive gun item before Escalating Exposure. (source: build notes, 2026-11-20 and 2026-12-21)
@@ -390,4 +422,5 @@ Free picks at 7, 14, 21 and 28 minutes are not in this file. See `knowledge/even
 - BasimZB, [Seven full gameplay, every decision explained](https://www.youtube.com/watch?v=H2NWuRNVHWQ), 2026-12-13.
 - Sensu, [ball build in Eternus](https://www.youtube.com/watch?v=ob6P3Dszvjw), 2026-12-07, [60% win rate build](https://www.youtube.com/watch?v=ugTDrjTkyq8), 2026-12-12, [Seven's balls](https://www.youtube.com/watch?v=nFHkiFroz-c), 2026-12-21.
 - Xeratricky, [top 9 Seven builds tested](https://www.youtube.com/watch?v=tBcmRI1Go8g), 2026-12-16.
+- Gamer Guides, [Seven build](https://gamer-guides.com/deadlock/seven-build/), updated 2026-11-26.
 - Slots and button limit: [deadlock.wiki](https://deadlock.wiki/Items), read 2026-12-24.

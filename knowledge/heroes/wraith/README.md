@@ -27,7 +27,7 @@
 
 ## If you play Wraith: the 60 second version
 
-- **Main build:** SN|P3R : Wraith's Wrath (245681). Everything here assumes it, with six small changes explained in [builds.md](builds.md#the-short-answer).
+- **Main build:** SN|P3R : Wraith's Wrath (245681). Everything here assumes it, with seven small changes explained in [builds.md](builds.md#the-short-answer).
 - **Buy:** Monster Rounds, Quicksilver Reload, Rapid Rounds, Headshot Booster if you hit heads (else Grit), Extra Health, Tesla Bullets, Swift Striker, Fortitude, Enduring Speed (or a shield), Surge of Power, Mercurial Magnum. Then Cheat Death, Spirit Shredder, Boundless Spirit or Spiritual Overflow, Spirit Rend, Spellslinger, Silencer against casters. Spirit Resilience or Dispel Magic earlier if one thing keeps killing you.
 - **Imbue:** everything on Card Trick.
 - **Level:** Card Trick twice, Full Auto, Project Mind, Card T2, Full Auto to T3, Card T3, then Project Mind. Take the ult the moment it unlocks, upgrade it last.

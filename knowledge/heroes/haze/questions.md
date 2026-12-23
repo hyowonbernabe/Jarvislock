@@ -1,6 +1,6 @@
 # Haze: questions and spoken answers
 
-68 questions a Haze player really asks mid match, with an answer that can be read out as it is.
+76 questions a Haze player really asks mid match, with an answer that can be read out as it is.
 
 - The quoted line is the whole answer. It follows the coaching rules: items first and in order, then a short why. No percentages, no lists.
 - They assume the main build ([builds.md](builds.md)) and an average game. **Change the answer when the match says so:** skip items the player owns, check the enemy team against [builds.md](builds.md) (swap table), and check slots and buttons.
@@ -19,12 +19,12 @@ From: builds.md, buy order
 From: builds.md, smallest changes and buy order
 
 **It's ten minutes, what do I buy?**
-> Bullet Resist Shredder, Surge of Power, Burst Fire. Surge is an upgrade of Extra Spirit and goes on the dagger. If one enemy really needs a silence or a hex, that comes right after the Shredder.
+> Bullet Resist Shredder, Burst Fire, Surge of Power. Surge is an upgrade of Extra Spirit and goes on the dagger. If one enemy really needs a silence or a hex, that comes right after the Shredder.
 
 From: builds.md, buy order
 
 **I'm done with the cheap stuff, what big item?**
-> Silencer, Ricochet, Spirit Resilience. Silencer is your best big item, and Ricochet then spreads the silence. If they are mostly guns, take Inhibitor instead of the last one.
+> Silencer, Spirit Resilience, Frenzy. Silencer is your safest big item, then one thing that keeps you alive, then damage. If they always stand together take Ricochet instead of Frenzy, and if guns are killing you take Inhibitor instead of Spirit Resilience.
 
 From: builds.md, late routes
 
@@ -60,23 +60,23 @@ From: builds.md, what to sell
 
 ## Your build: path and route
 
-**They have Seven, Lady Geist and Yamato.**
-> Silence Wave, Burst Fire, Fortitude. All three have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in. Fortitude is the upgrade of your Extra Health.
+**They have Seven, Lady Geist, Yamato and Warden.**
+> Silence Wave, Burst Fire, Fortitude. All four have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in. Fortitude is the upgrade of your Extra Health.
 
 From: matchups.md, path count
 
 **They have Calico, Lash and Shiv.**
-> Slowing Hex, Surge of Power, Burst Fire. All three live by jumping in or out, and hex stops exactly that. Surge is the upgrade of your Extra Spirit.
+> Slowing Hex, Burst Fire, Surge of Power. All three live by jumping in or out, and hex stops exactly that. Surge is the upgrade of your Extra Spirit.
 
 From: matchups.md, path count
 
 **They have Venator, Victor and Kelvin, which path?**
-> Neither. Upgrade Extra Spirit into Surge of Power, then Burst Fire, then Silencer. No silence or hex wins you anything there.
+> Burst Fire, Surge of Power, Fortitude. Take neither path, no silence or hex wins you anything there. Surge and Fortitude are upgrades of items you own.
 
 From: matchups.md, path count
 
 **They have Dynamo, Lash and Abrams.**
-> Slowing Hex, Surge of Power, Burst Fire. Hex keeps Lash and Abrams off you, and Surge is the upgrade of your Extra Spirit. Unstoppable comes later, for Dynamo's ult.
+> Burst Fire, Surge of Power, Fortitude. Two runners are not enough for hex, unless Lash or Abrams is far ahead, then Slowing Hex comes first. Surge and Fortitude are upgrades of items you own.
 
 From: matchups.md, path count and utility options
 
@@ -96,12 +96,12 @@ From: builds.md, decision 1
 From: builds.md, buy order
 
 **Which route after Silencer?**
-> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead. If nothing fits, Frenzy.
+> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead, Mercurial Magnum if more than half your daggers hit. If nothing fits, Frenzy.
 
 From: routes.md, step 4
 
 **When do I go tank route?**
-> When fights are long and they have a lot of health. Frenzy, then Siphon Bullets, then Healing Tempo, and only in that order, because Tempo needs Siphon.
+> When fights are long and you often live on low health, then Frenzy first. If two of them are huge, Siphon Bullets first and Healing Tempo right after, because Tempo needs Siphon.
 
 From: builds.md, tank route
 
@@ -138,7 +138,7 @@ From: builds.md, how good is this build
 ## Buying: against their team
 
 **They have lots of spirit users, what do I buy?**
-> Spirit Resilience, Silencer, Ricochet. The first is cheap and keeps you alive, and the other two silence whole groups. If they don't stand together, take Unstoppable or Frenzy instead of Ricochet.
+> Silencer, Spirit Resilience, Ricochet. Silencer already makes their spells softer, the second keeps you alive, and Ricochet spreads the silence if they stand together. If one of them is fed or spells killed you twice, Spirit Resilience goes first.
 
 From: builds.md, decision 2
 
@@ -148,7 +148,7 @@ From: builds.md, decision 2
 From: builds.md, decision 2 and utility options
 
 **They have both, Seven, Infernus and Dynamo.**
-> Spirit Resilience, Silencer, Unstoppable. First you live through the burn and the cloud, then your bullets silence them, then your ult can't be stopped. Add Silence Wave only if a third caster is with them.
+> Silencer, Spirit Resilience, Unstoppable. First your bullets silence them, then you live through the burn and the cloud, then your ult can't be stopped. If one of them is fed, Spirit Resilience goes first.
 
 From: builds.md, spirit users or stuns
 
@@ -158,7 +158,7 @@ From: builds.md, spirit users or stuns
 From: builds.md, swap table
 
 **Silence or Slowing Hex this game?**
-> Silence if three of them beat you with big casts, hex if two of them always jump away. If it's both, follow the one who's winning. Most games it's neither, then skip both.
+> Silence if four of them live off big casts, hex if three of them always jump away. One enemy who beat you twice the same way is enough too. Most games it's neither, then skip both.
 
 From: routes.md, step 2
 
@@ -168,7 +168,7 @@ From: routes.md, step 2
 From: builds.md, silence, hex, curse or knockdown
 
 **Calico keeps getting away.**
-> Slowing Hex, Surge of Power, Silencer. Hex shuts off her leap, her cat and her ult, and Surge is the upgrade of your Extra Spirit. Hold your dagger for when she lands.
+> Slowing Hex, Burst Fire, Silencer. Hex shuts off her leap, her cat and her ult. Hold your dagger for when she lands.
 
 From: matchups.md, Calico
 
@@ -183,7 +183,7 @@ From: builds.md, swap table; abilities.md, Fixation
 From: builds.md, swap table
 
 **They heal too much.**
-> Silencer, Inhibitor, Siphon Bullets. Inhibitor is the healing cut in your build, get it first if healing is the whole problem. If the healer is Victor, take Toxic Bullets instead, that's outside your build.
+> Silencer, Inhibitor, Siphon Bullets. Inhibitor is the healing cut in your build, and it comes right after Silencer. If the healer is Victor, take Crippling Headshot instead, that's outside your build.
 
 From: builds.md, swap table
 
@@ -203,17 +203,17 @@ From: builds.md, Ricochet route
 From: abilities.md, Bullet Dance
 
 **I told you all six, which path and which route?**
-> Count them. Three big casters means Silence Wave, two runners means Slowing Hex, anything else is plain. Then Burst Fire, Fortitude, Silencer, and we pick the ending when we see how fights go.
+> Count them. Four big casters means Silence Wave, three runners means Slowing Hex, anything else is plain. Then Burst Fire, Fortitude, Silencer, and we pick the ending when we see how fights go.
 
 From: routes.md, steps 2 to 4
 
 **They have Paige, Rem, Celeste, Solomon, Harrow and Warden.**
-> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Later Spirit Resilience, Silencer and Ricochet.
+> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Fortitude is the upgrade of your Extra Health. Later Silencer, Spirit Resilience and Ricochet.
 
 From: routes.md, example 6
 
 **They're all guns.**
-> Fortitude, Surge of Power, Burst Fire. Neither silence nor hex stops a bullet, so health comes first. Fortitude and Surge are upgrades of items you own.
+> Fortitude, Burst Fire, Surge of Power. Neither silence nor hex stops a bullet, so health comes first. Fortitude and Surge are upgrades of items you own.
 
 From: routes.md, example 5
 
@@ -228,14 +228,14 @@ From: routes.md, switching in the middle
 From: routes.md, switching in the middle
 
 **My aim is good, what do I change?**
-> Almost nothing, the whole build gets better by itself. Skip the magazines and the cheap headshot items, and take Crippling Headshot after Silencer, that's the one that pays for hitting heads.
+> Almost nothing, the whole build gets better by itself. Skip the magazines and the cheap headshot items. After Silencer take Mercurial Magnum on your dagger, strong players do best with it.
 
 From: builds.md, if your aim is good
 
 ## Ahead and behind
 
 **I'm fed, what do I rush?**
-> Silencer, Spirit Resilience, Lucky Shot. Silencer is worth even more early. Get one defensive item before the second big gun item, your death pays them the most. If you hit a lot of heads, take Crippling Headshot instead of Lucky Shot, that's outside your build.
+> Silencer, Spirit Resilience, Lucky Shot. Silencer is worth even more early. Get one defensive item before the second big gun item, your death pays them the most. If most of your daggers land, take Mercurial Magnum instead of Lucky Shot.
 
 From: builds.md, when you are ahead
 
@@ -324,7 +324,7 @@ From: abilities.md, skill order
 From: abilities.md, skill order
 
 **When do I put points in smoke?**
-> After dagger is done, unless they cover you in burns and slows or you keep getting caught. Then take smoke earlier.
+> One cheap point right after dagger is done, the rest after Fixation. Take it earlier if they cover you in burns and slows or you keep getting caught.
 
 From: abilities.md, skill order
 
@@ -378,7 +378,7 @@ From: matchups.md, Mo & Krill
 ## Getting better
 
 **How do I get better at this hero?**
-> Farm more between fights. The best players don't do more damage than you, they take twice the camps before fifteen minutes and are three thousand souls ahead at twenty.
+> Farm more between fights. The best Hazes don't do more damage, they take twice as much from the jungle before fifteen minutes and are about three thousand souls richer at twenty.
 
 From: playing.md, what better players do differently
 

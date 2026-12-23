@@ -37,12 +37,12 @@ This is what the style is about. Numbers behind it: [abilities.md](abilities.md#
 
 | Time | Do | Why |
 |---|---|---|
-| 0s | Static Charge on the one in the middle, or on the one closest to you | they must split up or get stunned |
+| 0s | Static Charge on the one in the middle, or on the one closest to you | they must split up or get stunned. **They stand in a pile and have not seen you?** Surge first, mark one of them a second or two later, so the shocks hit the full pile before it breaks up (judgment) |
 | 1s | Power Surge, still behind the corner | 0.2s cast, and they do not see it coming |
 | 1 to 3s | slide out and shoot whoever has the most others within 10m | the jumps hurt more than the direct shock |
 | 3.5s | the stun lands: go for heads on the stunned one | they stand still for about 4 bursts when the stun is maxed |
 | 4s | ball behind them | it blocks the way out |
-| until 20s | keep sliding and shooting from 15 to 20m, corner to corner | infinite ammo while you slide, full damage up to 20m |
+| until 20s (10s before the last Surge upgrade) | keep sliding and shooting from 15 to 20m, corner to corner | infinite ammo while you slide, full damage up to 20m |
 | last 3s | decide: push, leave, or ult | you still have 3m of extra speed to leave with |
 
 **Distance**
@@ -51,8 +51,8 @@ This is what the style is about. Numbers behind it: [abilities.md](abilities.md#
 - They run past 25m? Let them go, turn to the next one. Chasing costs the seconds Power Surge has.
 
 **Aim**
-- Alone: heads. Your gun is more than half of the damage on one enemy.
-- With friends around them: body. A steady hit on every burst beats a few heads.
+- Alone: heads. Your gun is half to two thirds of the damage on one enemy.
+- One or two others near them: still heads, if your aim is steady. A big pile, or a target that dances: body. The numbers are in [abilities.md](abilities.md#gun-or-shock-what-does-the-work).
 - One bullet of the three is enough for the shock, so a dancing target still conducts.
 - Seven takes much less from headshots than other heroes. A straight gun duel at 20m with Surge on is often yours, against most heroes who are not made for duels. (judgment)
 
@@ -64,26 +64,35 @@ This is what the style is about. Numbers behind it: [abilities.md](abilities.md#
 **When it goes wrong**
 - You are stunned or cannot shoot: Surge keeps running. Get to a corner and use the rest on their wave.
 - They all hide: take the wave, the camp or the tower. They gave you the map.
-- They turn on you together: this is the moment for a low ult behind a wall edge, or simply to leave.
+- They turn on you together: if their stuns are used, this is the moment for a low ult behind a wall edge. If not, leave.
 
-**The rhythm.** With one upgrade each the stun is back after 22 seconds and Power Surge after 32. So a second stun is ready as Surge runs out: use it to leave, or to hold them for your team. Then farm for ten seconds and go again.
+**The rhythm.** Once Power Surge is maxed (about 6,000 souls) it lasts 20 seconds and is back after 32. The stun with one upgrade is back after 22. So a second stun is ready as Surge runs out: use it to leave, or to hold them for your team. Then farm for ten seconds and go again. Before the last upgrade Surge lasts only 10 seconds: fight for those 10, then leave.
 
 ## What the ult is for in this style
 
-You cannot shoot during Storm Cloud, so it replaces your best weapon for 7 to 14 seconds. Use it when shooting is the worse choice:
+You cannot shoot during Storm Cloud, so ask which of the two hurts more right now. Power Surge is back in 32 seconds, the ult in 205. So when a great ult is there, Surge gives way.
 
-1. **Power Surge just ended and they are still there.** The 15% spirit resist loss from the last upgrade stays on them for 10 seconds.
-2. **They stand together and cannot leave:** Rift, Mid Boss, a base.
-3. **You defend your base.**
-4. **You are caught in a crowd next to a wall edge,** and their stuns are used.
+Damage per second on all of them together (simple math, no resists, ult at full size with everyone in sight):
 
-Never in the first seconds of Power Surge. Two upgrades are enough for a long time, and you do not have to hold a fight for it. The full guide is under [ult style](#ult-style-storm-cloud).
+| When | Power Surge, 60% of bullets hit | Power Surge, every bullet hits | Ult | Ult with its last upgrade |
+|---|---|---|---|---|
+| 20 minutes, one enemy | 156 | 223 | 140 | 205 |
+| 20 minutes, three together | 352 | 453 | 420 | 615 |
+| 30 minutes, three together | 498 | 632 | 519 | 714 |
+
+- **One or two enemies: shoot.**
+- **Three or more in the open and their stuns are used: ult now,** even if Surge has just started. Shoot a burst or two first, then the 15% spirit resist loss from the last Surge upgrade is on them for 10 seconds.
+- **Otherwise ult as Surge ends,** if they are still there.
+- **They cannot leave** (Rift, Mid Boss, a base), or **you defend your base:** always a good ult.
+- **Caught in a crowd next to a wall edge,** with their stuns used: also good.
+
+Two upgrades are enough for a long time, and you do not have to hold a fight for it. The full guide is under [ult style](#ult-style-storm-cloud).
 
 ## Lane (0 to about 9 minutes)
 
 **Goal:** 3,600 souls at 6 minutes and 6,000 at 9 is normal. 7,600 at 9 is fed. (stats)
 
-- **Power Surge when the wave meets.** Shoot the trooper closest to the enemy hero: the shock jumps to the hero and hurts jump targets more. One press clears the wave and hurts them.
+- **Power Surge when the wave meets.** If the enemy hero is in the open, shoot the hero: the jumps clear the wave for you. If they hide, shoot the trooper closest to them and the shock jumps behind the cover. One press does both.
 - Slide while you shoot, it costs no ammo.
 - Out of Surge your gun is only average. Step up when it is on, step back when it is off.
 - Last hit with a punch when someone watches your orbs.
@@ -143,7 +152,7 @@ Never in the first seconds of Power Surge. Two upgrades are enough for a long ti
 | Name | Style | What to do | When |
 |---|---|---|---|
 | Surge and slide | Power Surge | Static Charge, one second, Power Surge, slide out and shoot, heads when the stun lands, ball behind them | every fight |
-| Trooper shot | all | Power Surge, shoot the trooper next to the hero | lane, over cover |
+| Trooper shot | all | Power Surge, shoot the trooper next to the hero | lane, when the hero hides |
 | Get off me | all | mark the diver, Surge for speed, walk away around a corner, turn and shoot when the stun lands | any time you are jumped |
 | Follow a diver | all | mark the enemy your teammate is jumping on, arrive 3s later with Surge on | with Drifter, Billy, Lash, Abrams |
 | Slow and shoot | Power Surge | with Mystic Slow: any shock slows everyone it touches, then pick heads | runners |
@@ -215,7 +224,7 @@ You cannot use other abilities or shoot while channelling the ult, so "ult, then
 
 1. Shooting from 35m because it feels safe. A third of your damage is gone. Get to 20m or go farm.
 2. Standing still and reloading with Power Surge on. Slide.
-3. Pressing the ult while Power Surge has 15 seconds left. You throw away your best weapon.
+3. Ulting on one or two people while Power Surge is on. Shooting them does more.
 4. Throwing the stun at a lone enemy with an escape. It takes 3.5s.
 5. Holding Power Surge for a perfect fight. It is back in half a minute, use it on the wave.
 6. Standing in a lane between waves doing nothing. That is the time high rank players spend in the camps.

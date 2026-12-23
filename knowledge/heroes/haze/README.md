@@ -24,15 +24,18 @@
 | How do I lane, farm, gank, ult | [playing.md](playing.md) |
 | Who do I want on my team | [synergies.md](synergies.md) |
 | Short spoken answers to common questions | [questions.md](questions.md) |
+| I know all six enemies: which path, which route, in what order | [routes.md](routes.md) |
+| The whole build from first buy to last, and when I am strong | [best-build.md](best-build.md) |
 
 ## If you play Haze: the 60 second version
 
 - **Main build:** Renon's Gun Haze (id 239009, version 308). Everything in this folder assumes it.
-- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then Burst Fire, Fortitude, Silencer. Then a route.
-- **Path, at about 9 minutes:** Silence Wave if they beat you with abilities or stuns. Slowing Hex if they get away with abilities. Neither if nobody asks for it. Surge of Power on Sleep Dagger in all three.
-- **Route, after Silencer:** Ricochet if they stand together or have many spirit users. Tank (Frenzy, Siphon Bullets, Healing Tempo) for long fights. Raw Damage when ahead. One defensive answer in between.
+- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then Burst Fire, Surge of Power, Fortitude, Silencer. Then a route.
+- **Path, at about 9 minutes:** count the names. Silence Wave from four points of casters, Slowing Hex from three points of runners, else neither. Most games are neither. One enemy who beat you twice in the same way is enough too. Surge of Power on Sleep Dagger in all three.
+- **Before Silencer goes only:** the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, Spirit Resilience against a fed enemy who hits with spirit. In that order.
+- **Route, after Silencer:** the answer to whatever keeps killing you, then Ricochet if they stand together, Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Lucky Shot when ahead, Mercurial Magnum when more than half of your daggers hit. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
 - **Skip from the build:** Active Reload, Kinetic Dash, Echo Shard, Boundless Spirit.
-- **Level:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then max Dagger.
+- **Level:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then max Dagger, one point in Smoke, max Fixation, rest of Smoke, ult upgrades last.
 - **Fight:** second in, one target, dagger then reload then shoot. Ult when the stuns are gone.
 - **Standing:** 54.6% wins, 5th of 44 heroes, picked in 45% of games. High rank 52.1%, 10th (stats).
 - **Often banned:** in 31% of ranked matches in December, the most of any hero (stats, counted by the `game` notes). Have a second hero ready.

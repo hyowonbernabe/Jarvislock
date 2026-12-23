@@ -26,7 +26,7 @@
 
 **Leave lane when** your wave is pushed in and a camp or another lane is close. The small camp next to you is up from 2 minutes, medium ones from 5, large ones from 8. Leave for good around 8 to 10 minutes.
 
-## Mid game (10 to 25 minutes)
+## Mid game (about 9 to 22 minutes)
 
 **Goal:** 12,350 souls at 15 minutes and 18,400 at 20 is normal. 23,000 at 20 is fed (stats).
 
@@ -49,16 +49,16 @@
 **When your team fights without you:** if your ult is up and you are within one zipline ride, go. If not, take the tower or lane on the other side. A Walker is also an item slot.
 
 **Camps, urn and rift** (judgment, numbers from `knowledge/game/`)
-- Camp monsters resist bullets by about 55%, so Haze clears camps slower than waves. Waves first, camps on the way.
+- Camp monsters resist bullets by about 55%, so Haze clears camps slower than waves. Waves first, but do not walk past a camp: this is the biggest difference between strong and weak Hazes, see "What better players do differently".
 - Soul Urn: a good job for you. You are tied for the fastest hero, and the runner may shoot and use abilities. Not when enemies are missing: you are fragile, and you cannot parry, zipline or teleport with it.
 - Unstable Rift: people have to stand in a 20m circle, which is what Bullet Dance wants, but a straight fight inside it is not your strength. Best is to pick someone off just before it opens. If that fails, wait outside, let the fight start, then come in. (judgment; source: Parzelion, about 2026-12-18)
 
-## Late game (25 minutes on)
+## Late game (from about 22 minutes, once Silencer is in)
 
 - Never walk alone past your own half when their picks are alive (Bebop, Mo & Krill, Holliday, Drifter, Paradox, Wraith).
 - Stand where you can see the fight and they cannot see you. Shoot the closest safe target to build Silencer, Inhibitor or Crippling effects.
 - Your first job is often to silence or finish one person, not to ult five.
-- **Choose the name before you go in.** Do not shoot whoever you see first. Best target: the one who keeps the others alive with heals and saves (Harrow, Paige, Kelvin, Dynamo, Viscous), if you can flank to them. Then the fed carry. The front line last. Waiting a few seconds for them to look away is fine. (source: Parzelion, about 2026-12-18; the names are judgment)
+- **Choose the name before you go in.** Do not shoot whoever you see first. Best target: the one who keeps the others alive with heals and saves (Harrow, Paige, Kelvin, Dynamo), if you can flank to them. Then the fed carry. The front line last. Waiting a few seconds for them to look away is fine. (source: Parzelion, about 2026-12-18; the names are judgment)
 - After you win a fight, shoot the objective. Only 20% of Fixation counts there, but your fire rate still makes you one of the fastest.
 - Ricochet does not bounce off objectives.
 
@@ -73,7 +73,7 @@
 **Do not press it when**
 - Someone just turned silver (Metal Skin), raised Riposte, or has Return Fire up.
 - Kelvin's dome, Viscous' cube, Paradox's wall or Ivy's stone form is active on the target.
-- You are the first one in and Dynamo, Seven, Lash or Wraith has not done anything yet.
+- You are the first one in and somebody who can stop you has not used it yet: Dynamo, Bebop, Lash, Mo & Krill, Paige, Wraith, or Seven when you are already charged. The full list is the column "Ends your ult" in [routes.md](routes.md#signs-of-every-enemy).
 
 **How**
 - It is a cone in front of you, 65 degrees wide. Keep the camera on the person you want dead.
@@ -96,7 +96,7 @@
 | Clean and heal | Smoke T3 when slowed, burning or low, then shoot for 5s with 50% lifesteal | you are being focused, but not silenced |
 | Shut one down (hex path) | Slowing Hex, shoot, Dagger as the hex ends, shoot | runners such as Mina, Calico, Lash |
 | Quiet room (silence path) | Smoke, Silence Wave from 20m or more, walk in while they are silenced, Dagger the caster, shoot | Seven, Lady Geist, Yamato, or a group before a fight |
-| Fury window | Dagger, smoke if needed, then Fury Trance and shoot | only without plans to ult: Fury Trance silences you for 6.5s |
+| Fury window | Bullet Dance first, then Fury Trance while it runs | only if you own it. The other way round it silences you for 6.5s and there is no ult |
 
 (built from the ability and item text, judgment)
 
@@ -115,13 +115,59 @@
 | Buying Silence Wave or Slowing Hex out of habit | only when you can say the name of the enemy it is for |
 | Saving for a 6,400 item while losing | two 3,200 items now |
 | Standing next to teammates against Dynamo, Lash or Seven | one step to the side |
-| Pressing the ult while silenced by Fury Trance | pick one of the two |
+| Pressing Fury Trance before the ult | ult first, then Trance. Better: do not buy it |
 
 ## If you are behind, if you are ahead
 
 **Behind:** give up space, take your own camps, catch waves under your Guardians, gank only sleeping or low people with a teammate. Buy cheap items. The game pays more to the team that is behind, so time helps.
 
 **Ahead:** do not hunt for style. Take a Walker, take their camps, then stand in the dark near the next objective. Every death gives them back your lead.
+
+## What better players do differently
+
+Haze matches of all ranks compared, 2026-12-01 to 12-21 (stats, own count, deadlock-api.com). "Low" is up to Acolyte, "high" is Oracle and up.
+
+| | Low | High | What it means |
+|---|---|---|---|
+| Souls at 9 minutes | 6,100 | 6,900 | one item ahead |
+| Souls at 12 minutes | 9,110 | 10,500 | |
+| Souls at 20 minutes | 18,660 | 21,540 | |
+| **Souls from the jungle at 12 minutes** | 690 | **1,470** | **twice as much** |
+| Souls from the jungle at 15 minutes | 1,290 | 2,510 | |
+| Souls from crates at 12 minutes | 610 | 980 | 60% more |
+| Permanent buffs picked up at 12 minutes | 4.5 | 7.5 | |
+| Bullets that hit | 56% | 63% | |
+| Hits that are headshots | 12.8% | 14.1% | hardly more |
+| Damage to objectives, per minute | 213 | 287 | a third more |
+| Damage to heroes, per minute | 958 | 920 | **not more** |
+| Kills, assists in a match | 9.8, 10.1 | 7.6, 10.0 | fewer kills |
+| Deaths in a match | 6.7 | 5.7 | |
+| Deaths at 12 minutes | 1.8 | 1.9 | the same |
+
+- **They get rich, not deadly.** Same damage, fewer kills, but much more from camps, crates and buffs, and it all happens before 15 minutes.
+- **They do not play safer early.** Deaths at 12 minutes are equal. They lose fewer lives later.
+- **They turn souls into buildings.** A third more objective damage.
+- Aim helps, but seven more hits out of a hundred bullets is the whole gap. Headshots are nearly the same.
+- How they use the ult is not in this data.
+
+Part of this is that enemies are better too, so low and high do not face the same opponents. Take it as a direction. (judgment)
+
+## Practice plan
+
+One goal at a time, five to ten games each. Look at the end screen or a match site afterwards, not during the game. (goals from the high rank averages above, order is judgment)
+
+| Step | Goal | How to get there |
+|---|---|---|
+| 1 | 10,000 souls at 12 minutes | every wave, then a camp or crates before the next wave. No walking without a target |
+| 2 | 1,500 of them from the jungle | small camp from 2 minutes, medium from 5. Two camps between two waves once you leave lane |
+| 3 | 7 permanent buffs at 12 minutes | break the statues on your way to every camp |
+| 4 | 60% of bullets hit | shoot inside 20m only, let go of the trigger when they are behind cover, one target |
+| 5 | fewer than 6 deaths | after every death ask one question: who, with what? Twice the same answer: buy the item for it |
+| 6 | a building after every won fight | before you chase, look for the nearest Walker |
+
+**Quick self check after a loss:** What did I have at 12 minutes? What killed me twice? Did I own Silencer by 25 minutes? The first "no" or bad number is what to work on.
+
+**Warm up, five minutes:** in the practice range, 25 bullets into a moving target at 15m, reload, again. Count how many magazines land more than 16 bullets. Then the pick: smoke, dagger, reload while they sleep, shoot the head. (judgment)
 
 ## Playing against better players
 

@@ -13,7 +13,7 @@ Buy in this order unless the enemies tell you otherwise:
 3. Fortitude, one 1,600 green item, Surge of Power on Card Trick
 4. **Mercurial Magnum on Card Trick**, then **Cheat Death**, then Spirit Shredder
 5. Earlier than Cheat Death only if one thing keeps killing you: Spirit Resilience against spirit damage, Dispel Magic against silences, roots and Slowing Hex
-6. Then Spirit Rend and Boundless Spirit or Spiritual Overflow for damage, Silencer against a caster, Spellslinger from about 30 minutes, and Ricochet only if they stand together
+6. Then Spirit Rend and Boundless Spirit or Spiritual Overflow for damage, Silencer for team fights, Spellslinger from about 30 minutes, and Ricochet only if they stand together
 
 Seven small changes to the written build, each backed by numbers further down:
 
@@ -21,7 +21,7 @@ Seven small changes to the written build, each backed by numbers further down:
 |---|---|---|
 | Extra Regen first | Grit, or Headshot Booster if you hit heads | Extra Regen is -1.0 (-4.1), Grit is +1.4 (+1.2), Headshot Booster is +1.5 (+1.9) |
 | Rapid Rounds, then Quicksilver Reload | Quicksilver first | 2.8 points better in the first 6 minutes at the same souls on this build, 2.1 for all Wraiths |
-| Ricochet, then Mercurial Magnum | Magnum first, a small lean | on this build Magnum does 1.5 points better at the same minute and souls. For all Wraiths they are about even, at high rank Ricochet is a little ahead. Magnum costs 1,600 less and needs no new slot |
+| Ricochet, then Mercurial Magnum | Magnum first | it costs 1,600 less and needs no new slot, that is the reason. The results do not decide it: Magnum is 1.5 ahead on this build, Ricochet 0.5 ahead for all Wraiths and 2.0 at high rank |
 | Capacitor in the core | leave it out, keep Tesla Bullets | -1.2 (-1.4) |
 | Burst Fire or Spirit Rend | either is fine. Spirit Rend if you hit heads or play with your team, Burst Fire if you chase alone | Rend +0.8 (0.0), Burst Fire -0.2~ (-0.7) for all Wraiths, but Burst Fire does 2 points better for people on this build |
 | Ricochet early, Boundless Spirit late | swap them | on this exact build Boundless Spirit does 2.5 better than usual and Ricochet 2.3 worse |
@@ -54,9 +54,9 @@ Seven small changes to the written build, each backed by numbers further down:
 | 20,800 | 22 min | Mercurial Magnum on Card Trick | 4,800 more | uses the Quicksilver slot |
 | 27,200 | 26 min | Cheat Death | 6,400 | your best second big item. Not against Victor. If the same thing has killed you twice and Cheat Death does not stop it, Spirit Resilience or Dispel Magic (3,200) goes here first (judgment) |
 | 28,800 | 27 min | Spirit Shredder | 1,600 | cheap, and turns into Spirit Rend for 1,600 more |
-| 35,200 | 32 min | Boundless Spirit, Spiritual Overflow or Silencer | 6,400 | kill one person faster, win long fights, or stop a caster |
+| 35,200 | 32 min | Boundless Spirit for picks, Spellslinger for long fights | 6,400 | Boundless works from the first card. Spellslinger adds 11% fire rate per card you throw, up to 6 times. Spiritual Overflow and Silencer are fine here too |
 | 36,800 | 33 min | Spirit Rend | 1,600 more | stack it with headshots |
-| 43,200 | 37 min | Spellslinger, another one of those three, or the problem in front of you | 6,400 | Spellslinger: every card you throw adds 11% fire rate, up to 6 times. Few people buy it, but for all Wraiths it beat every other late damage item in the fair test |
+| 43,200 | 37 min | the other one of those two, Silencer, or the problem in front of you | 6,400 | few people buy Spellslinger, but after 28 minutes it beat every other late damage item for all Wraiths, in two separate counts |
 
 - "About when" is an average Wraith: 8,900 souls at 12 minutes, 18,400 at 20, 25,300 at 25, 32,700 at 30, 40,100 at 35 (stats). Many people are slower on Tesla. The average buy time is 14 minutes for all Wraiths and 12.6 on this build.
 - You are full at 9 items with Cheat Death, around 27,200 souls, if no Walker is down. Then sell Monster Rounds for Spirit Shredder, and Grit or Headshot Booster for the next big item. After that the last row needs a tenth slot, so one Walker.
@@ -94,7 +94,7 @@ From matches where Wraith bought both items, so it compares the order and not th
 
 | Question | Win if first | Win if second | Answer |
 |---|---|---|---|
-| Magnum or Ricochet first? | Magnum 55.0% | Ricochet 53.5% | a small lean to Magnum on this build (54.1% to 53.4%). The fairer test below calls it even for all Wraiths |
+| Magnum or Ricochet first? | Magnum 55.0% | Ricochet 53.5% | about even in the fairer test below. Magnum because it is cheaper and needs no slot |
 | Surge of Power or Ricochet first? | Surge 51.7% | Ricochet 49.1% | Surge |
 | Quicksilver or Tesla Bullets first? | Quicksilver 47.6% | Tesla 45.7% | Quicksilver. On this exact build 48.6% to 46.0% |
 | Tesla Bullets or Extra Health first? | Tesla 47.7% | Extra Health 47.0% | no clear answer. On this exact build Extra Health first is ahead, 48.6% to 48.0%, so keep the build's order |
@@ -123,11 +123,11 @@ The table above has a weak spot: people who own both late items already had a lo
 | Spiritual Overflow against Mercurial Magnum, 16 to 28 min | +3.5 | +2.7 | +3.8 | Overflow is a real second big item |
 | Cheat Death against Spirit Shredder, 20 to 32 min | +7.1 | +7.5 | +10.2 | save for Cheat Death |
 | Cheat Death against Ricochet, after 24 min | +7.1 | +4.9 | +7.0 | Cheat Death |
-| Cheat Death against Indomitable, after 20 min | +7.6 | +6.1 | not clear | Cheat Death, unless three or more can stun you (that part is judgment) |
+| Cheat Death against Indomitable, after 20 min | +7.6 | +6.1 | not clear | Cheat Death, also against teams full of stuns: Indomitable does not do better against heroes who stun |
 | Boundless Spirit against Ricochet, after 24 min | +5.1 | +0.8 | not clear | Boundless, above all on this build |
 | Spellslinger against Boundless Spirit, after 28 min | +5.3, few buyers | +3.5 | not clear | Spellslinger is a real late item. Boundless still for quick picks, because it works from the first card (judgment) |
 | Silencer against Ricochet, after 24 min | +2.7 | +2.6 | not clear | Silencer |
-| Silencer against Boundless Spirit, after 24 min | -2.4 | +1.9 | not clear | Boundless on this build, Silencer if one caster matters |
+| Silencer against Boundless Spirit, after 24 min | -2.4 | +1.9 | not clear | about even. Boundless for picks, Silencer for team fights |
 | Capacitor against Ricochet, after 24 min | -1.9 | -3.4 | not clear | not Capacitor |
 | Spirit Rend against Burst Fire | not clear | not clear | not clear | free choice |
 | Spirit Resilience against Dispel Magic | +1.5 | not clear | not clear | by what they do to you |
@@ -197,7 +197,7 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Metal Skin | Anti gun | -3.3 (-2.4) | a fed Haze, for her ult, and nobody else. Even there it only about breaks even | Ricochet |
 | Cheat Death | Late | +1.4 (+2.1) | **nearly every game, as second big item.** Best result of all late items in every test. Not against Victor | Ricochet |
 | Spirit Rend | Late | +0.8 (0.0) | after 20 minutes, always fine, best if you hit heads. The whole team benefits | Burst Fire |
-| Silencer | Late | +1.5 (+1.7) | one caster decides the fights: Seven, Lady Geist, Rat King, Warden, Danny | Boundless Spirit |
+| Silencer | Late | +1.5 (+1.7) | team fights, in any game. It does not do better than usual against casters, but the silence does stop Seven, Lady Geist, Rat King, Warden and Danny from starting something | Boundless Spirit |
 | Inhibitor | Late | +0.3~ (-0.7) | one gun carry who also heals. Cuts their damage 30% and healing 40% | Toxic Bullets |
 | Crippling Headshot | Late | +1.1 (-0.2) | tanks and healers, and you hit heads | Boundless Spirit |
 | Leech | Late | -0.5~ (-3.2) | you win fights but leave them nearly dead. Fine for people on this build, bad at high rank | Cheat Death |
@@ -207,7 +207,7 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Battle Vest | 1,600 greens | +1.1 (+0.4) | gun lane, before 10 minutes | Enduring Speed |
 | Enchanter's Emblem | 1,600 greens | +1.0 (-0.1) | spirit lane, early | Enduring Speed |
 | Unstoppable | Green | -1.1 (-0.3) | only if you must walk through several stuns, pressed first. In the fair test it is worse than Indomitable | Indomitable |
-| Indomitable | Green | +0.7~ (+5.3) | three or more of them can stun you: then before Cheat Death. With one or two, Cheat Death first. Pick this over Unstoppable most games. Built from Reactive Barrier | Ricochet |
+| Indomitable | Green | +0.7~ (+5.3) | after Cheat Death, when stuns start your deaths. Before it only if your last two deaths both began with a stun and Reactive Barrier did not save you (judgment). Pick this over Unstoppable most games. Built from Reactive Barrier | Ricochet |
 | Healing Tempo | Green | +1.3~ | very late, only with Heart cards or Siphon Bullets feeding it. Few games, not proven | Boundless Spirit |
 | Siphon Bullets | Green | 0.0~ (-0.2) | enemies with huge health in long fights | Toxic Bullets |
 | Divine Barrier | Green | too few games | never on Wraith. A support buys this | |
@@ -310,7 +310,7 @@ Quicksilver Reload, Surge of Power and Mercurial Magnum all go on **Card Trick**
 | A fed Haze | Cheat Death or Juggernaut, Metal Skin only if you react well | Ricochet | Metal Skin does much better than usual against her, but starts from very low |
 | Slowing Hex, silences, roots | Dispel Magic | Spirit Shredder for now | Hex turns off your teleport. Dispel gives it back |
 | One stun that starts every kill | Reactive Barrier, then Indomitable | Enduring Speed, then Ricochet | works by itself, and Indomitable also cuts your cooldowns 20% |
-| Stun after stun, three or more of them can do it | Indomitable, through Reactive Barrier | Ricochet | works by itself, one stun every 55 seconds. Unstoppable only if you must walk through several stuns, pressed first |
+| Stun after stun | Reactive Barrier, Cheat Death, then Indomitable. Fortitude and Surge of Power come right after the Barrier if you do not own them yet | Ricochet | all three work by themselves. Indomitable takes off one stun every 55 seconds. Unstoppable only if you must walk through several stuns, pressed first |
 | Melee heroes (Abrams, Billy, Calico) | Rebuttal if you parry, otherwise Reactive Barrier | Grit | cheap and early |
 | Big healers | Toxic Bullets, later Crippling Headshot | Spirit Rend for now | 40% less healing. Your fast gun fills Toxic quickly |
 | Tanks with huge health | Toxic Bullets, Spirit Rend | Ricochet | percent damage and lower resist |

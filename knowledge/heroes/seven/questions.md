@@ -1,15 +1,16 @@
 # Seven: questions and spoken answers
 
-70 questions a Seven player really asks mid match, with an answer that can be read out as it is.
+73 questions a Seven player really asks mid match, with an answer that can be read out as it is.
 
 - The quoted line is the whole answer. It follows the coaching rules: items first and in order, then a short why. No percentages, no lists.
 - They assume the **Power Surge carry** style with the main build (BurgerCat's | Electricity Storm) and an average game. Answers for a [ball or ult player](#ball-and-ult-players) have their own part. **Change the answer when the match says so:** skip items the player owns, check the enemy team against the swap table in [builds.md](builds.md), and check slots and buttons.
 - "From" shows where the facts are, for a follow up question.
+- Heard "Escalating Resilience"? On Seven the player almost always means Escalating **Exposure**.
 
 ## Buying: the normal game
 
 **What do I buy first?**
-> Extra Regen, Opening Rounds, Enchanter's Emblem. That keeps you in lane, gives your gun some bite, and covers you against spirit. If your lane is guns, take Battle Vest instead of the Emblem.
+> Extra Regen, Enchanter's Emblem, Opening Rounds. That keeps you in lane, covers you against spirit, and gives your gun some bite. If both of them shoot, take Battle Vest instead of the Emblem.
 
 From: builds.md, buy order by souls
 
@@ -19,17 +20,17 @@ From: builds.md, buy order by souls
 From: builds.md, buy order by souls
 
 **I have the cheap stuff, what is the next big step?**
-> Superior Duration, Greater Expansion, Escalating Exposure. The first two together cost less than the third and make everything you own longer and wider, so take them first.
+> Superior Duration, Greater Expansion, Spirit Lifesteal. The first two upgrade what you own, so you pay less, and they make everything longer and wider. After that Escalating Exposure. If Duration Extender or Mystic Vulnerability is still missing, buy that first.
 
 From: builds.md, buy order by souls
 
 **I have six thousand souls, nobody is a problem.**
-> Escalating Exposure, Spirit Lifesteal, Indomitable. That is your biggest jump in damage, and every shock stacks it. Then healing, then the item that takes the first stun off you.
+> Spirit Lifesteal, Escalating Exposure, Indomitable. Lifesteal is cheap and gives you a lot of base health. Exposure upgrades Mystic Vulnerability and is your biggest jump in damage. Then the item that takes the first stun off you.
 
 From: builds.md, buy order by souls
 
 **What do I finish with?**
-> Spirit Burn, Lightning Scroll, Boundless Spirit. Your shocks then cut their healing. If you hardly ever ult, take Boundless before the Scroll.
+> Spirit Burn, Lightning Scroll, Boundless Spirit. Spirit Burn cuts their healing, and Lightning Scroll upgrades Mystic Slow. If you hardly ever ult, take Boundless before the Scroll, it makes every shock stronger.
 
 From: builds.md, buy order by souls
 
@@ -53,28 +54,43 @@ From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
+**What do I skip in my build?**
+> Fleetfoot, unless you slide and shoot all the time. Cultist Sacrifice, unless you get it before ten minutes. And Refresher. Buy Greater Expansion earlier than the page shows it.
+
+From: builds.md, buy order by souls
+
+**Do I buy Improved Spirit?**
+> Yes, when there is nothing urgent. It is cheap, helps every ability, and becomes Boundless Spirit at the end. Superior Duration and Greater Expansion come before it.
+
+From: builds.md, Surge of Power, Fleetfoot and the other Surge items
+
+**Is Quicksilver Reload good on me?**
+> No. It reloads your gun when you press Power Surge, and sliding already saves you the ammo. Take Duration Extender, or your next damage item if you have that.
+
+From: builds.md, Surge of Power, Fleetfoot and the other Surge items
+
 **Should I buy more gun items, my aim is good?**
-> No. Good aim already gives you the gun damage for free. Spirit makes the shocks, the stun and the ball stronger, so Mystic Vulnerability, Escalating Exposure and Boundless Spirit do more for you.
+> No, not before the very end. Good aim already gives you the gun damage for free, and spirit makes the shocks, the stun and the ball stronger too. As your last item Mercurial Magnum is fine instead of Boundless Spirit.
 
 From: abilities.md, gun or shock
 
 **How do I keep Power Surge up longer?**
-> Duration Extender, Superior Duration, Superior Cooldown. The first upgrades into the second. Together they leave almost no gap between two Surges.
+> Duration Extender, Superior Duration, Superior Cooldown. The first upgrades into the second. Surge then lasts longer and comes back sooner.
 
 From: abilities.md, how long it is up
 
 **Unstoppable or Indomitable?**
-> Indomitable, if they have one thing that stops you. It works by itself. If they have two or more, take Unstoppable and press it as you walk in with Power Surge on.
+> Indomitable, even if they have many stuns. It works by itself and does better on Seven. Take Unstoppable only if you play around your ult, or if Dynamo's black hole is what kills you.
 
 From: builds.md, Indomitable or Unstoppable
 
 **Unstoppable, Infuser or Spiritual Overflow first?**
-> Indomitable, then Infuser. If nobody on their team can stun you, go Infuser first. Take Unstoppable first only if two of them keep stopping you, and leave Spiritual Overflow out.
+> Indomitable, then Spirit Burn. Infuser comes last, it upgrades your Spirit Lifesteal and needs no new slot. Take it sooner only if plain damage keeps killing you, and leave Spiritual Overflow out.
 
 From: builds.md, which big item first
 
 **What is a cheap item that is always fine?**
-> Mystic Slow. It is not in your build, but it tests best of everything on Seven, and it turns into Lightning Scroll later.
+> Mystic Slow. It tests best of everything on Seven, everyone you shock gets slower, and it becomes the Lightning Scroll in your build.
 
 From: builds.md, worth leaving the build for
 
@@ -84,24 +100,24 @@ From: builds.md, worth leaving the build for
 From: builds.md, what to sell
 
 **I'm way ahead, what do I buy?**
-> Escalating Exposure, Indomitable, Infuser. Damage early while it counts most, then make sure one stun can't throw the game.
+> Escalating Exposure, Indomitable, Spirit Burn. Exposure upgrades Mystic Vulnerability. Damage early while it counts most, then make sure one stun can't throw the game.
 
 From: builds.md, when you are ahead
 
 **I'm behind, what do I buy?**
-> Mystic Expansion, Healbane, Reactive Barrier. Small items that each work alone. Stay on waves near your towers, you clear as well behind as ahead.
+> Mystic Expansion, Healbane, Mystic Slow. Small items that each work alone, and Mystic Slow becomes Lightning Scroll later. Stay on waves near your towers, you clear as well behind as ahead.
 
 From: builds.md, when you are behind
 
 **Is Refresher worth it?**
-> No, not the way you play. It is for people who want two big ults in one fight. Take Boundless Spirit.
+> Not for a Power Surge player. It is for people who want two big ults in one fight. Take Boundless Spirit.
 
 From: builds.md, optional routes
 
 ## Buying: against their team
 
 **They have lots of spirit damage.**
-> Enchanter's Emblem, Infuser, Spirit Resilience. Keep the Emblem, heal back with Infuser while you shoot, and only add Resilience if two of them still kill you.
+> Enchanter's Emblem, Infuser, Spirit Resilience. Keep the Emblem, upgrade Spirit Lifesteal into Infuser and heal back while you shoot. Only add Resilience if two of them still kill you.
 
 From: builds.md, spirit users or stuns
 
@@ -111,12 +127,12 @@ From: builds.md, spirit users or stuns
 From: builds.md, spirit users or stuns
 
 **They have Lash and Dynamo, I get stopped every time.**
-> Debuff Reducer, Unstoppable, Infuser. Debuff Reducer is only the first step of Unstoppable. Press it as you walk in, and don't rely on the ult here: Power Surge from twenty meters does the work.
+> Debuff Reducer, Unstoppable, Spirit Burn. Debuff Reducer is only the first step of Unstoppable. Indomitable does nothing against Dynamo's hole, so press Unstoppable before he reaches you, and shoot from twenty meters.
 
 From: matchups.md, Lash and Dynamo
 
 **Haze keeps killing me.**
-> Reactive Barrier, Indomitable, Bullet Resilience. The barrier saves you when she sleeps you and upgrades into Indomitable, which wakes you up. Stop farming alone when you can't see her.
+> Reactive Barrier, Indomitable, Escalating Exposure. The barrier saves you when she sleeps you and upgrades into Indomitable, which wakes you up. Exposure upgrades Mystic Vulnerability. Stop farming alone when you can't see her.
 
 From: matchups.md, Haze
 
@@ -126,27 +142,27 @@ From: matchups.md, Haze
 From: matchups.md, Wraith
 
 **Enemy Seven is out-farming me.**
-> Reactive Barrier, Spirit Resilience, Indomitable. The barrier upgrades into Indomitable. Stay behind cover when he ults, a wall makes you safe. When you are marked, step away from your friends.
+> Reactive Barrier, Indomitable, Infuser. The barrier upgrades into Indomitable, for his stun. Stay behind cover when he ults, and when you are marked, step away from your friends.
 
 From: abilities.md, Storm Cloud
 
 **Infernus burns me and I do no damage.**
-> Dispel Magic, Suppressor, Indomitable. His burn cuts your spirit damage, so clean it or hide a few seconds before you press Power Surge. Until then your bullets still hurt.
+> Suppressor, Dispel Magic, Indomitable. The first slows down how fast he burns you, the second takes the burn off. It cuts your spirit damage, so wait it out before you press Power Surge. Until then your bullets still hurt.
 
 From: matchups.md, Infernus
 
 **They heal too much.**
-> Healbane, Spirit Burn, Escalating Exposure. Healbane is cheap and every shock puts it on. Spirit Burn cuts most of the healing on whoever you keep shooting.
+> Healbane, Spirit Burn, Escalating Exposure. Healbane is cheap and every shock puts it on. Spirit Burn cuts most of the healing. Exposure upgrades Mystic Vulnerability and comes last here.
 
 From: builds.md, swap table
 
 **Their tank just walks through me.**
-> Healbane, Escalating Exposure, Spirit Burn. Keep hitting the tank, every hit makes the next one stronger. Don't buy the headshot items for this.
+> Healbane, Escalating Exposure, Spirit Burn. Exposure upgrades Mystic Vulnerability, and every hit makes the next one stronger. If the tank heals a lot, take Spirit Burn before Exposure.
 
 From: builds.md, swap table
 
 **Someone bought Knockdown for me.**
-> Indomitable, Infuser, Spirit Burn. Build Indomitable through Reactive Barrier. Stay on the ground and shoot, Knockdown hurts much less there than in your ult.
+> Reactive Barrier, Indomitable, Spirit Burn. The barrier upgrades into Indomitable. Stay on the ground and shoot, Knockdown hurts much less there than in your ult.
 
 From: abilities.md, what stops Storm Cloud
 
@@ -156,7 +172,7 @@ From: abilities.md, what stops Storm Cloud
 From: matchups.md, Bebop
 
 **Vindicta or Grey Talon keep sniping me.**
-> Spirit Shielding, Spirit Resilience, Spellbreaker. Don't trade with them, they shoot further than you. Play corners and only step out when they are inside twenty-five meters.
+> Spirit Shielding, Spellbreaker, Indomitable. The first two soak their big hits, the last one takes the owl stun. Don't trade with them, they shoot further than you. Play corners and step out when they are inside twenty-five meters.
 
 From: matchups.md, Vindicta and Grey Talon
 
@@ -178,7 +194,7 @@ From: builds.md, spirit users or stuns
 ## Abilities
 
 **What do I level first?**
-> Power Surge, one point, then two. Take one point in the stun, then finish Power Surge. After that max the stun, then the ult, and the ball last.
+> Max Power Surge. Then one point each in the stun and the ball, then max the stun, then the ult. That is the order in your build, and it is fine as it is.
 
 From: abilities.md, skill order
 
@@ -193,7 +209,7 @@ From: abilities.md, skill order
 From: abilities.md, Static Charge
 
 **Stun, Surge or ult first?**
-> Stun first, always. Then Power Surge and shoot. The ult only comes when Surge has run out, because you can't shoot during it.
+> Stun first, then Power Surge and shoot. Ult instead if three or more stand in the open and their stuns are gone. You can't shoot while you ult.
 
 From: playing.md, the Power Surge fight
 
@@ -203,7 +219,7 @@ From: playing.md, the Power Surge fight
 From: abilities.md, Storm Cloud and Static Charge
 
 **Who do I shoot with Power Surge?**
-> The one with the most others around them, and aim for the body. The people it jumps to take more than the one you shoot. If somebody is alone, go for the head. In lane, shoot the trooper next to the hero.
+> The one with the most others around them. Go for the head if your aim is steady, and for the body in a big pile. In lane, shoot the hero if you can see them, and the trooper next to them if they hide.
 
 From: abilities.md, who to shoot
 
@@ -218,7 +234,7 @@ From: playing.md, the Power Surge fight
 From: playing.md, distance
 
 **Do I aim for the head or the body?**
-> One enemy alone, the head. A group, the body, because one bullet out of three is enough for the shock and the jumps do most of the damage.
+> The head, as long as you still hit nearly every burst. In a big pile or when they dance, the body, because one bullet out of three is enough for the shock.
 
 From: abilities.md, gun or shock
 
@@ -255,7 +271,7 @@ From: abilities.md, Lightning Ball
 ## Playing
 
 **How do I win lane?**
-> Clear the wave fast with Power Surge and hurt them through the troopers. Don't look for kills early. When the wave is in, go break boxes or take the small camp.
+> Turn on Power Surge when the wave meets and shoot the enemy hero, the jumps clear the wave for you. If they hide, shoot the trooper next to them. Don't look for kills early. When the wave is in, go break boxes or take the small camp.
 
 From: playing.md, lane
 
@@ -280,7 +296,7 @@ From: playing.md, mid game
 From: playing.md, mid game
 
 **When do I use my ult?**
-> When Power Surge has just run out and they are still standing together, or to defend your base, the Rift or the Mid Boss. Never while Surge is running, you can't shoot in the ult.
+> When three or more stand in the open and their stuns are gone, even if Power Surge is on. Against one or two, keep shooting. Always good to defend your base, or at the Rift and the Mid Boss.
 
 From: playing.md, what the ult is for
 
@@ -329,7 +345,7 @@ From: matchups.md, Sinclair
 For Sevens who build around Lightning Ball or Storm Cloud. The ult answers help everyone on a big ult.
 
 **I play around the ball, what changes?**
-> Extra Charge in lane, Rapid Recharge, Mystic Expansion. The Expansion goes on Lightning Ball. Max the ball first or right after two points in Power Surge, and fight in doorways.
+> Extra Charge, Mystic Expansion, Rapid Recharge. Put the Expansion on Lightning Ball, and the first one upgrades into the last. Max the ball first or right after two points in Power Surge, and fight in doorways.
 
 From: builds.md, ball style
 
@@ -371,6 +387,6 @@ From: abilities.md, what stops Storm Cloud
 ## If the question is not here
 
 1. "What do I buy": [builds.md](builds.md), the section on how to choose the next item, then the swap table.
-2. "How do I beat X": the X block in [matchups.md](matchups.md). Say "Do" and "Buy", nothing else.
+2. "How do I beat X": the X block in [matchups.md](matchups.md). Say "Power Surge" and "Buy". Use "Do" only when they ask about the ult or play that style.
 3. "What does it do": [abilities.md](abilities.md).
 4. Free Broker picks: `knowledge/events/christmas-2026/`.

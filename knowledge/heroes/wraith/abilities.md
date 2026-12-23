@@ -199,7 +199,7 @@ Against anything that is not a hero you get only 35% of that, so about 105 body 
 
 The build's own order: Card, Card T1, Full Auto, Project Mind, then Card T2, Full Auto T1, T2 and T3, **Project Mind T1**, Card T3, Project Mind T2 and T3, Telekinesis. The ult is unlocked when the game gives it, at 3,200 earned souls. This is also the most common order in the game.
 
-**Do this instead: swap one step.** Take Card Trick T3 right after Full Auto T3, and Project Mind T1 after that.
+**A small swap that fits picks.** Take Card Trick T3 right after Full Auto T3, and Project Mind T1 after that.
 
 | Point | Take | Why |
 |---|---|---|
@@ -218,7 +218,7 @@ The build's own order: Card, Card T1, Full Auto, Project Mind, then Card T2, Ful
 ### What the numbers say (stats, 2026-12-01 to 12-21)
 
 - Full Auto finished first: 52% of players, 47.4% won. Card Trick finished first: 46%, 46.2% won. In matches of the same length Full Auto still leads by about 1 point.
-- After Full Auto T3, players who took Card T3 next won 50.8%, those who took Project Mind T1 won 48.1%. Part of that gap is better players choosing it, so expect a small gain, not three points. It was not measured for this exact build.
+- After Full Auto T3, Card T3 or Project Mind T1 next is **close to even**. Counted only between players who ended with the same number of points and owned both, Card T3 first wins 1.2 points more for all Wraiths (noise 0.5). In matches of 35 to 45 minutes it is 0.7 (noise 0.7), and with all 16 points spent it is 66.6% to 66.3%. At high rank and on this exact build it is not clear. So cards first is mostly judgment: bigger cards sooner make better picks.
 - A Card first order (Card T3 before Full Auto T2) does as well as Full Auto first, and is the best one in matches under 35 minutes. Pick it if you hit cards well and the lane is a brawl.
 - Early extra points in Telekinesis do badly: 45% to 47%.
 

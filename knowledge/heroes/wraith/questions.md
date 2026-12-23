@@ -44,7 +44,7 @@ From: builds.md, order questions
 From: builds.md, next three items
 
 **I have Magnum, what big item is next?**
-> Cheat Death, Spirit Shredder, Boundless Spirit. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend later. If one caster runs the game, take Silencer instead of Boundless.
+> Cheat Death, Spirit Shredder, Boundless Spirit. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend later. If you mostly fight as five, take Silencer instead of Boundless.
 
 From: builds.md, next three items
 
@@ -59,7 +59,7 @@ From: builds.md, value tables
 From: builds.md, the fairer test
 
 **Silencer or Boundless Spirit?**
-> Boundless on your build, it makes your cards kill faster. Silencer if one caster decides the fights.
+> About even on your build. Boundless if you hunt people alone, Silencer if you fight as a team.
 
 From: builds.md, the fairer test
 
@@ -126,9 +126,9 @@ From: matchups.md, Seven
 From: builds.md, swap table
 
 **I get stunned over and over.**
-> Reactive Barrier, Indomitable, Cheat Death. The first turns into the second, and they work by themselves. If only one or two of them can stun you, Cheat Death comes before Indomitable.
+> Reactive Barrier, Cheat Death, Indomitable. All three work by themselves, and Indomitable is the upgrade of the Barrier. If Fortitude or Surge of Power is still missing, buy that right after the Barrier.
 
-From: builds.md, optional groups
+From: builds.md, optional groups. The Indomitable row there says when it goes before Cheat Death
 
 **They heal too much.**
 > Toxic Bullets, Spirit Rend, Crippling Headshot. Your gun fires fast, so Toxic builds up quickly. Rend upgrades your Spirit Shredder. Take the headshot item only if you hit heads.
@@ -195,7 +195,7 @@ From: builds.md, what to sell
 From: abilities.md, skill order
 
 **Do I max teleport or cards after Full Auto?**
-> Cards. The last card upgrade is big, and players who take it first win more. Take the teleport shield first only if two people dive you all game.
+> Cards, but it's close. The last card upgrade makes your picks hit harder. Take the teleport shield first if two people dive you all game.
 
 From: abilities.md, skill order
 
@@ -284,7 +284,7 @@ From: builds.md, if your aim is good
 ## Playing
 
 **Why do I keep losing on Wraith?**
-> She is one of the weakest heroes early and gets good late, and the Wraiths who win are richer than their team at twenty minutes and still show up to fights. So take a camp between every wave, then join what is close with a full hand.
+> Wraith is one of the weakest heroes early and gets good late, and the Wraiths who win are richer than their team at twenty minutes and still show up to fights. So take a camp between every wave, then join what is close with a full hand.
 
 From: playing.md, why the win rate is low
 
