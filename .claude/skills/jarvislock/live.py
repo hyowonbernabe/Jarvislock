@@ -67,6 +67,8 @@ def item_name(code):
 
 def describe(players, clock, my_steam, brawl=False):
     """Only what the scoreboard shows. Unspent souls are private, so they are given for the player alone."""
+    empty = {"souls": 0, "unspent": 0, "level": 0, "kills": 0, "deaths": 0, "items": []}      # early on, some are not sent yet
+    players = [p | {k: p.get(k) or v for k, v in empty.items()} for p in players]
     me = next((p for p in players if p["steam"] == my_steam), None)
 
     def line(p):
@@ -90,8 +92,8 @@ def describe(players, clock, my_steam, brawl=False):
     return "\n".join(out)
 
 
-@functools.lru_cache(1)     # ponytail: read once per match to spare the server, so the clock runs ahead after a pause
-def rules(broadcast):
+@functools.lru_cache(1)     # asked again every ten minutes, that is enough for pauses and spares the server
+def rules(broadcast, _ten_minutes):
     """When the match started, and whether it is Street Brawl."""
     row = rows(broadcast, RULES, lambda r: r.get(0, {}).get("start") is not None, 10).get(0)
     if not row or not row.get("start"):
@@ -101,7 +103,7 @@ def rules(broadcast):
 
 def snapshot(broadcast, my_steam=None):
     try:
-        start, brawl = rules(broadcast)
+        start, brawl = rules(broadcast, int(time.time() // 600))
     except (LookupError, OSError):
         start, brawl = None, False
     found = rows(broadcast, PLAYERS, lambda r: len(r) >= (8 if brawl else 12), 12)

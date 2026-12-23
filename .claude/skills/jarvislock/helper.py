@@ -300,7 +300,8 @@ def follow_match():
             broadcast = addresses.get(match)
             facts = live.snapshot(broadcast, me) if broadcast and live.is_live(broadcast) else None
             state = "Live match facts are on." if facts else "Match found, no live facts yet." if match else "No match running. The key works."
-            if facts and "\nMe: " in facts and match not in greeted:
+            everyone = facts and facts.count("\nEnemy: ") == (4 if "Street Brawl" in facts else 6)
+            if everyone and match not in greeted:
                 greeted.add(match)
                 send(facts=facts)
                 ask(FIRST)

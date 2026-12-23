@@ -21,4 +21,6 @@ assert "Game clock 10:05" in text and "mine 9,000, theirs 7,000" in text and liv
 assert text.count("unspent") == 1 and next(l for l in text.splitlines() if "unspent" in l).startswith("Me: ")
 assert "unspent" not in live.describe(everyone, None, None)
 assert "Street Brawl" in live.describe(everyone, 1.0, 1, True) and "unspent" not in live.describe(everyone, 1.0, 1, True) and "Brawl" not in text
+early = live.describe([player(1, 2, None) | {"level": None, "items": None}, player(3, 3, None)], None, 1)
+assert "Me: " in early and "0 souls" in early and "nothing yet" in early
 print("live ok")

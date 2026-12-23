@@ -39,7 +39,7 @@ Read as little as answers the question, in this order, and stop when you have it
 | My hero: any other | `knowledge/heroes/others/<hero>.md`, first "If you play this hero". Only if that is not enough: search one item's name in `data/stats/items/<hero>.json` (`wpa` is win chance added, `grade` says whether it is proven), or look into their builds in `data/builds/<hero>.json` |
 | Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
 | The whole build from start to end, when am I strong | `best-build.md` in the hero's folder. Long, so not for a single "what do I buy" |
-| Both teams are named | The `## Quick` block of the six enemies, one time. For a single question only the enemy it is about |
+| The match starts, or both teams are named for the first time | The `## Quick` block of all twelve heroes, one time. Later only the enemy the question is about |
 | Items | `knowledge/items/by-problem.md` when it is about an enemy or a problem, `main-builds.md` for the items of the three builds |
 | Exact numbers | `data/items.json` and `data/heroes.json`. Look them up, never recall them |
 | Am I behind, Mid Boss, what now | `knowledge/game/questions.md`, then the other pages in `knowledge/game/` |
