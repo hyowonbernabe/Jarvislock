@@ -1,0 +1,354 @@
+# Wraith: questions and spoken answers
+
+67 questions a Wraith player really asks mid match, with an answer that can be read out as it is.
+
+- The quoted line is the whole answer. It follows the coaching rules: items first and in order, then a short why. No percentages, no lists.
+- They assume the build Wraith's Wrath and an average game. **Change the answer when the match says so:** skip items the player owns, check the enemy team against the swap table in [builds.md](builds.md), and check slots and buttons.
+- "From" shows where the facts are, for a follow up question.
+
+## Buying: the normal game
+
+**What do I buy first?**
+> Monster Rounds, Rapid Rounds, Quicksilver Reload. Faster waves, more bullets, then every charged card reloads your gun. Put Quicksilver on Card Trick.
+
+From: builds.md, core build
+
+**The build says Extra Regen first, should I?**
+> No. Headshot Booster if you hit heads, Grit if you don't or if they keep jumping on you. Extra Regen tests badly on you at every stage.
+
+From: builds.md, the build's items
+
+**I have Quicksilver, what next?**
+> Extra Health, Tesla Bullets, Swift Striker. Tesla is your first real power jump, and Swift Striker is the upgrade of your Rapid Rounds.
+
+From: builds.md, core build
+
+**It's ten minutes, what do I buy?**
+> Tesla Bullets, Swift Striker, Fortitude. Swift Striker upgrades your Rapid Rounds and Fortitude upgrades your Extra Health. If you already have Tesla, start with Swift Striker.
+
+From: builds.md, core build
+
+**I have Tesla, Swift Striker and Extra Health. Next?**
+> Fortitude, Enduring Speed, Surge of Power. Fortitude upgrades your Extra Health. Swap Enduring Speed for Battle Vest or Spirit Shielding if one kind of damage is hurting you.
+
+From: builds.md, green slot
+
+**Ricochet or Mercurial Magnum first?**
+> Magnum. It upgrades your Quicksilver, so it is cheaper and takes no new slot. In results it is close, so take Ricochet first only if they always stand together.
+
+From: builds.md, order questions
+
+**I finished Surge of Power, what now?**
+> Mercurial Magnum, Spirit Shredder, Cheat Death. Magnum is the upgrade of Quicksilver and your first big item. If spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before Cheat Death.
+
+From: builds.md, next three items
+
+**I have Magnum, what big item is next?**
+> Cheat Death, Spirit Rend, Boundless Spirit. Stay alive first, then more damage. Rend is the upgrade of Spirit Shredder. If one caster runs the game, take Silencer instead of Boundless.
+
+From: builds.md, next three items
+
+**I'm at thirty thousand and nobody is a problem.**
+> Spirit Rend, Boundless Spirit, Spiritual Overflow. Rend upgrades your Spirit Shredder, and Boundless does very well on your build. Add Ricochet only if they always stand together.
+
+From: builds.md, value tables
+
+**When do I buy Cheat Death?**
+> Second big item, right after Magnum. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
+
+From: builds.md, the fairer test
+
+**Silencer or Boundless Spirit?**
+> Boundless on your build, it makes your cards kill faster. Silencer if one caster decides the fights.
+
+From: builds.md, the fairer test
+
+**Should I buy Capacitor? It's in my build.**
+> Skip it. It scores below average on you, and Tesla Bullets alone does the job. Only get it for one enemy you can never catch.
+
+From: builds.md, the build's items
+
+**Is Ricochet good?**
+> Only when they stand close together. Then it charges your cards very fast. Against people who split up, buy Silencer.
+
+From: builds.md, swap table
+
+**Burst Fire or Spirit Rend?**
+> Both work on your build. Spirit Rend if you hit heads or fight with your team, Burst Fire if you chase people alone.
+
+From: builds.md, changes
+
+**What do I put Quicksilver, Surge and Magnum on?**
+> Card Trick, all three. You throw cards all the time, so they never sit unused.
+
+From: builds.md, imbue table
+
+**I'm way ahead, what do I rush?**
+> Mercurial Magnum, Cheat Death, Spiritual Overflow. Magnum is the upgrade of your Quicksilver, and Cheat Death stops them from cashing in on you.
+
+From: builds.md, when you are ahead
+
+**I'm really behind, what do I buy?**
+> Spirit Shielding, Spirit Shredder, Dispel Magic. Cheap and useful right away, and Shielding is only an upgrade if you own Grit. Do not save for a big item now.
+
+From: builds.md, when you are behind
+
+## Buying: against something
+
+**Two spirit heroes in lane, I keep dying.**
+> Grit, Spirit Shielding, Extra Health. Spirit Shielding upgrades Grit and gives you a shield on every burst.
+
+From: builds.md, swap table
+
+**They're all guns, what do I do?**
+> Battle Vest, Fortitude, Cheat Death. Vest only pays off early, so get it in lane. Fortitude is the upgrade of your Extra Health. Skip Metal Skin and Bullet Resilience, both test badly on you.
+
+From: builds.md, swap table
+
+**Haze keeps sleeping me and killing me.**
+> Reactive Barrier, Cheat Death, Indomitable. You get a shield the moment you fall asleep, and Indomitable is its upgrade later. Stay near a friend, and lift her out of the ult.
+
+From: matchups.md, Haze
+
+**Is Metal Skin worth it against Haze?**
+> Only if her ult is what kills you and you can press it in time. It is better against her than against anyone else, but that still only makes it about even.
+
+From: matchups.md, Haze
+
+**Seven's ult is wiping us.**
+> Spirit Resilience, Silencer, Indomitable. That last one is the upgrade of Reactive Barrier. But your best answer is free: save Telekinesis and lift him out of the storm. You have to be within ten metres.
+
+From: matchups.md, Seven
+
+**They keep putting Slowing Hex on me.**
+> Dispel Magic, Spirit Resilience, Mercurial Magnum. Hex turns off your teleport, Dispel gives it back. The other two are your normal next steps, Magnum as the upgrade of Quicksilver.
+
+From: builds.md, swap table
+
+**I get stunned over and over.**
+> Reactive Barrier, Indomitable, Cheat Death. The first turns into the second, and they work by themselves. If only one or two of them can stun you, Cheat Death comes before Indomitable.
+
+From: builds.md, optional groups
+
+**They heal too much.**
+> Toxic Bullets, Spirit Rend, Crippling Headshot. Your gun fires fast, so Toxic builds up quickly. Rend upgrades your Spirit Shredder. Take the headshot item only if you hit heads.
+
+From: builds.md, swap table
+
+**Victor won't die.**
+> Toxic Bullets, Spirit Rend, Crippling Headshot. Rend upgrades Spirit Shredder. Shoot his friends first, stay out of his circle, and step away from the body before he gets back up.
+
+From: matchups.md, Victor
+
+**Abrams jumps me every time.**
+> Reactive Barrier, Toxic Bullets, Cheat Death. The Barrier is a cheap upgrade if you have Grit, and Toxic is only good after ten minutes. Stay off walls, and throw him away with your ult when he starts on you.
+
+From: matchups.md, Abrams
+
+**Lady Geist keeps swapping health with me.**
+> Toxic Bullets, Spirit Resilience, Silencer. Silenced, she cannot swap. Finish her from range, the swap only reaches about five metres.
+
+From: matchups.md, Lady Geist
+
+**One big ability takes my whole health bar.**
+> Spirit Shielding, Spirit Resilience, Spellbreaker. The first is a cheap upgrade if you have Grit, resist comes in the middle, and Spellbreaker cuts the big hit late.
+
+From: builds.md, swap table
+
+**They stacked bullet resist.**
+> Mercurial Magnum, Spirit Shredder, Mystic Vulnerability. Magnum upgrades your Quicksilver. Much of your damage is spirit already, so lean on that and lower their spirit resist.
+
+From: builds.md, swap table
+
+**They're buying spirit resist against me.**
+> Spirit Shredder, Mystic Vulnerability, Spirit Rend. Take the resist off before you add more damage. Rend is the upgrade of Shredder.
+
+From: builds.md, swap table
+
+**Rat King's whole team runs me over.**
+> Fortitude, Spirit Resilience, Juggernaut. Those are upgrades of your Extra Health and, later, Enduring Speed. Back off when the banner goes up and come back when it is gone.
+
+From: matchups.md, Rat King
+
+## Selling and slots
+
+**My slots are full, what do I sell?**
+> Extra Regen if you have it, then Monster Rounds. After that Headshot Booster or Grit, then Battle Vest late in the game.
+
+From: builds.md, what to sell
+
+**Can I sell Monster Rounds?**
+> Yes, once you own Tesla Bullets and Swift Striker and need the slot. You keep the big weapon bonus with those two.
+
+From: builds.md, what to sell
+
+**Should I sell Fortitude?**
+> Only very late, for a bigger defensive item. Before that it is a lot of health and speed for its price.
+
+From: builds.md, what to sell
+
+## Abilities and points
+
+**What do I level?**
+> Card Trick twice, then Full Auto and your teleport. Then the second card upgrade, Full Auto to the end, and the last card upgrade right after. Take the ult the moment it unlocks, but upgrade it last.
+
+From: abilities.md, skill order
+
+**Do I max teleport or cards after Full Auto?**
+> Cards. The last card upgrade is big, and players who take it first win more. Take the teleport shield first only if two people dive you all game.
+
+From: abilities.md, skill order
+
+**How do I get cards faster?**
+> Hit more often, not harder. Headshots and heavy melee give the most, and fire rate helps more than damage. Charge on a hero or a wave before the fight.
+
+From: abilities.md, how you get cards
+
+**Which card do I throw first?**
+> Diamond. It lowers their resist, so everything after it hurts more. Then Club if they run, and Spade or Joker to finish.
+
+From: abilities.md, Card Trick
+
+**What does each card do?**
+> Spade is damage, Diamond lowers resist, Club slows, Heart heals you, and Joker does all four.
+
+From: abilities.md, suits
+
+**My teleport keeps getting cancelled.**
+> It takes a full second, and a knock up or shove cuts it. Get behind a corner first, then press it.
+
+From: abilities.md, Project Mind
+
+**Who do I ult?**
+> Whoever is channelling a big ult. If nobody is, a soft hero standing alone. Throw them behind you, toward your team.
+
+From: playing.md, who to lift
+
+**What does Telekinesis do after I throw them?**
+> They are slowed for a bit over two seconds and cannot dash, jump away or use movement items. Empty your cards on them then.
+
+From: abilities.md, Telekinesis
+
+## Killing one person
+
+**What's my combo to kill someone?**
+> Diamond, then lift, throw them behind you, Full Auto, and empty your hand while you shoot. Have four cards before you start.
+
+From: playing.md, the order of buttons
+
+**When is one ult enough to kill?**
+> Soft heroes under about seventy percent health, normal ones under sixty, tanks under half. That is with a full hand and every card hitting.
+
+From: playing.md, when one lift is enough
+
+**Can I kill a full health Haze with my ult?**
+> Not in the lift alone. You need about four seconds of good shooting, so do it only when nobody can help her. Otherwise poke her first.
+
+From: playing.md, when one lift is enough
+
+**Card first or ult first?**
+> Diamond first if they have not seen you, because it also starts Surge and Magnum. Lift first if they are quick or already looking at you.
+
+From: playing.md, the order of buttons
+
+**When do I press Full Auto in the combo?**
+> The moment they leave your hands. Before that you cannot shoot and you waste it.
+
+From: playing.md, the order of buttons
+
+**Should I teleport in for the kill?**
+> Only on someone alone, with your teleport shield unlocked and another way out. Normally walk in and teleport out.
+
+From: playing.md, getting in and out
+
+**I lifted someone and they didn't die, why?**
+> Most often not enough cards, or a barrier. Go in with four cards, and check them for Reactive Barrier, Indomitable or Unstoppable first.
+
+From: playing.md, when one lift is enough
+
+**What items help me kill one person?**
+> Mercurial Magnum, Spirit Rend, Boundless Spirit. Magnum upgrades your Quicksilver, Rend upgrades Spirit Shredder, and Boundless adds the most to your cards. Skip Ricochet for that.
+
+From: playing.md, which build choices help the pick most
+
+**My aim is really good, what should I change?**
+> Headshot Booster in lane instead of Grit, and Spirit Rend over Burst Fire. Ricochet stays a no, it needs them close together.
+
+From: builds.md, if your aim is good
+
+**I'm hitting every headshot, what do I buy next?**
+> Spirit Rend, Weakening Headshot, Crippling Headshot. Rend upgrades Spirit Shredder, and Crippling upgrades Weakening. Every headshot then takes resist off for your cards too.
+
+From: builds.md, if your aim is good
+
+## Playing
+
+**Why do I keep losing on Wraith?**
+> She is one of the weakest heroes early and gets good late, and the Wraiths who win are richer than their team at twenty minutes and still show up to fights. So take a camp between every wave, then join what is close with a full hand.
+
+From: playing.md, why the win rate is low
+
+**I'm losing lane, what do I do?**
+> Stay near your Guardian, shoot the wave to fill your cards, and only trade with a full hand. Average souls and one death is a fine lane for you.
+
+From: playing.md, lane
+
+**Do I farm or fight right now?**
+> Farm first, that matters most for you. When a fight starts within one lane, go, but only with three cards or more.
+
+From: playing.md, mid game
+
+**Can I split push?**
+> Yes, if your teleport is ready and you can see three of them somewhere else. Leave when the second one disappears, not when he shows up.
+
+From: playing.md, split pushing
+
+**How do I play team fights?**
+> From the side, about fifteen metres back, one target at a time. Diamond first, then Full Auto, then the rest of your cards. Keep the teleport to leave.
+
+From: playing.md, late game
+
+**Where do I stand when I shoot?**
+> Fifteen to eighteen metres away, next to a corner. Past eighteen your bullets lose damage.
+
+From: abilities.md, gun
+
+**How do I kill Paige? She destroys me.**
+> Shoot whoever does not have her shield. When she gives it away, lift her, she is soft. Do not try to win a long lane against her.
+
+From: matchups.md, Paige
+
+**How do I play against Graves?**
+> Stay past seventeen metres, her gun does nothing there. She has no escape, so lift her when she walks in front of her skulls.
+
+From: matchups.md, Graves
+
+**Someone is diving me, what do I do?**
+> Break sight, throw a Club card, then teleport up to a roof. If your teleport is down, lift the diver and throw them away from you.
+
+From: playing.md, escaping
+
+**We won the fight, now what?**
+> Take the nearest Walker with Full Auto. If you have no teleport ready, take it fast and leave.
+
+From: playing.md, mid game
+
+**We're behind at twenty minutes, is it over?**
+> No, you are one of the better heroes late, so you still have a chance if you stop giving up Walkers. Farm safe, and take the Walker on the side they are not on.
+
+From: playing.md, behind
+
+**Who is my worst matchup?**
+> By wins it is Paige, then Rat King and Graves, but they beat everybody. Nobody really counters you.
+
+From: matchups.md, big picture
+
+**Which teammates fit me?**
+> Someone who starts the fight for you. Dynamo and Nurse Harrow are the best real partners, and Paige and Seven win the most.
+
+From: synergies.md
+
+**Is my build bad?**
+> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, make Cheat Death your second big item, and skip Capacitor.
+
+From: builds.md, how good is this build
