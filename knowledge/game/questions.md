@@ -47,7 +47,7 @@ From: matches-by-numbers.md, threats.md
 ## Who is the problem?
 
 **Who's the biggest threat?** (example: you are Wraith, they have Bebop, Lady Geist, Vyper, Mina, Kelvin and Lash, and Bebop was in both of your last deaths)
-> Bebop, because every death starts with his hook. Keep a trooper between you and him, that stops it for free, and get Spirit Resilience against the bomb that follows.
+> Bebop, because every death starts with his hook. Keep a trooper between you and him, that stops it for free, and get Reactive Barrier, it should shield you when he lands one and it turns into the Indomitable in your build.
 
 Always one name, how they kill, one item. Nothing known about the deaths? Take their richest damage dealer and say that you assume it.
 

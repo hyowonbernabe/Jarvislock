@@ -11,6 +11,7 @@ The nicknames and mishearings are our own best guesses, not a measured list (jud
 3. **Numbers:** "fifteen k" is 15,000 souls. "Ten minutes in" is match time. "He's six and one" is 6 kills and 1 death. "Six two four" is kills, deaths, assists.
 4. **"He", "that guy", "the bird"** means the last enemy talked about, or the one whose kit fits.
 5. If two readings change the answer, say which one you took in three words, then answer.
+6. **A named hero who is not in this match:** never answer about that hero. Say they are not in the match, name who you think is meant (most kills, or the same way of killing), and answer for that one.
 
 ## Hero names: short names and mishearings
 
@@ -75,6 +76,7 @@ Short names, shared letters, mishearings and old names for every item are in [na
 
 - "Reactive" with stuns is Reactive Barrier. With ammo or reloading it is Active Reload.
 - "Hex" is Slowing Hex, unless they talk about guns (Disarming Hex) or Sinclair.
+- "The hex" is Slowing Hex. But if the live items show Silence Wave and no hex, they mean Silence Wave.
 - "Surge" is Surge of Power. On Seven it is the ability Power Surge ("with surge on"). With dashing it is Arcane Surge.
 - "Silencer" and "silence wave" are two items. Bullets build up Silencer, Silence Wave is a button.
 - "EE" is Enchanter's Emblem on Haze and Wraith, Escalating Exposure on Seven.
@@ -170,6 +172,7 @@ Short names, shared letters, mishearings and old names for every item are in [na
 | one shot, low | almost dead |
 | no ult, no parry, no stam | they cannot do that now |
 | top, bottom, left, right | the side of their own minimap, which is turned around for the other team. Answer with lane names or colors |
+| "they're all bot", "all top" | everybody is on that side of the map. So the other side is free, see "They're all on one side" in [questions.md](questions.md) |
 | yellow, blue, green | York, Broadway, Greenwich |
 
 More places in [map.md](map.md).
@@ -178,7 +181,7 @@ More places in [map.md](map.md).
 
 | They ask | They want |
 |---|---|
-| "What now?" | the next thing to do, by the state of the match. Not a build |
+| "What now?" | the next thing to do, by the state of the match. Not a build, unless they just named an item they bought |
 | "What do I get?" "Next item?" "What do I buy?" | three item names |
 | "How do I deal with X?" | what to do in the fight, plus one item |
 | "Am I good?" "Am I behind?" | normal souls for the minute against theirs |

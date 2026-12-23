@@ -4,7 +4,7 @@ How to pick the enemy that matters most and turn that into three items. Use this
 
 **In a hurry?** Read the short version, the enemy's row in step 3 and your hero's table in step 4. The rest is for doubt. For opening buys and "what comes next in my build", the hero folder alone is enough.
 
-**When two pages differ:** facts come from `data/`. What to buy as Haze, Wraith or Seven comes from that hero's own folder first (`builds.md`, then the enemy's block in `matchups.md`), then from this page, then from `items/by-problem.md`.
+**When two pages differ:** facts come from `data/`. What to buy as Haze, Wraith or Seven comes from that hero's own folder first (`builds.md`, then the enemy's block in `matchups.md`), then from this page, then from `items/by-problem.md`. What an enemy can do is in `heroes/others/<hero>.md`, but the order of the items there is not made for your build.
 
 Item details live in [by-problem.md](../items/by-problem.md). One enemy in detail lives in `knowledge/heroes/others/<hero>.md`, or the folder of Haze, Wraith or Seven.
 
@@ -64,7 +64,7 @@ Do not stop to ask. Assume, say it in a few words, answer.
 | My items | the core of the hero's usual build up to that many souls |
 | Who is fed | the carry who gets the most from an even game, see the hero list below |
 | Who killed me | the one who fits "I died in one second" (burst) or "I could not move" (stuns) |
-| Enemy items | the usual ones in the hero file, under common builds |
+| Enemy items | the usual ones in the hero file, under common builds. A list from live data can be short: an item that is missing there is not proof that they lack it |
 | Rank | normal, not high rank |
 
 ## Step 2: name how they kill
@@ -94,7 +94,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | Abrams | charge and stun, melee, heals through it | Reactive Barrier | healing cut, Rebuttal |
 | Apollo | spirit burst, freeze | Spirit Resilience | Spellbreaker |
 | Baba | spirit on bullets, hex | Spirit Resilience | Reactive Barrier, Dispel Magic |
-| Bebop | hook, then bombs | Spirit Resilience, and a trooper between you and him | Dispel Magic takes the bomb off, Spellbreaker |
+| Bebop | hook, then bombs | a trooper between you and him, Reactive Barrier | Spirit Resilience, Dispel Magic takes the bomb off, Unstoppable |
 | Billy | chains the group, melee | Reactive Barrier | Unstoppable, Rebuttal |
 | Calico | spirit burst on the lonely one | Spirit Shielding | Spellbreaker |
 | Celeste | bouncing spirit on grouped teams | Spirit Resilience | Dispel Magic |
@@ -140,7 +140,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 
 "Healing cut" and "gun answer after lane" mean the right one for your hero and the minute, see step 4. **If step 4 says something else for your hero, step 4 wins.** The table above is the same for all heroes: Reactive Barrier, for example, is a weak buy on Haze before 20 minutes.
 
-**Bebop's hook is not a stun.** Reactive Barrier and Indomitable work on stun, chain, immobilize, sleep and silence. In the game files the hook only blocks movement, so do not promise that either of them stops it. Position does.
+**What sets off Reactive Barrier:** every stun, sleep, chain, hold and silence, and also the pulls and lifts of Bebop, Holliday, Lash, Mo & Krill, Paradox and Wraith. The barrier is a shield, it does not stop the pull. Only with the third upgrade: Drifter's bleed, Mirage's mark, Holliday's pad, Ivy's thorns and drop. **Nothing from these heroes sets it off:** Calico, Kelvin, McGinnis, Nurse Harrow, Pocket, Rat King, Shiv, Yamato. Indomitable uses the same list plus fear (Nurse Harrow), but it does not free you from Dynamo's black hole or Apollo's freeze. (source: deadlock.wiki, read 2026-12-24. For Bebop's hook the item text does not say it, a test is planned)
 
 **Battle Vest is a lane item.** It scores well before 10 minutes and badly after, down to -3 on Seven (stats). Later, use the gun answer from step 4. Bullet Resilience and Metal Skin score below zero on all three heroes, so they are only for a match where one gun hero decides everything.
 
@@ -305,7 +305,7 @@ The bold line is the question, the quoted line is what to say, the last line is 
 **"I'm Haze, 14 minutes, 11,000 souls. Bebop keeps hooking me and Lady Geist never dies."**
 > Silence Wave, Burst Fire, Fortitude. Take the silence route: thrown first, it stops both the hook and the health swap. Stand behind a trooper, the hook takes the first body.
 
-Two threats, one way of beating you: abilities. The build's author names Lady Geist for this route. Reactive Barrier does not answer the hook, and it scores -2.0 on Haze at this stage. Silencer is the first big item after these three.
+Two threats, one way of beating you: abilities. The build's author names Lady Geist for this route. Reactive Barrier would give a shield on the hook, but it scores -2.0 on Haze at this stage. Silencer is the first big item after these three.
 
 **"Haze, 25 minutes, their Seven is six and one."**
 > Spirit Resilience, Silencer, Unstoppable. Live through the storm first, then keep him from casting. When the storm starts, get behind a wall, silence is too late by then.

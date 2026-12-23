@@ -40,7 +40,7 @@ After 45 minutes leads count for less, since everyone nears a full build (stats)
 ## Mid Boss now
 
 - 18,750 health at 25 minutes, 20,000 at 30, 22,500 at 40.
-- Start it when two of them are dead for 30 seconds or more, or when they show on the far side of the map.
+- Start it when two or more of them are dead for 30 seconds or more. With everyone alive only if all six show on the far side of the map and nobody saw you go in, it is a gamble.
 - The team that claims it between 20 and 40 minutes wins 75 to 78%, after 45 it is 69% (stats).
 - Use the 3 minutes. Straight to the base or the last Walkers.
 - Enemy has it? Do not fight for 3 minutes if you can avoid it. Clear waves, give the outer building.
