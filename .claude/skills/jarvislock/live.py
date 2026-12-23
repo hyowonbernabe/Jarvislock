@@ -4,7 +4,7 @@ Finds the running match in Deadlock's own log (needs the launch option -condebug
 Try it: python live.py <match id>
 Log patterns follow DeadlockScout (BSD-3-Clause, https://github.com/sputhuffup-debug/DeadlockScout).
 """
-import json, re, sys, time, urllib.error, urllib.parse, urllib.request
+import functools, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -74,10 +74,11 @@ def describe(players, clock, my_steam):
         return (f"{HEROES.get(p['hero'], 'unknown hero')}: {p['souls']:,} souls{purse}, level {p['level']}, "
                 f"{p['kills']} kills, {p['deaths']} deaths. Items: {items}")
 
-    minute = f"{int(clock // 60)}:{int(clock % 60):02d}" if clock is not None and clock > 0 else "not started"
+    minute = "unknown" if clock is None else f"{int(clock // 60)}:{int(clock % 60):02d}" if clock > 0 else "not started"
     out = [f"Match right now, from the public broadcast, about half a minute old. Game clock {minute}."]
     if me:
-        out += ["Me: " + line(me)]
+        mine, theirs = (sum(p["souls"] for p in players if (p["team"] == me["team"]) == same) for same in (True, False))
+        out += [f"Team souls: mine {mine:,}, theirs {theirs:,}.", "Me: " + line(me)]
         out += ["My team: " + line(p) for p in players if p["team"] == me["team"] and p is not me]
         out += ["Enemy: " + line(p) for p in players if p["team"] != me["team"]]
     else:
@@ -86,13 +87,23 @@ def describe(players, clock, my_steam):
     return "\n".join(out)
 
 
+@functools.lru_cache(1)     # ponytail: read once per match to spare the server, so the clock runs ahead after a pause
+def start_of(broadcast):
+    row = rows(broadcast, CLOCK, lambda r: r.get(0, {}).get("start") is not None, 10).get(0)
+    if not row or not row.get("start"):
+        raise LookupError("no clock yet")       # not kept, so the next try asks again
+    return row["start"] + (row["paused"] or 0) / 64
+
+
 def snapshot(broadcast, my_steam=None):
-    clock = rows(broadcast, CLOCK, lambda r: r.get(0, {}).get("start") is not None, 10).get(0)
     found = rows(broadcast, PLAYERS, lambda r: len(r) >= 12, 12)
     players = [p for p in found.values() if p["team"] in (2, 3)]
     if not players:
         return None
-    seconds = clock and clock.get("start") and (max(p["tick"] for p in players) - (clock["paused"] or 0)) / 64 - clock["start"]
+    try:
+        seconds = max(p["tick"] for p in players) / 64 - start_of(broadcast)
+    except LookupError:
+        seconds = None
     return describe(players, seconds, my_steam)
 
 
