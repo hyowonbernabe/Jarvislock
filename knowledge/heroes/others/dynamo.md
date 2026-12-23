@@ -24,7 +24,7 @@ For the player of Dynamo. The other parts of this page are written for the enemy
 - **Guns kill you:** Battle Vest +1.8.
 - **Stuns, sleeps and holds:** Reactive Barrier +0.7, later Indomitable +1.9.
 - **Burns, slows and marks:** Debuff Reducer +0.4, not proven.
-- **They heal:** nothing proven on Dynamo (test badly: Crippling Headshot -1.5, Spirit Burn -0.6), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** nothing proven on Dynamo, and these test badly: Crippling Headshot -1.5, Spirit Burn -0.6. Play around it with cover and distance, let a friend cut the healing, and buy one only if that enemy really is what kills you.
 - **Not as a habit:** Extra Regen -1.0, Transcendent Cooldown -1.0, Extra Spirit -1.0. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

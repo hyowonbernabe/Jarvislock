@@ -21,7 +21,7 @@ For the player of Apollo. The other parts of this page are written for the enemy
 - **Start:** Extra Spirit, Mystic Burst, Mystic Expansion.
 - **Then:** Spirit Lifesteal, Enchanter's Emblem, Healbane. (stats: bought by at least half of all Apollo players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spellbreaker +1.4.
-- **Guns kill you:** nothing proven on Apollo (test badly: Battle Vest -1.4, Plated Armor -0.9, Metal Skin -4.4), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Guns kill you:** nothing proven on Apollo, and these test badly: Battle Vest -1.4, Plated Armor -0.9, Metal Skin -4.4. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Stuns, sleeps and holds:** Indomitable +0.8.
 - **Burns, slows and marks:** Debuff Reducer +0.4, not proven, later Dispel Magic +0.1, not proven.
 - **They heal:** Healbane +0.5, later Spirit Burn +0.6.
@@ -29,7 +29,7 @@ For the player of Apollo. The other parts of this page are written for the enemy
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
-- **Baba** (45.4% wins, -0.8): She gives your guard little to catch. Shoot from 20 to 25 metres: her gun fades from 15, yours keeps full damage to 25. Walk out of the bread.
+- **Baba** (45.4% wins, -0.8): She gives your guard little to catch. Shoot from 20 to 25 metres: her gun fades from 15, yours does full damage up to 25, where it ends. Walk out of the bread.
 - **Mina** (54.4% wins, -0.7): Her blink dodges a lunge. Wait for the blink, then lunge and use the ult: she starts with 630 health. Enchanter's Emblem early.
 - **Mo & Krill** (50.4% wins, -0.6): Keep one lunge for the moment the ground rumbles and do not stand alone. Indomitable later, it ends the hold.
 

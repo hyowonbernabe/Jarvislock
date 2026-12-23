@@ -21,7 +21,7 @@ For the player of Kelvin. The other parts of this page are written for the enemy
 - **Start:** Extra Charge, Extra Spirit, Enchanter's Emblem.
 - **Then:** Mystic Expansion, Improved Spirit (grows out of Extra Spirit), Healbane. (stats: bought by at least half of all Kelvin players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +2.0.
-- **Guns kill you:** Battle Vest +1.9. Your beam cuts their fire rate, up to 45% upgraded.
+- **Guns kill you:** Battle Vest +1.9. Your beam cuts their fire rate by up to 20% (45% upgraded).
 - **Stuns, sleeps and holds:** Indomitable +0.7, not proven.
 - **Burns, slows and marks:** nothing proven on Kelvin, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
 - **They heal:** Healbane +1.5.
@@ -29,7 +29,7 @@ For the player of Kelvin. The other parts of this page are written for the enemy
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
-- **Haze** (43.2% wins, -1.4): Your big slow body is what her gun wants. The beam cuts her fire rate by up to 45%: turn it on as soon as she shoots, and close the dome with her outside. Battle Vest early.
+- **Haze** (43.2% wins, -1.4): Your big slow body is what her gun wants. The beam cuts her fire rate by up to 20% (45% upgraded): turn it on as soon as she shoots, and close the dome with her outside. Battle Vest early.
 - **Nurse Harrow** (47.3% wins, -0.8): She out-heals a long fight. Healbane, the beam on her instead of her friends, and look away while the bag is open.
 - **Infernus** (49.1% wins, -0.8): Do not lock yourself in the dome with him, everybody in it burns. His ult takes 3.25 seconds to go off: leave on the ice road.
 

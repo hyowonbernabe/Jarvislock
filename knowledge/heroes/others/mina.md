@@ -24,7 +24,7 @@ For the player of Mina. The other parts of this page are written for the enemy. 
 - **Guns kill you:** Weapon Shielding +0.2, not proven.
 - **Stuns, sleeps and holds:** Reactive Barrier +0.5, later Indomitable +1.2.
 - **Burns, slows and marks:** Debuff Reducer +1.0, later Dispel Magic +1.1.
-- **They heal:** nothing proven on Mina (test badly: Toxic Bullets -0.6), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** nothing proven on Mina, and these test badly: Toxic Bullets -0.6. Play around it with cover and distance, let a friend cut the healing, and buy one only if that enemy really is what kills you.
 - **Not as a habit:** Rapid Rounds -1.3, Transcendent Cooldown -1.2, Swift Striker -0.9. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):

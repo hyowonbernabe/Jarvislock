@@ -21,7 +21,7 @@ For the player of Pocket. The other parts of this page are written for the enemy
 - **Start:** Restorative Shot, Mystic Burst, Cold Front.
 - **Then:** Mystic Expansion, Tankbuster (grows out of Mystic Burst), Majestic Leap. (stats: bought by at least half of all Pocket players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +2.1.
-- **Guns kill you:** nothing proven on Pocket (test badly: Battle Vest -2.1, Plated Armor -1.9), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Guns kill you:** nothing proven on Pocket, and these test badly: Battle Vest -2.1, Plated Armor -1.9. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Stuns, sleeps and holds:** Reactive Barrier +0.7, later Indomitable +0.9.
 - **Burns, slows and marks:** Debuff Reducer +1.7, rarely bought.
 - **They heal:** Healbane +0.5, not proven. Your maxed ult blocks all healing.

@@ -22,7 +22,7 @@ For the player of Mo & Krill. The other parts of this page are written for the e
 - **Then:** Trophy Collector (grows out of Sprint Boots), Cold Front, Torment Pulse. (stats: bought by at least half of all Mo & Krill players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +1.0, later Spellbreaker +1.3.
 - **Guns kill you:** Juggernaut +0.7. Sand Blast takes their guns away for 2.5 seconds.
-- **Stuns, sleeps and holds:** nothing proven on Mo & Krill (test badly: Unstoppable -1.9), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** nothing proven on Mo & Krill, and these test badly: Unstoppable -1.9. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Burns, slows and marks:** Dispel Magic +0.5, not proven.
 - **They heal:** Healbane +1.6.
 - **Not as a habit:** Improved Spirit -1.0, Transcendent Cooldown -0.7, Duration Extender -0.7. Many buy them and they test badly.
@@ -30,7 +30,7 @@ For the player of Mo & Krill. The other parts of this page are written for the e
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
 - **Shiv** (50.7% wins, -1.0): He takes your burst slowly, over time, and bleeds you back. Use the ult on somebody softer and bring Healbane.
-- **Baba** (44.3% wins, -0.9): She kicks you away and can silence you. Come up behind her while she throws bread: she stands still for 6.5 seconds.
+- **Baba** (44.3% wins, -0.9): She kicks you away and can silence you. Come up behind her while she throws bread: she is busy with it for 6.5 seconds.
 - **Vindicta** (48.7% wins, -0.8): You cannot reach her in the air. Burrow under her friends and take her when she has landed. Spellbreaker takes 65% off the snipe.
 
 ## Abilities

@@ -31,7 +31,7 @@ Your three hardest enemies, measured against what both heroes' strength predicts
 
 - **Solomon** (48.3% wins, -0.9): He hops away from the slash. Grapple to him after the hop. In your ult nothing on his board can hold you for 5 seconds.
 - **Mina** (52.5% wins, -0.7): She blinks away from the 1.4 second slash. Make her blink with the grapple first, then charge it. Enchanter's Emblem early.
-- **Viscous** (50.6% wins, -0.6): The cube eats your slash. Wait until it was used (42 seconds), then go.
+- **Viscous** (50.6% wins, -0.6): The cube eats your slash. Wait until it was used (42 seconds, 22 maxed), then go.
 
 ## Abilities
 

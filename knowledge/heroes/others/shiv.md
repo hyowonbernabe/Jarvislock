@@ -31,7 +31,7 @@ Your three hardest enemies, measured against what both heroes' strength predicts
 
 - **Haze** (40.8% wins, -1.5): The one who counters you most. Do not chase her across open ground, she wins from 20 metres. Fight her in small rooms, with friends, and stay out of 16 metres while she spins. Juggernaut slows her gun.
 - **Graves** (39.3% wins, -0.8): Her gun is strongest where you have to stand. Bleed her with knives first, dash in after the wall was used: she has no escape.
-- **Paige** (39.8% wins, -0.7): She shields the one you bleed. Dash at her instead, 650 health is one execute.
+- **Paige** (39.8% wins, -0.7): She shields the one you bleed. Dash at her instead: 650 health and no escape, and your ult finishes her below 18% (26% upgraded).
 
 ## Abilities
 

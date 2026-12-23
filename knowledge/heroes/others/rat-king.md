@@ -24,13 +24,13 @@ For the player of Rat King. The other parts of this page are written for the ene
 - **Guns kill you:** Battle Vest +1.2, later Juggernaut +1.0.
 - **Stuns, sleeps and holds:** Indomitable +1.0, rarely bought.
 - **Burns, slows and marks:** Dispel Magic +0.8.
-- **They heal:** nothing proven on Rat King (test badly: Toxic Bullets -2.0, Inhibitor -1.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** nothing proven on Rat King, and these test badly: Toxic Bullets -2.0, Inhibitor -1.1. Play around it with cover and distance, let a friend cut the healing, and buy one only if that enemy really is what kills you.
 - **Not as a habit:** Close Quarters -0.9, Cultist Sacrifice -0.8, Rapid Rounds -0.7. Many buy them and they test badly.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
 - **Mo & Krill** (56.1% wins, -1.2): Their damage is spirit, so your armour tricks do nothing. Do not hold the banner alone. Indomitable ends the hold of their ult.
-- **Abrams** (53.3% wins, -1.1): He wins inside your own circle. Never plant the banner next to a wall, and fight him after the charge missed (33 seconds).
+- **Abrams** (53.3% wins, -1.1): He wins inside your own circle. Never plant the banner next to a wall, and fight him after the charge missed (33 seconds, 15 maxed).
 - **Nurse Harrow** (53.8% wins, -1.1): She heals back what your rats bite off. Lead the push onto her first, she starts with 695 health, and look away while the bag is open.
 
 ## Abilities

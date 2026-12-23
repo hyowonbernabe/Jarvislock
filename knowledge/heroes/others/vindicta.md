@@ -30,7 +30,7 @@ For the player of Vindicta. The other parts of this page are written for the ene
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
 - **Paradox** (51.2% wins, -1.3): The swap pulls you out of the sky into her team. Stay more than 25 metres away (38 upgraded) and shoot around the wall. Indomitable cancels the swap.
-- **Yamato** (50.4% wins, -1.0): Her grapple reaches 23 metres, also into the air. Stay further away, and stake her when she lands so that she cannot follow.
+- **Yamato** (50.4% wins, -1.0): Her grapple reaches 23 metres (31 maxed), also into the air. Stay further away, and stake her when she lands so that she cannot follow.
 - **McGinnis** (47.1% wins, -0.9): Do not hover over the nest. Shoot the turrets one by one from more than 30 metres (40 upgraded), then her.
 
 ## Abilities

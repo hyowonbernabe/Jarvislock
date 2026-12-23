@@ -21,7 +21,7 @@ For the player of Paige. The other parts of this page are written for the enemy.
 - **Start:** High-Velocity Rounds, Grit, Extra Charge.
 - **Then:** Guardian Ward (grows out of Grit), Extra Spirit, Mystic Expansion. (stats: bought by at least half of all Paige players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +1.6, later Spirit Resilience +0.8.
-- **Guns kill you:** nothing proven on Paige (test badly: Battle Vest -2.4, Juggernaut -1.8, Plated Armor -3.3, Metal Skin -4.2), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Guns kill you:** nothing proven on Paige, and these test badly: Battle Vest -2.4, Juggernaut -1.8, Plated Armor -3.3, Metal Skin -4.2. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Stuns, sleeps and holds:** Indomitable +0.8.
 - **Burns, slows and marks:** nothing proven on Paige, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
 - **They heal:** Healbane +1.3, later Spirit Burn +0.7.
@@ -29,7 +29,7 @@ For the player of Paige. The other parts of this page are written for the enemy.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
-- **Viscous** (58.3% wins, -1.7): The cube takes your root and your knights. Wait until it was used (42 seconds), then root.
+- **Viscous** (58.3% wins, -1.7): The cube takes your root and your knights. Wait until it was used (42 seconds, 22 maxed), then root.
 - **Sinclair** (59.0% wins, -1.4): They copy your knights. Stay more than 30 metres away from the rabbit and never stand together when they hold the copy.
 - **The Doorman** (59.4% wins, -1.3): He runs in to take one of you to the hotel: 7 metres, 1 second. Keep the root for that run and put it in front of him.
 

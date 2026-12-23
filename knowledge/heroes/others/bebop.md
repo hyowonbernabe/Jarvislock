@@ -29,7 +29,7 @@ For the player of Bebop. The other parts of this page are written for the enemy.
 
 Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
 
-- **Viscous** (51.1% wins, -0.6): The cube undoes your hook. Wait until it was used (42 seconds), or hook somebody else first.
+- **Viscous** (51.1% wins, -0.6): The cube undoes your hook. Wait until it was used (42 seconds, 22 maxed), or hook somebody else first.
 - **Dynamo** (45.2% wins, -0.4): He carries the hooked friend away, and his hole catches you standing in the beam. Hook Dynamo himself before the fight starts.
 - **Ivy** (46.7% wins, -0.4): She flies off with the friend you hooked. Hook her first, or stick the bomb on her before she picks anybody up.
 

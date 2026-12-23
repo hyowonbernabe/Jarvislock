@@ -22,7 +22,7 @@ For the player of Venator. The other parts of this page are written for the enem
 - **Then:** Swift Striker, Enduring Speed, Fortitude. (stats: bought by at least half of all Venator players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Spirit Resilience +1.2.
 - **Guns kill you:** Battle Vest +0.9, later Juggernaut +0.8.
-- **Stuns, sleeps and holds:** nothing proven on Venator (test badly: Unstoppable -1.4), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** nothing proven on Venator, and these test badly: Unstoppable -1.4. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Burns, slows and marks:** Dispel Magic +0.7.
 - **They heal:** Crippling Headshot +0.4, if you hit heads, not proven. Your Consecrating Grenade cuts healing by 30% (50% upgraded).
 - **Not as a habit:** Rapid Recharge -0.9, Slowing Bullets -0.8, Weakening Headshot -0.8. Many buy them and they test badly.

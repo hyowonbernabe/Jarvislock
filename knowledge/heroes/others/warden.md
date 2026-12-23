@@ -22,7 +22,7 @@ For the player of Warden. The other parts of this page are written for the enemy
 - **Then:** Battle Vest, Titanic Magazine (grows out of Extended Magazine), Swift Striker (grows out of Rapid Rounds). (stats: bought by at least half of all Warden players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Spirit Resilience +2.4.
 - **Guns kill you:** Battle Vest +1.3, later Juggernaut +0.9. Your flask cuts their gun damage by 30% (55% upgraded).
-- **Stuns, sleeps and holds:** nothing proven on Warden (test badly: Reactive Barrier -1.9, Unstoppable -2.2), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** nothing proven on Warden, and these test badly: Reactive Barrier -1.9, Unstoppable -2.2. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Burns, slows and marks:** Dispel Magic +0.3, not proven.
 - **They heal:** Toxic Bullets +1.0.
 - **Not as a habit:** Extra Spirit -1.5, Monster Rounds -1.4, Improved Spirit -1.0. Many buy them and they test badly.

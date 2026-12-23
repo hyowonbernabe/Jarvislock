@@ -21,8 +21,8 @@ For the player of Lady Geist. The other parts of this page are written for the e
 - **Start:** Extra Regen, Mystic Burst, Mystic Expansion.
 - **Then:** Extra Spirit, Spirit Lifesteal, Compress Cooldown. (stats: bought by at least half of all Lady Geist players, not proven bad, in order of the average minute)
 - **Spirit damage kills you:** Enchanter's Emblem +2.1, later Spirit Resilience +1.8.
-- **Guns kill you:** nothing proven on Lady Geist (test badly: Battle Vest -5.7, Plated Armor -2.8, Metal Skin -3.3), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
-- **Stuns, sleeps and holds:** nothing proven on Lady Geist (test badly: Reactive Barrier -2.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Guns kill you:** nothing proven on Lady Geist, and these test badly: Battle Vest -5.7, Plated Armor -2.8, Metal Skin -3.3. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
+- **Stuns, sleeps and holds:** nothing proven on Lady Geist, and these test badly: Reactive Barrier -2.1. Play around it with cover and distance, and buy one only if that enemy really is what kills you.
 - **Burns, slows and marks:** Dispel Magic +0.8.
 - **They heal:** Healbane +1.3, later Spirit Burn +0.8.
 - **Not as a habit:** Mystic Regeneration -2.8, Leech -2.0, Transcendent Cooldown -1.6. Many buy them and they test badly.
