@@ -10,7 +10,7 @@ Use what Claude Code, Windows or Valve already offer. Write code only for what i
 |---|---|---|
 | Thinking, reading the notes, remembering the match | The Claude Code session itself | no |
 | Coaching rules | `CLAUDE.md` | text only |
-| One key while the game is in front | Windows' global hotkeys. Claude Code has none on Windows | `helper.py` |
+| One key while the game is in front | Windows' global hotkeys. Claude Code has none on Windows that reaches an open session | `helper.py` |
 | Typing over the game | A small ordinary window. It gives the keyboard back to the game afterwards | `helper.py` |
 | Microphone | Windows' own recorder, on only while the key is held | `helper.py` |
 | Speech to text | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), on this computer, with hero and item names as hints | library |
@@ -18,7 +18,7 @@ Use what Claude Code, Windows or Valve already offer. Write code only for what i
 | Getting text into the session and answers out | A Claude Code hooks module | `hooks/register.tsx` |
 | Match facts | Valve's public broadcast through [deadlock-api.com](https://deadlock-api.com) | `live.py` |
 
-Everything lives in `.claude/skills/jarvislock/`. Claude Code loads an add-on from there by itself once you trust the folder ([docs](https://code.claude.com/docs/en/plugins/loading#plugins-shared-through-a-repository)). Nothing runs until somebody sends `/jarvis`.
+Everything lives in `.claude/skills/jarvislock/`. Claude Code loads an add-on from there by itself once you trust the folder ([docs](https://code.claude.com/docs/en/plugins/loading#plugins-shared-through-a-repository)). Until somebody sends `/jarvis`, it only adds that command. The helper, the key and the microphone stay off.
 
 ## How a question travels
 
@@ -38,7 +38,7 @@ With `-condebug`, Deadlock writes a text log. It names the match number when a m
 
 ## Tried and rejected
 
-- **Claude's "Talk to Claude" voice call.** It is good, but it listens all the time, hears you talk to your team, and has no key. It stays an option for people who like it.
+- **Claude's "Talk to Claude" voice call.** It is good, but it stays on until you end the call, hears you talk to your team, and has no key. It stays an option for people who like it.
 - **Windows voice typing (Win+H).** No download, but it types into the window in front, which is the game, and has no hold to talk.
 - **Overwolf.** A second program to install, and a sign-up fee for developers.
 - **Reading the screen.** Slow, and wrong whenever the scoreboard is closed.

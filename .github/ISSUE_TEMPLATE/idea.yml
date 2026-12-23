@@ -4,7 +4,7 @@ title: "Idea: "
 body:
   - type: markdown
     attributes:
-      value: Please look at "What works today" in the README first. Planned things do not need a new issue.
+      value: Please look at "What works today" in the README first.
   - type: textarea
     id: idea
     attributes:

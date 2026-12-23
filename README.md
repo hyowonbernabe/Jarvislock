@@ -21,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/example-dark.svg">
-    <img src="assets/example-light.svg" width="760" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers on a theatre marquee: 1 Silencer, 2 Ricochet, 3 Inhibitor. Seven and Geist kill you with abilities, so silence them first. They stand close together, so Ricochet spreads that silence to two more enemies, and later the healing cut from Inhibitor too.">
+    <img src="assets/example-light.svg" width="760" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers on a theatre marquee: 1 Silencer, 2 Inhibitor, 3 Ricochet. Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. They stand close together, so Ricochet then spreads both to two more enemies.">
   </picture>
   <br>
   <sub>An example, not a screenshot. The items and the reason come from the notes in this folder on 24 December 2026.</sub>
@@ -45,10 +45,12 @@ Everything the coach says should come from two folders you can open and read you
 | [`knowledge/heroes/`](knowledge/heroes) | All 44 heroes: what their abilities do, how they win and how to beat them. Haze, Wraith and Seven have a full set of pages each. |
 | [`knowledge/items/`](knowledge/items) | All 156 items in the shop, and a page that starts from the problem you have |
 | [`knowledge/game/`](knowledge/game) | Rules, the map, objectives, souls (the money in Deadlock), laning and team fights |
-| [`knowledge/patches/`](knowledge/patches) | Game updates since 30 October 2026, one page each, and what changed for every hero and item |
-| [`knowledge/events/`](knowledge/events) | The 69 free holiday picks of the Christmas 2026 event |
+| [`knowledge/patches/`](knowledge/patches) | Game updates since 30 October 2026, one page each, and what changed, hero by hero and item by item |
+| [`knowledge/events/`](knowledge/events) | The 67 free holiday picks of the Christmas 2026 event |
 | `knowledge/me/` | You: your heroes, your builds, how you like your answers |
 | [`data/`](data) | Exact numbers for every hero and item, win rates for every hero against every other hero, and 291 community builds |
+
+The coach knows Haze, Wraith and Seven best. For any other hero it works from that hero's page and what their players usually buy, so the reasons are more general. You can [give your hero the full set](#make-it-yours).
 
 The win rates cover 1 to 21 December 2026, after the last balance patch: about 4.9 million matches at all ranks. [`knowledge/GUIDE.md`](knowledge/GUIDE.md) sets the rules for the notes: nothing from memory, and anything that is opinion or statistics gets labelled as such.
 
@@ -68,7 +70,7 @@ It can still be wrong. If an answer looks off, ask "where did you get that?" and
 3. **It looks things up** in the notes on your hero, the enemies and the items.
 4. **It answers.** In the same conversation it remembers both teams and what you own.
 
-There is no server and nothing else to pay for. It is a folder of text files and Claude. Only [the one key](#the-one-key) needs a small extra tool, and you can leave it out.
+There is no server and nothing else to pay for. It is a folder of text files, one optional add-on, and Claude.
 
 ## Set it up yourself
 
@@ -82,9 +84,9 @@ You do not need to know how to code, and you do not need Deadlock on the same co
 ### Windows, step by step
 
 1. **Install the Claude desktop app.** Get it from [the official page](https://code.claude.com/docs/en/desktop-quickstart), run the installer and sign in. Claude Code is already inside the app.
-2. **Download JarvisLock.** [Get the ZIP file](https://github.com/hyowonbernabe/JarvisLock/archive/refs/heads/main.zip), right-click it and choose **Extract All**. Put it somewhere you will find again, such as Documents.
+2. **Download JarvisLock.** [Get the ZIP file](https://github.com/hyowonbernabe/JarvisLock/archive/refs/heads/main.zip), right-click it and choose **Extract All**. Put it in a folder of its own, for example `C:\JarvisLock`, not inside a folder you already use with Claude.
 3. **Find the right folder.** Open the extracted folder until you can see a file called `CLAUDE.md`. Windows often puts a folder inside a folder, and the inner one is the one you want.
-4. **Open that folder in Claude.** Click the **Code** tab. In the row under the message box, set the first control to **Local**, then click the folder control next to it, choose **Open folder…** and pick the folder from step 3. If Claude asks whether you trust the folder, say yes.
+4. **Open that folder in Claude.** Click the **Code** tab. In the row under the message box, set the first control to **Local**, then click the folder control next to it, choose **Open folder…** and pick the folder from step 3. Claude may ask whether you trust the folder. Saying yes also loads the small add-on behind [the one key](#the-one-key), and an add-on can do anything on your computer that you can. Ours only adds the `/jarvis` command until you use it, and you can read its code in `.claude/skills/jarvislock/`. Do not want it? Delete that folder first. The coach works without it.
 5. **Ask something.** Paste this:
 
    ```text
@@ -111,7 +113,7 @@ If three item names come back first and a short reason follows, it works.
 <details>
 <summary><b>Show the steps</b></summary>
 
-The desktop app has a [Mac version and a Linux beta](https://code.claude.com/docs/en/desktop-quickstart), and the steps above are the same there.
+The desktop app has a [Mac version and a Linux beta](https://code.claude.com/docs/en/desktop-quickstart), and the steps above are nearly the same there. The Linux version is for Ubuntu and Debian. The one key is Windows only.
 
 If you prefer a terminal (a window where you type commands), install Claude Code:
 
@@ -163,37 +165,52 @@ On Windows, [the one key](#the-one-key) reaches the coach without leaving the ga
 
 ## The one key
 
-On Windows you never have to leave the game. One key does it all, and the answer is spoken.
+On Windows you never have to leave the game. One key does it all, and the answer is spoken. It needs Claude Code 2.1.336 or newer: type `/status` in a session to see yours, and update the Claude app if it is older.
 
 | You do | What happens |
 |---|---|
 | Tap **F8** | A small text box opens over the game. Enter sends, Escape closes |
-| Hold **F8** and talk | It listens for as long as you hold the key, then sends what you said |
+| Hold **F8** and talk | It listens while you hold the key, up to a minute, then sends what you said. English only |
 | Press **F8** while it speaks | It goes quiet |
 
 With live match facts switched on (step 3), it also knows both teams, everyone's items and your souls, so "what next" is enough.
 
 ### Set it up, once
 
-1. **Install uv**, a small free tool that fetches the parts the key needs. Open PowerShell, paste this, then restart the Claude app:
+1. **Install uv**, a small free tool that fetches the parts the key needs. Open the Start menu, type `PowerShell`, press Enter and paste this. If it asks you to agree to terms, read them and answer:
 
    ```powershell
    winget install --id astral-sh.uv -e
    ```
 
+   Then close the Claude app completely, also the icon next to the clock, and open it again. If Windows does not know `winget`, use [uv's own installer](https://docs.astral.sh/uv/getting-started/installation/).
+
 2. **Set Deadlock to borderless window** in its video settings. Windows cannot show anything over a true full screen game.
-3. **Switch on live match facts.** In Steam, right-click Deadlock, choose **Properties**, and type `-condebug` under **Launch Options**. Deadlock then writes a plain text log, which is how JarvisLock learns which match you are in. Everything else works without this.
+3. **Switch on live match facts.** In Steam, right-click Deadlock, choose **Properties**, and on the **General** tab type `-condebug` under **Launch Options**. Restart Deadlock if it is running. Deadlock then writes a plain text log, which is how JarvisLock learns which match you are in. Everything else works without this.
 
 ### Every match
 
 1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A note at the left edge of the screen says **Ready**.
-2. Play. When your match is found, the coach reads up on all twelve heroes and tells you who to watch.
+2. Play. With live match facts on, the coach reads up on all twelve heroes once your match is found, and tells you who to watch. Without them, tell it both teams yourself.
 3. Send `/jarvis` again to stop. If you forget and start it in a new session, the new one takes over the key.
+
+<details>
+<summary><b>Something went wrong</b></summary>
+
+| What you see | What to do |
+|---|---|
+| `/jarvis` is unknown | Update the Claude app and start a new session in this folder. Still unknown? Claude may trust only a folder above this one. Move JarvisLock to a place of its own and open it again |
+| "Could not start uv" | Do step 1 again, close the Claude app completely and open it. If uv is there, update the Claude app |
+| "Heard nothing" | In Windows, open **Settings > Privacy & security > Microphone** and switch on **Let desktop apps access your microphone**. Or name your microphone, see below |
+| "Another program already uses F8" | Choose another key, see below |
+| The box does not show over the game | Set Deadlock to borderless window. On two screens, look at the main one |
+
+</details>
 
 <details>
 <summary><b>Change the key, the microphone or the voice</b></summary>
 
-Make a file `knowledge/me/helper.json`. Everything in it is optional:
+Ask Claude in this folder, for example "set my coach key to F9". Or make the file `knowledge/me/helper.json` yourself. Everything in it is optional:
 
 ```json
 { "key": "F9", "mic": "Headset", "voice": "Microsoft Zira Desktop", "speed": 2 }
@@ -201,8 +218,8 @@ Make a file `knowledge/me/helper.json`. Everything in it is optional:
 
 - `key`: F1 to F24, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. No other program, the game included, sees that key while JarvisLock runs, so pick one you do not use.
 - `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the note on screen lists the names.
-- `voice`: `Microsoft David Desktop` or `Microsoft Zira Desktop`. Without it, Windows picks an English one.
-- `speed`: from -10 to 10. Normal is 1.
+- `voice`: the exact name of a voice on your computer. Usually there are `Microsoft David Desktop` and `Microsoft Zira Desktop`. Without it, Windows picks an English one.
+- `speed`: from -10 to 10. Without it, 1.
 
 </details>
 
@@ -210,7 +227,7 @@ Make a file `knowledge/me/helper.json`. Everything in it is optional:
 <summary><b>What it listens to, and what leaves your computer</b></summary>
 
 - The microphone is on only while you hold the key. Speech becomes text on your own computer, and the recording is deleted straight away. The text goes to Claude as your question.
-- Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). JarvisLock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list.
+- Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). JarvisLock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list. The facts are sent to Claude together with your questions. They hold hero names, items, souls, kills and deaths, no player names and no Steam numbers.
 - The facts are about half a minute old. Some matches have no broadcast, and then you tell it the teams yourself.
 - It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log.
 
@@ -238,21 +255,26 @@ Git, the tool that publishes this project, ignores that file, so it does not end
 
 ```text
 Make Vindicta one of the main heroes.
+My build is <name>, BuildID <number>.
 First add her wherever Haze, Wraith and
-Seven are listed: CLAUDE.md, the guide in
-knowledge/GUIDE.md, tools/refresh.py and
-tools/check.py. Then run tools/refresh.py
-to get her detailed numbers. Then follow
-the guide and write the same set of files
-Haze has, around the build I use:
-<name of your build>.
+Seven are listed as main heroes: CLAUDE.md,
+knowledge/GUIDE.md, knowledge/heroes/README.md,
+tools/refresh.py and tools/check.py. Keep her
+page in knowledge/heroes/others/. Then run
+tools/refresh.py to get her detailed numbers.
+Then follow the guide and write the same set
+of files Haze has, around my build.
 ```
+
+The BuildID is on the build's page in the game, see [how to find it](knowledge/me/README.md#find-your-builds-name-id-and-version). The first run downloads several hundred files from a server run by volunteers.
 
 This needs [Python 3](https://www.python.org/downloads/), takes a while, and uses more of your plan than a question does. Read the result before you trust it.
 
 ## Keep it current after a patch
 
 **The easy way:** download the ZIP again once this page has been updated, and copy your own files from `knowledge/me/` into the new folder. If you used Git, run `git pull`.
+
+Added a main hero of your own? Keep your old folder. Copy your hero's folder from `knowledge/heroes/` as well, then paste the "Make it one of the main heroes" request again and say that the pages are already written and only need checking against the new patch.
 
 **Do it yourself:** [`tools/refresh.py`](tools/refresh.py) downloads the current heroes, items, community builds and match statistics, and rebuilds `data/`. You need [Python 3](https://www.python.org/downloads/) and nothing else.
 
@@ -280,14 +302,19 @@ This needs [Python 3](https://www.python.org/downloads/), takes a while, and use
 
    ```text
    There was a balance patch and data/ is
-   fresh. Follow knowledge/GUIDE.md, read
-   the patch notes, and update every file
-   in knowledge/ that is now wrong.
+   fresh. Follow knowledge/GUIDE.md. First
+   add a page for the patch, the way
+   knowledge/patches/README.md says. Then
+   update every file in knowledge/ that is
+   now wrong.
    ```
 
 4. Check the result with `python tools/check.py`. It finds items that no longer exist and pages with missing parts.
+5. Run `python tools/stamp.py`. It writes the new dates into the "Last updated" line, or tells you which patch note still has no page.
 
-If Deadlock is installed, the script also reads the game's English text files from the disk for holiday item descriptions. If your copy is not in Steam's default folder, set `DEADLOCK_DIR` to where it is.
+On Mac and Linux, write `python3` instead of `python`.
+
+If Deadlock is installed, the script also reads the game's English text files from the disk, for holiday items and a few abilities. Without it, those texts stay as they are. If your copy is not in Steam's default folder, set `DEADLOCK_DIR` to where it is.
 
 ## What works today
 
@@ -304,13 +331,13 @@ If Deadlock is installed, the script also reads the game's English text files fr
 
 New means tested on one computer. Tell us when it does not work on yours.
 
-The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It listens all the time instead of only while you hold a key.
+The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It stays on until you end the call, instead of only while you hold a key.
 
 ## Fair play
 
 - It never reads or changes the game's memory, and it never touches the running game.
 - It never clicks, aims, moves or buys. You play.
-- It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard: heroes, items, souls, levels, kills and deaths. Enemy positions, health, cooldowns and unspent souls are never passed on.
+- It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard: heroes, items, souls, levels, kills and deaths. Enemy positions, health, cooldowns and other players' unspent souls are never passed on.
 - The key only starts and stops JarvisLock's own microphone and text box. It sends nothing to the game.
 - `tools/refresh.py` can read text files from your Deadlock folder, as described above. It changes nothing there.
 
@@ -318,7 +345,7 @@ We cannot speak for Valve. If a tournament or league has rules about outside hel
 
 ## Help improve it
 
-Wrong advice is the most useful thing to report. [Open an issue](https://github.com/hyowonbernabe/JarvisLock/issues/new/choose) or read [CONTRIBUTING.md](CONTRIBUTING.md).
+Wrong advice is the most useful thing to report. [Open an issue](https://github.com/hyowonbernabe/JarvisLock/issues/new/choose) (needs a free GitHub account) or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
