@@ -9,7 +9,7 @@
 ## Buying: the normal game
 
 **What do I buy first?**
-> Monster Rounds, Quicksilver Reload, Rapid Rounds. Faster waves, then every charged card reloads your gun, then more bullets. Put Quicksilver on Card Trick.
+> Monster Rounds, Quicksilver Reload, Grit. Faster waves, then every charged card reloads your gun, then a shield for the first real trades. Put Quicksilver on Card Trick. If you hit heads, take Headshot Booster instead of Grit.
 
 From: builds.md, core build
 
@@ -19,7 +19,7 @@ From: builds.md, core build
 From: builds.md, the build's items
 
 **I have Quicksilver, what next?**
-> Extra Health, Tesla Bullets, Swift Striker. Tesla is your first real power jump, and Swift Striker is the upgrade of your Rapid Rounds.
+> Grit, Rapid Rounds, Extra Health. All cheap, and all three turn into something better later. After that, Bullet Resist Shredder and then Tesla Bullets.
 
 From: builds.md, core build
 
@@ -29,37 +29,37 @@ From: builds.md, core build
 From: builds.md, core build
 
 **I have Tesla, Swift Striker and Extra Health. Next?**
-> Fortitude, Enduring Speed, Surge of Power. Fortitude upgrades your Extra Health. Swap Enduring Speed for Battle Vest against guns or Enchanter's Emblem against spirit.
+> Fortitude, Spirit Shielding, Surge of Power. Fortitude upgrades your Extra Health, and Spirit Shielding is a cheap upgrade of Grit. It isn't on your build page. Without Grit, take Enduring Speed.
 
 From: builds.md, green slot
 
 **Ricochet or Mercurial Magnum first?**
-> Magnum. It upgrades your Quicksilver, so it is cheaper and takes no new slot. In results it is close, so take Ricochet first only if they always stand together.
+> Neither, buy Cheat Death first. Between those two it is close. Keep Magnum for when your slots are full, because it upgrades Quicksilver, and take Ricochet only if they always stand together.
 
 From: builds.md, order questions
 
 **I finished Surge of Power, what now?**
-> Mercurial Magnum, Cheat Death, Spirit Shredder. Magnum is the upgrade of Quicksilver and your first big item, and saving for Cheat Death beats buying something small first. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
+> Cheat Death, Spirit Shredder, Spirit Rend. Cheat Death is by far your best first big item, so save for it. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
 
 From: builds.md, next three items
 
 **I have Magnum, what big item is next?**
-> Cheat Death, Spirit Shredder, Boundless Spirit. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend later. If you mostly fight as five, take Silencer instead of Boundless.
+> Cheat Death, Spirit Shredder, Spellslinger. Stay alive first, then more damage. Shredder is cheap and turns into Spirit Rend, and with Spellslinger every card makes your gun faster.
 
 From: builds.md, next three items
 
 **I'm at thirty thousand and nobody is a problem.**
-> Boundless Spirit, Spirit Rend, Spellslinger. Boundless does very well on your build, Rend upgrades your Spirit Shredder, and with Spellslinger every card you throw makes your gun faster. Add Ricochet only if they always stand together.
+> Spellslinger, Boundless Spirit, Mercurial Magnum. With Spellslinger every card you throw makes your gun faster, and Boundless does very well on your build. Magnum upgrades Quicksilver, so it needs no slot. If you do not own Cheat Death yet, that comes first.
 
 From: builds.md, value tables
 
 **When do I buy Cheat Death?**
-> Second big item, right after Magnum. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
+> First big item, right after Surge of Power. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
 
 From: builds.md, the fairer test
 
 **Silencer or Boundless Spirit?**
-> About even on your build. Boundless if you hunt people alone, Silencer if you fight as a team.
+> About even on your build. Boundless if you hunt people alone, Silencer if you fight as a team. Late in the game Spellslinger does better than both.
 
 From: builds.md, the fairer test
 
@@ -84,7 +84,7 @@ From: builds.md, changes
 From: builds.md, imbue table
 
 **I'm way ahead, what do I rush?**
-> Mercurial Magnum, Cheat Death, Spiritual Overflow. Magnum is the upgrade of your Quicksilver, and Cheat Death stops them from cashing in on you.
+> Cheat Death, Spiritual Overflow, Boundless Spirit. You are the target now, and Cheat Death stops them from cashing in on you. Then stack damage.
 
 From: builds.md, when you are ahead
 
@@ -96,7 +96,7 @@ From: builds.md, when you are behind
 ## Buying: against something
 
 **Two spirit heroes in lane, I keep dying.**
-> Enchanter's Emblem, Tesla Bullets, Extra Health. Emblem takes the edge off their spirit damage, then you farm your way back. If you already own Grit, Spirit Shielding is a cheap upgrade, but it's outside your build.
+> Enchanter's Emblem, Tesla Bullets, Extra Health. Emblem takes the edge off their spirit damage, then you farm your way back. If you already own Grit, upgrade it to Spirit Shielding instead of buying Emblem.
 
 From: builds.md, swap table
 
@@ -121,7 +121,7 @@ From: matchups.md, Haze
 From: matchups.md, Seven
 
 **They keep putting Slowing Hex on me.**
-> Dispel Magic, Spirit Resilience, Mercurial Magnum. Hex turns off your teleport, Dispel gives it back. The other two are your normal next steps, Magnum as the upgrade of Quicksilver.
+> Dispel Magic, Cheat Death, Spirit Shredder. Hex turns off your teleport, Dispel gives it back. The other two are your normal next steps.
 
 From: builds.md, swap table
 
@@ -156,7 +156,7 @@ From: matchups.md, Lady Geist
 From: builds.md, swap table
 
 **They stacked bullet resist.**
-> Mercurial Magnum, Spirit Shredder, Mystic Vulnerability. Magnum upgrades your Quicksilver. Much of your damage is spirit already, so lean on that and lower their spirit resist.
+> Spirit Shredder, Mystic Vulnerability, Mercurial Magnum. Much of your damage is spirit already, so lower their spirit resist and lean on that. Magnum upgrades your Quicksilver.
 
 From: builds.md, swap table
 
@@ -173,7 +173,7 @@ From: matchups.md, Rat King
 ## Selling and slots
 
 **My slots are full, what do I sell?**
-> Extra Regen if you have it, then Monster Rounds. After that Headshot Booster or Grit, then Battle Vest late in the game.
+> Extra Regen if you have it, then Monster Rounds. After that Headshot Booster, then Bullet Resist Shredder. Mercurial Magnum needs no slot, it upgrades Quicksilver.
 
 From: builds.md, what to sell
 
@@ -267,7 +267,7 @@ From: playing.md, getting in and out
 From: playing.md, when one lift is enough
 
 **What items help me kill one person?**
-> Mercurial Magnum, Spirit Rend, Boundless Spirit. Magnum upgrades your Quicksilver, Rend upgrades Spirit Shredder, and Boundless adds the most to your cards. Skip Ricochet for that.
+> Boundless Spirit, Spirit Rend, Mercurial Magnum. Boundless adds the most to your cards, Rend upgrades Spirit Shredder, and Magnum upgrades your Quicksilver. Skip Ricochet for that.
 
 From: playing.md, which build choices help the pick most
 
@@ -349,6 +349,6 @@ From: matchups.md, big picture
 From: synergies.md
 
 **Is my build bad?**
-> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, make Cheat Death your second big item, and skip Capacitor.
+> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, make Cheat Death your first big item, and skip Capacitor.
 
 From: builds.md, how good is this build

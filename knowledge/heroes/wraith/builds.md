@@ -2,30 +2,33 @@
 
 Costs and effects are from `data/items.json`. "Value" is win chance added compared with other things bought in the same spot, for Wraith only, 2026-12-08 to 12-21, all ranks, with high rank in brackets (stats). About +1 is good, +2 is very good, `~` means the number is not proven, so treat it as even. Under 0 means there was usually something better to buy. High rank has few games, so read it as a direction, not a number.
 
-Everything here is built around one build: **SN|P3R : Wraith's Wrath** (build 245681, by SN|P3R, last updated 2026-12-02).
+Everything here is built around one build: **SN|P3R : Wraith's Wrath** (build 245681, by SN|P3R, last updated 2026-12-02). The same order, step by step with a reason for every item, is in [best-build.md](best-build.md).
 
 ## The short answer
 
 Buy in this order unless the enemies tell you otherwise:
 
-1. Monster Rounds, Quicksilver Reload on Card Trick, Rapid Rounds
-2. Extra Health, Tesla Bullets, Swift Striker
-3. Fortitude, one 1,600 green item, Surge of Power on Card Trick
-4. **Mercurial Magnum on Card Trick**, then **Cheat Death**, then Spirit Shredder
+1. Monster Rounds, Quicksilver Reload on Card Trick, Grit (or Headshot Booster if you hit heads)
+2. Rapid Rounds, Extra Health, Bullet Resist Shredder
+3. Tesla Bullets, Swift Striker, Fortitude
+4. Spirit Shielding out of Grit, Surge of Power on Card Trick, then **Cheat Death, your first big item**
 5. Earlier than Cheat Death only if one thing keeps killing you: Spirit Resilience against spirit damage, Dispel Magic against silences, roots and Slowing Hex
-6. Then Spirit Rend and Boundless Spirit or Spiritual Overflow for damage, Silencer for team fights, Spellslinger from about 30 minutes, and Ricochet only if they stand together
+6. Then Spirit Shredder into Spirit Rend, Spellslinger from about 28 minutes, and Boundless Spirit for picks or Silencer for team fights
+7. Mercurial Magnum last, because it grows out of Quicksilver Reload and needs no slot. Ricochet only if they stand together
 
-Seven small changes to the written build, each backed by numbers further down:
+Nine changes to the written build, each backed by numbers further down:
 
 | The build says | Do this | Why |
 |---|---|---|
 | Extra Regen first | Grit, or Headshot Booster if you hit heads | Extra Regen is -1.0 (-4.1), Grit is +1.4 (+1.2), Headshot Booster is +1.5 (+1.9) |
 | Rapid Rounds, then Quicksilver Reload | Quicksilver first | 2.8 points better in the first 6 minutes at the same souls on this build, 2.1 for all Wraiths |
-| Ricochet, then Mercurial Magnum | Magnum first | it costs 1,600 less and needs no new slot, that is the reason. The results do not decide it: Magnum is 1.5 ahead on this build, Ricochet 0.5 ahead for all Wraiths and 2.0 at high rank |
+| no second 1,600 item before Tesla Bullets | Bullet Resist Shredder at about 6,400 souls. It is not on the build page | between minute 6 and 12 it does 1.6 better than Tesla Bullets, 2.9 better than Battle Vest and 3.6 better than Swift Striker at the same souls. That is for all Wraiths, almost nobody on this build buys it |
+| Enduring Speed | Spirit Shielding, if you own Grit. It is not on the build page | the two are level, and out of Grit it costs 800 instead of 1,600 |
+| Ricochet, then Mercurial Magnum | Cheat Death first | the clearest result of all: 5 to 7 points better than either at the same minute and souls, more at high rank |
 | Capacitor in the core | leave it out, keep Tesla Bullets | -1.2 (-1.4) |
 | Burst Fire or Spirit Rend | either is fine. Spirit Rend if you hit heads or play with your team, Burst Fire if you chase alone | Rend +0.8 (0.0), Burst Fire -0.2~ (-0.7) for all Wraiths, but Burst Fire does 2 points better for people on this build |
-| Ricochet early, Boundless Spirit late | swap them | on this exact build Boundless Spirit does 2.5 better than usual and Ricochet 2.3 worse |
-| Cheat Death as one of six late picks | second big item, right after Magnum | the clearest result of all: 5 to 7 points better than Ricochet at the same minute and souls, in every group of players |
+| Ricochet early, Spellslinger and Boundless Spirit late | swap them | after 28 minutes Spellslinger beat every other late damage item, and on this exact build Boundless Spirit does 2.5 better than usual and Ricochet 2.3 worse |
+| Mercurial Magnum as a must | the last big item | bought in the same minutes it loses to Cheat Death, Silencer, Boundless Spirit, Spiritual Overflow and Spellslinger. Its strong side is that it costs 4,800 and takes no slot, and that counts when you are full |
 
 ## How good is this build?
 
@@ -43,35 +46,38 @@ Seven small changes to the written build, each backed by numbers further down:
 |---|---|---|---|---|
 | 800 | 2 min | Monster Rounds | 800 | faster troopers and camps, 25% less damage from them |
 | 2,400 | 4 min | Quicksilver Reload on Card Trick | 1,600 | every charged card adds damage, fire rate and a full reload. Loses value if bought after 10 minutes |
-| 3,200 | 5 min | Rapid Rounds | 800 | more hits, more cards. Turns into Swift Striker |
-| 4,000 | 6 min | Grit (or Headshot Booster) | 800 | this is where the build has Extra Regen |
+| 3,200 | 5 min | Grit (or Headshot Booster) | 800 | this is where the build has Extra Regen. Grit later turns into Spirit Shielding |
+| 4,000 | 7 min | Rapid Rounds | 800 | more hits, more cards. Turns into Swift Striker |
 | 4,800 | 8 min | Extra Health | 800 | turns into Fortitude |
-| 8,000 | 11 min | Tesla Bullets | 3,200 | clears waves and camps, and reaches 4,800 in orange. Its value is highest early. If your lane is calm, skip Grit and have this 800 souls sooner |
-| 8,800 | 12 min | Swift Striker | 800 more | 20% fire rate. Keeps you at 4,800 in orange when you sell Monster Rounds later |
-| 11,200 | 14 min | Fortitude | 2,400 more | 375 health, regen and speed |
-| 12,800 | 16 min | one 1,600 green item | 1,600 | see the next table. Reaches 4,800 in green |
-| 16,000 | 18 min | Surge of Power on Card Trick | 3,200 | 28 spirit on cards, 20% fire rate, no slowdown while shooting. Reaches 4,800 in purple |
-| 20,800 | 22 min | Mercurial Magnum on Card Trick | 4,800 more | uses the Quicksilver slot |
-| 27,200 | 26 min | Cheat Death | 6,400 | your best second big item. Not against Victor. If the same thing has killed you twice and Cheat Death does not stop it, Spirit Resilience or Dispel Magic (3,200) goes here first (judgment) |
-| 28,800 | 27 min | Spirit Shredder | 1,600 | cheap, and turns into Spirit Rend for 1,600 more |
-| 35,200 | 32 min | Boundless Spirit for picks, Spellslinger for long fights | 6,400 | Boundless works from the first card. Spellslinger adds 11% fire rate per card you throw, up to 6 times. Spiritual Overflow and Silencer are fine here too |
-| 36,800 | 33 min | Spirit Rend | 1,600 more | stack it with headshots |
-| 43,200 | 37 min | the other one of those two, Silencer, or the problem in front of you | 6,400 | few people buy Spellslinger, but after 28 minutes it beat every other late damage item for all Wraiths, in two separate counts |
+| 6,400 | 10 min | Bullet Resist Shredder | 1,600 | every card, Tesla shock and Full Auto bullet takes 10% bullet resist off the target. Good early only, skip it after 15 minutes |
+| 9,600 | 13 min | Tesla Bullets | 3,200 | clears waves and camps, and reaches 4,800 in orange |
+| 10,400 | 14 min | Swift Striker | 800 more | 20% fire rate. Keeps you at 4,800 in orange when you sell Monster Rounds later |
+| 12,800 | 16 min | Fortitude | 2,400 more | 375 health, regen and speed |
+| 13,600 | 16 min | Spirit Shielding, or another item from the next table | 800 more with Grit, else 1,600 | reaches 4,800 in green |
+| 16,800 | 19 min | Surge of Power on Card Trick | 3,200 | 28 spirit on cards, 20% fire rate, no slowdown while shooting |
+| 23,200 | 24 min | **Cheat Death** | 6,400 | your best first big item. Not against Victor, take Silencer there. If the same thing has killed you twice and Cheat Death does not stop it, Spirit Resilience or Dispel Magic (3,200) goes here first (judgment) |
+| 24,400 | 25 min | Spirit Shredder, sell Monster Rounds | 1,600 | cheap, and turns into Spirit Rend |
+| 26,000 | 26 min | Spirit Rend | 1,600 more | stack it with headshots. The whole team benefits |
+| 32,400 | 30 min | Spellslinger. Boundless Spirit if you live from picks | 6,400 | 11% fire rate for every card you throw, up to 6 times. Boundless works from the first card and adds more to one quick kill |
+| 38,800 | 35 min | Boundless Spirit for picks, Silencer for team fights | 6,400 | Spiritual Overflow is about as good as Boundless |
+| 43,600 | 38 min | Mercurial Magnum on Card Trick | 4,800 more | uses the Quicksilver slot. Take it earlier if you have the souls and no free slot |
 
-- "About when" is an average Wraith: 8,900 souls at 12 minutes, 18,400 at 20, 25,300 at 25, 32,700 at 30, 40,100 at 35 (stats). Many people are slower on Tesla. The average buy time is 14 minutes for all Wraiths and 12.6 on this build.
-- You are full at 9 items with Cheat Death, around 27,200 souls, if no Walker is down. Then sell Monster Rounds for Spirit Shredder, and Grit or Headshot Booster for the next big item. After that the last row needs a tenth slot, so one Walker.
+- "About when" is an average Wraith: 8,900 souls at 12 minutes, 18,400 at 20, 25,300 at 25, 32,700 at 30, 40,100 at 35 (stats). Half of all players on this build own Tesla Bullets by 7,300 souls, because they skip Bullet Resist Shredder.
+- You are full at 9 items with Cheat Death. Sell Monster Rounds for Spirit Shredder. The big item at 32,400 needs a tenth slot, so one Walker, or Bullet Resist Shredder sold. The one after that needs one more.
+- **Headshot Booster instead of Grit** means nothing turns into the green item: it costs 1,600 and a slot of its own. Then sell Monster Rounds already for Cheat Death, and the Booster for Spirit Shredder.
 
 ### The 1,600 green slot
 
-The build puts Enduring Speed here. It is a real choice every game. All of these reach the same 4,800 green bonus with Fortitude.
+The build puts Enduring Speed here. If you own Grit, Spirit Shielding costs half as much and does as well, so it is the normal pick. All of these reach the same 4,800 green bonus with Fortitude.
 
 | Item | Value | Take it when |
 |---|---|---|
-| Enduring Speed | 0.0~ (+0.4) | they slow you, or nothing special is going on. You are one of the slower heroes now |
+| Enduring Speed | 0.0~ (+0.4) | you have no Grit, they slow you, or they have no spirit burst. You are one of the slower heroes now |
 | Battle Vest | +1.1 (+0.4) | gun heroes in your lane, before 10 minutes, and only then. People on this exact build do clearly worse with it than other Wraiths |
-| Spirit Shielding | +1.3 (+0.6) | **not on the build page.** Only if you already own Grit (then 800 more) and one spirit combo takes half your health. Otherwise Enchanter's Emblem |
+| **Spirit Shielding** | +1.3 (+0.6) | you own Grit (then 800 more). A 300 shield when spirit damage takes 225 health quickly. Level with Enduring Speed, about 3 better than Reactive Barrier or Weapon Shielding. Not on the build page |
 | Enchanter's Emblem | +1.0 (-0.1) | steady spirit damage. Also 15 spirit for your cards while you are above 65% health. Early |
-| Reactive Barrier | -0.7~ (+1.3) | you get stunned, hooked or slept first and die second. Not on the build page by itself, but it is the first half of Indomitable. Only 800 more if you own Grit |
+| Reactive Barrier | -0.7~ (+1.3) | you get stunned, hooked or slept first and die second, and only then: without that problem it does 2.6 worse than Enduring Speed. Only 800 more if you own Grit, and it is the first half of Indomitable |
+| Weapon Shielding | -0.6~ | nearly never. It does 3.2 worse than Enduring Speed. Against guns take Battle Vest in lane |
 
 ### Why 4,800 in each colour first
 
@@ -86,7 +92,7 @@ The shop pays a bonus for how much you have spent in each colour, and it jumps a
 | 11,200 | +74% | +50% | +59 |
 | 16,000 | +86% | +54% | +66 |
 
-This is the clever part of the build. Swift Striker and Tesla Bullets make 4,800 orange, Fortitude and one 1,600 item make 4,800 green, Quicksilver and Surge make 4,800 purple. That is all three jumps for 14,400 souls in six slots. Do not start a 6,400 item before it is done. (judgment)
+This is the clever part of the build. Swift Striker and Tesla Bullets make 4,800 orange, Fortitude and one 1,600 item make 4,800 green, Quicksilver and Surge make 4,800 purple. That is all three jumps for 14,400 souls in six slots. Bullet Resist Shredder is not needed for it, so you can sell it later without losing a jump. Do not start a 6,400 item before it is done. (judgment)
 
 ## Order questions, answered
 
@@ -94,11 +100,11 @@ From matches where Wraith bought both items, so it compares the order and not th
 
 | Question | Win if first | Win if second | Answer |
 |---|---|---|---|
-| Magnum or Ricochet first? | Magnum 55.0% | Ricochet 53.5% | about even in the fairer test below. Magnum because it is cheaper and needs no slot |
+| Magnum or Ricochet first? | Magnum 55.0% | Ricochet 53.5% | about even in the fairer test below, and neither is your first big item |
 | Surge of Power or Ricochet first? | Surge 51.7% | Ricochet 49.1% | Surge |
 | Quicksilver or Tesla Bullets first? | Quicksilver 47.6% | Tesla 45.7% | Quicksilver. On this exact build 48.6% to 46.0% |
 | Tesla Bullets or Extra Health first? | Tesla 47.7% | Extra Health 47.0% | no clear answer. On this exact build Extra Health first is ahead, 48.6% to 48.0%, so keep the build's order |
-| Tesla Bullets or Grit first? | Tesla 49.5% | Grit 48.1% | Tesla if nobody hurts you. People buy Grit first in bad lanes, which explains part of the gap |
+| Tesla Bullets or Grit first? | Tesla 49.5% | Grit 48.1% | people buy Grit first in bad lanes, which explains part of the gap. Grit costs 800 now and saves 800 later, so it stays third. Skip it only if nobody touches you |
 | Tesla Bullets or Swift Striker first? | Tesla 48.2% | Swift 46.5% | Tesla, as the build says |
 | Fortitude or Surge of Power first? | Surge 48.7% | Fortitude 48.6% | no difference. Fortitude if you keep dying, Surge if you do not |
 | Capacitor or Magnum first? | Magnum 53.7% | Capacitor 53.5% | no difference in order, but Capacitor is the weaker item |
@@ -115,17 +121,26 @@ The table above has a weak spot: people who own both late items already had a lo
 | Grit against Extra Regen | not clear | +2.1 | +5.1 | Grit |
 | Extra Health against Extra Regen | +1.1 | +1.0 | not clear | Extra Health first is fine too |
 | Headshot Booster against Grit | not clear | not clear | not clear | your aim decides |
+| Grit against Rapid Rounds, 3 to 9 min | not clear | +1.3 | not clear | Grit first is fine |
+| Bullet Resist Shredder against Tesla Bullets, 6 to 12 min | too few buyers | +1.6 | not clear | Shredder first |
+| Bullet Resist Shredder against Battle Vest, 6 to 12 min | too few buyers | +2.9 | not clear | Shredder, unless guns chase you out of lane |
+| Spirit Shielding against Enduring Speed, 9 to 20 min | not clear | not clear | not clear | the cheaper one |
 | Enchanter's Emblem against Enduring Speed | not clear | +0.8 | not clear | Emblem if they have spirit damage, otherwise free choice |
 | Battle Vest against Enduring Speed | -2.8 | -0.9 | not clear | Vest only against guns in lane |
-| Mercurial Magnum against Ricochet, 16 to 28 min | +1.5 | -0.5 | -2.0 | close. Magnum on this build |
+| Mercurial Magnum against Ricochet, 16 to 28 min | +1.5 | -0.5 | -2.0 | close |
 | Mercurial Magnum against Capacitor, 16 to 28 min | +4.2 | +1.9 | not clear | Magnum |
-| Cheat Death against Mercurial Magnum, 16 to 28 min | +5.4 | +6.6 | +10.7 | do not leave Cheat Death for the end |
-| Spiritual Overflow against Mercurial Magnum, 16 to 28 min | +3.5 | +2.7 | +3.8 | Overflow is a real second big item |
+| Cheat Death against Mercurial Magnum, 16 to 28 min | +5.4 | +6.6 | +10.7 | Cheat Death first |
+| Cheat Death against Silencer, 24 to 28 min | not clear | +3.2 | +7.4 | Cheat Death |
+| Spiritual Overflow against Mercurial Magnum, 16 to 28 min | +3.5 | +2.7 | +3.8 | Overflow |
+| Silencer against Mercurial Magnum, after 24 min | +3.2 | +4.2 | +3.5 | Silencer |
+| Boundless Spirit against Mercurial Magnum, after 24 min | +5.8 | +2.6 | +1.8 | Boundless. Magnum only when you have no free slot |
 | Cheat Death against Spirit Shredder, 20 to 32 min | +7.1 | +7.5 | +10.2 | save for Cheat Death |
 | Cheat Death against Ricochet, after 24 min | +7.1 | +4.9 | +7.0 | Cheat Death |
 | Cheat Death against Indomitable, after 20 min | +7.6 | +6.1 | not clear | Cheat Death, also against teams full of stuns: Indomitable does not do better against heroes who stun |
 | Boundless Spirit against Ricochet, after 24 min | +5.1 | +0.8 | not clear | Boundless, above all on this build |
-| Spellslinger against Boundless Spirit, after 28 min | +5.3, few buyers | +3.5 | not clear | Spellslinger is a real late item. Boundless still for quick picks, because it works from the first card (judgment) |
+| Spellslinger against Boundless Spirit, after 28 min | +5.3, few buyers | +3.5 | +5.5, few buyers | Spellslinger. Boundless still for quick picks, because it works from the first card (judgment) |
+| Spellslinger against Silencer, after 28 min | +8.2, few buyers | +1.7 | +5.3, few buyers | Spellslinger |
+| Spellslinger against Mercurial Magnum, after 28 min | +11.4, few buyers | +5.6 | +8.7, few buyers | Spellslinger |
 | Silencer against Ricochet, after 24 min | +2.7 | +2.6 | not clear | Silencer |
 | Silencer against Boundless Spirit, after 24 min | -2.4 | +1.9 | not clear | about even. Boundless for picks, Silencer for team fights |
 | Capacitor against Ricochet, after 24 min | -1.9 | -3.4 | not clear | not Capacitor |
@@ -133,6 +148,8 @@ The table above has a weak spot: people who own both late items already had a lo
 | Spirit Resilience against Dispel Magic | +1.5 | not clear | not clear | by what they do to you |
 
 - "Not clear" means the gap is smaller than what chance can make.
+- **Is Cheat Death only good because calm players buy it?** Probably not. Between minute 16 and 24 it does *worse* than nearly every other big item on Haze and Seven, by the same test. It is good on Wraith, not everywhere.
+- **Tesla Bullets or Fortitude first is not settled.** Between 7,000 and 11,000 souls Fortitude first did about 2 better for all Wraiths and about 3 on this build. But whole sets of items with Tesla Bullets in them win more than sets without. So own both by 13,000 souls: Tesla first if you can farm, Fortitude first if you keep dying.
 - It is still not proof. Someone who buys Cheat Death may be a calmer player, and someone who buys a defensive item may be losing already. A gap of 5 in every group is hard to explain that way, a gap of 1 is not.
 
 ## The build's items, one by one
@@ -146,15 +163,15 @@ The table above has a weak spot: people who own both late items already had a lo
 | Rapid Rounds | 800 | +0.3~ (+1.1) | 95% | keep |
 | Quicksilver Reload | 1,600 | -0.4 (+0.3) | 98% | keep, but early. Before 10 minutes it is about even, after that it is about -1.4 |
 | Extra Health | 800 | 0.0~ (-1.2) | 86% | keep, for Fortitude |
-| Tesla Bullets | 3,200 | 0.0~ (-0.1) | 94% | keep, and rush it |
+| Tesla Bullets | 3,200 | 0.0~ (-0.1) | 94% | keep, right after the cheap items |
 | Swift Striker | 1,600 | +0.2~ (+0.2) | 96% | keep |
 | Fortitude | 3,200 | +0.6 (-0.6) | 65% | keep. Good before 20 minutes |
-| Enduring Speed | 1,600 | 0.0~ (+0.4) | 50% | a choice, see the green slot table |
+| Enduring Speed | 1,600 | 0.0~ (+0.4) | 50% | only without Grit or against slows, see the green slot table |
 | Surge of Power | 3,200 | +0.3~ (+0.5) | 87% | keep. Buy Extra Spirit first if you are 800 short |
 | Ricochet | 6,400 | -0.8 (-0.8) | 82% | **delay or drop.** Good only when they stand within 13m of each other, and useless on a lonely target. The author likes it because extra hits make cards faster |
-| Mercurial Magnum | 6,400 | +0.7 (+0.8) | 74% | keep, as the first big item. It is the cheap one, because you own half of it |
+| Mercurial Magnum | 6,400 | +0.7 (+0.8) | 74% | **move to the end.** The weakest first big item after Capacitor, but the right one when your slots are full: you own half of it, and it takes no new slot |
 | Burst Fire | 3,200 | -0.2~ (-0.7) | 37% | fine on this build, better than for other Wraiths. Good for chasing one person. Spirit Rend is as good and helps the team. Your Rapid Rounds already went into Swift Striker, so it costs the full 3,200 |
-| Spiritual Overflow | 6,400 | +0.4 (+0.5) | 43% | **buy it earlier.** 3 points better than Magnum at the same minute and souls. Charges after a short burst of steady hits (likely about a dozen, judgment), then lasts 15 seconds. The first card and bullets of a pick do not get the bonus yet. Costs 4,800 if you bought Spirit Lifesteal |
+| Spiritual Overflow | 6,400 | +0.4 (+0.5) | 43% | **buy it earlier.** 3 points better than Magnum at the same minute and souls. Charges after about a dozen hits (source: deadlock.wiki, read 2026-12-24), then lasts 15 seconds. The first card and bullets of a pick do not get the bonus yet. Costs 4,800 if you bought Spirit Lifesteal |
 | Boundless Spirit | 6,400 | 0.0~ (-0.3) | 38% | **better than it looks.** Average for all Wraiths, clearly good for people on this build. It adds the most damage to a lift kill. Improved Spirit (1,600) is a good first half |
 | Toxic Bullets | 3,200 | +0.6 (-0.3) | 39% | keep for healers and big health. Bad before 10 minutes |
 | Spirit Resilience | 3,200 | +1.3 (+2.7) | 23% | good when spirit damage is what kills you. As a habit it is no better than Fortitude or Dispel Magic |
@@ -182,7 +199,7 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Choice | Change | Why |
 |---|---|---|
 | First 800 after Quicksilver | Headshot Booster instead of Grit | +1.5 (+1.9), and +2.3 before 10 minutes. 45 extra damage every 9 seconds |
-| Headhunter (3,200, from the Booster) | early or not at all | +0.6~ (+0.6). +3.7 before 10 minutes, about nothing later |
+| Headhunter (3,200, from the Booster) | only on top of Tesla Bullets, before 10 minutes | +0.6~ (+0.6). +3.7 before 10 minutes, about nothing later. Whole builds with it in place of Tesla Bullets lost 2 to 4 points more often |
 | Burst Fire or Spirit Rend | Spirit Rend | 7% more spirit resist gone per headshot, up to 4 times |
 | A 1,600 orange item around 24,000 souls | Weakening Headshot, growing into Crippling Headshot | much better than usual on this build (59% won, 1,109 matches), but -0.1~ (-2.7) for all Wraiths, so weak at high rank. Crippling is +1.1 (-0.2) |
 | Ricochet | no change, still last | it needs enemies close together, not aim |
@@ -195,9 +212,9 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Fleetfoot | Early | 0.0~ (-0.3) | almost never: Surge of Power already removes the shooting slowdown | Enduring Speed |
 | Bullet Resilience | Anti gun | -1.4 | two or more fed gun heroes and you are already full on damage. Weak on average | Dispel Magic |
 | Metal Skin | Anti gun | -3.3 (-2.4) | a fed Haze, for her ult, and nobody else. Even there it only about breaks even | Ricochet |
-| Cheat Death | Late | +1.4 (+2.1) | **nearly every game, as second big item.** Best result of all late items in every test. Not against Victor | Ricochet |
+| Cheat Death | Late | +1.4 (+2.1) | **nearly every game, as first big item.** Best result of all late items in every test. Not against Victor | Ricochet or Mercurial Magnum |
 | Spirit Rend | Late | +0.8 (0.0) | after 20 minutes, always fine, best if you hit heads. The whole team benefits | Burst Fire |
-| Silencer | Late | +1.5 (+1.7) | team fights, in any game. It does not do better than usual against casters, but the silence does stop Seven, Lady Geist, Rat King, Warden and Danny from starting something | Boundless Spirit |
+| Silencer | Late | +1.5 (+1.7) | team fights, in any game. About a dozen hits silence the target (source: deadlock.wiki, read 2026-12-24). It does not do better than usual against casters, but the silence does stop Seven, Lady Geist, Rat King, Warden and Danny from starting something | Boundless Spirit |
 | Inhibitor | Late | +0.3~ (-0.7) | one gun carry who also heals. Cuts their damage 30% and healing 40% | Toxic Bullets |
 | Crippling Headshot | Late | +1.1 (-0.2) | tanks and healers, and you hit heads | Boundless Spirit |
 | Leech | Late | -0.5~ (-3.2) | you win fights but leave them nearly dead. Fine for people on this build, bad at high rank | Cheat Death |
@@ -212,7 +229,7 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Siphon Bullets | Green | 0.0~ (-0.2) | enemies with huge health in long fights | Toxic Bullets |
 | Divine Barrier | Green | too few games | never on Wraith. A support buys this | |
 | Counterspell | Green | -2.6 (-3.6) | only if you parry well already | Spellbreaker |
-| Spellslinger | Gun | +0.5~ (-0.5) | after 25 minutes, for long fights: each card adds a stack of 11% fire rate. Did very well in the same minute test, but few people buy it | Ricochet |
+| Spellslinger | Gun | +0.5~ (-0.5) | **after 28 minutes, first choice after Cheat Death and Spirit Rend.** Each card adds a stack of 11% fire rate. Best late damage item in the same minute test, but few people buy it, so the size of the gap is not sure | Ricochet |
 | Armor Piercer | Gun | +0.1~ (-2.6) | they stacked bullet resist | Boundless Spirit |
 | Escalating Resilience | Gun | -1.2 | skip | Bullet Resilience |
 | Ethereal Shift | Spirit | +0.7~ | almost nobody buys it, no useful numbers | |
@@ -227,10 +244,10 @@ Part of this is who buys what: people reach for Battle Vest or Dispel Magic when
 | Mystic Vulnerability | 1,600 | +1.6 (+1.3) | 7% | 8% less spirit resist on anything your cards, Tesla or Full Auto touch. Early, it is far better before 20 minutes |
 | Escalating Exposure | 6,400 | +1.5 (+1.2) | 4% | built from the one above. Every small spirit hit makes the next one bigger. The best late damage item for you by these numbers |
 | Headshot Booster | 800 | +1.5 (+1.9) | 6% | lane only, and only if you hit heads |
-| Grit | 800 | +1.4 (+1.2) | 14% | lane. Turns into Spirit Shielding, Weapon Shielding or Reactive Barrier |
+| Grit | 800 | +1.4 (+1.2) | 14% | third item, in lane. Turns into Spirit Shielding, or Reactive Barrier against stuns |
 | Spirit Shredder | 1,600 | +0.9 (+1.6) | 33% | from 10 minutes. The first half of Spirit Rend |
 | Split Shot | 1,600 | +0.9 (+1.4) | 19% | before 20 minutes. Faster farm, and more card charge on grouped enemies |
-| Bullet Resist Shredder | 1,600 | +0.8 (+0.2) | 16% | early, if your team is mostly guns |
+| Bullet Resist Shredder | 1,600 | +0.8 (+0.2) | 16% | at about 6,400 souls, before Tesla Bullets. +3.1 before 10 minutes, +1.3 until 20, nothing after |
 | Rebuttal | 800 | +2.3 | 1% | only against melee heroes, only if you parry. Few buyers |
 
 ## Buy it for me: next three items
@@ -239,30 +256,31 @@ Assumes the build above. Skip what you own.
 
 | Souls earned | Normal game | They are winning | You are winning |
 |---|---|---|---|
-| under 3,000 | Monster Rounds, Quicksilver Reload, Rapid Rounds | the same | the same |
-| 3,000 to 8,000 | Extra Health, Tesla Bullets, Swift Striker | Enchanter's Emblem against spirit or Battle Vest against guns, Tesla Bullets, Extra Health | Tesla Bullets, Swift Striker, Extra Health |
-| 8,000 to 16,000 | Fortitude, Enduring Speed, Surge of Power | Fortitude, Spirit Shredder, Dispel Magic | Surge of Power, Fortitude, Mercurial Magnum |
-| 16,000 to 25,000 | Mercurial Magnum, Cheat Death, Spirit Shredder | Dispel Magic or Spirit Resilience, Cheat Death, Spirit Shredder | Mercurial Magnum, Cheat Death, Spiritual Overflow |
-| 25,000 to 40,000 | Cheat Death, Boundless Spirit, Spirit Rend | Cheat Death, Spirit Rend, Silencer | Spiritual Overflow, Boundless Spirit, Silencer |
-| over 40,000 | Spellslinger, Silencer or Escalating Exposure, Crippling Headshot | Spellbreaker or Indomitable, Crippling Headshot, Toxic Bullets | Escalating Exposure, Spellslinger, Crippling Headshot |
+| under 3,000 | Monster Rounds, Quicksilver Reload, Grit | the same | the same |
+| 3,000 to 6,500 | Rapid Rounds, Extra Health, Bullet Resist Shredder | Enchanter's Emblem against spirit or Battle Vest against guns, Extra Health, Tesla Bullets | Rapid Rounds, Bullet Resist Shredder, Tesla Bullets |
+| 6,500 to 13,000 | Tesla Bullets, Swift Striker, Fortitude | Tesla Bullets, Fortitude, Dispel Magic | Tesla Bullets, Swift Striker, Surge of Power |
+| 13,000 to 23,000 | Spirit Shielding, Surge of Power, Cheat Death | Dispel Magic or Spirit Resilience, Surge of Power, Cheat Death | Surge of Power, Cheat Death, Spiritual Overflow |
+| 23,000 to 32,000 | Spirit Shredder, Spirit Rend, Spellslinger | Cheat Death, Spirit Shredder, Spirit Rend | Spirit Shredder, Spiritual Overflow, Boundless Spirit |
+| 32,000 to 40,000 | Spellslinger, Boundless Spirit, Mercurial Magnum | Silencer, Spellslinger, Mercurial Magnum | Boundless Spirit, Spellslinger, Mercurial Magnum |
+| over 40,000 | Silencer or Escalating Exposure, Mercurial Magnum, Crippling Headshot | Spellbreaker or Indomitable, Mercurial Magnum, Toxic Bullets | Escalating Exposure, Silencer, Crippling Headshot |
 
 (judgment, from the numbers on this page)
 
 ### When you are ahead
 
-- Go straight to Mercurial Magnum, then Cheat Death or Spiritual Overflow. Both score best when bought before 25 minutes.
-- Being ahead makes you the target, and your death pays them the most. One green item before the second big damage item.
+- Go straight to Cheat Death, then Spiritual Overflow or Boundless Spirit. Overflow scores best when bought before 25 minutes.
+- Being ahead makes you the target, and your death pays them the most. That is why Cheat Death comes before the first big damage item.
 
 ### When you are behind
 
-**Behind in lane, one order for every page** (after Monster Rounds, Quicksilver Reload and Rapid Rounds):
+**Behind in lane, one order for every page** (after Monster Rounds, Quicksilver Reload, and Grit or Rapid Rounds). Skip Bullet Resist Shredder, Tesla Bullets cannot wait:
 
 1. One 1,600 green item for whoever is killing you, only in the first 10 minutes: Enchanter's Emblem against spirit, Battle Vest against guns. If nobody is killing you, skip this step.
 2. Tesla Bullets. It is how you farm your way back.
 3. Extra Health, then Fortitude.
 4. Spirit Shredder, and Dispel Magic if silences, roots or slows hold you.
 
-Why: from minute 3 to 12, at the same minute and souls, Emblem and Tesla are even. Tesla is 1.8 better than Battle Vest, 2.7 better than Grit and 3.4 better than Extra Health for all Wraiths. So against guns take the Vest first only when you cannot farm at all. Emblem and Spirit Shielding are about even, and only Emblem is on the build page. (stats, at high rank most of these are not clear)
+Why: from minute 3 to 12, at the same minute and souls, Emblem and Tesla are even. Tesla is 1.8 better than Battle Vest, 2.7 better than Grit and 3.4 better than Extra Health for all Wraiths. So against guns take the Vest first only when you cannot farm at all. Emblem and Spirit Shielding are about even, so with Grit in hand Spirit Shielding is the cheaper one. (stats, at high rank most of these are not clear)
 
 - Do not save for a 6,400 item before you have those.
 - Skip Ricochet, Boundless Spirit and Capacitor. They need a team fight you are not winning.
@@ -273,14 +291,15 @@ Why: from minute 3 to 12, at the same minute and souls, Emblem and Tesla are eve
 
 1. **Extra Regen**, if you bought it. The author sells it first too.
 2. **Monster Rounds**, once you own Tesla Bullets and Swift Striker and need the slot. Usually for Spirit Shredder, around 27 minutes.
-3. **Grit**, if it never turned into something.
-4. **Battle Vest or Enchanter's Emblem** after 30 minutes. Under 65% health both keep the 18% resist and the regen, but lose the damage part.
-5. **Enduring Speed**, or upgrade it to Juggernaut.
-6. **Fortitude** in the very late game for a 6,400 green. The author does this, but only 5% of players ever do. (stats)
+3. **Headshot Booster or Grit**, if it never turned into something.
+4. **Bullet Resist Shredder**, for the big item after Spirit Rend if no slot is open.
+5. **Battle Vest or Enchanter's Emblem** after 30 minutes. Under 65% health both keep the 18% resist and the regen, but lose the damage part. **Spirit Shielding** at the same point.
+6. **Enduring Speed**, or upgrade it to Juggernaut.
+7. **Fortitude** in the very late game for a 6,400 green. The author does this, but only 5% of players ever do. (stats)
 
 Keep Surge of Power, Mercurial Magnum and Tesla Bullets.
 
-Before selling, check the bonus table. Monster Rounds is safe to sell if you own Swift Striker and Tesla Bullets. Selling Enduring Speed is safe only if another green item keeps you at 4,800, for example Spirit Resilience next to Fortitude.
+Before selling, check the bonus table. Monster Rounds is safe to sell if you own Swift Striker and Tesla Bullets. Selling Spirit Shielding or Enduring Speed is safe once you own Cheat Death, it keeps green above 4,800 with Fortitude.
 
 ## Buttons to press
 
@@ -302,7 +321,7 @@ Quicksilver Reload, Surge of Power and Mercurial Magnum all go on **Card Trick**
 
 | They have | Buy | Instead of | Because |
 |---|---|---|---|
-| Two spirit heroes in lane | Enchanter's Emblem. Spirit Shielding (outside the build) only if you own Grit | Enduring Speed | 18% spirit resist, or a 300 barrier on burst |
+| Two spirit heroes in lane | Enchanter's Emblem, or Spirit Shielding if you own Grit | Bullet Resist Shredder | 18% spirit resist, or a 300 barrier on burst |
 | Mostly spirit damage | Spirit Resilience right after Surge | Ricochet | 30% spirit resist, 45% when low |
 | One huge spirit hit | Spellbreaker | Boundless Spirit | 65% off the next big hit, every 9 seconds |
 | A gun lane | Battle Vest | Enduring Speed | 18% bullet resist and more damage while healthy |
@@ -314,7 +333,7 @@ Quicksilver Reload, Surge of Power and Mercurial Magnum all go on **Card Trick**
 | Melee heroes (Abrams, Billy, Calico) | Rebuttal if you parry, otherwise Reactive Barrier | Grit | cheap and early |
 | Big healers | Toxic Bullets, later Crippling Headshot | Spirit Rend for now | 40% less healing. Your fast gun fills Toxic quickly |
 | Tanks with huge health | Toxic Bullets, Spirit Rend | Ricochet | percent damage and lower resist |
-| Lots of bullet resist | Mercurial Magnum, Escalating Exposure | Armor Piercer | you already do half your work with spirit damage |
+| Lots of bullet resist | Spirit Shredder, Escalating Exposure. Keep Bullet Resist Shredder | Armor Piercer | you already do half your work with spirit damage |
 | Lots of spirit resist | Spirit Shredder, Mystic Vulnerability | Boundless Spirit | take the resist away before adding more damage |
 | They fight as five | Ricochet, Split Shot | Spirit Rend | bounces hit two more people and charge cards |
 | They split up | Silencer, Cheat Death | Ricochet | you fight one at a time |
@@ -336,7 +355,7 @@ Win rates of whole builds since 2026-12-01 (stats, `data/builds/wraith.json`). T
 | Magazine and Restorative Shot styles | small | 42% to 45% | avoid |
 
 **When to borrow from them**
-- Losing lane every game: take the early part of the "oses" build. Grit, then Spirit Shielding, then Mystic Vulnerability. None of the three is on your build page, so this is a different plan, not a swap.
+- Losing lane every game: take the early part of the "oses" build: Grit, then Spirit Shielding at once, then Mystic Vulnerability instead of Bullet Resist Shredder.
 - Winning lane and want kills: Headhunter with Recharging Rush, from Parzelion. 200 gun damage in 3.5 seconds gives a card at once (source: Parzelion, 2026-12-11).
 - Long farming game: Split Shot with Tesla Bullets.
 
@@ -348,7 +367,7 @@ The newest written Wraith guide we found is rina's on Mobalytics. The page is da
 |---|---|---|
 | Headshot Booster as the first small item | even with Grit | agrees for good aim |
 | Skip Tesla Bullets, take Opening Rounds and Swift Striker for a stronger lane | Tesla does 4.2 better than Opening Rounds and 1.1 better than Swift Striker for all Wraiths. Not clear at high rank | keep Tesla |
-| Mercurial Magnum is the next power jump, look for duels then | same | agrees |
+| Mercurial Magnum is the next power jump, look for duels then | true for damage, but as first big item it does 5 to 7 worse than Cheat Death | Cheat Death first |
 | Spellslinger as the last and best damage item | 3.5 better than Boundless Spirit after 28 minutes | agrees, late only |
 | Unstoppable is close to a must | 7.3 worse than Cheat Death, and worse than Indomitable | only when you must walk through several stuns |
 
@@ -356,10 +375,10 @@ The newest written Wraith guide we found is rina's on Mobalytics. The page is da
 
 ## How to choose the next item in a match
 
-1. Is Tesla Bullets, Swift Striker, Fortitude, the 1,600 green or Surge of Power missing? Buy that.
+1. Is one of the cheap items, Tesla Bullets, Swift Striker, Fortitude, the 1,600 green or Surge of Power missing? Buy that. Past 15 minutes skip Bullet Resist Shredder.
 2. What killed you the last two times? Take that row from the swap table if you own no answer yet.
-3. Mercurial Magnum if you do not have it.
-4. Cheat Death, then Spirit Rend and Boundless Spirit or Silencer.
+3. Cheat Death if you do not have it.
+4. Spirit Shredder into Spirit Rend, then Spellslinger, then Boundless Spirit or Silencer. Mercurial Magnum when no slot is free.
 5. Check slots and buttons before saying it.
 
 ## Christmas Broker picks

@@ -79,10 +79,10 @@ Two patches in a row cut her: less healing, slower cards, slower legs, slower te
 | Leaving your camps standing | camp souls go with winning | one camp on every trip between waves |
 | Arriving with no cards | the gun alone is weak early | charge on a wave first, 10 seconds |
 | Teleporting into groups | one way out every 50 seconds | walk in, teleport out. Teleport in only for a clean pick |
-| Capacitor as a big item, Cheat Death as the last one | Capacitor is the weakest, Cheat Death the best, in the fair item test in [builds.md](builds.md#the-fairer-test-same-minute-same-souls) | Mercurial Magnum, then Cheat Death |
+| Capacitor as a big item, Cheat Death as the last one | Capacitor is the weakest, Cheat Death the best, in the fair item test in [builds.md](builds.md#the-fairer-test-same-minute-same-souls) | Cheat Death as the first big item |
 | Extra Regen first | worse than what else 800 buys | Grit or Headshot Booster |
 | Project Mind before the last Card Trick point | weaker cards for longer. Results are close to even, so this is a small one | Card Trick T3 right after Full Auto T3, unless you get dived |
-| No green item before 30 minutes | one death late is a lost Walker | Cheat Death by 27, or a 3,200 one before it if one thing keeps killing you |
+| No green item before 30 minutes | one death late is a lost Walker | Cheat Death by 24, or a 3,200 one before it if one thing keeps killing you |
 
 High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first two rows come from the match sample, the item and skill rows from the stats in the other files, the rest is judgment.
 
@@ -198,17 +198,21 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 | Your souls | Damage, normal aim | Damage, good aim | Soft hero dies below | Middle hero dies below | Tank dies below |
 |---|---|---|---|---|---|
 | 4,000, ult just unlocked | 870 | 970 | 65 to 75% health | 60 to 65% | 50 to 55% |
-| 9,000, Tesla and Swift Striker | 1,130 | 1,320 | 70 to 85% | 65 to 75% | 50 to 60% |
-| 16,000, Surge of Power | 1,530 | 1,760 | 65 to 75% | 55 to 65% | 45 to 50% |
-| 21,000, Mercurial Magnum | 1,810 | 2,100 | 70 to 85% | 65 to 75% | 50 to 55% |
-| 32,000 | 1,990 | 2,300 | 65 to 75% | 55 to 65% | 45 to 50% |
-| 37,000, Boundless Spirit and Spirit Rend | 2,470 | 3,040 | 70 to 85% | 60 to 75% | 50 to 60% |
+| 10,400, Tesla and Swift Striker | 1,220 | 1,440 | 75 to 90% | 60 to 70% | 50 to 60% |
+| 16,800, Surge of Power | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
+| 23,200, Cheat Death | 1,620 | 1,890 | 65 to 75% | 50 to 60% | 40 to 45% |
+| 26,000, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,400, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,400, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 38,800, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 43,600, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
 
 (worked out from `data/`, first number for normal aim, second for good aim)
 
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
+- **Between 23,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.
 - **A soft hero at full health** needs about 4 seconds of shooting with good aim, not 2. That works when nobody comes to help. With normal aim, poke first or bring one friend.
-- **Best moments:** right after Tesla Bullets with Swift Striker, and right after Mercurial Magnum. Late, Boundless Spirit is the next one.
+- **Best moments:** right after Tesla Bullets with Swift Striker, and right after Surge of Power. Late, Boundless Spirit is the next one.
 - **Seven:** headshots add little on him, but the table still fits. It drops by 1 to 2% (worked out). Aim for the body.
 - **Take off about 300** for a Reactive Barrier, and expect no kill through Indomitable, Unstoppable or a ready Spellbreaker. Look at their items before you jump someone.
 - About half of the damage is your cards. **With two cards in hand, do not go.**
@@ -270,7 +274,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 - **Lane:** Headshot Booster instead of Grit, unless you are being dived. It can grow into Headhunter.
 - **Spirit Rend before Burst Fire.** Each headshot takes more spirit resist away, for your cards too.
-- **Weakening Headshot, later Crippling Headshot,** once you own Magnum. Details in [builds.md](builds.md#if-your-aim-is-good).
+- **Weakening Headshot, later Crippling Headshot,** once you own Cheat Death. Details in [builds.md](builds.md#if-your-aim-is-good).
 - **Ricochet: still no.** Aim does not make bullets bounce better. It needs people standing close together.
 - **Headshots fill your hand faster:** 25 headshots a card against 37 body shots. You can fight again sooner than others.
 - You can lift soft heroes at about 80% health instead of 70%.
@@ -297,7 +301,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 **Ahead**
 - Turn it into Walkers and slots, not kills.
-- Magnum early, then Cheat Death. You are now the target.
+- Cheat Death early, then damage. You are now the target.
 - End against teams that grow late too: Mina, Rem, Victor, Kelvin.
 
 ## Playing against better players
@@ -313,7 +317,7 @@ Pick one at a time, five games each. (judgment)
 
 1. Never enter a fight with fewer than 3 cards.
 2. Never teleport into a group. Only onto one lonely target.
-3. Cheat Death as your second big item, by about 27,000 souls.
+3. Cheat Death as your first big item, by about 23,000 souls.
 4. More souls than your average teammate at 20 minutes, with 7 or more kills and assists together. That is what won games look like.
 5. No more than 5 deaths.
 
