@@ -98,7 +98,7 @@ At most one, only if you are losing health faster than you can stay.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Grit | 800 | press: 200 shield for 4s | -0.5~ | you die to one short exchange, or you plan Reactive Barrier, Spirit Shielding or Weapon Shielding | nothing. Sell at slot limit |
+| Grit | 800 | press: 200 shield for 4s | -0.5~ | you die to one short exchange, or you plan Spirit Shielding | nothing. Sell at slot limit |
 | Extra Regen | 800 | 2.5 health per second | -1.2 | constant small poke and you already own Extra Health | nothing. Sell first |
 | Restorative Shot | 800 | heals 50 per hero hit, every 6s | -1.7 | you can hit heroes all the time without being hit back | nothing. Sell first |
 | Healing Rite | 800 | press: 300 healing over 20s | -3.9 | a very passive lane where nobody hits you. Any hit cancels it | nothing. Sell first |
@@ -109,7 +109,7 @@ See the comparison above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Silence Wave | 3,200 | press: wave silences for 3s | -0.7 | four or more points of casters, or the same cast killed you twice. Weak on this build without such a reason | a Lane Sustain item |
+| Silence Wave | 3,200 | press: wave silences for 3s | -0.7 | below 20,000 souls, when four or more points of casters are against you or the same cast killed you twice. After that go for Silencer. Weak on this build without such a reason | a Lane Sustain item |
 | Bullet Resist Shredder | 1,600 | spirit damage cuts bullet resist 10% | +1.5 | always, on every path. Sleep Dagger and Fixation T1 both apply it | Kinetic Dash or a Lane Sustain item |
 
 ### Haze, Slow Hex Path
@@ -181,11 +181,11 @@ Emblem in lane, Resilience after it.
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Spirit Shielding | 1,600 | 300 shield after a spirit burst | -0.8 | one burst in lane keeps killing you, and you own Grit. Does about 2 points better on this build | replaces Grit |
-| Reactive Barrier | 1,600 | 325 shield when you are stunned | -0.7~ | you get caught first and die second. The way to Indomitable | replaces Grit |
+| Reactive Barrier | 1,600 | 325 shield when you are stunned | -0.7~ | only as the first step when Indomitable is your next big item. Before that Enchanter's Emblem and Silence Wave do clearly better | replaces Grit |
 | Dispel Magic | 3,200 | press: remove bad effects, heal 250 | +0.6~ | burns, bleeds, marks, roots. Not stuns | the path item |
 | Spirit Resilience | 3,200 | 30% spirit resist, more when low | +1.0 | right after Silencer against several spirit heroes. Before it if spirit killed you twice in a row, or a fed enemy hits with spirit | Enchanter's Emblem after 20 minutes |
 | Counterspell | 3,200 | parry blocks an ability | -2.1 | one slow, visible cast and you parry well | do not sell anything for it |
-| Indomitable | 6,400 | cleanses the first stun by itself | +0.6~ | one stun starts every kill on you. No button | replaces Reactive Barrier |
+| Indomitable | 6,400 | cleanses the first stun by itself | +0.6~ | one stun starts every kill on you. After Silencer. No button | replaces Reactive Barrier |
 | Spellbreaker | 6,400 | next big spirit hit -65%, every 9s | +0.5~ | one big spirit hit kills you, not many small ones | Enchanter's Emblem. Replaces Debuff Reducer |
 | Enchanter's Emblem | 1,600 | 18% spirit resist, spirit power, cooldowns | +2.6 | lane against spirit heroes, and good in most other lanes too | nothing. Sell after 30 minutes |
 

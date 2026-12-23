@@ -11,7 +11,7 @@ Item details live in [by-problem.md](../items/by-problem.md). One enemy in detai
 ## The short version
 
 1. **Who killed you most, and with what?** That enemy is the threat, whatever the scoreboard says. If the live facts show that this enemy has far fewer kills than you have deaths, someone else kills you too: name both and pick the item that helps against both.
-2. **Nobody clear?** Then the richest enemy whose hero carries: gun or spirit damage, not a helper.
+2. **Nobody clear?** Then the richest enemy whose hero carries: gun or spirit damage, not a helper. **Match just started, no kills yet?** The enemy your hero wins least against (step 1, check 5).
 3. **Name the way they kill.** Burst spirit, steady spirit, gun, chain of stuns, healing too much, or getting away.
 4. **Buy the cheapest item that breaks that one way**, from the player's own build if it has one. Then go back to that build.
 5. **One answer for one threat.** Never spend more than about a third of your souls on answers before 20 minutes, unless that one enemy is fed and keeps killing you.
@@ -28,7 +28,8 @@ Go down the list. Stop at the first one that fits.
 | 2. One enemy stops your ult or your main plan every fight | that enemy | you are worth nothing until it is solved |
 | 3. One enemy cannot be killed because they heal or get away | that enemy | the fight never ends in your favour |
 | 4. One enemy has 20% or more souls over the normal for the minute **and** more kills than deaths | that enemy | they will get to big items first |
-| 5. Nobody stands out | their best carry by hero, or the damage type most of them deal | buy for the team, not for a person |
+| 5. The match has just started, nobody has a kill yet | the enemy your hero wins least against: of the six, the one highest up in the big table of your hero's `matchups.md` (sorted by win rate, lowest first). Any other hero: the lowest `win` under `whole_match` in `data/stats/matchups.json` | souls and kills say nothing yet, the matchup does |
+| 6. Nobody stands out | their best carry by hero, or the damage type most of them deal | buy for the team, not for a person |
 
 (judgment)
 
@@ -41,17 +42,22 @@ Go down the list. Stop at the first one that fits.
 
 ### Rich or not: quick marks
 
-An enemy is "fed" at about 20% over normal. Normal and fed for one player (stats, full table in [matches-by-numbers.md](matches-by-numbers.md)):
+An enemy is "fed" at about 20% over normal, in the first 15 minutes at about 25%. **Any minute that is not in the table: normal plus a fifth.** Normal and fed for one player (stats, full table in [matches-by-numbers.md](matches-by-numbers.md)):
 
 | Minute | Normal | Fed |
 |---|---|---|
 | 9 | 5,900 | 7,350 |
 | 12 | 8,750 | 10,850 |
 | 15 | 11,900 | 14,600 |
+| 17 | 14,100 | 17,300 |
 | 20 | 17,400 | 21,300 |
+| 22 | 19,900 | 24,350 |
 | 25 | 23,700 | 28,950 |
+| 27 | 26,450 | 32,200 |
 | 30 | 30,600 | 37,050 |
 | 35 | 37,600 | 45,200 |
+
+Minutes 17, 22 and 27 are worked out from the rows around them.
 
 ### When facts are missing
 
@@ -94,7 +100,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | Abrams | charge and stun, melee, heals through it | Reactive Barrier, Haze: Slowing Hex | healing cut, Rebuttal |
 | Apollo | spirit burst, freeze | Spirit Resilience | Spellbreaker |
 | Baba | spirit on bullets, hex | Spirit Resilience | Reactive Barrier, Dispel Magic |
-| Bebop | hook, then bombs | a trooper between you and him, Reactive Barrier | Spirit Resilience, Dispel Magic takes the bomb off, Unstoppable |
+| Bebop | hook, then bombs | a trooper between you and him, Reactive Barrier, Haze: Silence Wave | Spirit Resilience, Dispel Magic takes the bomb off, Unstoppable |
 | Billy | chains the group, melee | Reactive Barrier | Unstoppable, Rebuttal |
 | Calico | spirit burst on the lonely one | Spirit Shielding | Spellbreaker |
 | Celeste | bouncing spirit on grouped teams | Spirit Resilience | Dispel Magic |
@@ -104,7 +110,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | Graves | steady spirit from summons | Spirit Resilience | Dispel Magic |
 | Grey Talon | long range spirit burst | Spirit Resilience | Spellbreaker, Knockdown |
 | Haze | sleep, then gun ult | Reactive Barrier | Metal Skin for the ult, Juggernaut |
-| Holliday | lasso and headshots | Reactive Barrier | Unstoppable |
+| Holliday | lasso and headshots | Reactive Barrier, Haze: Silence Wave | Unstoppable |
 | Infernus | burn, stun ult | Spirit Resilience | Dispel Magic, healing cut |
 | Ivy | gun, carries a friend onto you | healing cut | Dispel Magic, gun answer after lane |
 | Kelvin | slows, heals a carry in the dome | Enduring Speed | healing cut |
@@ -113,10 +119,10 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 | McGinnis | turrets, steady spirit | Spirit Resilience | Warp Stone |
 | Mina | silence and burst late | Spirit Resilience | Reactive Barrier, Slowing Hex |
 | Mirage | marks that build up | Spirit Resilience | Dispel Magic |
-| Mo & Krill | holds one person, heals | Reactive Barrier | healing cut, Unstoppable |
+| Mo & Krill | holds one person, heals | Reactive Barrier, Haze: Silence Wave | healing cut, Unstoppable |
 | Nurse Harrow | keeps others alive, fear | healing cut | Knockdown |
 | Paige | shields a carry, root and stun | Reactive Barrier | Dispel Magic, Unstoppable |
-| Paradox | swaps you into her team | Reactive Barrier | Warp Stone, Unstoppable |
+| Paradox | swaps you into her team | Reactive Barrier, Haze: Silence Wave | Warp Stone, Unstoppable |
 | Pocket | spirit burst, blocks healing | Spirit Resilience | silence before the combo, Spellbreaker |
 | Rat King | tanky team push, bullet damage | Fortitude, and back off from the banner | Toxic Bullets on gun heroes, Juggernaut late |
 | Rem | group sleep | Reactive Barrier | Indomitable, Haze: Silence Wave before the cast |
@@ -138,7 +144,7 @@ What usually kills you, and the first thing to buy. "First answer" is for someon
 
 (judgment, built from the ability facts in the hero files. Check the hero file before saying a detail out loud.)
 
-"Healing cut" and "gun answer after lane" mean the right one for your hero and the minute, see step 4. **If step 4 says something else for your hero, step 4 wins.** The table above is the same for all heroes: Reactive Barrier, for example, is a weak buy on Haze before 20 minutes.
+"Healing cut" and "gun answer after lane" mean the right one for your hero and the minute, see step 4. **If step 4 says something else for your hero, step 4 wins.** The table above is the same for all heroes. **Haze does not buy Reactive Barrier for any of them:** if one cast starts every death, it is Silence Wave from 6,400 to 20,000 souls, after that Silencer and then Indomitable (rule and numbers: step 3 in [routes.md](../heroes/haze/routes.md)).
 
 **What sets off Reactive Barrier:** every stun, sleep, chain, hold and silence, and also the pulls and lifts of Bebop, Holliday, Lash, Mo & Krill, Paradox and Wraith. The barrier is a shield, it does not stop the pull. Only with the third upgrade: Drifter's bleed, Mirage's mark, Holliday's pad, Ivy's thorns and drop. **Nothing from these heroes sets it off:** Calico, Kelvin, McGinnis, Nurse Harrow, Pocket, Rat King, Shiv, Yamato. Indomitable uses the same list plus fear (Nurse Harrow), but it does not free you from Dynamo's black hole or Apollo's freeze. (source: deadlock.wiki, read 2026-12-24. For Bebop's hook the item text does not say it, a test is planned)
 
@@ -166,7 +172,7 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | Spirit damage | Enchanter's Emblem (+3.5) | Spirit Resilience (+0.9) | Spirit Resilience (+1.0) |
 | One big spirit hit | Emblem | Spirit Resilience | Spellbreaker (+0.7, then +0.4) |
 | Guns | Battle Vest (+1.9) | Fortitude (+0.6) | Fortitude, Juggernaut* after 30 min (+0.8), Inhibitor in a duel |
-| Stuns, hooks, sleep | Extra Health (+1.5). Reactive Barrier (-1.8) only if that one stun starts every death | straight to Indomitable if you can afford it (+2.2). They end your ult every fight: Unstoppable instead | Indomitable (+0.5). Unstoppable to protect the ult |
+| Stuns, hooks, sleep | Extra Health (+1.5), and stand behind a trooper against a hook. No Reactive Barrier (-1.8) | one cast starts every death: Silence Wave (-0.5), even before Burst Fire. 6,400 souls in hand: Silencer. The same stun ends every ult: Unstoppable, after the core | from 20,000 souls: Silencer (+1.8), then Indomitable (+0.5). Unstoppable instead to protect the ult |
 | Silence, root, burn | step away, no item | Dispel Magic (+0.2) | Dispel Magic (+0.2, after 30 min +1.3) |
 | Healing | shoot someone else | shoot someone else | Inhibitor (+0.1 for all Hazes, about +2 for players of this build, best against Lady Geist). Crippling Headshot* (+1.5) costs the same and is as good if you hit heads. Against Victor never Inhibitor, it is clearly worse there: Crippling Headshot* if you hit heads, else Toxic Bullets* (-0.6) |
 | Abilities or many stuns beat you | none | Silence Wave for a name (-0.5), or straight to Silencer if rich (+1.9) | Silencer (+1.8) |
@@ -307,7 +313,7 @@ The bold line is the question, the quoted line is what to say, the last line is 
 **"I'm Haze, 14 minutes, 11,000 souls. Bebop keeps hooking me and Lady Geist never dies."**
 > Silence Wave, Burst Fire, Fortitude. Take the silence route: thrown first, it stops both the hook and the health swap. Stand behind a trooper, the hook takes the first body.
 
-Two threats, one way of beating you: abilities. The build's author names Lady Geist for this route. Reactive Barrier would give a shield on the hook, but it scores -2.0 on Haze at this stage. Silencer is the first big item after these three.
+Two threats, one way of beating you: abilities. The build's author names Lady Geist for this route. Reactive Barrier would give a shield on the hook, but at the same souls it does 3.2 points worse here than Silence Wave (stats, test in the Haze folder). Silencer is the first big item after these three.
 
 **"Haze, 25 minutes, their Seven is six and one."**
 > Spirit Resilience, Silencer, Unstoppable. Live through the storm first, then keep him from casting. When the storm starts, get behind a wall, silence is too late by then.

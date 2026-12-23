@@ -14,9 +14,9 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Problem | Haze | Wraith | Seven |
 |---|---|---|---|
 | They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
-| One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, then Indomitable after Cheat Death | Reactive Barrier, Indomitable |
+| One stun, chain, sleep or hook starts every kill | Silence Wave. From 20,000 souls Silencer, then Indomitable | Reactive Barrier, then Indomitable after Cheat Death | Reactive Barrier, Indomitable |
 | Stun after stun, or they stop my ult | Unstoppable | Reactive Barrier, Cheat Death, then Indomitable. Unstoppable only if you must walk through several stuns | Indomitable first if you play for Power Surge. Unstoppable if you play for the ult, if Dynamo is one of them, or if Indomitable was already used up in your last two deaths |
-| Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
+| Silences and roots | Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
 | Slows | Enduring Speed | Enduring Speed | Dispel Magic |
 | Steady spirit damage | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Spirit Resilience | Enchanter's Emblem, Infuser. Spirit Resilience only against two spirit heroes |
@@ -32,6 +32,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Huge health | Mercurial Magnum as usual, Siphon Bullets after it | Toxic Bullets, Spirit Rend | Spirit Burn, later Boundless Spirit. Escalating Exposure only late |
 | I just die too fast | Extra Health, Fortitude | Cheat Death | Indomitable, Infuser |
 
+- Haze does not buy Reactive Barrier against stuns, also not where the tables below name it: at the same souls it is 7.0 points behind Enchanter's Emblem at minute 5 to 10 and 3.2 behind Silence Wave at 10 to 16 (stats, all ranks). Silence Wave until about 20,000 souls, after that Silencer, then Indomitable.
 - Indomitable does nothing against Dynamo's or Apollo's ult. Reactive Barrier still gives its shield there (source: deadlock.wiki, read 2026-12-24).
 - Against Victor: no Inhibitor on Haze or Wraith, and no Cheat Death on Haze, they do clearly worse there (stats). On Wraith Cheat Death is a bit weaker against him, but still the first big item: Silencer loses some value there too.
 - Seven on the player's build: Spirit Resilience does about 3 points worse than on Seven in general, so buy it only against two or more spirit damage heroes, not by habit (stats).
@@ -106,7 +107,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 
 ### Stun
 
-- One stun that starts the kill: Reactive Barrier at 1,600, upgrade to Indomitable.
+- One stun that starts the kill: Reactive Barrier at 1,600, upgrade to Indomitable. Not on Haze, see the table at the top.
 - Several stuns in one fight: Unstoppable if you must finish an ult or a dive, pressed before the first one. Otherwise Indomitable, as on Wraith.
 - Three special ones for Unstoppable. Press it first. If it runs out while the effect is still on you, the rest can still land (source: deadlock.wiki, read 2026-12-24):
   - **Nurse Harrow's fear.** Unstoppable suppresses it. Indomitable names fear too and needs no button.

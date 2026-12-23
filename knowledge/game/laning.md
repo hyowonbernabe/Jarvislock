@@ -63,7 +63,7 @@ Rule: **push, then leave.** Leaving with the wave in the middle costs you a wave
 | Both enemies died | Guardian, all the way |
 | I died | buy while dead, ride the zipline back, let the wave come to you |
 | Losing to poke from far away | stand behind cover, take ground orbs only, buy Enchanter's Emblem or Battle Vest, whichever fits |
-| Losing to all-in jumps | stand next to your Guardian and your partner, keep a dash, buy health: Extra Health, or Grit on Wraith. Reactive Barrier only if one stun starts every death |
+| Losing to all-in jumps | stand next to your Guardian and your partner, keep a dash, buy health: Extra Health, or Grit on Wraith. Reactive Barrier only if one stun starts every death, and never on Haze |
 | 1 against 2 | give up denies, last hit from range, stay under the Guardian, ask for a visit |
 | My partner left | same as 1 against 2 for one wave, then ask |
 | Enemy missing from lane | say it, step back, push only if you can see three of them |
