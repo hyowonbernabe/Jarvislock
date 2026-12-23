@@ -2,7 +2,7 @@
 
 ## Quick
 - **What they do:** Hotel doorman with teleport doors, a bell that ruins your aim and an ult that removes you from the fight.
-- **Damage:** Spirit burst. Two bells of 40 plus 55, cart 60 (140), ult 75 plus 125 more if you are late.
+- **Damage:** Spirit burst. A bell of 40 plus 55 (two in stock after the first upgrade), cart 60 (140), ult 75 plus 125 more if you are late.
 - **Crowd control:** Hotel Guest takes you out of the fight for up to 6.5s. Luggage Cart drags you, and stuns 1.25s on a wall when maxed. Bell slows 28% and makes you shoot 40% less accurately.
 - **Healing:** None, but doors give a 250 barrier once upgraded.
 - **Escape:** Doorway every 45 seconds, links two points up to 65 metres apart.
@@ -12,7 +12,7 @@
 - **Do not:** wait in the hotel. Run straight for the elevator exit. And do not chase through a door without checking who is on the other side.
 - **Note for Haze:** Even to slightly bad. The bell spoils aim, but Bullet Dance has perfect accuracy, so use that. Haze wins 58.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Even. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).
-- **Note for Seven:** Even. His cart can pull you out of the cloud. Cast away from walls. Seven wins 60.3%, -0.3 vs expected (stats).
+- **Note for Seven:** Even. The hotel ends the cloud, the cart only when it is maxed and hits a wall. Cast away from walls. Seven wins 60.3%, -0.3 vs expected (stats).
 
 ## Abilities
 
@@ -63,7 +63,7 @@ Send the target's physical body to be a guest at the Baroness Hotel. The guest i
 - Keep 10 metres from him. All his kills start with the hotel or a cart into a wall.
 - In the hotel, run at once and dash. Use the elevator, ignore the rest.
 - Shoot the bell when it is near him, not near you, and do not stay in doorways.
-- Stay above him: the bell is harder to aim upward, and right after it he is open. If he takes a friend, silence him before the friend comes out. (source: Paz, 2026-12-11)
+- Stay above him: the bell is harder to aim upward, and right after it he is open. If he takes a friend, silence him before the friend comes out. That works until his ult is maxed. (source: Paz, 2026-12-11)
 - A door that opens near you means a flank in two seconds. Turn around. (judgment)
 
 **As Haze** (58.3% wins, -0.6 vs expected; same lane 58.2%, -0.7) (stats)
@@ -79,7 +79,7 @@ Send the target's physical body to be a guest at the Baroness Hotel. The guest i
 
 **As Seven** (60.3% wins, -0.3 vs expected; same lane 60.3%, -0.4) (stats)
 
-- As expected (60%). Cart and hotel both end the cloud. Open ground, far from walls.
+- As expected (60%). The hotel ends the cloud, the cart only when it is maxed and hits a wall. Open ground, far from walls.
 - Reactive Barrier, then Indomitable. Spirit Shielding in lane. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.

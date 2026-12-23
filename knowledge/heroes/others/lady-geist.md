@@ -12,7 +12,7 @@
 - **Do not:** duel her at close range while she is low. That is when she swaps. Finish from more than 6 metres away.
 - **Note for Haze:** Sleep her when she starts the drain, then shoot her down before she can start again. Burst beats her, slow trading does not. Haze wins 52.4%, +0.5 vs expected (stats).
 - **Note for Wraith:** Lift her with Telekinesis as soon as she is low, before the swap, and finish from range. Wraith wins 43.8%, -0.1 vs expected (stats).
-- **Note for Seven:** Stun her with Static Charge as she walks in for the swap. Storm Cloud from 20 metres or more is safe from everything she has. Seven wins 53.4%, -0.4 vs expected (stats).
+- **Note for Seven:** Stun her with Static Charge as she walks in for the swap. Start Storm Cloud from more than 25 metres, her upgraded silence reaches that far. It cannot end a cloud that already runs. Seven wins 53.4%, -0.4 vs expected (stats).
 
 ## Abilities
 

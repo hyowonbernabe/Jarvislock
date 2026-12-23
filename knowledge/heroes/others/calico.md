@@ -6,10 +6,10 @@
 - **Crowd control:** None in her kit, but she nearly always buys Cold Front (minute 11) and Arctic Blast (minute 24) for a slow and a 1s freeze.
 - **Healing:** Leaping Slash heals 40 to 65 plus spirit. Maxed ult heals 450.
 - **Escape:** Among the best. Cat form is 30% to 65% faster (105% upgraded) and hides her on the minimap. Return to Shadows makes her untargetable for 3s.
-- **Dangerous when:** You are alone and under 60% health. She gets 200 bonus souls per slash kill, so feeding her snowballs. (judgment, stats)
+- **Dangerous when:** You are alone and under 60% health. She gets 200 bonus souls per slash kill (second upgrade), so feeding her snowballs. (judgment, stats)
 - **Weak to:** Being stunned before she ults, crowds, and being hit in cat form (it resets the speed and stops it for 6s). (judgment)
-- **Buy against them:** Spirit Shielding (for Wraith and Seven, barrier when her burst lands), Slowing Hex (for Haze, stops her dash, cat form and ult), Enchanter's Emblem (for Haze and Seven early, cheap spirit resist), Spirit Resilience (bombs, slash and ult are spirit), Spellbreaker (late, 65% off one ult hit) (judgment)
-- **Do not:** chase the cat. Stay on the spot where she vanished and hit her when she comes back 3s later.
+- **Buy against them:** Spirit Shielding (for Wraith and Seven, barrier when her burst lands), Slowing Hex (for Haze, stops her dash, cat form and ult), Enchanter's Emblem (for Haze and Seven early, cheap spirit resist), Spirit Resilience (bombs and ult are spirit), Spellbreaker (late, 65% off one ult hit) (judgment)
+- **Do not:** chase the cat. Step 8 metres away from where she vanished, then hit her when she comes back after 3s.
 - **Note for Haze:** Bad matchup in the numbers (about 1 point worse than normal). She finds you when you flank. Keep Sleep Dagger for her first slash. Haze wins 54.0%, -1.0 vs expected (stats).
 - **Note for Wraith:** Fight her next to teammates. Telekinesis works only before she turns to shadow. Wraith wins 46.7%, -0.3 vs expected (stats).
 - **Note for Seven:** Slightly bad. Drop Static Charge on her as soon as she shows, and keep moving until it pops. Seven wins 56.6%, -0.3 vs expected (stats).
@@ -53,14 +53,14 @@ Instantly turn to shadows, becoming untargetable, gaining bonus move speed, and 
 
 ## How they win
 
-- She kills one soft target every time she appears and leaves before help comes. Slash kills give 200 extra souls.
-- Even over the whole game, best after 35 minutes (50%). Cold Front at 11 and Arctic Blast at 24 are her only slows and freezes. (judgment)
+- She kills one soft target every time she appears and leaves before help comes. After her second slash upgrade a slash kill gives 200 extra souls.
+- Even over the whole game, best after 35 minutes (50%). Cold Front at 11 and Arctic Blast at 24 are her main slows and freezes. (judgment)
 - **By game length:** wins 47.5% under 25 minutes, 48.9% at 25 to 35, 50.3% at 35 to 45, 49.8% after 45 (source: deadlock-api.com, 2026-12-01 to 12-21).
 - **Ult timing:** with the most common skill order, ult unlocked around minute 6, fully upgraded around minute 30 (stats).
 
 ## How to beat them
 
-- Hit her once in cat form and she has no escape for 6 seconds. A single bullet is enough.
+- Hit her once in cat form and it is gone for 6 seconds. She still has her ult. A single bullet is enough.
 - When she vanishes, do not run in a straight line. Step 8 metres away from the spot and turn around, she comes back in 3 seconds.
 - Stay in pairs on the way to a fight, she only wins alone.
 - Listen for paws. A trail of broken boxes on your side of the map means she was there a moment ago. (source: Paz, 2026-12-11)

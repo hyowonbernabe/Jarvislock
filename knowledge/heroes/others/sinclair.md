@@ -6,7 +6,7 @@
 - **Crowd control:** Rabbit Hex 2s (3s upgraded): no abilities, no gun, 15% (22%) more damage taken. Bolts cut fire rate 25%.
 - **Healing:** None.
 - **Escape:** Two swaps with the assistant, up to 20 metres.
-- **Dangerous when:** Your team has a strong ult. Audience Participation copies one every 85 seconds or so. Late game, with a maxed bolt. (judgment, stats)
+- **Dangerous when:** Your team has a strong ult. Audience Participation copies one every two minutes or so. Late game, with a maxed bolt. (judgment, stats)
 - **Weak to:** Divers and gun carries. 695 health. The hex takes 0.9s to go off. (judgment)
 - **Buy against them:** Spirit Resilience (bolts are spirit), Spirit Shielding (for Wraith and Seven, barrier after a bolt), Enchanter's Emblem (the cheap version early), Spellbreaker (late, 65% off a full-range bolt), Silencer (late for Haze and Wraith, no hex and no copied ult), Indomitable (late for Seven, stops the rabbit) (judgment)
 - **Do not:** walk in a straight line at them from far away, the bolt gets stronger the longer it flies.
@@ -63,7 +63,7 @@ Copy the Ultimate of an enemy hero for a limited time. Reactivating the ability 
 - Close the distance. Under 1 second of flight the bolt is half as strong.
 - Look which one shoots first. The real one can be hurt.
 - Use your ult, then fight. If yours is good for them, make sure they are not near you when it is ready.
-- Many leave the assistant at base as a way home. Slowing Hex stops that swap (source: deadlock.wiki, 2026-12-24). When they glow with a copied ult, silence them first. (source: Paz, 2026-12-11)
+- Slowing Hex stops the swap with the assistant (source: deadlock.wiki, 2026-12-24). When they glow with a copied ult, silence them first. (source: Paz, 2026-12-11)
 - A rabbit is faster than you: run away, do not stand and wait. (judgment)
 
 **As Haze** (59.3% wins, +0.8 vs expected; same lane 59.3%, +0.7) (stats)

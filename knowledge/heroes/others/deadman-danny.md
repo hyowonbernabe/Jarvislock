@@ -5,10 +5,10 @@
 - **Damage:** Spirit and gun burst from above. Missile marks add 45 (90 upgraded) each when he shoots them.
 - **Crowd control:** Close The Deal grabs you from 10 metres, flies you up and stuns 0.5s (1s maxed) on landing. Marked shots slow 40%. Fuel spray strips 15% to 25% bullet resist.
 - **Healing:** Only on a dive hit once upgraded: 125 or more.
-- **Escape:** Flies for about 5 seconds, then has to come down. Overheated, he cannot fly for about 21 seconds.
+- **Escape:** Flies for about 5 seconds, then has to come down. Overheated, he cannot fly for about 21 seconds early, 12 at level 20.
 - **Dangerous when:** Early to mid game: 55% win rate in games under 25 minutes, 48% past 45. You are under half health (ult does 55% more). (judgment, stats)
 - **Weak to:** Range, slows (they work on him in the air), and missed dives: he stuns himself for 1.3s and loses 10% health. (judgment)
-- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack and pulls him down), Spirit Resilience (missiles, marks and dive are spirit), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when the dive stuns you), Indomitable (late, against dive and grab) (judgment)
+- **Buy against them:** Slowing Hex (for Haze, blocks his jetpack and pulls him down), Spirit Resilience (missiles, marks and half of the dive are spirit), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
 - **Do not:** stand on the line of missiles in the ground. Walk around it, they wait 6 seconds.
 - **Note for Haze:** Slightly worse than your usual. He sits above Bullet Dance range, so kill him right after the dive when he is grounded. Haze wins 52.5%, -0.8 vs expected (stats).
 - **Note for Wraith:** Good target: your gun reaches him in the air. Shoot when he hovers. Wraith wins 45.7%, +0.4 vs expected (stats).
@@ -60,7 +60,7 @@ Grab an enemy and give them a hands-on demonstration, flying high into the air b
 
 ## How to beat them
 
-- Look for the moment he lands. Overheated, he has no jetpack for a good while and his other abilities are slow.
+- Look for the moment he lands. Overheated, he has no jetpack for about 21 seconds early (12 at level 20) and his other abilities are slow.
 - Fight indoors or under bridges. He needs height (source: ultimatemove.eu, 2026-12-23).
 - Shoot him in the air, do not wait. He flies in smooth lines.
 - When the jetpack starts to overheat, go around a corner or under a bridge. If his slam misses he stuns himself for 1.3 seconds, and that is your moment. (source: Paz, 2026-12-11)
@@ -75,8 +75,8 @@ Grab an enemy and give them a hands-on demonstration, flying high into the air b
 **As Wraith** (45.7% wins, +0.4 vs expected; same lane 45.9%, +0.5) (stats)
 
 - Good (+0.4, lane +0.5). You shoot far and he is a clean target against the sky.
-- Battle Vest covers his gun and fuel, Spirit Resilience the missiles, marks and dive.
-- Keep Project Mind for the grab: he needs 0.5 seconds within 10 metres. (judgment)
+- Battle Vest covers his gun and fuel, Spirit Resilience the missiles and marks. The dive is half gun, half spirit.
+- Stay more than 10 metres away. Your teleport takes a full second and his grab half a second, so go before he is close, not when he grabs. (judgment)
 
 **As Seven** (55.7% wins, +0.4 vs expected; same lane 56.2%, +1.0) (stats)
 

@@ -25,7 +25,7 @@ Swipe at enemies in a cone ahead of you, dealing spirit damage. If the enemy is 
 
 - **Numbers:** cooldown 16s, cast range 16m, cast delay 0.4s, close range 8m, damage 40 (+1.4 per spirit power)
 - **Upgrades:** 1) Damage +40 / 2) -8.0s Cooldown / 3) Deals 55% Heavy Melee Damage Silences enemies for 2s if close range
-- A swipe in 16 metres. Within 8 metres it adds melee damage, and when maxed a real heavy melee and 2 seconds of silence. Back every 8 seconds after the second upgrade.
+- A swipe in 16 metres. Within 8 metres it adds melee damage, and when maxed about half a heavy melee and 2 seconds of silence. Back every 8 seconds after the second upgrade.
 
 ### Stalker's Mark
 
@@ -81,7 +81,7 @@ Surround nearby enemy heroes in darkness, severely limiting their vision of othe
 
 **As Seven** (54.6% wins, -0.1 vs expected; same lane 54.5%, -0.1) (stats)
 
-- Normal. In your cloud you stand still and alone, which is his favourite. Cast it near the team.
+- Normal. In your cloud you are slow and alone, which is his favourite. Cast it near the team.
 - When he appears, put Static Charge on him at once. It fires 3.5 seconds after the cast.
 - Battle Vest in lane if he is opposite you, Reactive Barrier after it. (judgment)
 

@@ -89,7 +89,7 @@ Easy to mix up
 
 ## What stops you
 
-| I am | These end my ult | Not these |
+| I am | These stop it | Not these |
 |---|---|---|
 | Haze (Bullet Dance) | every stun, lift, pull and curse: Abrams, Bebop, Billy, Deadman Danny, Dynamo, Grey Talon, Holliday, Infernus, Ivy, Lash, Mirage, Mo & Krill, Paige, Paradox, Rem's pillow, Seven (only if Static Charge was already on you, it needs 3.5s), Silver (wolf leap, maxed), Solomon, The Doorman, Venator, Victor's return, Violet, Viscous, Vyper, Wraith | sleep, silence, root, disarm |
 | Seven (Storm Cloud) | from range: Lash, Paige, Grey Talon, Violet, Holliday, Wraith, Solomon, Vyper, Infernus, Dynamo. Up close: Abrams, Ivy, Mo & Krill, Deadman Danny, Venator, Victor's return, Viscous, Mirage, The Doorman, Silver (wolf leap, maxed) | sleep, silence, root, Warden, Rem, Sinclair's rabbit, Kelvin (his dome only blocks it) |
@@ -118,7 +118,7 @@ Seconds are for the basic ability, then with upgrades.
 | **Silence, upgraded** | Lady Geist 3s in 25m, Ivy drop 3s, Paradox wall 2.3s, Drifter 2s, Warden while cursed |
 | **No gun** | Mo & Krill 2.5s (4s), Silver wolf 2s (3.5s), Grey Talon trap |
 | **No dashes or movement abilities** | Silver bola 1.5s (2.25s), Billy chain, Rem gaze, Nurse Harrow ult while you look, Wraith for 2.25s (3.75s) after a throw |
-| **Heavy slow** | Graves gravestone 64%, Paradox wall 64%, Violet trail 60%, Solomon bishop 30% (55%), Baba stomp 50%, Kelvin up to 36%, Yamato hook 40%, Infernus 28% |
+| **Heavy slow** | Graves Ghoul blast 64%, Paradox wall 64%, Violet trail 60%, Solomon bishop 30% (55%), Baba stomp 50%, Kelvin up to 36%, Yamato hook 40%, Infernus 28% |
 | **Blind** | Drifter ult: you see 15m for 6.5s (9.25s). The Doorman bell: 40% less accurate |
 
 **Which item stops what** (source: deadlock.wiki, 2026-12-24, the page of each hero):
@@ -154,7 +154,7 @@ Bebop hook: the wiki says Reactive Barrier and Indomitable react to it, the game
 | **Shields, which healing cuts do not stop** | Paige, Rat King, Solomon, Celeste, The Doorman's doors, Mirage after teleport, Ivy after a drop |
 | **Saves someone about to die** | Viscous cube, Nurse Harrow vapors, Kelvin dome, Paige shield, Rem jump, Victor (comes back himself) |
 
-Healing cut: Crippling Headshot for Haze (Toxic Bullets against Victor, and never Inhibitor against him), Toxic Bullets for Wraith, Healbane then Spirit Burn for Seven.
+Healing cut: Inhibitor or Crippling Headshot for Haze (Toxic Bullets against Victor, never Inhibitor against him), Toxic Bullets for Wraith, Healbane then Spirit Burn for Seven.
 
 **They cut your healing:** Drifter (40%, maxed mark), Vyper (40%, upgraded venom), Vindicta (35%, upgraded crow), Infernus (33%, maxed napalm), Venator (30%, 50% maxed), Pocket (all of it, maxed ult).
 
@@ -175,7 +175,7 @@ Haze's Sleep Dagger ends Vindicta's flight, Ivy's flight, Grey Talon's owl, Mira
 
 | Bullet resist | Spirit resist | Both, or all damage |
 |---|---|---|
-| Deadman Danny 15% (25%), Dynamo 15%, Grey Talon 15%, Haze 10%, Vyper 8% and more per dagger, Drifter 8%, Silver wolf 8% (20%), Holliday 6%, Rat King 1% per bite (2%) | Paige 18% (maxed), Baba 15% (burn), Seven 15% (maxed), Graves steals 10%, Shiv 6% (10%) per dash, Solomon 5% per hit, five times (maxed) | Infernus 16% (33%), Nurse Harrow 30% after the vapors, Venator 30% when he sees you (maxed), Sinclair rabbit 15%, Vindicta 6% (14%), Wraith 7% per card, Lady Geist 7% per stack, Pocket 6% per hit, Paradox 4% per pulse (8%), Victor 16% (maxed aura), Drifter 15% (27%) when you are alone |
+| Deadman Danny 15% (25%), Dynamo 15%, Grey Talon 15%, Haze 10%, Vyper 8% and more per dagger, Drifter 8%, Silver wolf 8% (20%), Holliday 6%, Rat King 1% per bite (2%) | Paige 18% (maxed), Baba 15% (burn), Seven 15% (maxed), Graves steals 10%, Shiv 6% (10%) per dash, Solomon 5% per hit, five times (maxed) | Infernus 16% (33%), Venator 30% when he sees you (maxed), Sinclair rabbit 15%, Vindicta 6% (14%), Wraith 7% per card, Lady Geist 7% per stack, Pocket 6% per hit, Paradox 4% per pulse (8%), Victor 16% (maxed aura), Drifter 15% (27%) when you are alone |
 
 Many of these need the first or second upgrade, so they start to matter from about minute 8 to 10. Dispel Magic takes most of it off, not what comes from an ult. Debuff Reducer makes it shorter.
 

@@ -7,10 +7,10 @@
 - **Healing:** None of his own, but Royal Pestments gives a barrier worth 15% of max health (25% maxed) every 22 seconds or faster.
 - **Escape:** Tough rather than slippery: barrier, chance to bounce your bullets back, and up to 7 metres a second extra speed near his banner.
 - **Dangerous when:** Early. He wins 61% of games that end before 25 minutes. His banner makes the whole team faster, slow-proof and 15% tougher (25% maxed). (judgment, stats)
-- **Weak to:** Long games, melee divers and percent-health damage. Rats fall off when you dash. (judgment)
+- **Weak to:** Long games, melee divers and percent-health damage. A dash shakes a rat off. (judgment)
 - **Buy against them:** Bullet Resilience (his grenade and gun are bullet damage, and the rats strip your bullet resist), Battle Vest (the cheap version in lane), Crippling Headshot (for Haze, 16% of both resists gone on a tank), Toxic Bullets (for Wraith, percent-health bleed on a big health pool), Escalating Exposure (for Seven, already in the build, made for a target that lives long) (judgment)
 - **Do not:** fight under his banner. Back off 12 to 17 seconds and fight when it is gone. Do not empty a magazine into Royal Pestments, some of it comes back at you.
-- **Note for Haze:** Good matchup in the numbers. Sleep him while he raises the banner and the ult is gone. Wait for Royal Pestments to end before Bullet Dance, reflected bullets hurt you. Haze wins 49.5%, +0.9 vs expected (stats).
+- **Note for Haze:** Good matchup in the numbers. Sleep him while he raises the banner: no slam and the ult is on cooldown. The banner still drops there, so leave its circle. Wait for Royal Pestments to end before Bullet Dance, reflected bullets hurt you. Haze wins 49.5%, +0.9 vs expected (stats).
 - **Note for Wraith:** Keep over 15 metres away, dash rats off, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
 - **Note for Seven:** Your fast spirit hits do not care about bullet reflection. Storm Cloud beats his grouped-up banner fight if you cast it from cover. Seven wins 51.0%, +0.5 vs expected (stats).
 
@@ -25,7 +25,7 @@ Throw a grenade of scrap that detonates multiple times, dealing bullet damage an
 
 - **Numbers:** cooldown 26s, detonation damage 60 (grows with weapon damage), move speed slow 20% (+0.08 per spirit power), big detonation move speed slow 40%, slow duration 4s, detonation radius 8m, detonations 3
 - **Upgrades:** 1) Cooldown -8s / 2) Detonation Damage +60 / 3) Add an additional final Bigger Detonation; Detonations +1; Big Detonation Damage +275; Big Detonation Radius +14m
-- One grenade goes off three times in 8 metres, 60 each time and 120 upgraded. You can melee it to knock it away. Maxed, it adds a fourth blast that is much bigger (14 metres), so run when you hear the third.
+- One grenade goes off three times in 8 metres, 60 each time and 120 upgraded. You can melee it to knock it away. Maxed, it adds a fourth blast that is much bigger (275 damage in 14 metres), so run when you hear the third.
 - It counts as bullet damage: bullet resist works, spirit resist does not.
 
 ### Rat Swarm
@@ -34,7 +34,7 @@ Call forth a swarm of rats that leap onto enemies, dealing spirit damage over ti
 
 - **Numbers:** cooldown 24s, duration 6s, cast range 50m, charge delay 8s, damage per bite 8 (+0.08 per spirit power), bite interval per rat 1s, radius 10m, rats attached 2, bullet resist per bite -1%, debuff duration 4s, max attached rats 5
 - **Upgrades:** 1) Charges +1 / 2) Increased Swarm Size +4s Debuff Duration / 3) +8 Damage and -1% Bullet Resist per Bite
-- Rats jump on you and bite once a second each. Each bite takes 1% bullet resist (2% maxed). Any ground or air dash shakes them off, so save one stamina for it.
+- Rats jump on you and bite once a second each. Each bite takes 1% bullet resist (2% maxed). A ground or air dash shakes a rat off, and up to 5 can hang on you, so save stamina for it.
 
 ### Royal Pestments
 
@@ -70,9 +70,9 @@ Charge up and summon the banner of Ratannia, granting all nearby allies increase
 **As Haze** (49.5% wins, +0.9 vs expected; same lane 49.8%, +1.2) (stats)
 
 - Better than expected for you, more so in lane (+1.2). Fixation loves a slow, big target, and he has no stun to stop you.
-- Watch the armour. Bullet Dance into Royal Pestments sends up to a third of your bullets back at you. Wait 6 seconds, then dance.
+- Watch the armour. Bullet Dance into Royal Pestments sends up to a third of your bullets back at you. Wait 6 seconds (10 after his first upgrade) or until the barrier breaks, then dance.
 - Build choice: normal gun path. Against his large health pool take Crippling Headshot, or Siphon Bullets from the tank group.
-- A Sleep Dagger during the 2 seconds he raises the banner costs him the whole ult (source: game files, see `knowledge/items/by-problem.md`). A dash shakes the rats off, so keep one. (judgment)
+- A Sleep Dagger during the 2 seconds he raises the banner stops the slam and puts the ult on cooldown (source: game files, see `knowledge/items/by-problem.md`). The banner still drops where he was, so leave its circle. Keep a dash or two for the rats. (judgment)
 
 **As Wraith** (40.5% wins, -0.2 vs expected; same lane 40.8%, +0.1) (stats)
 

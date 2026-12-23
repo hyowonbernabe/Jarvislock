@@ -3,16 +3,16 @@
 ## Quick
 - **What they do:** Necromancer who fills an area with Deadheads (chasing skulls) and Ghouls (walking bombs) while her short-range gun drains whoever it touches.
 - **Damage:** Spirit, sustained. The summons do the work: each skull bite is 16 and a Ghoul blast is 115 before upgrades. Her own gun is weak.
-- **Crowd control:** Grasping Hands wall immobilizes for 1s (1.75s maxed). The ult gravestone slows by 64% close to it. Skulls slow by 24% for 1s after an upgrade.
+- **Crowd control:** Grasping Hands wall immobilizes for 1s (1.75s maxed). Ghouls that blow up on you slow by 64% for 1.25s. Skulls slow by 24% for 1s after an upgrade.
 - **Healing:** Small. 5 health per death she collects, plus Spirit Lifesteal around minute 20.
 - **Escape:** None. Only 2 stamina and no movement ability. Her wall is her only defence.
 - **Dangerous when:** Many things are dying near her (deaths refill her jar), the fight is in a tight spot such as the Mid-Boss pit, or you stay in her gun range for 4 seconds. She wins 60% of games that end between 25 and 35 minutes and still 53% of very long ones. (judgment, stats)
 - **Weak to:** Range (her gun drops off after about 8 metres), being jumped first, area damage that clears skulls, and heavy melee on the gravestone (two hits break it). (judgment)
-- **Buy against them:** Spirit Resilience (30% spirit resist and more when low, everything she summons deals spirit damage), Dispel Magic (clears the wall root and her slows, heals 250), Enchanter's Emblem (cheap spirit resist, best early for Haze and Seven), Spellbreaker (late, cuts the big Ghoul and wall hits), Silencer (late for Haze and Wraith, no wall, no gravestone) (judgment)
+- **Buy against them:** Spirit Resilience (30% spirit resist and more when low, most of what she summons deals spirit damage), Dispel Magic (clears the wall root, heals 250), Enchanter's Emblem (cheap spirit resist, best early for Haze and Seven), Spellbreaker (late, cuts the big Ghoul and wall hits), Silencer (late for Haze and Wraith, no wall, no gravestone) (judgment)
 - **Do not:** trade slowly at close range, or stand and shoot the summons while she stands behind them. Kill her or leave the area.
 - **Note for Haze:** Go around the wall, sleep her from the side and burst her. In Bullet Dance the skulls and Ghouls can soak up your bullets, so dance on her, not on the pile. Haze wins 48.4%, +0.7 vs expected (stats).
 - **Note for Wraith:** You do better than expected, but she still wins most games, so play it patient. Poke from beyond 20 metres, then lift her with Telekinesis: she has nothing to get away with. Wraith wins 40.7%, +0.9 vs expected (stats).
-- **Note for Seven:** Lightning Ball and Power Surge chains clear skulls for free. Ult from outside her wall so the gravestone slow does not pin you. Seven wins 50.5%, +0.9 vs expected (stats).
+- **Note for Seven:** Lightning Ball and Power Surge chains clear skulls for free. Ult from outside her wall so that wall and Ghouls do not pin you. Seven wins 50.5%, +0.9 vs expected (stats).
 
 ## Abilities
 
@@ -42,7 +42,7 @@ Your weapon steals weapon damage and spirit resist over time, up to a maximum am
 
 - **Numbers:** duration 4s, max weapon damage stolen 25% (+0.25 per spirit power), time for max damage 4s, time between hits 0.15s, max spirit resist stolen 10%, max steal targets 3
 - **Upgrades:** 1) Max Spirit Resist Stolen +5% / 2) Max Weapon Damage Stolen +20% / 3) +1 Max Steal Targets All Summons now apply Essence Theft
-- She must keep shooting you for 4 seconds to get the full steal: a quarter of your gun damage (45% upgraded) and 10 to 15% of your spirit resist. Her gun fades from 8 metres and is useless past 17, so distance switches this ability off.
+- She must keep shooting you for 4 seconds to get the full steal: a quarter of your gun damage (45% upgraded) and 10 to 15% of your spirit resist. Her gun fades from 8 metres and does half damage past 17, so distance takes most of the danger away.
 
 ### Borrowed Decree
 
@@ -63,9 +63,9 @@ Innate: Abilities can summon Ghouls that shamble toward the enemy base, dealing 
 
 ## How to beat them
 
-- Fight her in the open and from beyond 20 metres. Her gun and her steal both stop there, and skulls only search 7 metres around themselves.
+- Fight her in the open and from beyond 20 metres. Her gun does half damage there, and skulls only search 7 metres around themselves.
 - Kill order: Graves herself, then the gravestone, then Ghouls, then skulls. Skulls vanish after 10 seconds (14 maxed) on their own.
-- Heavy melee the gravestone twice as soon as it lands, if she is not standing on it. If she is, leave its 8 metre slow circle and fight somewhere else for 16 seconds.
+- Heavy melee the gravestone twice as soon as it lands, if she is not standing on it. If she is, get 8 metres away from it and fight somewhere else for 16 seconds.
 - Do not let her sit on dying troopers. Hit her when a wave has just been cleared and her skull stock is empty.
 - She has 2 stamina and no movement ability. After her wall is used (34 seconds, 20 maxed) she cannot stop anyone who jumps on her.
 - Vindicta and Grey Talon can hurt her from the air, where skulls, wall and steal do not reach. A good Graves parries people who punch the gravestone. Two maxed punches from Viscous break it too, because each counts as a heavy melee. (source: Paz, 2026-12-11)
@@ -89,7 +89,7 @@ Innate: Abilities can summon Ghouls that shamble toward the enemy base, dealing 
 **As Seven** (50.5% wins, +0.9 vs expected; same lane 50.7%, +1.1) (stats)
 
 - One of the good matchups for you. Lightning Ball and Power Surge chains kill skulls for free, and every chain off a skull hits her too.
-- Storm Cloud kills everything she owns, but the gravestone slow (64%) will hold you in place. Cast it from 20 to 30 metres away, not on top of her.
+- Storm Cloud kills everything she owns, but every Ghoul that blows up on you slows you by 64% for 1.25 seconds. Cast it from 20 to 30 metres away, not on top of her.
 - Her wall roots you for 1 second and ends nothing by itself, but her team follows it. Dispel Magic clears it.
 - Do not buy Counterspell for her: her damage comes from many small hits, so there is nothing big to parry. (judgment)
 
@@ -98,7 +98,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 **When they are on your team**
 
 - She wants long fights in one place. Play around her gravestone, pull enemies into the wall and let her Ghouls take towers.
-- Haze: you win 61% with her. She holds people still for Bullet Dance. Seven: 63%, Storm Cloud over a gravestone is very hard to walk out of. Wraith: 53%, lift people inside her circle.
+- Haze: you win 61% with her. She holds people still for Bullet Dance. Seven: 63%, Storm Cloud over her Ghouls is very hard to walk out of. Wraith: 53%, lift people inside her circle.
 - Leave dying camps and troopers near her. Each death within 40 metres is ammunition. (judgment)
 
 ## Common builds

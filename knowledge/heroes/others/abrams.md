@@ -7,8 +7,8 @@
 - **Healing:** Siphon Life heals 70% of its drain. Infernal Resilience returns 13% (22% maxed) of damage taken over 20s. Hard to finish slowly.
 - **Escape:** Shoulder Charge doubles as an exit, and the leap ult can leave a fight. 20% debuff resist when maxed.
 - **Dangerous when:** You are near a wall, or he has Crushing Fists (around minute 26). His maxed ult makes him Unstoppable for 5s. (judgment, stats)
-- **Weak to:** Kiting, heal reduction, and being parried. Everything he does is within 10 metres. (judgment)
-- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (325 barrier when the wall or leap stun lands), Crippling Headshot (for Haze, cuts healing by 40%), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Weak to:** Kiting, heal reduction, and being parried. Almost everything he does is within 10 metres. (judgment)
+- **Buy against them:** Rebuttal (for Wraith and Seven, parry the heavy melee he always throws after a charge), Reactive Barrier (325 barrier when the wall or leap stun lands), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** fight with your back to a wall, or use everything on him while his damage dealers stand free.
 - **Note for Haze:** Slightly bad for you, more so in lane. Sleep him after the charge, stack Fixation on his big body and strafe in the open, away from walls. Haze wins 52.3%, -0.7 vs expected (stats).
 - **Note for Wraith:** Shoot from max range and keep Project Mind for the charge, not before it. Wraith wins 44.7%, -0.3 vs expected (stats).
@@ -41,7 +41,7 @@ Gain bonus defensive attributes. Taking damage grants temporary regeneration for
 
 - **Numbers:** damage regenerated 13%, regeneration time 20s, health regen 1
 - **Upgrades:** 1) Max Health +200 / 2) Melee Lifesteal +18% / 3) +20% Debuff Resist and +9% Damage Regenerated
-- Always on. He gets back 13% (22% maxed) of the damage he took over the next 20 seconds, so finish him in one go, or the damage is gone again.
+- Always on. He gets back 13% (22% maxed) of the damage he took over the next 20 seconds, so slow poking is worth less.
 
 ### Seismic Impact
 
@@ -76,8 +76,8 @@ Leap high into the air before crashing into the ground, dealing spirit damage an
 **As Wraith** (44.7% wins, -0.3 vs expected; same lane 44.9%, -0.1) (stats)
 
 - Slightly below normal. Project Mind out of a charge is worth more than any damage item.
-- Lift him as he lands from the leap, or when he drains your teammate: it breaks his timing.
-- Toxic Bullets are core for you anyway, get them before the third fight. (judgment)
+- Lift him as he lands from the leap (not once his ult is maxed, then nothing stops him for 5 seconds), or when he drains your teammate: it breaks his timing.
+- Reactive Barrier in lane, Toxic Bullets after about 10 minutes. Before that they test badly on you. (judgment)
 
 **As Seven** (55.1% wins, +0.2 vs expected; same lane 55.3%, +0.4) (stats)
 
@@ -93,7 +93,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 
 ## Common builds
 
-- Melee first (Melee Charge 9, Close Quarters 5), then Hunter's Aura (19), which strips resists from everyone near him.
+- Melee first (Melee Charge 9, Close Quarters 5), then Hunter's Aura (19), which takes bullet resist and fire rate from enemies near him that he can see.
 - Spellbreaker and Spirit Resilience are his best proven items, and most only buy them after minute 25. Spirit damage before that is strongest.
 - **Maxed first:** Shoulder Charge (82% of players, 52.3% wins), Siphon Life (8% of players, 50.1% wins) (stats).
 - **Most common first 10 points:** Infernal Resilience, Infernal Resilience, Shoulder Charge, Shoulder Charge, Siphon Life, Shoulder Charge, Seismic Impact, Shoulder Charge, Seismic Impact, Seismic Impact (stats).

@@ -7,7 +7,7 @@
 - **Healing:** None. Kingside Knight gives an 80 (160) barrier, double on himself.
 - **Escape:** As king he hops 7 metres or more and cannot be hurt on the way. The hop clears debuffs when maxed.
 - **Dangerous when:** Early. 55% wins in games under 25 minutes, 48% later. You are low: the queen executes anyone under 100 health (plus 5 per level, and 150 more once upgraded). (judgment, stats)
-- **Weak to:** Moving. All his damage is on marked squares. His gun has 8 shots and he is easy to jump. (judgment)
+- **Weak to:** Moving. Most of his damage is on marked squares. His gun has 8 shots and he is easy to jump. (judgment)
 - **Buy against them:** Reactive Barrier (325 barrier when a rook or the queen catches you), Spirit Resilience (all spirit), Dispel Magic (clears roots), Indomitable (late, removes the first root or stun), Spirit Shielding (for Wraith and Seven in lane, against bishops) (judgment)
 - **Do not:** stand near a wall when the rooks are out, they come back. Do not stand on diagonals of the bishop.
 - **Note for Haze:** Even. He is a very good target from Smoke Bomb. Kill him between piece moves. Haze wins 56.0%, -0.1 vs expected (stats).

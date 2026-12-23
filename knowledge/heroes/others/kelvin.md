@@ -2,15 +2,15 @@
 
 ## Quick
 - **What they do:** Ice healer who controls space with grenades, a floating ice road and a dome that splits fights.
-- **Damage:** Spirit, sustained beam 45 (65 upgraded) a second, plus grenades 60 (90).
+- **Damage:** Spirit, sustained beam that builds up to 45 (65 upgraded) a second, plus grenades 60 (90).
 - **Crowd control:** Grenade slows 32% for 4s. Arctic Beam slows up to 36% and cuts fire rate up to 45%. Dome walls people in or out for 5s (6.5s). No stun.
 - **Healing:** Grenade heals allies 60 (90). Dome regenerates 90 (165 maxed) a second for everyone friendly inside.
 - **Escape:** Ice Path for 8 seconds with 60% slow resist, and the dome itself.
 - **Dangerous when:** He domes his carry on top of you, or you two are locked in with him. Better in long games. (judgment, stats)
 - **Weak to:** Haze and other gun carries. Being shot off his ice road. (judgment)
-- **Buy against them:** Enduring Speed (25% slow resist and speed for Haze and Wraith, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Crippling Headshot (for Haze, cuts healing by 40%), Dispel Magic (clears the slow and fire rate cut) (judgment)
+- **Buy against them:** Enduring Speed (25% slow resist and speed for Haze and Wraith, he is all slows), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Dispel Magic (clears the slow and fire rate cut) (judgment)
 - **Do not:** keep hitting someone inside the dome from outside. It blocks everything. Take the free 5 seconds to fight the ones who are out.
-- **Note for Haze:** One of your two best matchups, and your best lane. Get in the dome with him and Bullet Dance. Haze wins 56.8%, +1.4 vs expected (stats).
+- **Note for Haze:** One of your two best matchups, and your best lane. Get in the dome with him and Bullet Dance, best before his second ult upgrade. Haze wins 56.8%, +1.4 vs expected (stats).
 - **Note for Wraith:** Good. Shoot him off the ice road, and never chase along it. Wraith wins 47.9%, +0.5 vs expected (stats).
 - **Note for Seven:** The dome blocks your Storm Cloud. Wait it out or catch them outside. Seven wins 57.5%, +0.2 vs expected (stats).
 
@@ -33,7 +33,7 @@ Kelvin creates a floating trail of ice and snow that gives movement bonuses to h
 
 - **Numbers:** cooldown 50s, duration 8s, cast delay 0.2s, ice trail duration 18s, move speed 2 m/s, sprint speed 2 m/s, slow resist 60%, slide distance 50%, explosion radius 5m
 - **Upgrades:** 1) +2m Move Speed and +35% Bullet Resist for Kelvin while on Ice Path / 2) Cooldown -25s / 3) +30% Spirit and +20 Spirit for Kelvin while on Ice Path
-- A floating road for 8 seconds. You can walk on it too. It carries his team to places you do not expect.
+- He lays a floating road for 8 seconds, and each piece stays for 18. You can walk on it too. It carries his team to places you do not expect.
 
 ### Arctic Beam
 
@@ -41,7 +41,7 @@ Shoot freezing cold energy out in front of you, damaging targets and progressive
 
 - **Numbers:** cooldown 29s, duration 5s, damage per second 45 (+0.32 per spirit power), beam length 25m, max move speed slow 16%, max fire rate slow 20%, max dash slow -18%, time to max debuff 2.5s, debuff linger duration 2s, slow duration 0.6s
 - **Upgrades:** 1) -20.0% to Fire Rate and Move Speed; Max Fire Rate Slow +25% / 2) +20.0 DPS and increased Spirit Scaling / 3) -13s Cooldown and Fires 2 additional Arctic Beams within 10m of the last target hit
-- A beam to 25 metres. The longer it holds you the slower you move and shoot, up to 36% and 45% upgraded.
+- A beam to 25 metres. It starts at a quarter of its damage and is full after 2.5 seconds on you, so break it early. The longer it holds you the slower you move and shoot, up to 36% and 45% upgraded.
 
 ### Frozen Shelter
 
@@ -49,7 +49,7 @@ Target yourself or a Hero to freeze the air and create an impenetrable dome arou
 
 - **Numbers:** cooldown 190s, duration 5s, cast range 8m, cast delay 0.2s, radius 10m, health regen 90 (+0.2 per spirit power), move speed slow 28%
 - **Upgrades:** 1) Cooldown -30s / 2) +1.5s Duration Applies -20% Fire Rate / 3) Purges non-ult debuffs for you and your allies. +75 Health Regen and increased Spirit Scaling
-- A dome of 10 metres for 5 seconds (6.5 upgraded). Nobody gets in or out, nothing passes. His friends heal 90 a second inside (165 maxed), you are slowed.
+- A dome of 10 metres for 5 seconds (6.5 upgraded). Nobody gets in or out, nothing passes. His friends heal 90 a second inside (165 maxed), you are slowed, and after the second upgrade you also shoot 20% slower in it.
 
 ## How they win
 
@@ -69,7 +69,7 @@ Target yourself or a Hero to freeze the air and create an impenetrable dome arou
 **As Haze** (56.8% wins, +1.4 vs expected; same lane 57.7%, +2.3) (stats)
 
 - With Shiv your best matchup, and the best lane you have (+2.3). He is large, slow and close.
-- Get inside the dome and dance. Nobody can come to help him.
+- Get inside the dome and dance. Nobody can come to help him. Best before his second ult upgrade, after it you shoot 20% slower inside.
 - The beam slows your shooting by almost half when upgraded. Break sight or step out of its 25 metres. Sleep Dagger does not end the beam (source: game files, December 2026).
 - Build choice: gun path without extras. Win the lane and take his tower. (judgment)
 

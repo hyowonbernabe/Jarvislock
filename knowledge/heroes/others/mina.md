@@ -61,7 +61,7 @@ Active: Unleash a cloud of bats that seek out targets, each dealing spirit damag
 - Hunt her early. 630 health is the lowest there is, and she grows by only 29 a level.
 - She has two blinks, then 32 seconds of nothing (22 upgraded). Wait for the second.
 - In lane do not give her free hits. Step back when the meter is nearly full, it empties after 5 seconds.
-- Right after Love Bites pops and the rake is used, she does almost no damage: go at her then. Most Minas carry Dispel Magic, so use two Slowing Hexes one after the other, never together. (source: Paz, 2026-12-11)
+- Right after Love Bites pops and the rake is used, she does almost no damage: go at her then. Nearly half of all Minas carry Dispel Magic, so use two Slowing Hexes one after the other, never together. (source: Paz, 2026-12-11)
 - When the bats come, put a wall between you or spend your barrier item. They fly out over several seconds. (judgment)
 
 **As Haze** (58.9% wins, -1.1 vs expected; same lane 59.0%, -1.0) (stats)

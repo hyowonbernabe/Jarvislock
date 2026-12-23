@@ -7,7 +7,7 @@
 - **Healing:** 25% spirit lifesteal for her team inside the ult once upgraded.
 - **Escape:** Flow State brush ride, 20 metres a second. Ink walls block bullets.
 - **Dangerous when:** Early to mid. She wins 53% of games under 25 minutes. Each finished sketch gives permanent stats. (judgment, stats)
-- **Weak to:** Breaking line of sight for one second kills the sketch. Ink walls break to a heavy melee. (judgment)
+- **Weak to:** Breaking line of sight for half a second kills the sketch. Ink walls break to a heavy melee. (judgment)
 - **Buy against them:** Dispel Magic (clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
 - **Do not:** stand in her sight for 2.6 seconds. In the ult circle, either stay in and fight or leave after 6 seconds, do not run out silenced.
 - **Note for Haze:** Even. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
@@ -64,7 +64,7 @@ Create a circular display of ink that blocks vision and grants allies Spirit. En
 - Break ink walls with a heavy melee only when you are healthy, otherwise walk around.
 - In the ring, kill who is inside with you. The one outside cannot help.
 - Keep one stamina bar for the sketch. She wants her ring on the Rift or the Mid-Boss, so look for her before those timers. (source: Paz, 2026-12-11)
-- After the brush she has nothing for 23 seconds (17). She has 675 health. (judgment)
+- The brush has a cooldown of 23 seconds (17), but any other ability makes it ready again, so do not count on it being gone. She has 675 health. (judgment)
 
 **As Haze** (54.9% wins, -0.5 vs expected; same lane 54.7%, -0.7) (stats)
 

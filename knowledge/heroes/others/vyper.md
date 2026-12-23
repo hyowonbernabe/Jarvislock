@@ -5,11 +5,11 @@
 - **Damage:** Gun, sustained close to mid range (best inside 15 metres), and spirit burst from Lethal Venom: up to 140 (171) at low health.
 - **Crowd control:** Petrifying Bola turns a direct hit to stone for 2.2s (3.2s maxed, everyone in 12 metres). Daggers slow 28% plus 12% per stack.
 - **Healing:** None. Venom cuts your healing 40% once upgraded.
-- **Escape:** Slither slide, 4 stamina (6 upgraded) and 180 barrier on slide when maxed.
+- **Escape:** Slither slide, 4 stamina (6 upgraded) and a 180 barrier on a slide every 8 seconds when maxed.
 - **Dangerous when:** Close range between minute 15 and 25 with Split Shot, Burst Fire (18) and Mercurial Magnum (25). You are low: venom hits harder. (judgment, stats)
 - **Weak to:** Range past 20 metres, stuns, and tanky targets. 740 health and no real escape once she stops sliding. (judgment)
 - **Buy against them:** Battle Vest (her damage is mostly bullets, best answer for all three), Dispel Magic (venom goes away before it pops, slow too), Bullet Resilience (if she is fed), Juggernaut (for Haze and Wraith late, slows her gun), Indomitable (late for Wraith and Seven, against the bola) (judgment)
-- **Do not:** stand next to teammates when her bola is ready, or let venom pop: it takes 3 seconds, so dispel or break away in that time.
+- **Do not:** stand next to teammates when her bola is ready, or let venom pop: it takes 3 seconds, so dispel it in that time, running does not help.
 - **Note for Haze:** Your worst matchup: 1.5 points below normal, 2 in lane. She out-damages you up close. Fight past 20 metres or while she reloads, never alone inside 15. Haze wins 55.3%, -1.5 vs expected (stats).
 - **Note for Wraith:** Even. You outrange her: keep 25 metres. Wraith wins 49.0%, +0.1 vs expected (stats).
 - **Note for Seven:** Slightly bad. Put Static Charge on her as she slides in, and wait for the stun. Seven wins 58.0%, -0.7 vs expected (stats).
@@ -41,7 +41,7 @@ You have increased Slide Distance, can Slide up hills, and can turn faster while
 
 - **Numbers:** slide distance 15%
 - **Upgrades:** 1) Slide Distance +20% / 2) Stamina +2 / 3) On Slide: Gain 180 barrier for 4s
-- She slides further, uphill and with sharp turns, and shoots all the time while doing it. With upgrades more stamina and a 180 barrier each slide.
+- She slides further, uphill and with sharp turns, and shoots all the time while doing it. With upgrades more stamina and a 180 barrier on a slide, once every 8 seconds.
 
 ### Petrifying Bola
 

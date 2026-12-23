@@ -93,7 +93,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 ## Common builds
 
 - Always the same spirit burst: Mystic Burst, Extra Charge, Rapid Recharge, Tankbuster.
-- Almost nobody buys defence on him before minute 38, so he dies fast the whole game.
+- Apart from Enchanter's Emblem (60%, minute 13) almost nobody buys defence on him before minute 38, so he dies fast the whole game.
 - **Maxed first:** Charged Shot (50% of players, 48.1% wins), Guided Owl (46% of players, 48.0% wins) (stats).
 - **Most common first 10 points:** Charged Shot, Charged Shot, Rain of Arrows, Spirit Snare, Charged Shot, Rain of Arrows, Guided Owl, Rain of Arrows, Guided Owl, Guided Owl (stats).
 - **Best proven items on them:** Spirit Resilience +1.4, Dispel Magic +1.1, Boundless Spirit +0.9, Mystic Reverb +0.9, Indomitable +0.7, Extra Stamina +0.7 (win added in points, stats).

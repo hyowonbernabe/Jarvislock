@@ -8,7 +8,7 @@
 - **Escape:** Vapors on herself. Otherwise soft: 695 health.
 - **Dangerous when:** Late in a fight behind a tanky ally, when she has 10 or more leeches. Leeches eat the time off your buffs. (judgment, stats)
 - **Weak to:** Heal reduction, being jumped, and turning around. She does 50% damage to people facing away. (judgment)
-- **Buy against them:** Crippling Headshot (for Haze, cuts healing by 40%), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
+- **Buy against them:** Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Indomitable (late, stops the fear), Spirit Resilience (leeches and ult are spirit) (judgment)
 - **Do not:** look at her during the ult. Turn your back, or step behind a wall. Do not blow your burst during vapors, hit when they end.
 - **Note for Haze:** Even. You can kill her fast. Sleep will not stop her ult, turning around will. Haze wins 53.6%, +0.0 vs expected (stats).
 - **Note for Wraith:** Even. Focus her first with Telekinesis, her team melts without her. Wraith wins 45.3%, -0.2 vs expected (stats).
@@ -41,7 +41,7 @@ Load your weapon with a full clip of syringes that heal allies. Dealing damage r
 
 - **Numbers:** cast delay 0.1s, charge per leech 0.15%/s, charge rate 100% (grows with cooldown reduction), heal per shot 22 (+0.24 per spirit power), headshot heal bonus 15%, buildup duration 5s
 - **Upgrades:** 1) +1 Max Charge / 2) +16 Heal Per Shot Shots restore 0.6 stamina / 3) +0.4 Spirit Scaling Shots extend non-ultimate buff durations by 6%, up to their max duration
-- Her gun shoots healing for 22 a hit (38 upgraded), and 0.6 stamina per hit. Doing damage gives the needles back.
+- Her gun shoots healing for 22 a hit (38 after the second upgrade, which also gives 0.6 stamina a hit). Doing damage gives the needles back.
 
 ### Lurking Terrors
 

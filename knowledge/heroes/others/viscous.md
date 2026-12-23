@@ -3,7 +3,7 @@
 ## Quick
 - **What they do:** Goo creature who cubes himself or friends, punches from the ground and rolls around as a big ball.
 - **Damage:** Spirit and melee, medium. Splatter 55 (100), ball 110 (180) per hit.
-- **Crowd control:** Puddle Punch knocks up about 0.6s and slows 24% for 3s, with 2 charges. Goo Ball stuns 0.5s (0.8s maxed) on every hit for 11s (18s).
+- **Crowd control:** Puddle Punch knocks up about 0.6s and slows 24% for 3s, 2 in stock after the first upgrade. Goo Ball stuns 0.5s (0.8s maxed) on every hit for 11s (18s).
 - **Healing:** The Cube heals 40 (65) a second for 3 to 4 seconds and blocks all damage. Can be put on teammates.
 - **Escape:** The Cube, the ball with 35% (55%) resists, and self-punching.
 - **Dangerous when:** In ball form he stuns you again and again. Cube saves the target you nearly killed. (judgment, stats)
@@ -74,7 +74,7 @@ Morph into a large goo ball that deals damage and stuns enemies on impact. The b
 
 **As Wraith** (49.9% wins, -0.2 vs expected; same lane 50.1%, +0.0) (stats)
 
-- As expected (50%). After a cube you have your lift ready again sooner than he has the cube.
+- As expected (50%). He has the cube again long before your lift is back, so lift right after he used it.
 - Your range beats him, he needs 5 to 10 metres. (judgment)
 
 **As Seven** (60.5% wins, +0.6 vs expected; same lane 60.1%, +0.2) (stats)

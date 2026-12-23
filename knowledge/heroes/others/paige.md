@@ -4,7 +4,7 @@
 - **What they do:** Backline helper who shields allies, roots whole areas and sends a map-wide charge of knights.
 - **Damage:** Spirit, burst from a distance: dragon 60 plus a burning trail, book blast 90, knights 125 or more. Her bullets hit hard but fly very slowly (about 43 metres a second).
 - **Crowd control:** Captivating Read slows by 36%, then after 1.25s immobilizes for 1s (2s upgraded). Rallying Charge stuns for 1s (1.5s maxed) anywhere on the map. Plot Armor shoves enemies near the shielded ally.
-- **Healing:** Shields rather than heals: 125 barrier (225 upgraded) on one ally, up to three allies when maxed. Her ult heals allies 125, 275 after its first upgrade, and up to double at long distance.
+- **Healing:** Shields rather than heals: 125 barrier (225 upgraded) on one ally, up to three allies when maxed. Her ult heals allies 125, 275 after its first upgrade, and up to double at long distance (2.7 times when maxed).
 - **Escape:** None. 650 health, no dash or teleport. She survives by standing far away behind someone.
 - **Dangerous when:** She has a strong gun ally to shield (that ally also gets 25% or more weapon damage), or her ult is up and you are fighting far from her: past 250 metres it is at full strength. Strongest before minute 35. (judgment, stats)
 - **Weak to:** Being dived. She is one of the softest heroes and her root takes 1.25s to go off. (judgment)
@@ -50,7 +50,7 @@ Release a wave of spectral knights and steeds that charge across the entire city
 
 - **Numbers:** cooldown 210s, duration 13s, cast range 600m, damage 125 (+1 per spirit power), knights & steeds released 5, move speed 5 m/s, buff duration 9s, stun duration 1s, heal amount 125 (+1.6 per spirit power), max amp 100%, distance for max amp 250m
 - **Upgrades:** 1) Heal Amount +150 / 2) Increase width by +4 Steeds -45 Cooldown / 3) +160.0 Damage +0.5s Stun Duration +70% Max Amp
-- Knights run across the whole city, through walls, along the line she is facing. They heal her team, hurt yours and stun for 1 second. They get stronger with distance, up to double at 250 metres. She can turn a fight she is nowhere near.
+- Knights run across the whole city, through walls, along the line she is facing. They heal her team, hurt yours and stun for 1 second. They get stronger with distance, up to double at 250 metres (2.7 times when maxed). She can turn a fight she is nowhere near.
 
 ## How they win
 

@@ -11,7 +11,7 @@
 - **Buy against them:** Spirit Resilience (almost everything she adds is spirit damage), Enchanter's Emblem (the cheap version early), Dispel Magic (clears brew burn and silence, and the bread before the pigeon), Indomitable (late, stops the silence or the pigeon by itself), Reactive Barrier (325 barrier when the silence lands, best on Seven) (judgment)
 - **Do not:** stand in front of her while she throws bread. Break line of sight or get 20 metres away. Do not melee her while the bench is up.
 - **Note for Haze:** Sleep Dagger does not stop her channel, so sleep her before it or kill her in it. Dodge the thread before you commit: it steals your spirit and powers her gun. Haze wins 50.8%, -0.4 vs expected (stats).
-- **Note for Wraith:** Stay at 30 metres where her kick, stomp and tea cannot reach. Wraith wins 43.6%, +0.4 vs expected (stats).
+- **Note for Wraith:** Stay just past 20 metres (25 once her ult is upgraded), where her kick, stomp and tea cannot reach. You lose a little gun damage there. Wraith wins 43.6%, +0.4 vs expected (stats).
 - **Note for Seven:** Static Charge stuns her out of Feed The Birds if you put it on early. Losing spirit to her thread hurts you most, so sidestep it. Seven wins 53.0%, -0.1 vs expected (stats).
 
 ## Abilities
@@ -60,8 +60,8 @@ Cover targets in front of you with bread, adding a stacking slow . When the chan
 
 ## How to beat them
 
-- Keep 30 metres. Nothing she has except the thread goes past 20 to 25 metres.
-- When she starts the bread, break line of sight, interrupt her, or run out of the cone. Even one second less bread is a shorter hex.
+- Keep more than 20 metres (25 once her ult is upgraded). Only the thread goes further.
+- When she starts the bread, break line of sight, interrupt her, or run out of the cone. Get out before she has had 4 seconds on you, that is when it is at full strength.
 - Do not chase her on the bench. It ends after 10 seconds and is gone for 20.
 - Her lane is her weakest time. Dodge the thread and she hardly does damage. She takes 4% more bullet damage at the start, so strong guns suit this fight. Stun her early in the ult, before the bread adds up. (source: Paz, 2026-12-11)
 - Snipers are her real counters: Vindicta, Grey Talon and Celeste do better than expected. (judgment)

@@ -8,7 +8,7 @@
 - **Escape:** The swap, plus 25% speed while charging. 200 barrier from the swap once upgraded.
 - **Dangerous when:** Her team is grouped behind her and you are the soft one in front. Sharpshooter around minute 12 makes her poke hurt. (judgment, stats)
 - **Weak to:** Being rushed after the swap is used (95 seconds, 65 upgraded), and close fights. (judgment)
-- **Buy against them:** Reactive Barrier (pays out on her silence and stun), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
+- **Buy against them:** Reactive Barrier (pays out on the swap and on the silence of her upgraded wall), Battle Vest (her poke is gun damage), Spirit Resilience (grenade and carbine are spirit), Indomitable (late, cancels the swap), Cheat Death (for Wraith late, survive landing in her team) (judgment)
 - **Do not:** shoot through her Time Wall. It stops your bullets and makes hers hit harder.
 - **Note for Haze:** Slightly bad. The wall eats Bullet Dance. Flank so it is not between you. Haze wins 57.3%, -0.6 vs expected (stats).
 - **Note for Wraith:** Even. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).
@@ -91,7 +91,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 
 ## Common builds
 
-- Weapon damage with range. Spirit items are rare, though Greater Expansion (+1.6) does well.
+- Weapon damage with range first, then Tankbuster and cooldown items in most games. Greater Expansion (+1.6) does well.
 - **Maxed first:** Kinetic Carbine (73% of players, 46.8% wins), Pulse Grenade (20% of players, 46.9% wins) (stats).
 - **Most common first 10 points:** Pulse Grenade, Pulse Grenade, Kinetic Carbine, Kinetic Carbine, Time Wall, Kinetic Carbine, Paradoxical Swap, Time Wall, Time Wall, Paradoxical Swap (stats).
 - **Best proven items on them:** Greater Expansion +1.6, Spirit Lifesteal +1.4, Vortex Web +1.3, Arcane Surge +1.3, Extra Spirit +1.2, Mystic Vulnerability +1.2 (win added in points, stats).

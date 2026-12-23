@@ -60,11 +60,11 @@ Cast your gaze forward, piercing walls and floors. Enemies in the gaze are slowe
 
 ## How to beat them
 
-- Run out at the first sign of his gaze. 24 metres is the edge. Waking up a sleeping friend takes about 100 damage, more later.
+- Run out at the first sign of his gaze. 24 metres is the edge. You cannot wake a friend. A sleeper wakes up after about 100 damage from Rem's team, more later.
 - Kill him between rides: 650 health, and Tag Along has 40 seconds (32) of cooldown.
 - Clear his helpers in the side lane or you lose towers without a fight.
 - Around minute 8 he goes for the sacrifice machines in the middle of the map. Catch him there alone. Slowing Hex stops the jump to his friend. (source: Paz, 2026-12-11)
-- Do not chase the friend he is riding, he heals him. Force them apart with a knock-up from an ult. (judgment)
+- Do not chase the friend he is riding, he heals him. A stun from an ult throws him off. (judgment)
 
 **As Haze** (57.8% wins, +0.1 vs expected; same lane 57.8%, +0.1) (stats)
 

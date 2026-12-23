@@ -10,7 +10,7 @@
 - **Weak to:** Damage during the 3 second teleport wait (until it is maxed). Burst. He is one of the weakest heroes right now. (judgment)
 - **Buy against them:** Dispel Magic (removes marks, scarabs and slow), Spirit Resilience (marks are spirit), Battle Vest (his bullets carry everything), Armor Piercer (for Haze late, 60% of shots cannot be evaded), Healbane (for Seven, cuts healing by 35%) (judgment)
 - **Do not:** shoot him in the 4 seconds after the tornado. Wait it out.
-- **Note for Haze:** Even. His evasion wastes Bullet Dance, so let it end first. One bullet or a dagger stops his teleport. Haze wins 59.8%, -0.1 vs expected (stats).
+- **Note for Haze:** Even. His evasion wastes Bullet Dance, so let it end first. One bullet or a dagger stops his teleport, once the ult is maxed only the dagger. Haze wins 59.8%, -0.1 vs expected (stats).
 - **Note for Wraith:** Even. Break line of sight before the fourth mark. Marks run out and pop after 5 seconds. Wraith wins 52.2%, +0.1 vs expected (stats).
 - **Note for Seven:** About 1 point worse than your normal. His tornado lifts you out of position, so ult after it. Seven wins 60.7%, -1.0 vs expected (stats).
 
@@ -49,7 +49,7 @@ Target a location on the minimap. After a brief wait, teleport to that location.
 
 - **Numbers:** cooldown 140s, wait time 3s, interrupt cooldown 5s, buff duration 12s, barrier 400
 - **Upgrades:** 1) +3m Move Speed and +20% Fire Rate / 2) Cooldown -65s / 3) Cannot be interrupted by damage Barrier gains Spirit Scaling
-- He picks a point on the map, waits 3 seconds and arrives with a 400 barrier. Any damage or stun during the wait cancels it. Maxed, damage no longer does. Cooldown 140 seconds, 75 upgraded.
+- He picks a point on the map, waits 3 seconds and arrives with a 400 barrier. A direct hit from a hero, a stun, sleep or root, or Slowing Hex during the wait cancels it. Maxed, damage no longer does. Cooldown 140 seconds, 75 upgraded.
 
 ## How they win
 
@@ -60,7 +60,7 @@ Target a location on the minimap. After a brief wait, teleport to that location.
 
 ## How to beat them
 
-- Tag him while he waits to teleport. One bullet stops it.
+- Tag him while he waits to teleport. One bullet stops it until the ult is maxed. Burn and troopers do not count.
 - When you attack someone alone, expect him five seconds later. Finish quickly or do not start.
 - Leave his sight when you have three marks. The last mark does half of all the damage.
 - The marks also show you on the map for 6 seconds, so do not stop at the first hiding place. Slowing Hex blocks the tornado. (source: Paz, 2026-12-11)

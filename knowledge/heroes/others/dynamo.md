@@ -53,7 +53,7 @@ Create a singularity in your hands, dealing spirit damage over time, applying st
 
 ## How they win
 
-- One good Singularity on three people wins an objective. The rest of his kit is healing and small stuns.
+- One good Singularity on three people wins an objective. The rest of his kit is healing and small knock-ups.
 - He is good at every stage, 53% before minute 35, 51% after 45. Warp Stone at 20 minutes makes the black hole much harder to see coming, and half of them have Refresher at 29. (judgment)
 - **By game length:** wins 53.5% under 25 minutes, 53.6% at 25 to 35, 52.1% at 35 to 45, 50.6% after 45 (source: deadlock-api.com, 2026-12-01 to 12-21).
 - **Ult timing:** with the most common skill order, ult unlocked around minute 6 (stats).

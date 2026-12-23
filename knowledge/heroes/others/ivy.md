@@ -7,9 +7,9 @@
 - **Healing:** Kudzu Connection copies 35% of healing to her partner. Stone Form heals 6 to 12% of max health.
 - **Escape:** Stone Form (3 seconds untouchable), 4 stamina, and she can fly off with a teammate.
 - **Dangerous when:** She carries a gun ally to your backline, or lands stone on a grouped fight. Her partner is always faster and heals more. (judgment, stats)
-- **Weak to:** Splitting the pair (the tether needs line of sight), and hitting her while she carries: damage locks the grab for 3.5s. (judgment)
-- **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
-- **Do not:** shoot the statue. Move 6 metres away and wait 3 seconds.
+- **Weak to:** Splitting the pair (the tether needs line of sight), and hitting her before she picks up: that locks the grab for 3.5s. In the air only a stun, sleep or root ends it. (judgment)
+- **Buy against them:** Dispel Magic (clears the thorns, not the silence of her ult), Toxic Bullets (for Wraith, cuts healing by 40%), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Healbane (for Seven, cuts healing by 35%), Indomitable (late, removes the stone stun or that silence) (judgment)
+- **Do not:** shoot the statue. Keep moving for 3 seconds and save a dash, she follows you and the slam reaches 6 metres.
 - **Note for Haze:** Even. A Sleep Dagger that hits her in the air cancels Air Drop. Go for her partner, or for her after stone. Bullet Dance into stone is wasted. Haze wins 53.2%, -0.3 vs expected (stats).
 - **Note for Wraith:** Even. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).
 - **Note for Seven:** Even. Stone Form will stop Storm Cloud if she reaches you, so cast it from high ground. Seven wins 55.2%, -0.2 vs expected (stats).
@@ -41,7 +41,7 @@ Turn yourself into impervious stone and smash into the ground, stunning and dama
 
 - **Numbers:** cooldown 40s, duration 3s, cast delay 0.25s, move speed 8m/s, max health heal 6%, damage 75 (+0.6 per spirit power), stun duration 0.75s, radius 5.75m
 - **Upgrades:** 1) Max Health Heal +6% / 2) Stun Duration +0.75s / 3) -25s Cooldown and increased Damage spirit scaling
-- Three seconds of stone: she cannot be hurt, moves slowly, then slams for a stun of 0.75 seconds (1.5 upgraded) in about 6 metres.
+- Three seconds of stone: she cannot be hurt, follows you at 8 metres a second, then slams for a stun of 0.75 seconds (1.5 upgraded) in about 6 metres.
 
 ### Air Drop
 
@@ -63,7 +63,7 @@ Grab an ally and take flight with them. Drop your ally to cause an explosion, de
 - Shoot the partner while she is stone. Shoot her when the partner is away.
 - Listen for the flight: two enemies missing at once means a drop on your weakest person.
 - If thorns clear a lane and you do not see her, she is already on her way somewhere else. Warn the team. Knocking her down in flight also makes her passenger late. (source: Paz, 2026-12-11)
-- Hit her with anything before she picks up. The grab is blocked for 3.5 seconds. (judgment)
+- Hit her with a bullet or a direct hit before she picks up (burn does not count). The grab is blocked for 3.5 seconds. In the air damage does not stop her, only a stun, sleep or root. (judgment)
 
 **As Haze** (53.2% wins, -0.3 vs expected; same lane 53.5%, -0.0) (stats)
 

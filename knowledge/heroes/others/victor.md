@@ -11,7 +11,7 @@
 - **Buy against them:** Toxic Bullets (for Haze and Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn), Spirit Resilience (his aura and battery are all spirit), Enchanter's Emblem (the cheap version early) (judgment)
 - **Do not:** stand on his body. When he dies with the ult up, move 18 metres away, reload, then kill him again at half or full health.
 - **Note for Haze:** You do slightly worse than usual here. Sleep him, back off, never dance inside his aura without heal reduction. Save half your magazine for life number two. Haze wins 51.2%, -0.5 vs expected (stats).
-- **Note for Wraith:** Kite. You outrange everything he has. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
+- **Note for Wraith:** Kite. You outrange his aura, only the battery reaches you. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
 - **Note for Seven:** Slightly bad. Your ult outranges his aura. Do not channel it right on top of him, because the revive stun will end it. Seven wins 52.8%, -0.8 vs expected (stats).
 
 ## Abilities
@@ -77,7 +77,7 @@ Release a wave after taking lethal damage, applying a diminishing slow. After a 
 
 **As Wraith** (43.6% wins, -0.1 vs expected; same lane 43.9%, +0.2) (stats)
 
-- As expected. You outrange everything, so the only way to lose is standing still.
+- As expected. You outrange his aura (8 to 9 metres). The battery reaches 28, so keep moving.
 - Toxic Bullets early. Inhibitor (-2.2) and Cheat Death (-1.4) do clearly worse than usual against him (stats), so leave them for other games.
 - Do not lift him low on health near your team. Lift him to stop him reaching your backline. (judgment)
 

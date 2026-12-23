@@ -2,10 +2,10 @@
 
 ## Quick
 - **What they do:** Fencer who dodges your ability, lunges through you and finishes with one long time-stopping slash.
-- **Damage:** Spirit burst. A perfect lunge hits for 65 (130 maxed), up to three lunges. Ult does 270, or 60% more to targets under half health.
+- **Damage:** Spirit burst. A perfect lunge hits for 65 (130 maxed), up to three lunges. Ult does 270, about 390 to targets under half health.
 - **Crowd control:** Itani Lo Sahn freezes everyone hit for 1.8s: no actions, no healing. Sigil slows 24% for 4s. Riposte knocks back, slows 50% for 2s and blocks stamina.
-- **Healing:** Perfect lunges heal 35 or more. Maxed Riposte gives 75% lifesteal against you for 13s.
-- **Escape:** Leaping back with the Sigil, three lunges, and Riposte, which blocks an ability and makes him invulnerable for 0.3s.
+- **Healing:** Perfect lunges heal 35 or more after the first upgrade. Maxed Riposte gives 75% lifesteal against you for 13s.
+- **Escape:** Leaping back with the Sigil, three lunges, and Riposte, which blocks every ability and punch for 0.8s and sends bullets back.
 - **Dangerous when:** From minute 22, when Tankbuster and Boundless Spirit are done. You are under half health and in a line within 27 metres (35 upgraded). (judgment, stats)
 - **Weak to:** Being baited. Riposte lasts 0.8s with a 20 second cooldown (11 upgraded). Gunfire goes through his plan, though it is reflected while he deflects. (judgment)
 - **Buy against them:** Spirit Resilience (nearly all of his damage is spirit), Enchanter's Emblem (the cheap version early), Spirit Shielding (for Wraith and Seven, barrier when his lunges land together), Spellbreaker (late, 65% off the big ult hit), Dispel Magic (clears the slow and heal block that are not from his ult) (judgment)
@@ -41,7 +41,7 @@ Perform a series of lunges in any direction, delivering piercing stabs ahead of 
 
 - **Numbers:** cooldown 30s, duration 8s, cast delay 0.1s, lunge distance 5m, attacking lunge distance 3m, radius 1.85m, perfect window start 0.53s, perfect window duration 0.25s, base hold damage 25 (+0.55 per spirit power), max hold damage 40 (+0.9 per spirit power), perfect damage 65 (+1.55 per spirit power), strike range 13m, max stacks 2, max lunges 3, parry cooldown -5s
 - **Upgrades:** 1) Perfect Hit on Hero: Heal 35 / 2) -12s Cooldown. Gain +60% Bullet Resist during lunge / 3) +65 Perfect Damage with improved Spirit scaling. Increased lunge speed & distance.; Base Hold Damage +30; Max Hold Damage +45; Attacking Lunge Distance +3m
-- Three lunges. Timing them right does 65 each (130 maxed) and heals 35. While lunging he takes 60% less bullet damage after the second upgrade.
+- Three lunges. Timing them right does 65 each (130 maxed), and heals 35 after the first upgrade. While lunging he takes 60% less bullet damage after the second upgrade.
 
 ### Itani Lo Sahn
 
@@ -68,12 +68,12 @@ Charge up and perform a long range slash. Struck enemies cannot take action or h
 **As Haze** (55.3% wins, +0.3 vs expected; same lane 55.3%, +0.3) (stats)
 
 - Slightly good. Bullets are the thing he cannot turn into an attack.
-- Hold Sleep Dagger until Riposte is gone or he is in the middle of a lunge. Do not shoot in the 0.8 seconds he glows.
+- Hold Sleep Dagger until Riposte is used. He can raise it in the middle of a lunge too. Only that guard (0.8 seconds) sends bullets back: while he lunges or charges the ult, keep shooting.
 - Build choice: Silence Wave path if this hero is your main problem, plain otherwise. It cannot be parried back at you if he has just used Riposte, and silence stops all three lunges. (judgment)
 
 **As Wraith** (46.8% wins, -0.2 vs expected; same lane 46.7%, -0.3) (stats)
 
-- Even. Card Trick from far away baits Riposte at no risk.
+- Even. Card Trick from more than 35 metres baits Riposte at no risk. Closer than that he dashes to you.
 - He reaches 27 metres with the ult, so Project Mind sideways, not backwards. (judgment)
 
 **As Seven** (56.5% wins, -0.4 vs expected; same lane 56.8%, -0.1) (stats)

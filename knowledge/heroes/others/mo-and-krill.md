@@ -8,7 +8,7 @@
 - **Escape:** Burrow for 5 seconds (9 upgraded) with 60% bullet and 30% spirit resist.
 - **Dangerous when:** They are missing from the map. They come out of the ground next to your softest hero. 880 health, and 50 or more extra for good per Combo kill. (judgment, stats)
 - **Weak to:** Heal reduction, percent-health damage, and catching them once Burrow is used. (judgment)
-- **Buy against them:** Reactive Barrier (soaks part of Combo), Indomitable (late, removes the hold), Crippling Headshot (for Haze, cuts healing by 40%), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
+- **Buy against them:** Reactive Barrier (soaks part of Combo), Indomitable (late, removes the hold), Crippling Headshot (for Haze, cuts healing by 40%, Inhibitor does it too), Toxic Bullets (for Wraith, cuts healing by 40%), Healbane (for Seven, cuts healing by 35%, then Spirit Burn) (judgment)
 - **Do not:** waste bullets while they burrow. Shoot when they pop up. Help the person they are holding, they cannot move either.
 - **Note for Haze:** Even. Sand Blast turns off your gun, so sleep them before the spray. Sleep Dagger does not break Combo. Haze wins 56.0%, +0.0 vs expected (stats).
 - **Note for Wraith:** Even. Keep Project Mind for the moment the ground rumbles near you. Wraith wins 48.0%, -0.0 vs expected (stats).
@@ -64,7 +64,7 @@ Hold the target in place, stunning them and dealing damage during the channel. I
 - Save one stun for the Combo. The person held cannot do anything, a friend must break it.
 - Do not stand next to each other: their healing depends on how many they hit.
 - If you hear the burrow while you farm alone, leave: they rarely come alone. Rescue Beam on the held friend breaks the hold and drags them to your team. (source: Paz, 2026-12-11)
-- When the burrow is down (40 seconds, 20 maxed) they are a slow big target. (judgment)
+- When the burrow is down (40 seconds, 20 maxed) they are a big target with no escape. (judgment)
 
 **As Haze** (56.0% wins, +0.0 vs expected; same lane 56.0%, +0.1) (stats)
 

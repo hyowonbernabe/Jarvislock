@@ -4,7 +4,7 @@
 - **What they do:** Fire demon who burns you with his gun and speeds around on a trail of flames.
 - **Damage:** Spirit over time from bullets (Afterburn 14, then 30 a second plus spirit) and burst from the ult 125 (225 upgraded).
 - **Crowd control:** Concussive Combustion stuns 1.25s (2.15s maxed) in 12 metres (22 maxed) after a 3.25s fuse. Napalm slows 28%.
-- **Healing:** Lifesteal from Napalm (20%), items, and the ult heals 100% of its damage once upgraded.
+- **Healing:** Lifesteal from Napalm (20%, second upgrade), items, and the ult heals 100% of its damage once upgraded.
 - **Escape:** Flame Dash, up to 20 metres a second for 3 seconds.
 - **Dangerous when:** The dash plus ult combo: he runs at you glowing and explodes. Long fights, where Afterburn never drops. (judgment, stats)
 - **Weak to:** Heal reduction, breaking contact so the burn ends in 3 to 6 seconds, and moving away from the fuse. (judgment)
@@ -61,7 +61,7 @@ Become a living bomb, dealing spirit damage and applying stun to all nearby enem
 ## How to beat them
 
 - Break contact. Three seconds behind a wall and the fire is out (six when maxed).
-- When he glows, count to three and dash away. 12 metres is not far, 22 late game needs two dashes.
+- When he glows, dash away at once: you have 3.25 seconds. 12 metres is not far, 22 late game needs two dashes.
 - Hit him in bursts, he heals from long fights.
 - The burn only starts when the meter is full. Past half, stop the duel and let it drop. Avoid small rooms with a roof: you cannot jump over his fire there. (source: Paz, 2026-12-11)
 - Flame Dash is his only escape (38 seconds, 26 upgraded). After it he is a normal target with 785 health. (judgment)

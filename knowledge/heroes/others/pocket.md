@@ -53,7 +53,7 @@ Applies damage over time to enemies nearby. Affliction's damage is non-lethal an
 
 ## How they win
 
-- Cloak in, barrage, suitcase, out. If you are still alive they come back 12 seconds later.
+- Cloak in, barrage, suitcase, out. If you are still alive, the suitcase is back in 12 seconds, cloak and barrage in 16 at best.
 - The lowest win rate before 35 minutes of all (41%), and even after 45 (49%). Tankbuster at 19, Spirit Burn at 28. (judgment)
 - **By game length:** wins 44.6% under 25 minutes, 41.0% at 25 to 35, 45.5% at 35 to 45, 49.4% after 45 (source: deadlock-api.com, 2026-12-01 to 12-21).
 - **Ult timing:** with the most common skill order, ult unlocked around minute 6, fully upgraded around minute 31 (stats).
@@ -69,7 +69,7 @@ Applies damage over time to enemies nearby. Affliction's damage is non-lethal an
 **As Haze** (59.4% wins, -0.6 vs expected; same lane 59.1%, -0.9) (stats)
 
 - Slightly bad (-0.6, lane -0.9), you still win 59%. They dodge your dagger in the case.
-- Affliction shows you through Smoke Bomb. The third upgrade of Smoke Bomb cleans it (not tested on this ult).
+- Affliction shows you through Smoke Bomb. The third upgrade of Smoke Bomb may not clean it: by its text it only removes effects that are not from an ult (not tested).
 - Build choice: Silence Wave path. A silenced Pocket has no case and no cloak. (judgment)
 
 **As Wraith** (52.0% wins, -0.1 vs expected; same lane 52.6%, +0.5) (stats)

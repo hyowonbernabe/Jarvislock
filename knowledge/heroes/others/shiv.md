@@ -62,7 +62,7 @@ Active: Leap forward, dealing Spirit Damage to the first enemy hero. If they are
 
 - Leave the fight at 30% health. He is only an execute away.
 - Break up his rage: it starts to fall after 12 seconds without fighting.
-- Shoot him all at once. Damage over time is what his defence is made for.
+- Keep steady fire on him. He delays a quarter (40% maxed) of every hit, burst or not, and clears part of it.
 - Fight him in the open, never on stairs or in small rooms. Debuff Reducer makes the bleed much shorter and is cheap. (source: Paz, 2026-12-11)
 - If he misses the leap, it costs him 30% more cooldown and he stands in your team. (judgment)
 
@@ -75,7 +75,7 @@ Active: Leap forward, dealing Spirit Damage to the first enemy hero. If they are
 **As Wraith** (50.4% wins, +0.7 vs expected; same lane 50.7%, +1.0) (stats)
 
 - Good (+0.7, lane +1.0). Kite and shoot, his knives have to hit three times.
-- Telekinesis when he goes for the leap. He is stuck in the air for two seconds or more. (judgment)
+- Telekinesis when he goes for the leap. He is held for a bit over a second and cannot dash for 2.25 seconds after it. (judgment)
 
 **As Seven** (59.8% wins, +0.3 vs expected; same lane 60.1%, +0.6) (stats)
 
