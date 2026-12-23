@@ -174,7 +174,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 | Mercurial Magnum | goes on Sleep Dagger. Dagger refills the gun, +22% fire rate, and bullets deal extra spirit damage until you reload |
 | Rapid Recharge | 2 more Smoke charges after T2, faster refill. Most useful with Smoke T3 |
 | Fury Trance | silences **you** for 6.5s and blocks stamina, so you cannot start the ult during it. Ult first, then Trance works and does not end the ult (source: deadlock.wiki, 2026-12-24) |
-| Healing Tempo | only works off real heals: needs Siphon Bullets or a healing button. Lifesteal does not count |
+| Healing Tempo | only works off real heals: needs Siphon Bullets (source: Renon's build notes, 2026-12-09, not tested by us) or a healing button. Lifesteal does not count |
 | Frenzy | below half health you gain 40% fire rate and speed. Smoke T3 lifesteal in that window is your best comeback |
 
 (source for rules: deadlock.wiki, 2026-12; values: `data/items.json`)

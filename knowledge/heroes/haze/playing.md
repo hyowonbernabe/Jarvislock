@@ -24,7 +24,7 @@
 - **When the enemy wakes from a 10% resist loss (Dagger T1) you have 6 seconds.** That is the time to spend bullets.
 - Losing? Shoot troopers, punch the last one to deny the enemy the orb, let them push to your Guardian. You scale better than most.
 
-**Leave lane when** your wave is pushed in and a camp or another lane is close. The small camp next to you is up from 2 minutes, medium ones from 5, large ones from 8. Leave for good around 8 to 10 minutes.
+**Leave lane when** your wave is pushed in and a camp or another lane is close. The small camp next to you is up from 2 minutes, medium ones from 5, large ones from 8. Leave for good when their Guardian in your lane is down, usually at 10 to 13 minutes.
 
 ## Mid game (about 9 to 22 minutes)
 
@@ -59,6 +59,7 @@
 - Stand where you can see the fight and they cannot see you. Shoot the closest safe target to build Silencer, Inhibitor or Crippling effects.
 - Your first job is often to silence or finish one person, not to ult five.
 - **Choose the name before you go in.** Do not shoot whoever you see first. Best target: the one who keeps the others alive with heals and saves (Harrow, Paige, Kelvin, Dynamo), if you can flank to them. Then the fed carry. The front line last. Waiting a few seconds for them to look away is fine. (source: Parzelion, about 2026-12-18; the names are judgment)
+- One kill: take the nearest building and leave. Two dead for 30 seconds or more: Mid Boss, if no Walker with your wave next to it is in reach. Three dead: their base.
 - After you win a fight, shoot the objective. Only 20% of Fixation counts there, but your fire rate still makes you one of the fastest.
 - Ricochet does not bounce off objectives.
 
@@ -119,7 +120,7 @@
 
 ## If you are behind, if you are ahead
 
-**Behind:** give up space, take your own camps, catch waves under your Guardians, gank only sleeping or low people with a teammate. Buy cheap items. The game pays more to the team that is behind, so time helps.
+**Behind:** give up space, take your own camps, catch waves under your Guardians, gank only sleeping or low people with a teammate. Buy cheap items. The game pays more to the team that is behind, so one pick on a rich enemy is worth more to you than to them. Do not just wait: the richer team wins more often at every minute (`knowledge/game/matches-by-numbers.md`).
 
 **Ahead:** do not hunt for style. Take a Walker, take their camps, then stand in the dark near the next objective. Every death gives them back your lead.
 

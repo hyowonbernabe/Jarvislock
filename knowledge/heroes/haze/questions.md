@@ -29,7 +29,7 @@ From: builds.md, buy order
 From: builds.md, late routes
 
 **I can afford a big item and nobody is a problem.**
-> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is good in every game, the second keeps you alive, and Magnum goes on your dagger and refills your gun. If you hit heads better than daggers, take Crippling Headshot instead of Magnum, that's outside your build.
+> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is good in every game, the second keeps you alive, and Magnum goes on your dagger and refills your gun. If nothing has killed you twice, Magnum can come before Spirit Resilience.
 
 From: builds.md, late routes
 

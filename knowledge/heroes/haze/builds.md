@@ -86,6 +86,7 @@ Then your path:
 - Surge of Power always goes on Sleep Dagger.
 - **What may go before Silencer:** the answer to whatever killed you the last two times (even before Burst Fire), Unstoppable if every ult gets stopped, Spirit Resilience (3,200) against a fed enemy who hits with spirit. In that order, see [routes.md](routes.md), step 3. Everything after it moves back by about 3 minutes. Four or more spirit heroes without a fed one: Spirit Resilience right after Silencer.
 - **Burst Fire comes first of the three.** Bought in the same minutes at the same souls it beats Surge of Power by 0.5 points before minute 16 and 1.6 after, and Fortitude by 0.7 and 1.9. In high rank the gap after minute 16 is 2.8 and 2.5. Among players of this exact build only the lead over Fortitude is proven. The exception: rich enough to buy one of them before minute 10? Then Fortitude, it beats both others by 2.9 there. (stats)
+- **After Silencer, when nobody forces you:** Spirit Resilience (24,000 souls, 24 min), Quicksilver Reload into Mercurial Magnum (30,400, 28 min), Crippling Headshot (36,800, 32 min, outside the build), Frenzy. You hit heads better than daggers? Swap Magnum and Crippling Headshot. The full list is in [best-build.md](best-build.md).
 - Surge of Power and Fortitude are close to even. Fortitude first when people keep reaching you. Delay it only when you are ahead and hunting (see below).
 - All three paths reach 4,800 in every colour by 17 or 18 minutes. That is the point of this order.
 - On the silence path you may go straight from Fortitude to Silencer and skip Surge for now (21,600, about 22 min), if one caster is winning the game.
@@ -183,7 +184,7 @@ Ricochet only spreads what your bullets already carry. Bought first and alone it
 |---|---|---|---|---|
 | Frenzy | 6,400 | +1.6 (+1.6) | late, around 30,000 souls. Under half health you get 40% fire rate, speed and shorter stuns for 10s | they kill you from 60% to dead in one combo: it never switches on |
 | Siphon Bullets | 6,400 | +0.2~ (+0.9) | enemies have 2,500 health or more, or fights last long. Steals 2.5% of max health per tick | quick fights against fragile heroes |
-| Healing Tempo | 6,400 | +1.5 | only after Siphon Bullets: the stolen health counts as a heal and keeps its 35% fire rate running | without Siphon. Lifesteal does not set it off |
+| Healing Tempo | 6,400 | +1.5 | only after Siphon Bullets: the stolen health should count as a heal and keep its 35% fire rate running (source: Renon, build notes, 2026-12-09, not tested by us) | without Siphon. Lifesteal does not set it off |
 
 Few people play this route, and it tests best after 30 minutes. If you like staying in the fight, make it your normal ending. (stats, judgment)
 

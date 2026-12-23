@@ -26,7 +26,7 @@ The one build to follow when nothing special is going on, with every place where
 
 | Stage | Souls | Minute | You own at the end | Slots | Goal | Move on when |
 |---|---|---|---|---|---|---|
-| Early | 0 to 6,400 | 0 to 9 | Swift Striker, Extra Health, Extra Spirit, Enchanter's Emblem, Bullet Resist Shredder | 5 of 9 | every soul in lane, no deaths | the Shredder is bought and your lane tower is down, or you no longer gain anything by standing there |
+| Early | 0 to 6,400 | 0 to 9 | Swift Striker, Extra Health, Extra Spirit, Enchanter's Emblem, Bullet Resist Shredder | 5 of 9 | every soul in lane, no deaths | the Shredder is bought and their Guardian in your lane is down, or you no longer gain anything by standing there |
 | Mid | 6,400 to 20,800 | 9 to 22 | Burst Fire, Surge of Power, Fortitude, Silencer on top | 7 of 9 | get rich, pick off people who are alone, help take Walkers | Silencer is in. Orange, green and purple are all at 4,800 or more |
 | Mid-late | 20,800 to 30,400 | 22 to 28 | Spirit Resilience and Mercurial Magnum on top | 9 of about 11 | win the fights that decide Walkers, the Rift and Shrines | two big items and one defensive answer are in |
 | Late | 30,400 and up | 28 to the end | Crippling Headshot, Frenzy and Siphon Bullets on top, Enchanter's Emblem sold | 9, plus 1 for every enemy Walker your team destroyed, up to 12 | one good fight, then the base | the game is over. Half of all games end before 36:30 |

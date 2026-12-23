@@ -70,7 +70,7 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 | 7 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
 | 8 | Nothing fits? | Frenzy, if you often fight on below half health. Crippling Headshot, if you hit heads but miss daggers (outside the build). Else Lucky Shot | Tank, Raw Damage |
 
-- **One defensive item before the second damage item.** Spirit Resilience, Inhibitor, Unstoppable and Indomitable count as defensive. Fortitude does not, nearly everyone owns it by then. So if row 3 to 8 is your first yes and you own none of the four, buy Spirit Resilience first.
+- **One defensive item before the second damage item.** Spirit Resilience, Inhibitor, Unstoppable and Indomitable count as defensive. Fortitude does not, nearly everyone owns it by then. So if row 3 to 8 is your first yes and you own none of them, buy Spirit Resilience first. Two exceptions: against one huge spirit hit (Lady Geist, Pocket) take Spellbreaker, and if nothing has killed you twice it can wait until after your second big item.
 - **You do not marry a route.** Mixing is normal. A usual full build is Silencer, one defensive answer and two route items.
 
 ## When the signs disagree
