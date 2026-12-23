@@ -29,11 +29,11 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Grey Talon or Ivy in the air | Silence Wave | no item for the flight. Spellbreaker for the owl | no item for the flight. Spellbreaker for the owl |
 | They stack bullet resist | Bullet Resist Shredder, Armor Piercer | Spirit Shredder, then Mystic Vulnerability into Escalating Exposure | not your problem |
 | They stack spirit resist | not your problem | Spirit Shredder, Mystic Vulnerability | Mystic Vulnerability, Escalating Exposure |
-| Huge health | Siphon Bullets | Toxic Bullets, Spirit Rend | Spirit Burn, later Boundless Spirit. Escalating Exposure only late |
+| Huge health | Mercurial Magnum as usual, Siphon Bullets after it | Toxic Bullets, Spirit Rend | Spirit Burn, later Boundless Spirit. Escalating Exposure only late |
 | I just die too fast | Extra Health, Fortitude | Cheat Death | Indomitable, Infuser |
 
 - Indomitable does nothing against Dynamo's or Apollo's ult. Reactive Barrier still gives its shield there (source: deadlock.wiki, read 2026-12-24).
-- Against Victor: no Cheat Death and no Inhibitor on Haze or Wraith, both do clearly worse there (stats). Wraith's first big item is Silencer then.
+- Against Victor: no Inhibitor on Haze or Wraith, and no Cheat Death on Haze, they do clearly worse there (stats). On Wraith Cheat Death is a bit weaker against him, but still the first big item: Silencer loses some value there too.
 - Seven on the player's build: Spirit Resilience does about 3 points worse than on Seven in general, so buy it only against two or more spirit damage heroes, not by habit (stats).
 - Reasons, and what to skip for it: the swap table in [Haze](../heroes/haze/builds.md), [Wraith](../heroes/wraith/builds.md) or [Seven](../heroes/seven/builds.md) builds.
 
@@ -203,7 +203,7 @@ Spellbreaker is worth +1.1 and is good on 28 heroes, one of the best late defens
 - Bullet Resilience is about even on average (0.0), Weapon Shielding is +0.8, Battle Vest +0.4, Juggernaut +0.7 (stats).
 - Metal Skin is -3.3 and Plated Armor -1.3, both bad on most heroes (stats). Buy Metal Skin only against a plan like Haze's Bullet Dance, and press it when the ult starts.
 - The two exceptions with proof: Metal Skin against Haze does about 2.5 better than usual on Wraith and Seven, and Plated Armor against Infernus does 2.3 to 2.6 better on both (stats). Even so Metal Skin stays a little below average on both, so buy it only when she is the one who beats you.
-- Do not buy Inhibitor or Cheat Death against Victor: both do clearly worse than usual there on Haze, and also on Wraith (stats).
+- Against Victor do not buy Inhibitor on Haze or Wraith, nor Cheat Death on Haze: they do clearly worse than usual there (stats). Wraith still buys Cheat Death first.
 - Armor Piercer ignores bullet resist on 60% of shots, so against it buy health, shields or a disarm.
 
 ## My resists get stripped

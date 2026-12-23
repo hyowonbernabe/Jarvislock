@@ -14,9 +14,9 @@ Every item in the builds this player uses on Haze, Wraith and Seven: what it doe
 
 | Hero | Buy nearly every game | First big item (6,400) | Leave out without a clear reason |
 |---|---|---|---|
-| Haze | Extra Spirit into Surge of Power, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Burst Fire | Silencer | Kinetic Dash, Healing Rite, Weapon Shielding, Echo Shard, Boundless Spirit, Blood Tribute |
-| Wraith | Monster Rounds, Quicksilver Reload, Bullet Resist Shredder, Extra Health into Fortitude, Grit into Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker | Cheat Death. Against Victor Silencer | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
-| Seven | Monster Rounds, Enchanter's Emblem, Mystic Expansion into Greater Expansion, Healbane, Mystic Slow into Lightning Scroll, Duration Extender into Superior Duration, Spirit Lifesteal | Spirit Burn. Indomitable if a stun or grab was part of one of your last two deaths | Extra Regen, Opening Rounds, Surge of Power, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
+| Haze | Extra Spirit into Surge of Power, Swift Striker, Extra Health into Fortitude, Bullet Resist Shredder, Burst Fire | Silencer | Active Reload, Kinetic Dash, Healing Rite, Weapon Shielding, Echo Shard, Boundless Spirit, Blood Tribute |
+| Wraith | Monster Rounds, Quicksilver Reload, Bullet Resist Shredder, Extra Health into Fortitude, Grit into Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker | Cheat Death | Extra Regen, Capacitor, Plated Armor, Counterspell, Divine Barrier |
+| Seven | Monster Rounds, Enchanter's Emblem, Mystic Expansion into Greater Expansion, Healbane, Mystic Slow into Lightning Scroll, Duration Extender into Superior Duration, Spirit Lifesteal | Spirit Burn. Indomitable if a stun or grab was part of one of your last two deaths | Extra Regen, Opening Rounds, Surge of Power, Spiritual Overflow, any magazine, Mercurial Magnum, Siphon Bullets, Crippling Headshot, Silencer |
 
 Then add what answers the enemy: [by-problem.md](by-problem.md).
 
@@ -47,7 +47,7 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 
 ## Haze or Wraith: Silencer and Ricochet against many spirit users
 
-**Buy Silencer first, then Ricochet, and only if they fight close together.**
+**Buy Silencer first. Ricochet comes later, and only if they fight close together.**
 
 - **Silencer:** every hit cuts the target's spirit damage by 25% for 6s. Hits also build up, and when full the target cannot cast for 2.5s. You also get 12% spirit resist. It needs no button.
 - **Ricochet** sends each bullet on to 2 more enemies within 13m for 65% damage, and the bounces carry bullet effects. So a second and third caster get silenced while you shoot the first one.
@@ -57,12 +57,12 @@ Then add what answers the enemy: [by-problem.md](by-problem.md).
 
 **On Wraith** Silencer is a later item: Cheat Death and Spirit Rend come before both. Spirit Resilience goes before Cheat Death, but only if spirit damage is what kills you. Cheat Death does 5 to 7 points better than Ricochet at the same minute and the same souls. Silencer does about 3 points better than Ricochet after 24 minutes, and 3 to 4 better than Mercurial Magnum, which comes last (stats).
 
-**On Haze** Silencer goes first, also against four or more spirit heroes. Full ranking: step 3 in [routes.md](../heroes/haze/routes.md).
+**On Haze** Silencer goes first, also against four or more spirit heroes. Mercurial Magnum comes before Ricochet: after 24 minutes, at the same souls, it does 2 points better, 7.5 in high rank (stats). Full ranking: step 3 in [routes.md](../heroes/haze/routes.md).
 
 | Their spirit users | Order on Haze |
 |---|---|
 | Spirit damage killed you the last two times, or a fed enemy hits with spirit | Spirit Resilience, Silencer. Ricochet later, if at all |
-| Several who stand together, nobody fed | Silencer, Spirit Resilience, Ricochet |
+| Several who stand together, nobody fed | Silencer, Spirit Resilience, Mercurial Magnum, then Ricochet. Skip Magnum if most of your daggers miss |
 | Several who split up, nobody fed | Silencer, Spirit Resilience. Skip Ricochet |
 | One big hit kills you | Silencer, then Spellbreaker before Ricochet |
 | Mostly stuns, little damage | Silencer, then Unstoppable or Indomitable. If the same stun ends your ult in every fight, Unstoppable first |
@@ -88,7 +88,7 @@ The core. Swift Striker and Extra Health are the two that test well.
 |---|---|---|---|---|---|
 | Rapid Rounds | 800 | 9% fire rate | -0.1~ | always, it turns into Swift Striker or Burst Fire | nothing |
 | Swift Striker | 1,600 | 20% fire rate, a bit of sprint | +0.4 | always. The best cheap damage for a gun that stacks per hit | replaces Rapid Rounds |
-| Active Reload | 1,600 | timed reload gives 25% fire rate | -1.5 | you always hit the timed reload and win your lane. Otherwise Enchanter's Emblem or Battle Vest for the same price | nothing. It is the first thing to sell later |
+| Active Reload | 1,600 | timed reload gives 25% fire rate | -1.5 | leave it out. Enchanter's Emblem or Battle Vest do more for the same price | nothing. It is the first thing to sell later |
 | Kinetic Dash | 1,600 | dash-jump gives 25% fire rate | -3.0 | almost never. Over all Haze games Bullet Resist Shredder is 4 points better for the same price. On this build the two are close, and the Shredder helps your team too | nothing. Sell early |
 | Extra Health | 800 | 210 health | +1.3 | always. Beats all four Lane Sustain items | nothing. Turns into Fortitude |
 
@@ -141,22 +141,22 @@ After Silencer, when you are ahead.
 
 ### Haze, Ricochet Route
 
-Silencer, then Ricochet, then Inhibitor. See the comparison above.
+Silencer first. Inhibitor next if one gun carry or healer decides their fights. Mercurial Magnum before Ricochet, unless most of your daggers miss. See the comparison above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Ricochet | 6,400 | bullets bounce to 2 more enemies | -0.2~ | two or more enemies stand within 13m of your target and you already own Silencer, Toxic Bullets or Inhibitor | Active Reload, or the path item |
+| Ricochet | 6,400 | bullets bounce to 2 more enemies | -0.2~ | two or more enemies stand within 13m of your target in most fights, and you already own Silencer and Mercurial Magnum | Active Reload, or the path item |
 | Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | almost always first. Every team has someone who casts | Silence Wave: it does the same job without a button |
 | Inhibitor | 6,400 | bullets make the target hit 30% softer | +0.2~ | one gun carry or one healer decides their fights. Does about 2 points better on this build. Not against Victor | Battle Vest or Enchanter's Emblem after 30 minutes |
 
 ### Haze, Tank Route
 
-Long fights against big health.
+For late, after Mercurial Magnum. Big bodies on their side are no reason to come here sooner.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Frenzy | 6,400 | below half health: 40% fire rate, 4m speed | +1.6 | you often fight at half health and live a while. Works alone, so buy it before Siphon Bullets | Lane Sustain, then the path item |
-| Siphon Bullets | 6,400 | bullets steal max health | +0.2~ | enemies have 2,500 health or more. Needed before Healing Tempo | Battle Vest or Enchanter's Emblem after 30 minutes |
+| Siphon Bullets | 6,400 | bullets steal max health | +0.2~ | late, after Mercurial Magnum and Frenzy, when enemies have 2,500 health or more. Needed before Healing Tempo | Battle Vest or Enchanter's Emblem after 30 minutes |
 | Healing Tempo | 6,400 | your heals also give 35% fire rate | +1.5 | only when Siphon Bullets is there. Alone it does nothing for you | the path item |
 
 ### Haze, Utility Core Options
@@ -210,7 +210,7 @@ One or two of these, never the whole route.
 |---|---|---|---|---|---|
 | Echo Shard | 6,400 | press: use one ability twice | -5.9 | never on Haze | do not buy |
 | Spiritual Overflow | 6,400 | shooting charges fire rate and spirit | +0.2~ | before 20 minutes only | replaces Spirit Lifesteal |
-| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | +0.3~ | you max Sleep Dagger, or they use Metal Skin | replaces Quicksilver Reload if you own it, otherwise the path item |
+| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | +0.3~ | most of your daggers hit. After Silencer and the answer to what kills you, before Ricochet. Also hurts people behind Metal Skin | replaces Quicksilver Reload if you own it, otherwise the path item |
 | Boundless Spirit | 6,400 | 30 spirit power plus 15% more | -1.6 | never on Haze | do not buy |
 | Rapid Recharge | 3,200 | 2 more charges, 30% faster | -0.4~ | Smoke Bomb is maxed and they cover you in bad effects | the path item |
 
@@ -285,9 +285,9 @@ Choose by what loses you fights.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, first big item, once Tesla Bullets and Swift Striker are in. Best late item for Wraith in the tests. Not against Victor, take Silencer there | nothing, it takes the ninth slot. Else Monster Rounds |
+| Cheat Death | 6,400 | survive a killing blow for 4.5s | +1.4 | nearly every game, first big item, once Tesla Bullets and Swift Striker are in. Best late item for Wraith in the tests. A bit weaker against Victor, still first | nothing, it takes the ninth slot. Else Monster Rounds |
 | Spirit Rend | 3,200 | bullets cut spirit resist, headshots more | +0.8 | always fine after 20 minutes, the whole team hits harder | replaces Spirit Shredder |
-| Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | team fights, or one caster decides them. After Cheat Death and Spirit Rend. First big item against Victor | Monster Rounds, then Bullet Resist Shredder |
+| Silencer | 6,400 | bullets build a 2.5s silence | +1.5 | team fights, or one caster decides them. After Cheat Death and Spirit Rend | Monster Rounds, then Bullet Resist Shredder |
 | Inhibitor | 6,400 | bullets make the target hit 30% softer | +0.3~ | one gun carry who also heals. Not against Victor | Battle Vest |
 | Crippling Headshot | 6,400 | headshot cuts all resists 16%, healing 40% | +1.1 | tanks and healers, and you hit heads | Toxic Bullets. Replaces Weakening Headshot |
 | Leech | 6,400 | 30% lifesteal of both kinds | -0.5~ | you win fights but leave them nearly dead. Fine on this build, bad at high rank | replaces Bullet Lifesteal or Spirit Lifesteal |
@@ -380,7 +380,7 @@ Superior Duration and Greater Expansion by about 12,000 souls, then Spirit Lifes
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Superior Duration | 3,200 | everything lasts 28% longer | +1.3 | always first in this group | replaces Duration Extender |
-| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | -0.0~ | after Lightning Scroll. Before it if you hardly ever ult | Monster Rounds, if your slots are full. Replaces Improved Spirit |
+| Boundless Spirit | 6,400 | 30 spirit power plus 15% more | -0.0~ | after Lightning Scroll. Instead of the Scroll if you hardly ever ult | Monster Rounds, if your slots are full. Replaces Improved Spirit |
 | Spirit Lifesteal | 1,600 | 15% spirit lifesteal | +0.5 | always, after Greater Expansion. It brings green to 4,800. Turns into Infuser if you need that | nothing |
 | Mystic Expansion | 800 | one ability: 20% more range and size | +1.4 | always, early, on Static Charge | nothing. Turns into Greater Expansion |
 | Greater Expansion | 3,200 | 30% more range and size on everything | +2.2 | always, before 20 minutes | replaces Mystic Expansion |
@@ -418,8 +418,8 @@ When the big ult decides games. Unstoppable and Infuser are above.
 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
-| Lightning Scroll | 6,400 | your ult stuns 3s later | +2.3 | almost every long game, right after Indomitable. If you hardly ever ult, Boundless Spirit first | replaces Mystic Slow, so you lose no slot |
-| Refresher | 6,400 | press: all abilities ready again | +0.7 | very late, ult maxed, one fight decides the game | the weakest thing you own |
+| Lightning Scroll | 6,400 | your ult stuns 3s later | +2.3 | almost every long game, right after Indomitable. If you hardly ever ult, buy Boundless Spirit instead and keep Mystic Slow | replaces Mystic Slow, so you lose no slot |
+| Refresher | 6,400 | press: all abilities ready again | +0.7 | ult style only: very late, ult maxed, one fight decides the game | the weakest thing you own |
 
 ### Seven, Misc and replacements
 
@@ -454,7 +454,7 @@ In versions from before 2 December, gone from the current one.
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Bullet Resilience | 3,200 | 35% bullet resist, more when low | -0.8 | two fed guns shoot you out of the ult. Slightly below par | Battle Vest |
-| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | -2.0 | never on Seven | do not buy |
+| Mercurial Magnum | 6,400 | chosen ability reloads and empowers bullets | -2.0 | only very late, with good aim, in place of Boundless Spirit. Before 24 minutes clearly worse | the weakest thing you own |
 | Slowing Bullets | 1,600 | bullets build a 24% slow | -4.9 | never first choice. Mystic Slow does it with your abilities | do not buy |
 | Spirit Rend | 3,200 | bullets cut spirit resist, headshots more | -2.1 | never on Seven | do not buy |
 | Toxic Bullets | 3,200 | bleed for % health, cuts healing 40% | -1.1 | one enemy with huge health, and nobody else cuts healing | nothing. Spirit Burn waits |

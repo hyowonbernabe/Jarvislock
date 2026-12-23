@@ -98,7 +98,7 @@ Release a wave after taking lethal damage, applying a diminishing slow. After a 
 **As Wraith** (Uphill: 43.6% wins, -0.1 vs expected; same lane 43.9%, +0.2) (stats)
 
 - As expected. You outrange his aura (8 to 9 metres). The battery reaches 28, so keep moving.
-- Toxic Bullets early. Inhibitor (-2.2) and Cheat Death (-1.4) do clearly worse than usual against him (stats), so leave them for other games.
+- Toxic Bullets early. Cheat Death is still your first big item: it does 1.4 worse than usual against him, but stays about 2.5 ahead of Silencer (noise 1.3, worked out from two tests, not measured in Victor games alone). No Inhibitor (-2.2) (stats).
 - Do not lift him low on health near your team. Lift him to stop him reaching your backline. (judgment)
 
 **As Seven** (Uphill: 52.8% wins, -0.8 vs expected; same lane 53.1%, -0.6) (stats)

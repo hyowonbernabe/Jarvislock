@@ -192,6 +192,7 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | They escape | your own lift | your own lift | your own lift |
 
 - Extra Regen is in the build and loses (-1.0). If you hit heads, take Headshot Booster* instead (+2.3 before 10 minutes, bad after). Else Grit* (+1.7).
+- **Victor on their team? Cheat Death is a bit weaker than usual but still first,** about 2.5 points ahead of Silencer for all Wraiths (noise 1.3, put together from two tests in the [Wraith folder](../heroes/wraith/builds.md), stats). Toxic Bullets after it. No Inhibitor.
 - Indomitable or Cheat Death first? Cheat Death, also against many stuns: bought in the same minutes with the same souls after 20 minutes, it wins 6 to 8 points more, though this is not clear at high rank. Indomitable does no better against heroes who stun (stats, tests in the Wraith folder). Indomitable first only if your last two deaths both began with a stun and Reactive Barrier did not save you (judgment).
 
 ### Seven
@@ -261,7 +262,7 @@ Check before saying it:
 | 3 or more gun heroes | Battle Vest early, then Fortitude or Juggernaut |
 | even split | health first, then the resist against the one who is ahead |
 | 3 or more stuns | the answer from your hero's table comes before the second big damage item: Haze Unstoppable, Wraith Reactive Barrier and Cheat Death, Seven Indomitable, if stuns kill you even before Spirit Burn |
-| 2 or more healers | Wraith and Seven: the healing cut comes before your first 6,400 item. Haze: Inhibitor is the cut and costs 6,400, so it comes right after Silencer |
+| 2 or more healers | Seven: the healing cut comes before your first 6,400 item. Wraith: Toxic Bullets right after the first big item, Spirit Rend waits. Haze: Inhibitor is the cut and costs 6,400, so it comes right after Silencer |
 
 (judgment)
 
@@ -316,7 +317,7 @@ One threat, spirit damage plus a stun that ends your ult. All three are on the b
 **"Haze, 20 minutes, I do no damage."**
 > Bullet Resist Shredder, Silencer, Armor Piercer. The Shredder is only on the silence page of your build, so check you didn't skip it. And hold your ult until their stuns are gone.
 
-No enemy named, so the usual reasons: bullet resist, or an ult into stuns. If the Shredder is owned: Silencer, then Frenzy, then Siphon Bullets for long fights, or Armor Piercer if two of them stack bullet resist.
+No enemy named, so the usual reasons: bullet resist, or an ult into stuns. If the Shredder is owned: Silencer, one defensive item, then Mercurial Magnum if most of your daggers hit, else Frenzy. Armor Piercer instead if two of them stack bullet resist.
 
 **"Haze, 11 minutes, Calico and Lash dive me and leave."**
 > Slowing Hex, Burst Fire, Surge of Power. That's the hex route, the author made it for these two. Use it when they turn to leave, and sell it once Silencer is up.

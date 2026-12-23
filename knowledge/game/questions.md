@@ -75,7 +75,7 @@ From: threats.md, step 2, by-problem.md
 **They heal through everything.**
 > You need a healing cut. Healbane if you do spirit damage, Toxic Bullets if you shoot. One or two on the team is enough, and shoot one target together.
 
-- **Haze:** "Silencer, Inhibitor, Siphon Bullets." Silencer stays first even then. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price. Both are outside the build.
+- **Haze:** "Silencer, Inhibitor, Mercurial Magnum." Silencer stays first even then. Against Victor never Inhibitor: Crippling Headshot if you hit heads, else Toxic Bullets, half the price. Both are outside the build.
 - **Wraith:** "Toxic Bullets, Spirit Rend, Crippling Headshot." All in the build.
 - **Seven:** "Healbane, Spirit Burn, Indomitable." All in the build. Against a tank Boundless Spirit instead of Indomitable.
 

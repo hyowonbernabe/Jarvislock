@@ -53,8 +53,8 @@ The build asks one question after lane: silence, hex, or neither. The enemy team
 | your team has holds (Dynamo, Lash, Seven, Solomon) | normal damage. They set up Bullet Dance for you |
 | your team has no front line | Fortitude before Burst Fire, second smoke only for leaving |
 | you are the only gun | Bullet Resist Shredder on every path, Armor Piercer late. They will all buy bullet resist |
-| they stand together | Ricochet route, Silencer first |
-| they are big and fights go long | Tank route: Siphon Bullets, then Healing Tempo or Frenzy |
+| they stand together in most fights | Ricochet, after Silencer and Mercurial Magnum |
+| they are big and fights go long | the normal order: Silencer, one defensive item, Mercurial Magnum. Siphon Bullets only after that |
 | 3 or more stuns | Unstoppable before the second route item |
 
 One enemy only: [matchups.md](../heroes/haze/matchups.md).
