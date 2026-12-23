@@ -47,7 +47,7 @@ Say the answer, then the date if it matters. For the number an item or ability h
 | [2026-12-19](2026-12-19.md) | Street Brawl balance | Brawl only |
 | [2026-12-22](2026-12-22.md) | The Broker gives free items | event |
 
-Files are named after the date in Valve's title. A few were posted after midnight UTC, so other sites may show the next day (11-04, 11-27, 11-29, 12-19).
+Files are named after the day Valve posted, US Pacific time, which so far is also the date in every title of Season 2. A few were posted after midnight UTC, so other sites may show the next day (11-04, 11-27, 11-29, 12-19).
 
 ## Values that changed more than once
 
@@ -73,7 +73,7 @@ Old numbers for these are everywhere. Only the last column is true.
 - **All official posts:** Valve's full list of announcements on Steam was compared with `data/raw/patches.json`. Every Season 2 post is in both.
 - **Every line:** the seven patch posts from 10-30 to 12-19 have 654 change lines. Each one has its own row or bullet here, and a script checked that no number was lost.
 - **The numbers are real:** the game files before and after each update were compared, so every number was seen changing in the game itself where the files show it.
-- **Still true today:** 357 end values were compared with today's `data/`. None contradicts it. Every difference is a later patch, a printing mistake in the notes, or a value the data does not show.
+- **Still true today:** 357 end values were compared with today's `data/`. One contradicts the notes: Celeste's Shining Wonder T2 was announced as +80 on 11-04, but the files still say +90. Every other difference is a later patch, a printing mistake in the notes, or a value the data does not show.
 - **Changes Valve did not announce** are listed at the end of the file of that day under "Not in the patch notes".
 
 ## What we could not check
@@ -83,9 +83,10 @@ Old numbers for these are everywhere. Only the last column is true.
 - **Changes on Valve's servers** (matchmaking, some timers) leave no trace in the files.
 - **Two misprints by Valve:** the notes say 0.35 to 0.25 for Radiant Regeneration (10-30) and 0.7 to 0.5 for Baba's spirit resist (11-04). The files say 0.035 to 0.025 and 0.07 to 0.05.
 
-## Updating this folder
+## Adding a page for a new patch
 
-New patch: add a file `YYYY-MM-DD.md` with the same sections (what this means, general, items, heroes, Street Brawl, source), then update by-hero, by-item, outdated-advice and "The game right now" above. The last step is the one that matters most.
+1. Copy the newest page to `YYYY-MM-DD.md` (the day Valve posted it, US Pacific time) and fill it in your own words. Keep its line `Steam post <number>. Balance change for normal and ranked matches: yes.` in exactly that form, one line per post, with the **new** number and the right `yes` or `no`. The number is the `gid` of the post in Valve's news feed, whose address is in `tools/stamp.py`.
+2. Carry the change over: `by-hero.md`, `by-item.md`, `outdated-advice.md`, "The game right now" and the timeline above, then every file in `knowledge/` that says the old thing. After a balance change also move the dates at the top of `tools/refresh.py` and run it with `--fresh`. Then run `python tools/stamp.py`.
 
 ## Sources
 

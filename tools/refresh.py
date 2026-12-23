@@ -448,12 +448,12 @@ def main():
                                       for c in hb["details"]["mod_categories"]]})
         save(f"builds/{h['slug']}.json", builds)
     save("stats/skill_orders.json", {"window": [STATS_FROM, STATS_TO], "heroes": orders})
+    if FAILED:
+        raise SystemExit(f"Missing downloads, run again to fill: {', '.join(FAILED)}")
     save("meta.json", {"refreshed": dt.datetime.now(dt.timezone.utc).date().isoformat(), "last_balance_patch": LAST_BALANCE_PATCH,
                        "stats_from": STATS_FROM, "stats_to": STATS_TO, "wpa_from": WPA_FROM, "broker_from": BROKER_FROM, "high_rank_badge": HIGH_RANK,
                        "source": "deadlock-api.com (community run, not Valve) and the installed game's English text files"})
     print(f"{len(items)} items, {len(heroes)} heroes written to {DATA}")
-    if FAILED:
-        raise SystemExit(f"Missing downloads, run again to fill: {', '.join(FAILED)}")
 
 
 if __name__ == "__main__":

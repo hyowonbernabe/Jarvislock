@@ -17,6 +17,17 @@ assert found == [("e3", "item7")], found
 print("ok")
 
 import stamp  # noqa: E402
-posts = [{"date": 1797976474, "title": "same day in Seattle"}, {"date": 1798200000, "title": "newer"}]  # 2026-12-22 21:54 and 2026-12-25 12:00 UTC
-assert [p.split(" ", 1)[1] for p in stamp.missing(posts, "2026-12-22")] == ["newer"]
+page = lambda gid, balance: f"# x: y\n\nSteam post {gid}. Balance change for normal and ranked matches: {balance}.\n"
+post = lambda gid, date: {"gid": gid, "date": date, "title": f"post {gid}"}
+ours, meta = {"2026-11-30": page(1, "yes"), "2026-12-22": page(2, "no")}, {"last_balance_patch": "2026-11-30"}
+feed = [post("2", 1797976474), post("1", 1796052223)]   # 2026-12-22 21:54 and 2026-11-30 15:23 UTC
+bad = lambda posts=feed, pages=ours: len(stamp.problems(posts, pages, meta))
+assert bad() == 0
+assert bad([post("3", 1797980000)] + feed) == 1                        # second post on the same day
+assert bad([]) == bad(feed[1:]) == 1                                   # Steam sent nothing, or an old list
+assert bad(pages={**ours, "2027-12-22": page(9, "no")}) == 1           # wrong file name
+assert bad(pages={**ours, "2026-12-28": page(2, "no")}) == 1           # new page still names the old post
+assert bad(pages={"2026-11-30": ours["2026-11-30"], "2026-12-23": page(2, "no")}) == 1   # newest page under a wrong day
+assert bad(pages={**ours, "2026-12-22": page(2, "yes")}) == 1          # data/ still rests on the older balance patch
+assert bad(pages={**ours, "2026-12-22": "# x: y\n"}) == 2              # page without its line
 print("stamp ok")
