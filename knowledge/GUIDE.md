@@ -48,7 +48,7 @@ Every hero file (`<hero>/README.md` for Haze, Wraith and Seven, `others/<slug>.m
 - **Note for Haze / Wraith / Seven:** one short line each
 ```
 
-Keep Quick under 20 lines. Then, for every hero: `## Abilities` (each ability with real numbers and all three upgrades), `## How they win`, `## How to beat them`, `## Common builds`, `## Good with / bad against` (stats plus the reason), `## Sources`.
+Keep Quick under 20 lines. In `others/` the next section is `## If you play this hero`, for the player of that hero: the start, the next three, one answer for each problem, what not to buy as a habit, and the three hardest enemies. Then, for every hero: `## Abilities` (each ability with real numbers and all three upgrades), `## How they win`, `## How to beat them`, `## Common builds`, `## Good with / bad against` (stats plus the reason), `## Sources`.
 
 Haze, Wraith and Seven also get sibling files: `abilities.md`, `builds.md`, `matchups.md` (all 43 enemies), `synergies.md`, `playing.md` (lane, mid, late, combos, positioning, mistakes). Add more if useful, and list them in that hero's README.
 

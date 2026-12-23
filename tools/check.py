@@ -39,7 +39,7 @@ def check(f):
                 if re.search(rf"(?<![\w-]){re.escape(old)}(?![\w-])", line) and not re.search(r"removed|renamed|formerly|no longer|old name", line, re.I):
                     yield f"{where}: removed item mentioned: {old}"
     if "/heroes/" in rel and (f.parent.name == "others" or f.name == "README.md" and f.parent.name != "heroes"):
-        for s in SECTIONS:
+        for s in SECTIONS + ["If you play this hero"] * (f.parent.name == "others"):
             if not re.search(rf"^## {s}", text, re.M):
                 yield f"{rel}: missing section: {s}"
         for q in QUICK:
