@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. You win if you close to 20 metres, he wins at 50. Wraith wins 48.7%, +0.1 vs expected (stats).
 - **Note for Seven:** Normal. Do not trade with him at long range. Use buildings, then ult when he is grounded. Seven wins 57.9%, -0.6 vs expected (stats).
 
+## If you play this hero
+
+For the player of Grey Talon. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Grey Talon, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Burst, Extra Charge, Extra Spirit.
+- **Then:** Improved Spirit (grows out of Extra Spirit), Enchanter's Emblem, Extra Stamina. (stats: bought by at least half of all Grey Talon players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +0.6, later Spirit Resilience +1.4.
+- **Guns kill you:** nothing proven on Grey Talon (test badly: Battle Vest -1.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Indomitable +0.7.
+- **Burns, slows and marks:** Dispel Magic +1.1.
+- **They heal:** Healbane +0.4, not proven.
+- **Not as a habit:** Transcendent Cooldown -1.4, Sharpshooter -0.8, Compress Cooldown -0.4. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Kelvin** (47.6% wins, -1.1): He rides the ice road straight to you. Put the trap where the road ends and jump away before the dome closes, it reaches 10 metres.
+- **Paradox** (50.7% wins, -0.6): Her wall stops your arrows and the swap drags you down. Shoot around the wall and stay more than 25 metres away (38 upgraded).
+- **Calico** (47.8% wins, -0.5): She finds you between two jumps. Lay the trap at your own feet and shoot her as a cat, any hit takes her speed away.
+
 ## Abilities
 
 Base: 740 health plus 40 per level, 4 stamina, 6.3 m/s walk speed. Gun: 41 damage a second at the start with 17 bullets, full damage to 18 m, weakest from 54 m.
@@ -99,7 +118,7 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Best proven items on them:** Spirit Resilience +1.4, Dispel Magic +1.1, Boundless Spirit +0.9, Mystic Reverb +0.9, Indomitable +0.7, Extra Stamina +0.7 (win added in points, stats).
 - **Most played current builds:** "SN-P3R : Spirit Godshot v2" (48.6% wins), "It's a bird It's a plane no wait IT'S A NUKE!!!" (47.9% wins), "MikaelS Greentalon [Lockbuilds.com]" (49.7% wins) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

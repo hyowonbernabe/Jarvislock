@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal, slightly bad for you. Your gun outranges his by a lot. If chained, use a corner, Project Mind is blocked. Wraith wins 47.1%, -0.6 vs expected (stats).
 - **Note for Seven:** Normal. Hide Storm Cloud behind a corner: he has to be within 12 to 17 metres to chain you. Seven wins 57.6%, +0.0 vs expected (stats).
 
+## If you play this hero
+
+For the player of Billy. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Billy, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Melee Lifesteal, Monster Rounds, Close Quarters.
+- **Then:** Stalker, Battle Vest, Spirit Strike. (stats: bought by at least half of all Billy players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +0.9, later Spirit Resilience +1.6.
+- **Guns kill you:** Juggernaut +0.8.
+- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.4, not proven, later Dispel Magic +0.2, not proven.
+- **They heal:** Healbane +0.5.
+- **Not as a habit:** Extra Regen -1.2, Weighted Shots -0.9, Slowing Hex -0.9. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Graves** (41.3% wins, -0.7): Next to her is where her gun drains you. Ram in from the side after the wall was used, break the gravestone with two heavy punches, and leave when skulls pile up.
+- **Nurse Harrow** (47.3% wins, -0.5): Chain her, not the friend she heals, and look away while her bag is open. Healbane cuts what she gives.
+- **Shiv** (51.5% wins, -0.5): He likes the long brawl even more than you. Hit him before his rage is full and do not stay for the bleed.
+
 ## Abilities
 
 Base: 775 health plus 55 per level, 3 stamina, 7.0 m/s walk speed. Gun: 77 damage a second at the start with 30 bullets, full damage to 14 m, weakest from 32 m.
@@ -99,8 +118,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Blasted, Blasted, Bashdown, Rising Ram, Blasted, Rising Ram, Chain Gang, Rising Ram, Bashdown, Bashdown (stats).
 - **Best proven items on them:** Spirit Resilience +1.6, Spellbreaker +1.6, Spirit Strike +1.1, Bullet Resist Shredder +1.0, Spirit Snatch +1.0, Crushing Fists +1.0 (win added in points, stats).
 - **Most played current builds:** "ttvcrayon_fps punchy compy donkey" (51.0% wins), "HipsterLion 70% WinRate 1 Shot G.O.A.T" (49.2% wins), "ttv/ShiroRz billy carry build" (48.2% wins) (stats).
+- **Also bought a lot and good:** Enduring Speed 29% (+0.6), Healbane 20% (+0.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Slowing Hex 23% (-0.9), Extra Regen 20% (-1.2) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

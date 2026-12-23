@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. The bola blocks Project Mind, so teleport before she throws or after 2 seconds. Wraith wins 48.7%, -0.4 vs expected (stats).
 - **Note for Seven:** Good. Static Charge in her face when she leaps, then walk away. Seven wins 59.4%, +0.5 vs expected (stats).
 
+## If you play this hero
+
+For the player of Silver. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Silver, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, Melee Lifesteal, Close Quarters.
+- **Then:** Stalker, Battle Vest, Lifestrike (grows out of Melee Lifesteal). (stats: bought by at least half of all Silver players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.2, later Spirit Resilience +2.0.
+- **Guns kill you:** Juggernaut +1.1.
+- **Stuns, sleeps and holds:** Indomitable +0.7.
+- **Burns, slows and marks:** Debuff Reducer +0.7, later Dispel Magic +0.6.
+- **They heal:** Healbane +0.1, not proven, later Inhibitor +0.1, not proven.
+- **Not as a habit:** Extra Stamina -1.6, Warp Stone -1.0, Unstoppable -0.6. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Graves** (39.4% wins, -1.2): Skulls and her gun punish shotgun range. Wait for the wolf, then jump her from the side: she has no escape.
+- **Deadman Danny** (45.4% wins, -0.8): The wolf cannot reach him in the air. Fight him when he has dived, a miss stuns him for 1.3 seconds.
+- **Baba** (43.4% wins, -0.7): She kicks and silences you. Go in after her bench legs have run out (10 seconds) and never into the bread.
+
 ## Abilities
 
 Base: 785 health plus 33 per level, 2 stamina, 6.7 m/s walk speed. Gun: 44 damage a second at the start with 7 bullets, full damage to 17 m, weakest from 42 m.
@@ -138,8 +157,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Slam Fire, Slam Fire, Boot Kick, Boot Kick, Entangling Bola, Slam Fire, Lycan Curse, Lycan Curse, Lycan Curse, Boot Kick (stats).
 - **Best proven items on them:** Spirit Resilience +2.0, Spellbreaker +1.6, Frenzy +1.5, Restorative Shot +1.5, Enchanter's Emblem +1.2, Bullet Resist Shredder +1.1 (win added in points, stats).
 - **Most played current builds:** "Goober's Silver (fully annotated)" (47.2% wins), "Grrrr bark bark awoooo! :3" (49.4% wins), "Parzelion's Silver Build" (47.7% wins) (stats).
+- **Also bought a lot and good:** Debuff Reducer 33% (+0.7), Enduring Speed 26% (+0.9) (stats).
+- **Bought a lot and bad, so not as a habit:** Extra Stamina 24% (-1.6), Extra Health 21% (-0.6), Slowing Hex 20% (-0.6) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

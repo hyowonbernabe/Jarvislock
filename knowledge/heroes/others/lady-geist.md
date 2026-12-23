@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. Lift her with Telekinesis as soon as she is low, before the swap, and finish from range. Wraith wins 43.8%, -0.1 vs expected (stats).
 - **Note for Seven:** Uphill. Stun her with Static Charge as she walks in for the swap. Start Storm Cloud from more than 25 metres, her upgraded silence reaches that far. It cannot end a cloud that already runs. Seven wins 53.4%, -0.4 vs expected (stats).
 
+## If you play this hero
+
+For the player of Lady Geist. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Lady Geist, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Regen, Mystic Burst, Mystic Expansion.
+- **Then:** Extra Spirit, Spirit Lifesteal, Compress Cooldown. (stats: bought by at least half of all Lady Geist players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.1, later Spirit Resilience +1.8.
+- **Guns kill you:** nothing proven on Lady Geist (test badly: Battle Vest -5.7, Plated Armor -2.8, Metal Skin -3.3), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** nothing proven on Lady Geist (test badly: Reactive Barrier -2.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Dispel Magic +0.8.
+- **They heal:** Healbane +1.3, later Spirit Burn +0.8.
+- **Not as a habit:** Mystic Regeneration -2.8, Leech -2.0, Transcendent Cooldown -1.6. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Shiv** (55.0% wins, -0.8): He finishes you below 18% health (26% upgraded), and low is where you like to be. Swap earlier than usual. Dispel Magic takes the bleed off.
+- **Baba** (48.7% wins, -0.6): She steals the spirit all your damage runs on. Step off the thread and out of the bread. Spirit Resilience.
+- **Kelvin** (52.9% wins, -0.6): He heals 90 a second in the dome (165 maxed). Bring Healbane and do your damage before the dome goes up.
+
 ## Abilities
 
 Base: 830 health plus 54 per level, 3 stamina, 6.3 m/s walk speed. Gun: 44 damage a second at the start with 9 bullets, full damage to 17 m, weakest from 48 m.
@@ -104,8 +123,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Essence Bomb, Essence Bomb, Life Drain, Malice, Essence Bomb, Soul Exchange, Essence Bomb, Life Drain, Life Drain, Life Drain (stats).
 - **Best proven items on them:** Escalating Exposure +2.2, Enchanter's Emblem +2.1, Mystic Reverb +2.1, Tankbuster +1.9, Spirit Resilience +1.8, Mystic Expansion +1.6 (win added in points, stats).
 - **Most played current builds:** "ReyNetic Bomb Build 130k DMG Build (NA TOP 10)" (53.2% wins), "nuke2" (55.9% wins), "MEGA BOMB CARRY - deadlocked.gg" (54.3% wins) (stats).
+- **Also bought a lot and good:** Arcane Surge 36% (+0.9), Monster Rounds 34% (+0.7), Extra Stamina 29% (+0.6), Suppressor 21% (+1.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Mystic Regeneration 34% (-2.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

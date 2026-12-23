@@ -14,6 +14,25 @@
 - **Note for Wraith:** Hard. Your worst raw win rate of all. Teleport onto her instead of trading at range, and lift her when Plot Armor is on somebody else. Wraith wins 39.9%, -0.2 vs expected (stats).
 - **Note for Seven:** Hard. Bait the root before you ult, because it holds you still for her team, and her knights will stun you out of Storm Cloud. Seven wins 49.6%, -0.4 vs expected (stats).
 
+## If you play this hero
+
+For the player of Paige. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Paige, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** High-Velocity Rounds, Grit, Extra Charge.
+- **Then:** Guardian Ward (grows out of Grit), Extra Spirit, Mystic Expansion. (stats: bought by at least half of all Paige players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.6, later Spirit Resilience +0.8.
+- **Guns kill you:** nothing proven on Paige (test badly: Battle Vest -2.4, Juggernaut -1.8, Plated Armor -3.3, Metal Skin -4.2), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Burns, slows and marks:** nothing proven on Paige, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** Healbane +1.3, later Spirit Burn +0.7.
+- **Not as a habit:** Opening Rounds -1.1, Healing Rite -0.8, Extra Stamina -0.7. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Viscous** (58.3% wins, -1.7): The cube takes your root and your knights. Wait until it was used (42 seconds), then root.
+- **Sinclair** (59.0% wins, -1.4): They copy your knights. Stay more than 30 metres away from the rabbit and never stand together when they hold the copy.
+- **The Doorman** (59.4% wins, -1.3): He runs in to take one of you to the hotel: 7 metres, 1 second. Keep the root for that run and put it in front of him.
+
 ## Abilities
 
 Base: 650 health plus 33 per level, 3 stamina, 6.9 m/s walk speed. Gun: 67 damage a second at the start with 14 bullets, full damage to 20 m, weakest from 58 m.
@@ -112,8 +131,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Plot Armor, Plot Armor, Captivating Read, Bookwyrm, Bookwyrm, Bookwyrm, Rallying Charge, Bookwyrm, Captivating Read, Captivating Read (stats).
 - **Best proven items on them:** Enchanter's Emblem +1.6, Greater Expansion +1.5, Healbane +1.3, Mystic Burst +1.0, Divine Barrier +1.0, Improved Spirit +0.9 (win added in points, stats).
 - **Most played current builds:** "PAIGE DRAGON SUPPORT [60% WR] [deadlocklabs.gg]" (58.2% wins), "BEST SUPPORT PAIGE BUILD - deadlocked.gg" (57.7% wins), "ITwistI - Paige Spirit Caster/AOE Enjoyer" (56.8% wins) (stats).
+- **Also bought a lot and good:** Trophy Collector 45% (+0.8) (stats).
+- **Bought a lot and bad, so not as a habit:** Slowing Hex 32% (-0.6), Extra Stamina 31% (-0.7), Healing Rite 30% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

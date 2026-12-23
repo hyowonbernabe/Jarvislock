@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Your range beats his piece range, and Telekinesis stops him from re-placing. Wraith wins 47.7%, -0.4 vs expected (stats).
 - **Note for Seven:** Normal. Storm Cloud ignores his board, but the queen's stun does not ignore you. Seven wins 57.3%, -0.7 vs expected (stats).
 
+## If you play this hero
+
+For the player of Solomon. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Solomon, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Spirit, Mystic Burst, Mystic Expansion.
+- **Then:** Improved Spirit (grows out of Extra Spirit), Extra Stamina, Compress Cooldown. (stats: bought by at least half of all Solomon players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.9, later Spirit Resilience +1.4.
+- **Guns kill you:** nothing proven on Solomon, take the item for that enemy from [by-problem.md](../../items/by-problem.md). Your rooks cut their fire rate by 25% once upgraded.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.1, not proven, later Indomitable +0.5, not proven.
+- **Burns, slows and marks:** nothing proven on Solomon, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** Healbane +1.2.
+- **Not as a habit:** Opening Rounds -3.0, High-Velocity Rounds -2.8, Transcendent Cooldown -1.5. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rat King** (41.7% wins, -0.8): He walks over your board. Root him with the rooks outside the banner circle, and use the queen on the people behind him.
+- **Vindicta** (48.7% wins, -0.7): She flies above your squares. Play next to walls and keep the queen for her friends. Spirit Resilience for the snipe.
+- **Rem** (51.0% wins, -0.7): His gaze goes through walls and your pieces do not stop it. Be 24 metres away. On the ground he is easy to root: 650 health.
+
 ## Abilities
 
 Base: 740 health plus 42 per level, 2 stamina, 6.7 m/s walk speed. Gun: 52 damage a second at the start with 8 bullets, full damage to 20 m, weakest from 46 m.
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Setup Bishop, Setup Bishop, Kingside Knight, Rook Battery, Setup Bishop, Kingside Knight, Develop Queen, Setup Bishop, Kingside Knight, Develop Queen (stats).
 - **Best proven items on them:** Improved Spirit +2.3, Spirit Lifesteal +2.2, Enchanter's Emblem +1.9, Radiant Regeneration +1.5, Spirit Resilience +1.4, Mystic Reverb +1.2 (win added in points, stats).
 - **Most played current builds:** "Fleed's Spirit Gambit (Updated for Patch!)" (49.0% wins), "YaBoyCJ Solomon Spirit Solved V1.2" (50.0% wins), "SN-P3R : 亗 Zugzwang 亗 ( Solomon Spirit )" (48.9% wins) (stats).
+- **Also bought a lot and good:** Healbane 26% (+1.2) (stats).
+- **Bought a lot and bad, so not as a habit:** Arcane Surge 27% (-0.9), High-Velocity Rounds 26% (-2.8), Opening Rounds 25% (-3.0), Suppressor 23% (-0.6) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

@@ -14,6 +14,25 @@
 - **Note for Wraith:** Hard, better than expected. She still wins most games, so play it patient. Poke from beyond 20 metres, then lift her with Telekinesis: she has nothing to get away with. Wraith wins 40.7%, +0.9 vs expected (stats).
 - **Note for Seven:** Hard. Lightning Ball and Power Surge chains clear skulls for free. Ult from outside her wall so that wall and Ghouls do not pin you. Seven wins 50.5%, +0.9 vs expected (stats).
 
+## If you play this hero
+
+For the player of Graves. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Graves, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, Grit, Extra Spirit.
+- **Then:** Extra Stamina, Mystic Shot, Tesla Bullets. (stats: bought by at least half of all Graves players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.8.
+- **Guns kill you:** Weapon Shielding +1.9.
+- **Stuns, sleeps and holds:** Indomitable +0.5, not proven.
+- **Burns, slows and marks:** Dispel Magic +0.9, rarely bought.
+- **They heal:** Healbane +1.6, later Spirit Burn +1.0.
+- **Not as a habit:** Capacitor -1.9, Superior Cooldown -1.5, Titanic Magazine -1.3. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **McGinnis** (53.9% wins, -1.9): Her turrets shoot your skulls and Ghouls for free. Put the gravestone more than 30 metres away from them (40 upgraded) and fight her when she leaves the nest.
+- **Paige** (49.1% wins, -1.3): She shields the one you drain. Walk at her instead: 650 health and no escape. Dispel Magic takes the root off.
+- **Bebop** (57.6% wins, -1.0): One hook and you have no way back. Stand behind a friend or a corner, the hook takes the first one it touches. Dispel Magic takes the bomb off.
+
 ## Abilities
 
 Base: 695 health plus 37 per level, 2 stamina, 6.5 m/s walk speed. Gun: 35 damage a second at the start with 40 bullets, full damage to 8 m, weakest from 17 m.
@@ -110,8 +129,9 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Jar of Dead, Jar of Dead, Grasping Hands, Essence Theft, Essence Theft, Grasping Hands, Borrowed Decree, Grasping Hands, Borrowed Decree, Grasping Hands (stats).
 - **Best proven items on them:** Torment Pulse +2.6, Stamina Mastery +2.1, Weapon Shielding +1.9, Enchanter's Emblem +1.8, Mystic Shot +1.8, Escalating Exposure +1.8 (win added in points, stats).
 - **Most played current builds:** "Jamlex Tank Graves" (60.4% wins), "Jamlex Tank Graves but Tankier" (59.1% wins), "eido graves" (56.3% wins) (stats).
+- **Bought a lot and bad, so not as a habit:** Titanic Magazine 22% (-1.3), Extended Magazine 21% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

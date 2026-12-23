@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good, slightly bad for you. Rush them: at 10 metres their bolts are half strength. Wraith wins 50.1%, -0.5 vs expected (stats).
 - **Note for Seven:** Good, counters you a bit. The one who counters you most. They copy Storm Cloud. Use your ult first and use line of sight against theirs. Seven wins 59.0%, -1.4 vs expected (stats).
 
+## If you play this hero
+
+For the player of Sinclair. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Sinclair, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Charge, Extra Spirit, Improved Spirit (grows out of Extra Spirit).
+- **Then:** Rapid Recharge (grows out of Extra Charge), Mystic Expansion, Enchanter's Emblem. (stats: bought by at least half of all Sinclair players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.4.
+- **Guns kill you:** nothing proven on Sinclair, take the item for that enemy from [by-problem.md](../../items/by-problem.md). Your bolts cut their fire rate by 25% once upgraded.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.5, later Indomitable +1.4.
+- **Burns, slows and marks:** Dispel Magic +0.7, not proven.
+- **They heal:** Healbane +2.0.
+- **Not as a habit:** Opening Rounds -1.7, Transcendent Cooldown -1.5, Compress Cooldown -1.5. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **McGinnis** (43.8% wins, -1.1): Her turrets find you before your bolt finds her. Bounce bolts around the corner into the nest and stay out of its sight.
+- **Mo & Krill** (46.4% wins, -1.0): They come up under you. Keep one swap with the assistant for that moment and hex them when they are out of the ground. Reactive Barrier.
+- **Drifter** (43.3% wins, -0.9): You are the lonely target he looks for. Stay within 20 metres of a friend, and when his mark lands put the hex on the spot behind you.
+
 ## Abilities
 
 Base: 695 health plus 40 per level, 3 stamina, 7.2 m/s walk speed. Gun: 47 damage a second at the start with 16 bullets, full damage to 20 m, weakest from 60 m.
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Spectral Assistant, Spectral Assistant, Vexing Bolt, Rabbit Hex, Spectral Assistant, Vexing Bolt, Audience Participation, Vexing Bolt, Vexing Bolt, Audience Participation (stats).
 - **Best proven items on them:** Healbane +2.0, Fortitude +1.8, Extra Health +1.7, Reactive Barrier +1.5, Enchanter's Emblem +1.4, Indomitable +1.4 (win added in points, stats).
 - **Most played current builds:** "CF3 Magic Bolts of Boom V2.2" (47.2% wins), "Mikey Bolt Sinclair" (47.5% wins), "Ori's CF3 Rework (Fully, FULLY Annotated)" (45.7% wins) (stats).
+- **Also bought a lot and good:** Mystic Vulnerability 39% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 44% (-1.5), Opening Rounds 27% (-1.7), High-Velocity Rounds 26% (-1.1), Monster Rounds 21% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

@@ -12,7 +12,26 @@
 - **Do not:** throw your key ability while he stands still facing you. That is Riposte.
 - **Note for Haze:** Normal. Stop shooting while he raises the guard (0.8s), it sends bullets back, and never throw Sleep Dagger into it. Unload when it is gone. Haze wins 55.3%, +0.3 vs expected (stats).
 - **Note for Wraith:** Normal. Never lift into Riposte, and do not bait it with a card inside 35 metres: he blocks it and dashes to you. Lift him once it is used. Wraith wins 46.8%, -0.2 vs expected (stats).
-- **Note for Seven:** Normal. Static Charge is hard to throw safely, but the ball rolls on by itself. Storm Cloud outside 35 metres of him is fine. Seven wins 56.5%, -0.4 vs expected (stats).
+- **Note for Seven:** Normal. Static Charge is hard to throw safely, and his guard does not stop the ball, but a ball that hits him in those 0.8s may give him his dash (not tested). Send it after the guard. Storm Cloud outside 35 metres of him is fine. Seven wins 56.5%, -0.4 vs expected (stats).
+
+## If you play this hero
+
+For the player of Apollo. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Apollo, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Spirit, Mystic Burst, Mystic Expansion.
+- **Then:** Spirit Lifesteal, Enchanter's Emblem, Healbane. (stats: bought by at least half of all Apollo players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spellbreaker +1.4.
+- **Guns kill you:** nothing proven on Apollo (test badly: Battle Vest -1.4, Plated Armor -0.9, Metal Skin -4.4), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.4, not proven, later Dispel Magic +0.1, not proven.
+- **They heal:** Healbane +0.5, later Spirit Burn +0.6.
+- **Not as a habit:** Healing Booster -2.1, Transcendent Cooldown -1.4, Arctic Blast -1.1. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Baba** (45.4% wins, -0.8): She gives your guard little to catch. Shoot from 20 to 25 metres: her gun fades from 15, yours keeps full damage to 25. Walk out of the bread.
+- **Mina** (54.4% wins, -0.7): Her blink dodges a lunge. Wait for the blink, then lunge and use the ult: she starts with 630 health. Enchanter's Emblem early.
+- **Mo & Krill** (50.4% wins, -0.6): Keep one lunge for the moment the ground rumbles and do not stand alone. Indomitable later, it ends the hold.
 
 ## Abilities
 
@@ -78,8 +97,8 @@ Charge up and perform a long range slash. Struck enemies cannot take action or h
 
 **As Seven** (Normal: 56.5% wins, -0.4 vs expected; same lane 56.8%, -0.1) (stats)
 
-- Slightly worse than your usual. Never throw Static Charge at a waiting Apollo. Hold Lightning Ball too until Riposte is used: if he can parry it, he gets his dash (not tested).
-- Spirit Shielding or Spellbreaker are the greens to buy. Your build's author lists him under Spellbreaker. (judgment)
+- Slightly worse than your usual. Never throw Static Charge at a waiting Apollo. His guard does not stop Lightning Ball, but if it hits him in those 0.8s he may dash to you (not tested). Send it after the guard.
+- Reactive Barrier for the shield when his ult freezes you, Spellbreaker later. Your build's author lists him under Spellbreaker. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.
 
@@ -96,8 +115,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Flawless Advance, Flawless Advance, Disengaging Sigil, Riposte, Flawless Advance, Itani Lo Sahn, Flawless Advance, Riposte, Riposte, Disengaging Sigil (stats).
 - **Best proven items on them:** Torment Pulse +2.7, Radiant Regeneration +2.3, Escalating Exposure +2.0, Trophy Collector +2.0, Sprint Boots +1.9, Enchanter's Emblem +1.5 (win added in points, stats).
 - **Most played current builds:** "peak spirit apollo" (51.3% wins), "ABL (twitch ablkz)" (49.1% wins), "thanksgiving patch apollo" (52.2% wins) (stats).
+- **Also bought a lot and good:** Mystic Regeneration 38% (+1.4), Mystic Vulnerability 37% (+0.9) (stats).
+- **Bought a lot and bad, so not as a habit:** Healing Booster 38% (-2.1) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

@@ -14,6 +14,25 @@
 - **Note for Wraith:** Hard. Keep over 15 metres away, dash when rats land on you, and save Full Auto for after his barrier drops. Wraith wins 40.5%, -0.2 vs expected (stats).
 - **Note for Seven:** Hard. Your fast spirit hits do not care about bullet reflection. Storm Cloud beats his grouped-up banner fight if you cast it from cover. Seven wins 51.0%, +0.5 vs expected (stats).
 
+## If you play this hero
+
+For the player of Rat King. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Rat King, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** High-Velocity Rounds, Monster Rounds, Extra Health.
+- **Then:** Opening Rounds (grows out of High-Velocity Rounds), Enduring Speed, Fortitude (grows out of Extra Health). (stats: bought by at least half of all Rat King players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spellbreaker +0.8.
+- **Guns kill you:** Battle Vest +1.2, later Juggernaut +1.0.
+- **Stuns, sleeps and holds:** Indomitable +1.0, rarely bought.
+- **Burns, slows and marks:** Dispel Magic +0.8.
+- **They heal:** nothing proven on Rat King (test badly: Toxic Bullets -2.0, Inhibitor -1.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Not as a habit:** Close Quarters -0.9, Cultist Sacrifice -0.8, Rapid Rounds -0.7. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Mo & Krill** (56.1% wins, -1.2): Their damage is spirit, so your armour tricks do nothing. Do not hold the banner alone. Indomitable ends the hold of their ult.
+- **Abrams** (53.3% wins, -1.1): He wins inside your own circle. Never plant the banner next to a wall, and fight him after the charge missed (33 seconds).
+- **Nurse Harrow** (53.8% wins, -1.1): She heals back what your rats bite off. Lead the push onto her first, she starts with 695 health, and look away while the bag is open.
+
 ## Abilities
 
 Base: 760 health plus 52 per level, 3 stamina, 6.8 m/s walk speed. Gun: 58 damage a second at the start with 26 bullets, full damage to 20 m, weakest from 50 m.
@@ -101,8 +120,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Scrap Grenade, Scrap Grenade, Rat Swarm, Royal Pestments, Scrap Grenade, Rule, Ratannia!, Scrap Grenade, Rat Swarm, Rat Swarm, Rat Swarm (stats).
 - **Best proven items on them:** Long Range +4.0, Sharpshooter +1.8, Greater Expansion +1.8, Echo Shard +1.4, Mystic Expansion +1.3, Battle Vest +1.2 (win added in points, stats).
 - **Most played current builds:** "SN-P3R : Rat-a-Tat ( Rat King Gun )" (58.0% wins), "twitch.tv/oses" (55.7% wins), "NA #1 RAT KING - Shmuck" (56.8% wins) (stats).
+- **Also bought a lot and good:** Compress Cooldown 40% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Swift Striker 44% (-0.6), Rapid Rounds 31% (-0.7), Close Quarters 21% (-0.9) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

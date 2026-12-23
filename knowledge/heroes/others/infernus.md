@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Teleport the moment he starts glowing. Do not waste it earlier. Wraith wins 47.4%, +0.1 vs expected (stats).
 - **Note for Seven:** Normal, counters you a bit. Once upgraded, his burn cuts your spirit damage by 35%, so kill or dispel before you ult. Seven wins 56.0%, -1.2 vs expected (stats).
 
+## If you play this hero
+
+For the player of Infernus. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Infernus, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Spirit, Rapid Rounds, Extended Magazine.
+- **Then:** Improved Spirit (grows out of Extra Spirit), Swift Striker (grows out of Rapid Rounds), Titanic Magazine (grows out of Extended Magazine). (stats: bought by at least half of all Infernus players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.2, later Spellbreaker +1.7. Your burn cuts the spirit damage of whoever burns by 35% after its second upgrade.
+- **Guns kill you:** Battle Vest +0.7, later Juggernaut +1.3.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.0, later Indomitable +1.8.
+- **Burns, slows and marks:** Debuff Reducer +1.3, later Dispel Magic +1.5.
+- **They heal:** Healbane +0.8. Your maxed Napalm cuts healing by 33%.
+- **Not as a habit:** Quicksilver Reload -1.0, Toxic Bullets -1.0, Duration Extender -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Mirage** (53.7% wins, -1.0): After the tornado he dodges 30% of bullets for 4 seconds (60% upgraded). Wait it out, then burn him. Dispel Magic takes the marks off.
+- **Calico** (48.9% wins, -0.8): Any damage takes her cat speed away, so set her on fire before she runs. Keep the ult for the moment she comes back out of the shadows.
+- **Silver** (51.1% wins, -0.7): She kills you before the burn adds up. Shoot from 20 metres and use Flame Dash to leave when she turns into a wolf. Battle Vest early.
+
 ## Abilities
 
 Base: 785 health plus 41 per level, 3 stamina, 6.7 m/s walk speed. Gun: 54 damage a second at the start with 27 bullets, full damage to 18 m, weakest from 55 m.
@@ -103,8 +122,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Afterburn, Afterburn, Flame Dash, Flame Dash, Napalm, Afterburn, Concussive Combustion, Afterburn, Napalm, Flame Dash (stats).
 - **Best proven items on them:** Indomitable +1.8, Spellbreaker +1.7, Spirit Resilience +1.6, Dispel Magic +1.5, Debuff Reducer +1.3, Juggernaut +1.3 (win added in points, stats).
 - **Most played current builds:** "SN-P3R : Molten Fury" (50.6% wins), "INFERNUS REND AND BURN [54% WR] [deadlocklabs.gg]" (47.4% wins), "infernus" (50.2% wins) (stats).
+- **Also bought a lot and good:** Healbane 44% (+0.8), Extra Charge 33% (+0.8), Enduring Speed 26% (+1.2) (stats).
+- **Bought a lot and bad, so not as a habit:** Quicksilver Reload 24% (-1.0), Extra Regen 20% (-0.6) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

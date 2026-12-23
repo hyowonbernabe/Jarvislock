@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Poke her with cards when the barrier is down, she has less health than you. Wraith wins 47.7%, -0.2 vs expected (stats).
 - **Note for Seven:** Normal. Spread from your team when you see the orb. Her silence does not stop a cloud you already started. Seven wins 57.9%, +0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Celeste. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Celeste, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Regen, Mystic Burst, Mystic Expansion.
+- **Then:** Opening Rounds, Spirit Shielding, Healbane. (stats: bought by at least half of all Celeste players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Shielding +1.7, later Spirit Resilience +0.8.
+- **Guns kill you:** Weapon Shielding +1.1.
+- **Stuns, sleeps and holds:** Indomitable +0.2, not proven.
+- **Burns, slows and marks:** Dispel Magic +1.1.
+- **They heal:** Healbane +1.4, later Spirit Burn +1.6.
+- **Not as a habit:** Extra Spirit -2.2, Mystic Regeneration -2.2, Improved Spirit -1.7. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Haze** (43.5% wins, -0.6): She comes unseen and sleeps you first. Stay close to a friend. Raise the prism as soon as she shoots: breaking it silences her. Her ult reaches 16 metres.
+- **Grey Talon** (50.2% wins, -0.6): He hits from beyond your reach. Keep a building between you and push him when his jump was just used. Spirit Shielding soaks part of an arrow.
+- **Sinclair** (52.1% wins, -0.6): The rabbit takes 0.9 seconds to go off, so dash out of the circle. Their bolts hurt most from far away: fight them at 10 metres.
+
 ## Abilities
 
 Base: 655 health plus 35 per level, 4 stamina, 6.2 m/s walk speed. Gun: 32 damage a second at the start with 8 bullets, full damage to 22 m, weakest from 60 m.
@@ -99,8 +118,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Light Eater, Light Eater, Dazzling Trick, Radiant Daggers, Light Eater, Radiant Daggers, Shining Wonder, Radiant Daggers, Light Eater, Dazzling Trick (stats).
 - **Best proven items on them:** Mystic Reverb +2.2, Spirit Shielding +1.7, Spirit Burn +1.6, Grit +1.6, Torment Pulse +1.5, Mystic Burst +1.5 (win added in points, stats).
 - **Most played current builds:** "Paystar Daggers Protest Build DAGGERS AMP REVERB!!" (49.8% wins), "Dew" (51.4% wins), "pinnkpawz on TTV - spellslinger amp 12 / 20" (50.6% wins) (stats).
+- **Also bought a lot and good:** Weapon Shielding 31% (+1.1) (stats).
+- **Bought a lot and bad, so not as a habit:** Extra Charge 34% (-0.8), Improved Spirit 34% (-1.7), Extra Spirit 29% (-2.2), Compress Cooldown 27% (-1.3), Extra Stamina 26% (-1.4), Mystic Regeneration 23% (-2.2), Reactive Barrier 21% (-0.6), Radiant Regeneration 20% (-1.4) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

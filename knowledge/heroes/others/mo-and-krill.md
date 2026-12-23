@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Keep Project Mind for the moment the ground rumbles near you. Wraith wins 48.0%, -0.0 vs expected (stats).
 - **Note for Seven:** Good. Static Charge on them as they burrow in: it goes off about when they surface. Combo on you ends the cloud. Seven wins 58.5%, +0.6 vs expected (stats).
 
+## If you play this hero
+
+For the player of Mo & Krill. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Mo & Krill, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Burst, Quicksilver Reload, Sprint Boots.
+- **Then:** Trophy Collector (grows out of Sprint Boots), Cold Front, Torment Pulse. (stats: bought by at least half of all Mo & Krill players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.0, later Spellbreaker +1.3.
+- **Guns kill you:** Juggernaut +0.7. Sand Blast takes their guns away for 2.5 seconds.
+- **Stuns, sleeps and holds:** nothing proven on Mo & Krill (test badly: Unstoppable -1.9), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Dispel Magic +0.5, not proven.
+- **They heal:** Healbane +1.6.
+- **Not as a habit:** Improved Spirit -1.0, Transcendent Cooldown -0.7, Duration Extender -0.7. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Shiv** (50.7% wins, -1.0): He takes your burst slowly, over time, and bleeds you back. Use the ult on somebody softer and bring Healbane.
+- **Baba** (44.3% wins, -0.9): She kicks you away and can silence you. Come up behind her while she throws bread: she stands still for 6.5 seconds.
+- **Vindicta** (48.7% wins, -0.8): You cannot reach her in the air. Burrow under her friends and take her when she has landed. Spellbreaker takes 65% off the snipe.
+
 ## Abilities
 
 Base: 880 health plus 68 per level, 3 stamina, 8.0 m/s walk speed. Gun: 62 damage a second at the start with 25 bullets, full damage to 20 m, weakest from 58 m.
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Scorn, Scorn, Sand Blast, Burrow, Scorn, Burrow, Combo, Burrow, Burrow, Combo (stats).
 - **Best proven items on them:** Healbane +1.6, Trophy Collector +1.3, Sprint Boots +1.3, Spellbreaker +1.3, Mystic Burst +1.3, Escalating Exposure +1.2 (win added in points, stats).
 - **Most played current builds:** "Mo has been Krilled #RIP#BUFFMO(Annotated)" (51.0% wins), "Prenut Build 1 (NUMBER 1 MOLEMAN(MUST USE))" (51.3% wins), "Mo & Krill - Spirit Build [54% WR] [tracklock.gg]" (48.8% wins) (stats).
+- **Also bought a lot and good:** Mystic Expansion 39% (+0.9), Mystic Vulnerability 25% (+0.5), Juggernaut 21% (+0.7) (stats).
+- **Bought a lot and bad, so not as a habit:** Duration Extender 43% (-0.7), Extra Spirit 43% (-0.5), Improved Spirit 40% (-1.0) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

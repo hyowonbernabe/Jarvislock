@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. You like to fight alone and so does he. Teleport to teammates as soon as you are bleeding, do not duel him in the dark. Wraith wins 44.9%, +0.2 vs expected (stats).
 - **Note for Seven:** Uphill. Put Static Charge on him the second he marks you or shows up. The stun goes off 3.5s later, just as he is on top of you. Seven wins 54.6%, -0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Drifter. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Drifter, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Melee Lifesteal, Close Quarters, Stalker.
+- **Then:** Spirit Strike, Sprint Boots, Spirit Snatch (grows out of Spirit Strike). (stats: bought by at least half of all Drifter players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Resilience +1.5.
+- **Guns kill you:** Battle Vest +0.5, later Juggernaut +0.8.
+- **Stuns, sleeps and holds:** Indomitable +0.7.
+- **Burns, slows and marks:** Debuff Reducer +0.9, later Dispel Magic +0.6.
+- **They heal:** Inhibitor +0.4, not proven. Your maxed mark cuts healing by 40%.
+- **Not as a habit:** Mystic Burst -1.0, Superior Duration -0.8, Tankbuster -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Dynamo** (48.5% wins, -0.8): He keeps people together, and you need them alone. Hunt at the edges while his ult is ready and never teleport next to him: the hole reaches 7 metres (9 upgraded).
+- **Vyper** (53.4% wins, -0.8): She wins a fair fight at your range. Teleport behind her while she reloads, never face to face. Battle Vest early.
+- **Shiv** (54.3% wins, -0.7): Burst him while he is alone and before his rage is full. Dispel Magic takes the whole bleed off.
+
 ## Abilities
 
 Base: 715 health plus 43 per level, 3 stamina, 6.9 m/s walk speed. Gun: 142 damage a second at the start with 12 bullets, full damage to 22 m, weakest from 27 m.
@@ -100,8 +119,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Rend, Rend, Stalker's Mark, Bloodscent, Rend, Stalker's Mark, Eternal Night, Stalker's Mark, Bloodscent, Bloodscent (stats).
 - **Best proven items on them:** Headshot Booster +1.9, Frenzy +1.6, Lucky Shot +1.6, Spirit Resilience +1.5, Spellbreaker +1.4, Silencer +1.0 (win added in points, stats).
 - **Most played current builds:** "DRIFTER- DPS GUN ( TWITCH: 1_salman11 )" (53.6% wins), "Sensu Rank 1 Melee Spirit HYBRID Build" (53.0% wins), "Tinjus Gun Drifter" (52.2% wins) (stats).
+- **Also bought a lot and good:** Bullet Resist Shredder 42% (+0.9), Battle Vest 30% (+0.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Mystic Burst 37% (-1.0) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. Teleport out when he runs at you with the ult. Wraith wins 50.7%, -0.2 vs expected (stats).
 - **Note for Seven:** Good. The hotel ends the cloud, the cart only when it is maxed and hits a wall. Cast away from walls. Seven wins 60.3%, -0.3 vs expected (stats).
 
+## If you play this hero
+
+For the player of The Doorman. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on The Doorman, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Charge, Mystic Burst, Mystic Expansion.
+- **Then:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Rapid Recharge (grows out of Extra Charge). (stats: bought by at least half of all The Doorman players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spirit Resilience +1.4.
+- **Guns kill you:** Battle Vest +0.2, not proven. Your bell makes them shoot 40% less accurately.
+- **Stuns, sleeps and holds:** Reactive Barrier +1.3, later Indomitable +0.9.
+- **Burns, slows and marks:** Debuff Reducer +1.2, rarely bought.
+- **They heal:** Healbane +1.7.
+- **Not as a habit:** Opening Rounds -1.6, Transcendent Cooldown -1.2, Superior Cooldown -0.9. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rat King** (39.1% wins, -0.7): He fights just as well wherever you put him. Take somebody else to the hotel.
+- **Deadman Danny** (43.7% wins, -0.7): Bell and cart need him on the ground. Wait for the landing, then use the cart or the hotel.
+- **Drifter** (43.3% wins, -0.5): His shotgun beats your 8 shots inside 27 metres. Keep a door behind you and throw the bell when he teleports in, it makes him miss.
+
 ## Abilities
 
 Base: 715 health plus 44 per level, 3 stamina, 7.9 m/s walk speed. Gun: 40 damage a second at the start with 8 bullets, full damage to 20 m, weakest from 58 m.
@@ -96,8 +115,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Call Bell, Call Bell, Luggage Cart, Doorway, Call Bell, Hotel Guest, Hotel Guest, Call Bell, Luggage Cart, Doorway (stats).
 - **Best proven items on them:** Cheat Death +1.9, Arctic Blast +1.8, Healbane +1.7, Enchanter's Emblem +1.5, Spirit Resilience +1.4, Reactive Barrier +1.3 (win added in points, stats).
 - **Most played current builds:** "Joechuck's DOOR MAXING: Fire and Ice Man" (44.3% wins), "SN-P3R : Doorman’s Welcome v2" (46.5% wins), "Satoru Gojo Build" (47.4% wins) (stats).
+- **Also bought a lot and good:** Trophy Collector 46% (+0.8), Extra Health 41% (+0.8), Sprint Boots 37% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** High-Velocity Rounds 42% (-0.4), Opening Rounds 36% (-1.6) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

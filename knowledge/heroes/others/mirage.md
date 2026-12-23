@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. Break line of sight before the fourth mark. Marks run out and pop after 5 seconds. Wraith wins 52.2%, +0.1 vs expected (stats).
 - **Note for Seven:** Good, counters you a bit. His tornado lifts you out of position, so ult after it. Seven wins 60.7%, -1.0 vs expected (stats).
 
+## If you play this hero
+
+For the player of Mirage. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Mirage, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Regeneration, Suppressor, Healbane.
+- **Then:** Mystic Vulnerability, Titanic Magazine, Toxic Bullets. (stats: bought by at least half of all Mirage players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.0, later Spirit Resilience +1.4.
+- **Guns kill you:** Battle Vest +0.5, not proven, later Inhibitor +0.5, not proven.
+- **Stuns, sleeps and holds:** Indomitable +1.4, rarely bought.
+- **Burns, slows and marks:** Dispel Magic +1.4.
+- **They heal:** Healbane +0.9, later Toxic Bullets +0.5.
+- **Not as a habit:** Improved Spirit -1.8, Transcendent Cooldown -1.5, Extra Spirit -1.3. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Calico** (44.1% wins, -0.9): She is gone before your marks pop. Tornado her right after the slash and keep shooting, any hit takes her cat speed away.
+- **McGinnis** (42.9% wins, -0.6): You cannot out-shoot a nest. Do not teleport into it, come when she has left it.
+- **Mina** (49.6% wins, -0.5): Keep the tornado until her blink was used. After that a few marks are enough for 630 health.
+
 ## Abilities
 
 Base: 695 health plus 47 per level, 3 stamina, 7.0 m/s walk speed. Gun: 42 damage a second at the start with 16 bullets, full damage to 20 m, weakest from 58 m.
@@ -96,8 +115,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Djinn's Mark, Djinn's Mark, Fire Scarabs, Dust Devil, Djinn's Mark, Traveler, Djinn's Mark, Traveler, Traveler, Dust Devil (stats).
 - **Best proven items on them:** Mystic Regeneration +1.8, Escalating Exposure +1.6, Spirit Resilience +1.4, Dispel Magic +1.4, Silencer +1.3, Titanic Magazine +1.2 (win added in points, stats).
 - **Most played current builds:** "SN-P3R: Djinn’s Devastation v2" (45.2% wins), "twitch.tv/oses" (46.2% wins), "GUN/CURSE Mirage [Lockbuilds.com]" (46.5% wins) (stats).
+- **Also bought a lot and good:** Spirit Shredder 36% (+0.7) (stats).
+- **Bought a lot and bad, so not as a habit:** Improved Spirit 44% (-1.8), Quicksilver Reload 26% (-0.7), Spirit Lifesteal 21% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

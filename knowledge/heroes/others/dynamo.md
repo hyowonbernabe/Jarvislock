@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill, better than expected. Stay 10 metres from your teammates. You are the one outside the hole, so lift him: that ends it. Wraith wins 44.5%, +0.5 vs expected (stats).
 - **Note for Seven:** Uphill. Storm Cloud from range punishes his whole clump. Static Charge on Dynamo as he walks in can break his channel. Seven wins 54.5%, +0.6 vs expected (stats).
 
+## If you play this hero
+
+For the player of Dynamo. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Dynamo, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Charge, Sprint Boots, Trophy Collector (grows out of Sprint Boots).
+- **Then:** Mystic Expansion, Rapid Recharge (grows out of Extra Charge), Duration Extender. (stats: bought by at least half of all Dynamo players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.2, later Spirit Resilience +1.3.
+- **Guns kill you:** Battle Vest +1.8.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.7, later Indomitable +1.9.
+- **Burns, slows and marks:** Debuff Reducer +0.4, not proven.
+- **They heal:** nothing proven on Dynamo (test badly: Crippling Headshot -1.5, Spirit Burn -0.6), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Not as a habit:** Extra Regen -1.0, Transcendent Cooldown -1.0, Extra Spirit -1.0. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **McGinnis** (50.3% wins, -1.2): Her wall cuts the hole in two and turrets shoot you while you hold it. Blink in from the side without turrets, right after the wall was used.
+- **Victor** (48.6% wins, -1.1): He does not mind being held. Hold his friends, and when he falls everybody walks 18 metres away.
+- **Vindicta** (52.6% wins, -0.9): She floats out of reach of the hole. Use it on her friends and do not cross open streets when you are low. Spellbreaker takes 65% off the snipe.
+
 ## Abilities
 
 Base: 830 health plus 64 per level, 3 stamina, 6.7 m/s walk speed. Gun: 50 damage a second at the start with 20 bullets, full damage to 20 m, weakest from 58 m.
@@ -99,8 +118,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Kinetic Pulse, Kinetic Pulse, Rejuvenating Aurora, Quantum Entanglement, Kinetic Pulse, Singularity, Kinetic Pulse, Rejuvenating Aurora, Quantum Entanglement, Quantum Entanglement (stats).
 - **Best proven items on them:** Extended Magazine +2.5, Rapid Rounds +2.0, Witchmail +1.9, Indomitable +1.9, Titanic Magazine +1.8, Battle Vest +1.8 (win added in points, stats).
 - **Most played current builds:** "Dynamo - Spirit Build [60% WR] [tracklock.gg]" (52.2% wins), "DA BIGGEST WAGH" (52.7% wins), "Venta Last Stomp/Singularity" (54.9% wins) (stats).
+- **Also bought a lot and good:** Enchanter's Emblem 27% (+1.2) (stats).
+- **Bought a lot and bad, so not as a habit:** Improved Spirit 38% (-0.8), Arcane Surge 35% (-0.5), Extra Regen 34% (-1.0), Extra Spirit 28% (-1.0) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

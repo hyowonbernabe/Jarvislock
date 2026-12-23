@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. Telekinesis when the satchel is down. Wraith wins 52.0%, -0.1 vs expected (stats).
 - **Note for Seven:** Good. Pocket dodges Static Charge in the case, so stay spread and keep the ball for the exit. Seven wins 62.0%, +0.2 vs expected (stats).
 
+## If you play this hero
+
+For the player of Pocket. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Pocket, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, Mystic Burst, Cold Front.
+- **Then:** Mystic Expansion, Tankbuster (grows out of Mystic Burst), Majestic Leap. (stats: bought by at least half of all Pocket players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.1.
+- **Guns kill you:** nothing proven on Pocket (test badly: Battle Vest -2.1, Plated Armor -1.9), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Reactive Barrier +0.7, later Indomitable +0.9.
+- **Burns, slows and marks:** Debuff Reducer +1.7, rarely bought.
+- **They heal:** Healbane +0.5, not proven. Your maxed ult blocks all healing.
+- **Not as a habit:** Swift Striker -3.5, Rapid Rounds -2.5, Cultist Sacrifice -2.1. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Mo & Krill** (44.9% wins, -1.0): One burst does not kill them. Burst their friends and keep the suitcase for the moment they come up under you.
+- **Mina** (49.3% wins, -0.7): She blinks out of the Barrage. Cloak in only after the blink, then the combo is enough for 630 health.
+- **Grey Talon** (46.0% wins, -0.6): He pokes from outside your reach. Cloak onto him when his jump was used and look for the trap first. Enchanter's Emblem early.
+
 ## Abilities
 
 Base: 740 health plus 38 per level, 3 stamina, 7.2 m/s walk speed. Gun: 59 damage a second at the start with 11 bullets, full damage to 16 m, weakest from 46 m.
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Flying Cloak, Flying Cloak, Enchanter's Satchel, Enchanter's Satchel, Barrage, Enchanter's Satchel, Affliction, Flying Cloak, Flying Cloak, Barrage (stats).
 - **Best proven items on them:** Improved Spirit +2.5, Extra Spirit +2.4, Enchanter's Emblem +2.1, Cheat Death +2.1, Mystic Vulnerability +2.0, Escalating Exposure +1.6 (win added in points, stats).
 - **Most played current builds:** "Dew" (44.1% wins), "Natan's Pocket Infinite Damage Glitch Edition" (46.5% wins), "cosmetical" (43.2% wins) (stats).
+- **Also bought a lot and good:** Extra Regen 34% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Duration Extender 55% (-0.7), Rapid Rounds 41% (-2.5), Battle Vest 34% (-2.1), Close Quarters 21% (-1.1) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

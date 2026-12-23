@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good, slightly bad for you. Trade at your longest range and never near a wall. Wraith wins 50.5%, -0.7 vs expected (stats).
 - **Note for Seven:** Good, counters you a bit. Clear traps with the ball, then stun him. Seven wins 59.9%, -1.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Venator. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Venator, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, Close Quarters, Battle Vest.
+- **Then:** Swift Striker, Enduring Speed, Fortitude. (stats: bought by at least half of all Venator players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Resilience +1.2.
+- **Guns kill you:** Battle Vest +0.9, later Juggernaut +0.8.
+- **Stuns, sleeps and holds:** nothing proven on Venator (test badly: Unstoppable -1.4), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Dispel Magic +0.7.
+- **They heal:** Crippling Headshot +0.4, if you hit heads, not proven. Your Consecrating Grenade cuts healing by 30% (50% upgraded).
+- **Not as a habit:** Rapid Recharge -0.9, Slowing Bullets -0.8, Weakening Headshot -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rat King** (38.7% wins, -0.9): His armour sends your bullets back for 6 seconds (10 upgraded). Hold fire, trap the banner circle, and blast him into a wall when the armour is gone.
+- **Nurse Harrow** (43.4% wins, -0.9): She heals through your burst. Kill her first, she starts with 695 health and has no real escape.
+- **Paige** (38.4% wins, -0.6): She shields the one you have pinned. Shoot whoever has no shield, or go for her: 650 health.
+
 ## Abilities
 
 Base: 775 health plus 45 per level, 3 stamina, 6.4 m/s walk speed. Gun: 63 damage a second at the start with 33 bullets, full damage to 18 m, weakest from 47 m.
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Gutshot, Gutshot, Consecrating Grenade, Hex-Lined Snap Trap, Gutshot, Ira Domini, Ira Domini, Ira Domini, Ira Domini, Consecrating Grenade (stats).
 - **Best proven items on them:** Silencer +1.5, Spirit Resilience +1.2, Fortitude +1.2, Restorative Shot +1.1, Spellbreaker +1.0, Hollow Point +1.0 (win added in points, stats).
 - **Most played current builds:** "Parzelion's Venator Build" (47.8% wins), "ftFades Chudator (SOLVED VENATOR)" (45.0% wins), "TOP 1 PRIEST NA - SHMUCK" (45.1% wins) (stats).
+- **Also bought a lot and good:** Extended Magazine 46% (+0.6), Siphon Bullets 27% (+0.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Weakening Headshot 35% (-0.8), Slowing Bullets 23% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

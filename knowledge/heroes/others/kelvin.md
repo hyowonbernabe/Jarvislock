@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal, better than expected. Shoot him off the ice road, and never chase along it. Wraith wins 47.9%, +0.5 vs expected (stats).
 - **Note for Seven:** Normal. The dome blocks your Storm Cloud. Wait it out or catch them outside. Seven wins 57.5%, +0.2 vs expected (stats).
 
+## If you play this hero
+
+For the player of Kelvin. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Kelvin, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Charge, Extra Spirit, Enchanter's Emblem.
+- **Then:** Mystic Expansion, Improved Spirit (grows out of Extra Spirit), Healbane. (stats: bought by at least half of all Kelvin players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.0.
+- **Guns kill you:** Battle Vest +1.9. Your beam cuts their fire rate, up to 45% upgraded.
+- **Stuns, sleeps and holds:** Indomitable +0.7, not proven.
+- **Burns, slows and marks:** nothing proven on Kelvin, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** Healbane +1.5.
+- **Not as a habit:** Extra Regen -2.4, Healing Booster -1.2, Transcendent Cooldown -1.2. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Haze** (43.2% wins, -1.4): Your big slow body is what her gun wants. The beam cuts her fire rate by up to 45%: turn it on as soon as she shoots, and close the dome with her outside. Battle Vest early.
+- **Nurse Harrow** (47.3% wins, -0.8): She out-heals a long fight. Healbane, the beam on her instead of her friends, and look away while the bag is open.
+- **Infernus** (49.1% wins, -0.8): Do not lock yourself in the dome with him, everybody in it burns. His ult takes 3.25 seconds to go off: leave on the ice road.
+
 ## Abilities
 
 Base: 830 health plus 63 per level, 3 stamina, 6.5 m/s walk speed. Gun: 71 damage a second at the start with 14 bullets, full damage to 20 m, weakest from 58 m.
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Frost Grenade, Frost Grenade, Arctic Beam, Ice Path, Frost Grenade, Arctic Beam, Frozen Shelter, Ice Path, Ice Path, Frost Grenade (stats).
 - **Best proven items on them:** Torment Pulse +4.1, Enchanter's Emblem +2.0, Rapid Recharge +1.9, Battle Vest +1.9, Healbane +1.5, Mystic Expansion +1.4 (win added in points, stats).
 - **Most played current builds:** "KELVIN BEAM AND DOME [62% WR] [deadlocklabs.gg]" (47.7% wins), "THE CARRY MACHINE - deadlocked.gg" (51.4% wins), "Cirno's Medi-Beam" (49.9% wins) (stats).
+- **Also bought a lot and good:** Sprint Boots 47% (+1.0), Trophy Collector 45% (+0.9), Mystic Burst 39% (+0.6), Enduring Speed 31% (+0.9) (stats).
+- **Bought a lot and bad, so not as a habit:** Healing Booster 42% (-1.2), Extra Regen 30% (-2.4), Spirit Lifesteal 24% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

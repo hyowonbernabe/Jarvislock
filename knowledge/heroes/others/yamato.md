@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Teleport the moment she transforms. That is 5 seconds gone. Wraith wins 48.9%, -0.0 vs expected (stats).
 - **Note for Seven:** Good. She will reach you in the cloud. Ult when her transformation has ended. Seven wins 58.9%, +0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Yamato. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Yamato, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, Melee Lifesteal, Spirit Strike.
+- **Then:** Stalker, Mystic Shot, Spirit Snatch (grows out of Spirit Strike). (stats: bought by at least half of all Yamato players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.5, later Spirit Resilience +1.1.
+- **Guns kill you:** Battle Vest +2.2. Crimson Slash cuts their fire rate by 30%.
+- **Stuns, sleeps and holds:** Indomitable +1.2.
+- **Burns, slows and marks:** Debuff Reducer +0.7, not proven, later Dispel Magic +0.2, not proven.
+- **They heal:** Healbane +0.8.
+- **Not as a habit:** Compress Cooldown -1.5, Superior Cooldown -1.4, Transcendent Cooldown -1.2. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Solomon** (48.3% wins, -0.9): He hops away from the slash. Grapple to him after the hop. In your ult nothing on his board can hold you for 5 seconds.
+- **Mina** (52.5% wins, -0.7): She blinks away from the 1.4 second slash. Make her blink with the grapple first, then charge it. Enchanter's Emblem early.
+- **Viscous** (50.6% wins, -0.6): The cube eats your slash. Wait until it was used (42 seconds), then go.
+
 ## Abilities
 
 Base: 695 health plus 47 per level, 3 stamina, 8.2 m/s walk speed. Gun: 66 damage a second at the start with 12 bullets, full damage to 20 m, weakest from 46 m.
@@ -98,8 +117,9 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Crimson Slash, Flying Slash, Flying Slash, Power Slash, Flying Slash, Power Slash, Shadow Transformation, Power Slash, Power Slash, Crimson Slash (stats).
 - **Best proven items on them:** Battle Vest +2.2, Bullet Resist Shredder +1.6, Enchanter's Emblem +1.5, Hunter's Aura +1.3, Indomitable +1.2, Crushing Fists +1.2 (win added in points, stats).
 - **Most played current builds:** "FREDTHEFINCH YAMATO" (50.3% wins), "ABL (twitch ablkz)" (47.3% wins), "ONE SLASH IS ENOUGH - deadlocked.gg" (45.8% wins) (stats).
+- **Bought a lot and bad, so not as a habit:** Healing Booster 43% (-0.5), Mystic Burst 39% (-1.1), Spirit Shredder 27% (-0.8), Compress Cooldown 26% (-1.5) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

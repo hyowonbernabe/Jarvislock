@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. Fight her next to teammates. Telekinesis works only before she turns to shadow. Wraith wins 46.7%, -0.3 vs expected (stats).
 - **Note for Seven:** Normal. Drop Static Charge on her as soon as she shows, and keep moving until it pops. Seven wins 56.6%, -0.3 vs expected (stats).
 
+## If you play this hero
+
+For the player of Calico. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Calico, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Melee Lifesteal, Spirit Strike, Stalker.
+- **Then:** Close Quarters, Sprint Boots, Cold Front. (stats: bought by at least half of all Calico players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spellbreaker +1.4.
+- **Guns kill you:** Juggernaut +0.6.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.9.
+- **They heal:** Healbane +0.5, not proven.
+- **Not as a habit:** Extra Spirit -2.5, Improved Spirit -2.3, Transcendent Cooldown -2.1. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Deadman Danny** (47.1% wins, -1.2): You cannot reach him in the air and he falls on you. Wait for the landing: a missed dive stuns him for 1.3 seconds.
+- **Silver** (51.2% wins, -0.9): Close up she wins, as a human and as a wolf. Go in after her bola was thrown. When she turns, use your ult or leave, the wolf lasts 15 seconds.
+- **Billy** (49.9% wins, -0.8): The chain stops your dash. Stay out of 12 metres (17 upgraded) while he has it and go for the people behind him. Reactive Barrier pays out when he chains you.
+
 ## Abilities
 
 Base: 695 health plus 39 per level, 3 stamina, 6.8 m/s walk speed. Gun: 82 damage a second at the start with 12 bullets, full damage to 20 m, weakest from 58 m.
@@ -82,7 +101,7 @@ Instantly turn to shadows, becoming untargetable, gaining bonus move speed, and 
 
 - Slightly worse than your usual in lane (-0.7). Static Charge takes 3.5 seconds, and she stays about that long, so cast it at once.
 - Storm Cloud does nothing while she is untouchable. Do not cast it only for her.
-- Spirit Shielding from the lane options, then Spirit Resilience. She has no stun, so Reactive Barrier does nothing. (judgment)
+- Healbane, then Spirit Resilience if a second spirit hero is on their team. She has no stun, so Reactive Barrier does nothing. (judgment)
 
 No item has a proven gain or loss against this hero for Haze, Wraith or Seven (stats). The picks above are judgment from the abilities and from what each item is worth on our three heroes in general.
 
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Leaping Slash, Gloom Bombs, Ava, Ava, Ava, Return to Shadows, Return to Shadows, Return to Shadows, Return to Shadows, Gloom Bombs (stats).
 - **Best proven items on them:** Vampiric Burst +3.8, Glass Cannon +3.3, Lucky Shot +3.0, Split Shot +2.0, Bullet Lifesteal +1.7, Spellbreaker +1.4 (win added in points, stats).
 - **Most played current builds:** "Deathy's Melee Calico" (49.3% wins), "ABL  (TWITCH ABLKZ)" (51.8% wins), "I'm gonna burst" (48.7% wins) (stats).
+- **Also bought a lot and good:** Trophy Collector 37% (+0.6), Melee Charge 36% (+1.0), Fleetfoot 21% (+1.4), Titanic Magazine 21% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Improved Spirit 39% (-2.3), Mystic Vulnerability 33% (-1.1), Extra Spirit 27% (-2.5), Compress Cooldown 26% (-1.9) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

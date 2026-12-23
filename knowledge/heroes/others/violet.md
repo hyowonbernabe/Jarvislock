@@ -8,11 +8,30 @@
 - **Escape:** Flow State brush ride, 20 metres a second. Ink walls block bullets.
 - **Dangerous when:** Early to mid. She wins 53% of games under 25 minutes. Each finished sketch gives permanent stats. (judgment, stats)
 - **Weak to:** Breaking line of sight for half a second kills the sketch. Ink walls break to a heavy melee. (judgment)
-- **Buy against them:** Dispel Magic (clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
+- **Buy against them:** Dispel Magic (takes the sketch off you if pressed before she finishes, clears the slow of her trail, not the silence of her ult), Spirit Resilience (ink splash, sketch and trail are spirit; for Seven only with a second spirit hero on their team), Reactive Barrier (325 barrier when the drawing stuns you, best on Seven), Battle Vest (Living Ink scales with her gun), Indomitable (late, removes the drawing stun) (judgment)
 - **Do not:** stand in her sight for 2.6 seconds. In the ult circle, either stay in and fight or leave after 6 seconds, do not run out silenced.
 - **Note for Haze:** Normal. The ult circle blocks vision, which is good for you: kill her inside it. Haze wins 54.9%, -0.5 vs expected (stats).
 - **Note for Wraith:** Normal. Your bullets are blocked by ink walls, so angle around them. Wraith wins 47.4%, +0.0 vs expected (stats).
 - **Note for Seven:** Normal. Hide behind a corner when she starts drawing. The stun ends your cloud. Seven wins 56.8%, -0.5 vs expected (stats).
+
+## If you play this hero
+
+For the player of Violet. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Violet, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Charge, Extra Spirit, Grit.
+- **Then:** Improved Spirit (grows out of Extra Spirit), Mystic Shot, Spirit Shielding (grows out of Grit). (stats: bought by at least half of all Violet players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.4, later Spirit Resilience +1.3.
+- **Guns kill you:** Weapon Shielding +0.9.
+- **Stuns, sleeps and holds:** Indomitable +0.8.
+- **Burns, slows and marks:** Dispel Magic +1.0.
+- **They heal:** Healbane +1.8, later Spirit Burn +0.6.
+- **Not as a habit:** Cold Front -1.8, Rusted Barrel -1.8, Transcendent Cooldown -1.4. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Pocket** (54.1% wins, -0.6): The suitcase breaks your drawing. Start it right after they come out, the case takes 17 seconds to come back (12 upgraded).
+- **McGinnis** (47.6% wins, -0.5): Turrets shoot you for the 2.6 seconds you have to look. Draw somebody who is away from the nest. Healbane.
+- **Celeste** (50.0% wins, -0.5): Do not break her prism inside 14 metres, it silences you. Wait 4 seconds, then draw.
 
 ## Abilities
 
@@ -60,7 +79,7 @@ Create a circular display of ink that blocks vision and grants allies Spirit. En
 
 ## How to beat them
 
-- Look at where she looks. A step behind a tree stops the sketch (source: ultimatemove.eu, 2026-12-23).
+- Look at where she looks. A step behind a tree stops the sketch (source: ultimatemove.eu, 2026-12-23). In the open, press Dispel Magic before she finishes: it removes the sketch (source: Paz, 2026-12-11, not tested), and once you are stunned you cannot use it.
 - Break ink walls with a heavy melee only when you are healthy, otherwise walk around.
 - In the ring, kill who is inside with you. The one outside cannot help.
 - Keep one stamina bar for the sketch. She wants her ring on the Rift or the Mid-Boss, so look for her before those timers. (source: Paz, 2026-12-11)
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Living Ink, Living Ink, Still Life, Still Life, Flow State, Living Ink, Abstract Landscape, Living Ink, Abstract Landscape, Abstract Landscape (stats).
 - **Best proven items on them:** Torment Pulse +1.9, Healbane +1.8, Diviner's Kevlar +1.7, Enchanter's Emblem +1.4, Spirit Resilience +1.3, Escalating Exposure +1.1 (win added in points, stats).
 - **Most played current builds:** "Eido rank 1 violet" (47.4% wins), "NA #1 ARTIST - SHMUCK" (51.9% wins), "MAX SPIRIT & BURN VIOLET - deadlocked.gg" (50.2% wins) (stats).
+- **Also bought a lot and good:** Mystic Burst 43% (+0.6), Weapon Shielding 24% (+0.9) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 36% (-0.9), Cold Front 26% (-1.8), Rusted Barrel 24% (-1.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

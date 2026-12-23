@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. Step behind cover during his lock-on, or lift him: Telekinesis ends Death Slam. Right after a stomp he stands next to you, shoot him then. Wraith wins 44.5%, +0.2 vs expected (stats).
 - **Note for Seven:** Uphill. He is the main reason your ult gets cancelled. Cast Storm Cloud after Death Slam is used, or from behind a corner. Seven wins 54.3%, +0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Lash. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Lash, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Burst, Quicksilver Reload, Extra Charge.
+- **Then:** Improved Spirit, Extra Stamina, Mystic Expansion. (stats: bought by at least half of all Lash players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.8, later Spirit Resilience +1.0.
+- **Guns kill you:** Battle Vest +0.8. Flog cuts their fire rate by 30% once upgraded.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.9, later Indomitable +1.8.
+- **Burns, slows and marks:** Debuff Reducer +0.8, later Dispel Magic +2.1.
+- **They heal:** Healbane +0.9.
+- **Not as a habit:** Mystic Shot -1.9, Transcendent Cooldown -1.4, Compress Cooldown -1.2. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Apollo** (51.8% wins, -0.9): He can parry your ult and dash at you. Wait until the guard was used, then you have 20 seconds (11 upgraded).
+- **Mina** (56.9% wins, -0.9): She blinks out of the stomp. Stomp right after the blink: she starts with 630 health.
+- **Kelvin** (52.2% wins, -0.8): The dome shuts you out. Slam before it goes up, never after. Dispel Magic takes his slows off.
+
 ## Abilities
 
 Base: 740 health plus 52 per level, 3 stamina, 7.2 m/s walk speed. Gun: 51 damage a second at the start with 29 bullets, full damage to 16 m, weakest from 48 m.
@@ -104,8 +123,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Ground Strike, Ground Strike, Flog, Flog, Grapple, Flog, Death Slam, Ground Strike, Ground Strike, Flog (stats).
 - **Best proven items on them:** Magic Carpet +3.1, Dispel Magic +2.1, Restorative Shot +1.8, Indomitable +1.8, Enchanter's Emblem +1.8, Mystic Reverb +1.2 (win added in points, stats).
 - **Most played current builds:** "AShires' E6 Spirit Slam Lash" (54.7% wins), "Deathy's FULL SPIRIT LASH IS BACK" (51.3% wins), "LASH SKY SLAM [55% WR] [deadlocklabs.gg]" (52.0% wins) (stats).
+- **Also bought a lot and good:** Healbane 43% (+0.9) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 40% (-1.2), Mystic Shot 35% (-1.9) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

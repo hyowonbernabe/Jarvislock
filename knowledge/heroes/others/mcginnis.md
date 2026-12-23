@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. Your range kills turrets safely. Teleport over the wall. Wraith wins 45.2%, -0.3 vs expected (stats).
 - **Note for Seven:** Normal, you counter them. The one you counter most. Lightning Ball and Power Surge wipe turrets, and Storm Cloud clears the nest. Seven wins 56.5%, +1.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of McGinnis. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on McGinnis, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Monster Rounds, Extra Charge, Mystic Expansion.
+- **Then:** Mystic Vulnerability, Mystic Slow, Compress Cooldown. (stats: bought by at least 45% of all McGinnis players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.1.
+- **Guns kill you:** nothing proven on McGinnis (test badly: Battle Vest -3.6, Bullet Resilience -1.2, Juggernaut -1.7), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Reactive Barrier +1.9, later Indomitable +1.4.
+- **Burns, slows and marks:** nothing proven on McGinnis (test badly: Debuff Reducer -1.7), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** Healbane +3.1, later Spirit Burn +3.1.
+- **Not as a habit:** Extended Magazine -4.6, Enduring Speed -1.1, Sprint Boots -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rat King** (43.6% wins, -1.5): One grenade hits a whole nest. Put turrets in two places, and wall him off from his team when the banner comes down.
+- **Seven** (43.5% wins, -1.1): His ball and Power Surge jump from turret to turret. Set them far apart. Reactive Barrier for his stun.
+- **Lady Geist** (47.8% wins, -0.6): She drains back what your turrets do. Healbane is your best answer. Stay more than 6 metres away when she is low, that is when she swaps health.
+
 ## Abilities
 
 Base: 740 health plus 54 per level, 2 stamina, 6.7 m/s walk speed. Gun: 30 damage a second at the start with 66 bullets, full damage to 20 m, weakest from 58 m.
@@ -98,8 +117,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Mini Turret, Mini Turret, Medicinal Specter, Spectral Wall, Mini Turret, Heavy Barrage, Mini Turret, Medicinal Specter, Medicinal Specter, Spectral Wall (stats).
 - **Best proven items on them:** Heroic Aura +3.6, Escalating Exposure +3.1, Spirit Burn +3.1, Arcane Surge +3.1, Healbane +3.1, Mystic Slow +2.5 (win added in points, stats).
 - **Most played current builds:** "MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg]" (51.5% wins), "Rey's Turrets REBORN!!!" (50.8% wins), "Chudginnus" (55.0% wins) (stats).
+- **Also bought a lot and good:** Extra Stamina 43% (+1.1), Extra Spirit 42% (+0.7), Enchanter's Emblem 32% (+2.1) (stats).
+- **Bought a lot and bad, so not as a habit:** Sprint Boots 31% (-0.8), Enduring Speed 28% (-1.1), Extended Magazine 23% (-4.6) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

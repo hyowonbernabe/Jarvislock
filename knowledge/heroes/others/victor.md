@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. Kite. You outrange his aura, only the battery reaches you. Teleport away from the revive, then finish. Wraith wins 43.6%, -0.1 vs expected (stats).
 - **Note for Seven:** Uphill. Your ult outranges his aura. Do not channel it right on top of him, because the revive stun will end it. Seven wins 52.8%, -0.8 vs expected (stats).
 
+## If you play this hero
+
+For the player of Victor. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Victor, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Sprint Boots.
+- **Then:** Spirit Lifesteal, Torment Pulse, Healing Booster. (stats: bought by at least half of all Victor players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spellbreaker +1.2.
+- **Guns kill you:** Juggernaut +0.7.
+- **Stuns, sleeps and holds:** nothing proven on Victor (test badly: Reactive Barrier -1.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Debuff Reducer +0.8.
+- **They heal:** Healbane +1.7, later Spirit Burn +1.5.
+- **Not as a habit:** Radiant Regeneration -1.7, Rapid Recharge -1.4, Extra Regen -1.1. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Kelvin** (52.4% wins, -1.3): He keeps you away with ice, beam and dome. Use Jumpstart right after his grenade, and walk at his friends instead of chasing him along the ice road. Debuff Reducer.
+- **Shiv** (54.9% wins, -1.1): He takes your damage slowly, over time, and finishes you below 18% health (26% upgraded). Do not let your own aura bring you that low. Healbane.
+- **Sinclair** (56.0% wins, -0.9): Their bolts are strongest from far away. Get to 10 metres with Jumpstart, there they do half. Spellbreaker later.
+
 ## Abilities
 
 Base: 760 health plus 36 per level, 3 stamina, 6.3 m/s walk speed. Gun: 63 damage a second at the start with 24 bullets, full damage to 20 m, weakest from 58 m.
@@ -111,8 +130,10 @@ Items with a proven difference in this matchup. "Lift" is win rate points better
 - **Most common first 10 points:** Pain Battery, Pain Battery, Jumpstart, Aura of Suffering, Pain Battery, Shocking Reanimation, Shocking Reanimation, Pain Battery, Aura of Suffering, Aura of Suffering (stats).
 - **Best proven items on them:** Torment Pulse +3.3, Greater Expansion +2.2, Healbane +1.7, Mystic Expansion +1.6, Spirit Burn +1.5, Extra Spirit +1.4 (win added in points, stats).
 - **Most played current builds:** "RawDawger (TTV RawDawgerDL)" (56.3% wins), "VICTOR PAIN AURA TANK [62% WR] [deadlocklabs.gg]" (51.3% wins), "Eido's Victor [Lockbuilds.com]" (55.0% wins) (stats).
+- **Also bought a lot and good:** Sprint Boots 51% (+1.0) (stats).
+- **Bought a lot and bad, so not as a habit:** Extra Regen 46% (-1.1), Extra Charge 44% (-1.1) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

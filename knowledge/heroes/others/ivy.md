@@ -14,6 +14,25 @@
 - **Note for Wraith:** Uphill. Isolate the partner with Telekinesis, she cannot follow quickly. Wraith wins 45.6%, +0.1 vs expected (stats).
 - **Note for Seven:** Uphill. Stone Form will stop Storm Cloud if she reaches you, so cast it from high ground. Seven wins 55.2%, -0.2 vs expected (stats).
 
+## If you play this hero
+
+For the player of Ivy. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Ivy, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extended Magazine, Extra Charge, Mystic Expansion.
+- **Then:** Healbane, Improved Spirit, Greater Expansion (grows out of Mystic Expansion). (stats: bought by at least 35% of all Ivy players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.5, later Spirit Resilience +0.6.
+- **Guns kill you:** Battle Vest +0.3, not proven.
+- **Stuns, sleeps and holds:** nothing proven on Ivy, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Dispel Magic +0.3, not proven.
+- **They heal:** Healbane +1.0, later Spirit Burn +2.4.
+- **Not as a habit:** Capacitor -1.8, Bullet Lifesteal -1.4, Titanic Magazine -1.4. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rem** (53.3% wins, -1.0): The gaze goes through walls and catches you and your partner together. Be 24 metres away when it starts, then land on him: 650 health.
+- **Kelvin** (51.3% wins, -0.6): The dome locks your pair in with him. Land on the people outside and come back when it is over (5 seconds, 6.5 upgraded). Healbane cuts its healing.
+- **Vyper** (52.8% wins, -0.6): Inside 15 metres she out-shoots both of you. Drop in while she reloads, stun her with Stone Form and leave again.
+
 ## Abilities
 
 Base: 715 health plus 44 per level, 4 stamina, 7.2 m/s walk speed. Gun: 63 damage a second at the start with 33 bullets, full damage to 20 m, weakest from 58 m.
@@ -96,8 +115,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Stone Form, Stone Form, Kudzu Connection, Kudzu Connection, Entangling Thorns, Kudzu Connection, Air Drop, Kudzu Connection, Stone Form, Stone Form (stats).
 - **Best proven items on them:** Enchanter's Emblem +2.5, Spirit Burn +2.4, Trophy Collector +2.1, Alchemical Fire +1.6, Arcane Surge +1.5, Mystic Vulnerability +1.4 (win added in points, stats).
 - **Most played current builds:** "Highdocker's Gun Ivy Build" (52.9% wins), "Brazilian Chudzu Dealer 3" (52.7% wins), "IVY THE SUPPORT THAT KILLS - deadlocked.gg" (48.9% wins) (stats).
+- **Also bought a lot and good:** Extra Spirit 33% (+0.8), Mystic Slow 32% (+0.8), Duration Extender 22% (+1.3) (stats).
+- **Bought a lot and bad, so not as a habit:** Monster Rounds 34% (-0.6), Swift Striker 25% (-0.8), Bullet Lifesteal 22% (-1.4), Healing Rite 20% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

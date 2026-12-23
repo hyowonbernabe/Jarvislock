@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. He bounces your target away with the punch, so Telekinesis after it. Wraith wins 49.9%, -0.2 vs expected (stats).
 - **Note for Seven:** Good. The ball cannot be stunned easily, but it cannot reach you behind cover. Ult when it ends. Seven wins 60.5%, +0.6 vs expected (stats).
 
+## If you play this hero
+
+For the player of Viscous. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Viscous, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Burst, Extra Charge, Spirit Strike.
+- **Then:** Mystic Expansion, Spirit Snatch (grows out of Spirit Strike), Greater Expansion (grows out of Mystic Expansion). (stats: bought by at least 45% of all Viscous players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +1.8, later Spirit Resilience +1.7.
+- **Guns kill you:** Bullet Resilience +0.8, not proven.
+- **Stuns, sleeps and holds:** Indomitable +1.0.
+- **Burns, slows and marks:** nothing proven on Viscous, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **They heal:** Healbane +1.3, later Spirit Burn +0.8.
+- **Not as a habit:** Healing Rite -2.6, Rescue Beam -2.0, Mystic Shot -1.6. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rem** (48.9% wins, -0.8): The gaze takes the whole team, one cube does not help. Be 24 metres away when it starts, then roll into him with the ball.
+- **Graves** (39.1% wins, -0.6): Her skulls simply wait until the cube is over. Punch the friend out of the pile instead of cubing them there.
+- **Seven** (39.5% wins, -0.6): His cloud lasts longer than your cube. Punch friends out of it and roll at him with the ball: a stun ends the cloud.
+
 ## Abilities
 
 Base: 740 health plus 47 per level, 3 stamina, 7.2 m/s walk speed. Gun: 51 damage a second at the start with 20 bullets, full damage to 20 m, weakest from 58 m.
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Puddle Punch, Puddle Punch, Splatter, Splatter, The Cube, Splatter, Goo Ball, Puddle Punch, Puddle Punch, The Cube (stats).
 - **Best proven items on them:** Melee Charge +3.5, Melee Lifesteal +2.7, Lifestrike +2.7, Close Quarters +2.5, Crushing Fists +2.5, Point Blank +2.3 (win added in points, stats).
 - **Most played current builds:** "Lomein VISCOUS MadAnn0_0 edit" (45.3% wins), "GOOEY LOUIE THANOS BUILD" (42.5% wins), "Viscous - Spirit Build [51% WR] [tracklock.gg]" (43.5% wins) (stats).
+- **Also bought a lot and good:** Healbane 21% (+1.3) (stats).
+- **Bought a lot and bad, so not as a habit:** Mystic Shot 33% (-1.6), Healing Rite 30% (-2.6), Extra Spirit 26% (-0.9), Sprint Boots 26% (-0.8), Arcane Surge 24% (-0.7), Extra Stamina 21% (-1.3) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

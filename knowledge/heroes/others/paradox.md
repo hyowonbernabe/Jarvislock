@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. Full Auto into a wall is wasted, wait 5 to 9 seconds. Teleport back after a swap. Wraith wins 49.6%, -0.4 vs expected (stats).
 - **Note for Seven:** Good. The swap moves you, so ult after it is used. Seven wins 59.7%, -0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Paradox. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Paradox, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Restorative Shot, High-Velocity Rounds, Long Range.
+- **Then:** Battle Vest, Sharpshooter (grows out of Long Range), Tankbuster. (stats: bought by at least half of all Paradox players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.5, rarely bought.
+- **Guns kill you:** Battle Vest +0.7. Your wall eats bullets for 5.5 seconds.
+- **Stuns, sleeps and holds:** nothing proven on Paradox, take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Burns, slows and marks:** Dispel Magic +0.9.
+- **They heal:** Healbane +0.2, not proven, later Crippling Headshot +0.3, if you hit heads, not proven.
+- **Not as a habit:** Transcendent Cooldown -1.9, Headshot Booster -1.0, Sprint Boots -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Victor** (42.8% wins, -0.9): A swap brings him exactly where he wants to be. Swap his friends, never him, and stay more than 10 metres away.
+- **Vyper** (48.0% wins, -0.9): She is deadliest inside 15 metres, so do not swap her in. Put the wall between you, it eats her bullets for 5.5 seconds. Battle Vest early.
+- **Lady Geist** (43.2% wins, -0.7): Do not swap her in when she is low, she needs 5.5 metres to trade health with you. Finish her from range.
+
 ## Abilities
 
 Base: 695 health plus 48 per level, 3 stamina, 6.7 m/s walk speed. Gun: 53 damage a second at the start with 40 bullets, full damage to 20 m, weakest from 58 m.
@@ -96,8 +115,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Pulse Grenade, Pulse Grenade, Kinetic Carbine, Kinetic Carbine, Time Wall, Kinetic Carbine, Paradoxical Swap, Time Wall, Time Wall, Paradoxical Swap (stats).
 - **Best proven items on them:** Greater Expansion +1.6, Spirit Lifesteal +1.4, Vortex Web +1.3, Arcane Surge +1.3, Extra Spirit +1.2, Mystic Vulnerability +1.2 (win added in points, stats).
 - **Most played current builds:** "Goober Paradox" (48.5% wins), "Paradox - Hybrid Build [55% WR] [tracklock.gg]" (46.5% wins), "ABL TWITCH ABLKZ" (45.9% wins) (stats).
+- **Also bought a lot and good:** Extra Health 32% (+0.6), Duration Extender 21% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Opening Rounds 51% (-0.7), Mystic Shot 33% (-0.7), Headshot Booster 31% (-1.0), Sprint Boots 22% (-0.8) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

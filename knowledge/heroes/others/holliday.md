@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. Your gun empties faster than hers refills. Push when she reloads. Wraith wins 49.7%, -0.0 vs expected (stats).
 - **Note for Seven:** Good. The lasso ends Storm Cloud, so cast it when she has used it or is far off. Seven wins 59.4%, -0.1 vs expected (stats).
 
+## If you play this hero
+
+For the player of Holliday. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Holliday, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Headshot Booster, Extra Charge, Battle Vest.
+- **Then:** Rapid Recharge (grows out of Extra Charge), Extra Stamina, Recharging Rush. (stats: bought by at least 45% of all Holliday players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Resilience +1.6.
+- **Guns kill you:** Battle Vest +1.0.
+- **Stuns, sleeps and holds:** Indomitable +1.0.
+- **Burns, slows and marks:** Dispel Magic +1.2.
+- **They heal:** Healbane +0.8, later Crippling Headshot +0.8, if you hit heads.
+- **Not as a habit:** Superior Cooldown -1.4, Superior Duration -1.0, Boundless Spirit -0.8. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Victor** (43.1% wins, -0.9): Poke only charges his battery. Lasso his friends, take him last and keep the bounce pad for leaving his aura. Healbane or Crippling Headshot for his healing.
+- **Dynamo** (43.5% wins, -0.9): He walks through your barrels to reach the team. Lasso him before he jumps in, and keep the bounce pad to get out of the hole's reach.
+- **McGinnis** (44.9% wins, -0.9): Turrets beat a slow gun. Throw the barrels at the nest, then lasso her out of it: 2 stamina and no way back.
+
 ## Abilities
 
 Base: 740 health plus 45 per level, 2 stamina, 8.2 m/s walk speed. Gun: 42 damage a second at the start with 8 bullets, full damage to 20 m, weakest from 58 m.
@@ -96,8 +115,9 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Powder Keg, Powder Keg, Crackshot, Bounce Pad, Powder Keg, Spirit Lasso, Powder Keg, Bounce Pad, Crackshot, Crackshot (stats).
 - **Best proven items on them:** Vampiric Burst +2.0, Spirit Resilience +1.6, Spellbreaker +1.3, Hollow Point +1.3, Mercurial Magnum +1.3, Armor Piercer +1.3 (win added in points, stats).
 - **Most played current builds:** "Luentii Gun Holliday ( NEW PATCH )" (47.0% wins), "dato's holliday gun build [chudmaxxing]" (47.3% wins), "ABL (TWITCH ABLKZ)" (47.6% wins) (stats).
+- **Also bought a lot and good:** Restorative Shot 36% (+0.5), Bullet Resist Shredder 32% (+0.7) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

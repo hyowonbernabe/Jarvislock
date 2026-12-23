@@ -11,8 +11,27 @@
 - **Buy against them:** Slowing Hex (for Haze, blocks his jetpack, and cuts its push while he flies), Spirit Resilience (missiles, marks and half of the dive are spirit; for Seven only with a second spirit hero on their team), Battle Vest (his gun and fuel are gun damage), Reactive Barrier (325 barrier when his grab stuns you), Indomitable (late, against the grab) (judgment)
 - **Do not:** stand on the line of missiles in the ground. Walk around it, they wait 6 seconds.
 - **Note for Haze:** Uphill. He sits above Bullet Dance range, so kill him right after the dive when he is grounded. Haze wins 52.5%, -0.8 vs expected (stats).
-- **Note for Wraith:** Uphill. Good target: your gun reaches him in the air. Shoot when he hovers. Wraith wins 45.7%, +0.4 vs expected (stats).
+- **Note for Wraith:** Uphill. Your gun reaches him in the air. Shoot when he hovers. Wraith wins 45.7%, +0.4 vs expected (stats).
 - **Note for Seven:** Normal. Storm Cloud covers the sky too. He is the one who has to come to you. Seven wins 55.7%, +0.4 vs expected (stats).
+
+## If you play this hero
+
+For the player of Deadman Danny. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Deadman Danny, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** High-Velocity Rounds, Extra Spirit, Grit.
+- **Then:** Opening Rounds (grows out of High-Velocity Rounds), Mystic Burst, Improved Spirit (grows out of Extra Spirit). (stats: bought by at least half of all Deadman Danny players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +2.7, later Spirit Resilience +1.2.
+- **Guns kill you:** nothing proven on Deadman Danny (test badly: Plated Armor -1.1), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Stuns, sleeps and holds:** Reactive Barrier +0.6, later Indomitable +0.6.
+- **Burns, slows and marks:** Dispel Magic +0.5.
+- **They heal:** Healbane +1.5.
+- **Not as a habit:** Transcendent Cooldown -1.6, Compress Cooldown -1.4, Superior Cooldown -0.7. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Vindicta** (50.8% wins, -1.4): In the open sky she is the better shot. Fly from behind buildings and grab her when she has landed. Spirit Resilience for the snipe.
+- **Mina** (55.4% wins, -1.4): Her blink dodges the dive. Rockets first, dive only after the blink. Enchanter's Emblem in lane.
+- **Kelvin** (50.8% wins, -1.3): Slows cut your jetpack in the air, and the dome shuts you out. Stay away from the beam and grab before the dome or after it. Dispel Magic takes the slow off.
 
 ## Abilities
 
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Strix Salvo, Strix Salvo, Chimera Mk1, Jettison Fuel, Strix Salvo, Chimera Mk1, Close The Deal, Chimera Mk1, Close The Deal, Chimera Mk1 (stats).
 - **Best proven items on them:** Enchanter's Emblem +2.7, Intensifying Magazine +1.7, Healbane +1.5, Spirit Resilience +1.2, Escalating Exposure +1.0, Greater Expansion +0.9 (win added in points, stats).
 - **Most played current builds:** "Incoming! - Yeski Spirit Nuke! (ANNOTATED)" (54.3% wins), "DEADMAN DIVE BOMBER [54% WR] [deadlocklabs.gg]" (51.0% wins), "Divebomb Their A..! [Lockbuilds.com]" (54.0% wins) (stats).
+- **Also bought a lot and good:** Long Range 31% (+0.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 54% (-1.4) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

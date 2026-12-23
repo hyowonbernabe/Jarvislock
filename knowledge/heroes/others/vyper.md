@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. You outrange her: keep 25 metres. Wraith wins 49.0%, +0.1 vs expected (stats).
 - **Note for Seven:** Normal. Put Static Charge on her as she slides in, and wait for the stun. Seven wins 58.0%, -0.7 vs expected (stats).
 
+## If you play this hero
+
+For the player of Vyper. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Vyper, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Close Quarters, Extra Spirit, Rapid Rounds.
+- **Then:** Improved Spirit (grows out of Extra Spirit), Quicksilver Reload, Split Shot. (stats: bought by at least half of all Vyper players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Shielding +1.1, later Spirit Resilience +2.0.
+- **Guns kill you:** Battle Vest +1.2.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.8.
+- **Burns, slows and marks:** Debuff Reducer +0.6, later Dispel Magic +1.4.
+- **They heal:** Crippling Headshot +2.6, if you hit heads. Your upgraded venom cuts healing by 40%.
+- **Not as a habit:** Capacitor -1.6, Extra Regen -1.2, Intensifying Magazine -1.0. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Deadman Danny** (45.0% wins, -1.4): You do half damage at 25 metres and he flies above that. Take cover until he dives, then shoot.
+- **Graves** (39.9% wins, -0.9): She is strongest at your favourite range and skulls get in the way of bullets. Slide around the wall and turn her to stone: she has no escape.
+- **Billy** (47.9% wins, -0.9): The chain ends your slide. Stay out of 12 metres (17 upgraded) while he has it, a corner breaks it. Battle Vest early.
+
 ## Abilities
 
 Base: 740 health plus 37 per level, 4 stamina, 6.9 m/s walk speed. Gun: 94 damage a second at the start with 24 bullets, full damage to 15 m, weakest from 33 m.
@@ -100,8 +119,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Slither, Slither, Lethal Venom, Lethal Venom, Screwjab Dagger, Slither, Petrifying Bola, Slither, Lethal Venom, Lethal Venom (stats).
 - **Best proven items on them:** Crippling Headshot +2.6, Weakening Headshot +2.3, Spirit Resilience +2.0, Silencer +1.5, Dispel Magic +1.4, Spellbreaker +1.3 (win added in points, stats).
 - **Most played current builds:** "Jiggah Scaling Vyper (Rank 1)" (49.2% wins), "im "vyper" brick" (49.1% wins), "Vyper - Hybrid Build [58% WR] [tracklock.gg]" (46.3% wins) (stats).
+- **Also bought a lot and good:** Battle Vest 34% (+1.2), Grit 27% (+0.9), Spirit Shielding 22% (+1.1), Debuff Reducer 20% (+0.6) (stats).
+- **Bought a lot and bad, so not as a habit:** Intensifying Magazine 30% (-1.0), Extra Regen 21% (-1.2) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

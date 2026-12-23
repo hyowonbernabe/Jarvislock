@@ -14,6 +14,25 @@
 - **Note for Wraith:** Good. You have more health and more range damage, so trade guns with her early. Wraith wins 51.9%, -0.2 vs expected (stats).
 - **Note for Seven:** Good. The bats silence you before your ult, so cast it first or wait them out. Seven wins 61.0%, -0.8 vs expected (stats).
 
+## If you play this hero
+
+For the player of Mina. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Mina, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Extra Spirit, Improved Spirit (grows out of Extra Spirit), Quicksilver Reload.
+- **Then:** Mystic Expansion, Extra Stamina, Stamina Mastery (grows out of Extra Stamina). (stats: bought by at least half of all Mina players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Spirit Shielding +0.9, later Spellbreaker +1.4.
+- **Guns kill you:** Weapon Shielding +0.2, not proven.
+- **Stuns, sleeps and holds:** Reactive Barrier +0.5, later Indomitable +1.2.
+- **Burns, slows and marks:** Debuff Reducer +1.0, later Dispel Magic +1.1.
+- **They heal:** nothing proven on Mina (test badly: Toxic Bullets -0.6), take the item for that enemy from [by-problem.md](../../items/by-problem.md).
+- **Not as a habit:** Rapid Rounds -1.3, Transcendent Cooldown -1.2, Swift Striker -0.9. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Rat King** (37.5% wins, -1.1): He is too big for one bite. Stop shooting while his armour is on (6 seconds, 10 upgraded) and bite the people behind him.
+- **Kelvin** (44.3% wins, -1.0): One beam or one dome is enough to kill you. Poke from more than 25 metres and blink before the dome closes.
+- **Victor** (40.9% wins, -0.8): Poke charges his battery and he heals it back. Leave him for last and be 18 metres away when he falls.
+
 ## Abilities
 
 Base: 630 health plus 29 per level, 2 stamina, 6.5 m/s walk speed. Gun: 30 damage a second at the start with 12 bullets, full damage to 20 m, weakest from 46 m.
@@ -66,14 +85,14 @@ Active: Unleash a cloud of bats that seek out targets, each dealing spirit damag
 
 **As Haze** (Good, counters you a bit: 58.9% wins, -1.1 vs expected; same lane 59.0%, -1.0) (stats)
 
-- Slightly worse than your usual (-1.1), yet you still win 59%. She wins the early trades and blinks out of Bullet Dance.
+- Slightly worse than your usual (-1.1), yet you still win 59%. Go at her in lane: 630 health is the lowest start, and free hits from range are what she wants. Later she blinks out of Bullet Dance.
 - Dagger after her blink, never before. While asleep she cannot blink.
 - Build choice: Slowing Hex path. It blocks her blink, and one blocked blink is a dead Mina. (judgment)
 
 **As Wraith** (Good: 51.9% wins, -0.2 vs expected; same lane 51.9%, -0.2) (stats)
 
 - As expected (52%). More health, more range: take the lane fight.
-- Lift her after the first blink. Spirit Shielding in lane, Spirit Resilience after. (judgment)
+- Lift her after the first blink. Enchanter's Emblem in lane, Spirit Resilience after. (judgment)
 
 **As Seven** (Good: 61.0% wins, -0.8 vs expected; same lane 61.0%, -0.9) (stats)
 
@@ -94,8 +113,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Love Bites, Rake, Rake, Sanguine Retreat, Rake, Love Bites, Nox Nostra, Love Bites, Rake, Sanguine Retreat (stats).
 - **Best proven items on them:** Cheat Death +1.6, Spellbreaker +1.4, Improved Spirit +1.2, Indomitable +1.2, Dispel Magic +1.1, Quicksilver Reload +1.1 (win added in points, stats).
 - **Most played current builds:** "cosmetical" (45.6% wins), "MINA BITE AND BURN [55% WR] [deadlocklabs.gg]" (43.7% wins), "Kari's 1 v 11 Spirit Mina build" (44.9% wins) (stats).
+- **Also bought a lot and good:** Grit 39% (+0.5), Reactive Barrier 32% (+0.5) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 47% (-0.7), Swift Striker 38% (-0.9), Rapid Rounds 25% (-1.3) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|

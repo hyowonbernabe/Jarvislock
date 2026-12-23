@@ -14,6 +14,25 @@
 - **Note for Wraith:** Normal. His hook out-ranges Telekinesis by far. Stay behind cover or behind someone tankier, and push him when the hook misses. Wraith wins 48.6%, +0.2 vs expected (stats).
 - **Note for Seven:** Normal. Cast Storm Cloud when the hook is on cooldown, then punish him while he stands in his own beam. Seven wins 58.0%, -0.2 vs expected (stats).
 
+## If you play this hero
+
+For the player of Bebop. The other parts of this page are written for the enemy. Plus and minus are win chance added in points on Bebop, in all games together, not against one enemy (stats). "Not proven" means it can be chance.
+
+- **Start:** Mystic Burst, Spirit Strike, Sprint Boots.
+- **Then:** Trophy Collector (grows out of Sprint Boots), Extra Spirit, Improved Spirit (grows out of Extra Spirit). (stats: bought by at least half of all Bebop players, not proven bad, in order of the average minute)
+- **Spirit damage kills you:** Enchanter's Emblem +0.8, later Spirit Resilience +1.5.
+- **Guns kill you:** Battle Vest +1.3, later Bullet Resilience +1.0.
+- **Stuns, sleeps and holds:** Indomitable +0.7.
+- **Burns, slows and marks:** Dispel Magic +0.4, not proven.
+- **They heal:** Healbane +1.1, later Spirit Burn +0.8.
+- **Not as a habit:** Echo Shard -1.3, Slowing Hex -1.3, Compress Cooldown -1.2. Many buy them and they test badly.
+
+Your three hardest enemies, measured against what both heroes' strength predicts (judgment, from the abilities of both):
+
+- **Viscous** (51.1% wins, -0.6): The cube undoes your hook. Wait until it was used (42 seconds), or hook somebody else first.
+- **Dynamo** (45.2% wins, -0.4): He carries the hooked friend away, and his hole catches you standing in the beam. Hook Dynamo himself before the fight starts.
+- **Ivy** (46.7% wins, -0.4): She flies off with the friend you hooked. Hook her first, or stick the bomb on her before she picks anybody up.
+
 ## Abilities
 
 Base: 830 health plus 55 per level, 3 stamina, 6.45 m/s walk speed. Gun: 62 damage a second at the start with 66 bullets, full damage to 20 m, weakest from 51 m.
@@ -97,8 +116,10 @@ No item has a proven gain or loss against this hero for Haze, Wraith or Seven (s
 - **Most common first 10 points:** Sticky Bomb, Sticky Bomb, Grapple Arm, Exploding Uppercut, Sticky Bomb, Exploding Uppercut, Hyper Beam, Grapple Arm, Grapple Arm, Grapple Arm (stats).
 - **Best proven items on them:** Spirit Resilience +1.5, Mystic Reverb +1.5, Headshot Booster +1.4, Battle Vest +1.3, Healbane +1.1, Bullet Resilience +1.0 (win added in points, stats).
 - **Most played current builds:** "prez54 Bomba" (49.3% wins), "DOUBLE BOMB CARRY BEBOP - deadlocked.gg" (48.0% wins), "Goober Solved Tankbop (Fully Annotated)" (50.6% wins) (stats).
+- **Also bought a lot and good:** Enchanter's Emblem 33% (+0.8) (stats).
+- **Bought a lot and bad, so not as a habit:** Compress Cooldown 29% (-1.2), Slowing Hex 23% (-1.3), Mystic Expansion 20% (-0.5) (stats).
 
-What they buy, in the order you will see it (share of their games, average minute bought, win added; "-" means not proven) (stats):
+What they buy: the 12 most bought items, then the 8 most bought of the rest that cost 3,200 or more, sorted by the average minute (share of their games, average minute, win added; "-" means not proven) (stats):
 
 | Item | Share | Minute | Win added |
 |---|---|---|---|
