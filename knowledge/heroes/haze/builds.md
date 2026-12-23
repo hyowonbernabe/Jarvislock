@@ -9,7 +9,7 @@ The main build is **Renon's Gun Haze** (id 239009), version 308 of 2026-12-09. E
 1. **Start:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health
 2. **Lane slot:** Enchanter's Emblem (spirit lane) or Battle Vest (gun lane), **instead of** Active Reload and Kinetic Dash
 3. **Path:** Bullet Resist Shredder, then Silence Wave, or Slowing Hex, or most often neither
-4. **Core:** Burst Fire, Surge of Power, Fortitude (on the silence path Surge comes last)
+4. **Core:** Burst Fire, Surge of Power, Fortitude (on the silence path Surge comes last). "Core" means these three on every Haze page, Silencer is not part of it
 5. **First big item:** Silencer
 6. **Then a route:** the answer to what kills you, then Mercurial Magnum if your daggers hit, then Ricochet, Tank or Raw Damage
 
@@ -29,7 +29,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 |---|---|---|
 | 1 | Enchanter's Emblem or Battle Vest instead of Active Reload | +2.6 (+3.8) or +1.0 (+1.0) against -1.5 (-2.8). Same price |
 | 2 | Skip Kinetic Dash, buy Bullet Resist Shredder there, on every path | +1.5 (+1.3) against -3.0 (-3.2). The build has the Shredder only on the silence path. For players of this exact build the gap is smaller but still there from minute 10 on, see below |
-| 3 | Silencer in the core, as the first 6,400 item | +1.5 (+1.6) against 0.0~ (-0.4) for Lucky Shot and -0.2~ (-1.2) for Ricochet. The build keeps it in an optional group |
+| 3 | Silencer as a fixed buy right after the core, the first 6,400 item | +1.5 (+1.6) against 0.0~ (-0.4) for Lucky Shot and -0.2~ (-1.2) for Ricochet. The build keeps it in an optional group |
 | 4 | No path at all when nobody asks for it | Silence Wave -0.7 (-1.6), Slowing Hex -0.8 (-1.4). They need a name |
 
 **Tested on this build itself** (our own count, only games played with build 239009, 2026-12-01 to 12-21, deadlock-api.com):
@@ -57,7 +57,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 - First big buys between 20 and 30 minutes: Silencer 66.1%, Lucky Shot 59.2%, Ricochet 58.9%. Part of this gap is that richer players get to Silencer.
 - **After lane, at the same souls:** which of the three 3,200 items you buy first hardly matters (within 0.6 points). As the second one, Burst Fire is 1.0 ahead of Surge of Power and 1.9 ahead of Fortitude, in high rank 2.7 and 6.0. As first 6,400 item Silencer is ahead of Ricochet by 2.9 and Lucky Shot by 1.5, in high rank 4.2 and level. (stats, [best-build.md](best-build.md))
 
-What the author's order does better: Active Reload and Kinetic Dash bring you to 4,800 in orange at about 8 minutes, which is +46% weapon damage much earlier than here. If you win every lane that way and always hit the reload, keep Active Reload and only skip Kinetic Dash. What it misses: with the listed core you never reach 4,800 in green, so you stay at +20% health instead of +38%. One Emblem or Vest fixes that. (judgment from the shop bonus table)
+What the author's order does better: Active Reload and Kinetic Dash bring you to 4,800 in orange at about 8 minutes, which is +46% weapon damage much earlier than here. If you win every lane that way and always hit the reload, keep Active Reload and only skip Kinetic Dash. What it misses: with the author's items you never reach 4,800 in green, so you stay at +20% health instead of +38%. One Emblem or Vest fixes that. (judgment from the shop bonus table)
 
 ## Buy order by souls
 
@@ -117,7 +117,7 @@ The shop pays a bonus for how much you have spent in each colour, and it jumps a
 
 ## Decision 2: silence, hex, or plain?
 
-Decide around 9 minutes, when you have the Shredder. Count points with the "Path" column in [matchups.md](matchups.md): bold 1, light a half, fed counts double. **Silence from 4, hex from 3, else plain.** One enemy who beat you twice in the same way is enough too. Whole teams worked out: [routes.md](routes.md).
+Decide around 9 minutes, when you have the Shredder. Count points with the "Path" column in [matchups.md](matchups.md): bold 1, light a half, fed counts double. **Silence from 4, hex from 3, else plain.** Below 20,000 souls one enemy who beat you twice in the same way is enough too. Whole teams worked out: [routes.md](routes.md).
 
 | | Silence Wave path | Slowing Hex path | Plain path |
 |---|---|---|---|
@@ -219,7 +219,7 @@ Fine, never special. The build puts both straight after Burst Fire. Hollow Point
 | Dispel Magic | 3,200 | +0.6~ (+0.6) | burns, bleeds, marks, sketches and roots: Infernus, Shiv, Violet, Mirage | stuns are the problem: you cannot press it while stunned |
 | Indomitable | 6,400 | +0.6~ (-1.1) | you get caught out alone. Works by itself, no button | you need the ult safe on demand: that is Unstoppable |
 | Spellbreaker | 6,400 | +0.5~ (+0.5) | one hero kills you with one big spirit hit: Lady Geist, Pocket | many small hits: Spirit Resilience |
-| Reactive Barrier | 1,600 | -0.7~ (-0.2) | hook, lasso, swap, lift or hold in lane: Bebop, Holliday, Paradox, Wraith, The Doorman, Mo & Krill. Turns into Indomitable | you will never finish Indomitable |
+| Reactive Barrier | 1,600 | -0.7~ (-0.2) | only as the first quarter of Indomitable, when that is your next big item | any other time, in lane too. At the same souls it is 7.0 points behind Emblem and 4.8 behind Battle Vest in minutes 5 to 10, and 3.2 behind Silence Wave in minutes 10 to 16. It does not stop a pull |
 | Spirit Shielding | 1,600 | -0.8 (+0.6) | only one big burst in lane keeps killing you and you already have Emblem | otherwise, Emblem is far better |
 | Counterspell | 3,200 | -2.1 (-4.9) | one slow, visible cast and you are good at parrying | almost always |
 
@@ -368,6 +368,7 @@ Watch the bonus table: selling the item that keeps a colour at 4,800 costs you 2
 | A fed spirit hero, or spirit damage killed you twice | Spirit Resilience before Silencer, later Spellbreaker. Four or more spirit heroes with nobody fed: right after Silencer | Ricochet or Lucky Shot | 30% spirit resist, 45% when low. One big hit reduced by 65% every 9s |
 | Two gun heroes on you | Battle Vest, later Inhibitor or Juggernaut | Enchanter's Emblem | their fire rate drops 40% on you, or their damage drops 30% |
 | One stun that ruins your ult | Unstoppable | Ricochet | 5.5s of immunity covers the whole ult |
+| One hook, hold or swap starts every death | Silence Wave, even before Burst Fire. From 20,000 souls Silencer, then Indomitable | Reactive Barrier | silence stops the cast or what follows it, a shield does not. See step 3 in [routes.md](routes.md) |
 | Many short stuns, roots and silences | Debuff Reducer, then Indomitable or Unstoppable | Extended or Titanic Magazine | 25% shorter, then the next one is removed |
 | Burns, bleeds, marks and slows | Smoke T3 with Rapid Recharge, or Dispel Magic | Lucky Shot | several cleanses per fight |
 | Big healers | **Inhibitor**, it is in the build. Crippling Headshot is as good if you hit heads, but outside the build. Against Victor never Inhibitor: Crippling Headshot, or Toxic Bullets as the cheap version | Lucky Shot | 40% less healing for each of the three. Before you can afford one: shoot someone else |
@@ -407,7 +408,7 @@ They feel the same (you die to abilities) but the answer is different.
 |---|---|---|
 | How you die | from half health to dead in one combo | locked in place, ult wasted |
 | Path | plain or silence | **silence, not hex**: a stun is an ability, hex does not stop it |
-| In lane | Enchanter's Emblem. Spirit Shielding (-0.8 on Haze) only against one big burst | Reactive Barrier |
+| In lane | Enchanter's Emblem. Spirit Shielding (-0.8 on Haze) only against one big burst | the same Emblem or Vest. Reactive Barrier tests worse than both |
 | Middle | Spirit Resilience | Silence Wave |
 | Big items | Silencer, Mercurial Magnum if your daggers hit, then Ricochet to spread the silence. One huge hit kills you: Spellbreaker right after Silencer | Silencer, then Unstoppable if you want to ult in, Indomitable if you get caught out |
 | Skills | Dagger max, kill the caster first | Smoke T2 and T3 earlier, ult last |
@@ -428,7 +429,7 @@ Win rates are of whole builds, so good players picking a build can lift it. (sta
 | Ricochet carry | deadlocklabs.gg (81,604) | 57.0% | short lane, Active Reload only optional |
 | Aim gun | Dembek (48,414) | 57.0% | Titanic Magazine, Hollow Point, Lucky Shot, Armor Piercer for people who hit heads |
 | Bullet effects | Sniper, "Dance of Death" (163,664) | 56.9% | Silencer, Crippling Headshot, Siphon Bullets, Inhibitor: every bullet carries something |
-| Standard gun | Parzelion (273,778) | 55.5% | Weakening Headshot and Spirit Resilience in the core |
+| Standard gun | Parzelion (273,778) | 55.5% | Weakening Headshot and Spirit Resilience are fixed buys |
 
 There is no popular pure spirit Haze. Sites that list one ("Big Gordo AP") mixed up two builds with the same number.
 

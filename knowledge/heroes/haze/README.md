@@ -32,8 +32,8 @@ The Quick block is for people who play **against** Haze, also its times. You pla
 ## If you play Haze: the 60 second version
 
 - **Main build:** Renon's Gun Haze (id 239009, version 308). Everything in this folder assumes it.
-- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then Burst Fire, Surge of Power, Fortitude, Silencer. Then a route.
-- **Path, at about 9 minutes:** count the names. Silence Wave from four points of casters, Slowing Hex from three points of runners, else neither. Most games are neither. One enemy who beat you twice in the same way is enough too. Surge of Power on Sleep Dagger in all three.
+- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then the core: Burst Fire, Surge of Power, Fortitude. Then Silencer, the first big item. Then a route.
+- **Path, at about 9 minutes:** count the names. Silence Wave from four points of casters, Slowing Hex from three points of runners, else neither. Most games are neither. Below 20,000 souls one enemy who beat you twice in the same way is enough too. Surge of Power on Sleep Dagger in all three.
 - **Before Silencer goes only:** the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, Spirit Resilience against a fed enemy who hits with spirit. In that order.
 - **Route, after Silencer:** the answer to whatever keeps killing you, then Mercurial Magnum when more than half of your daggers hit, then Ricochet if they stand together in most fights, then Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Lucky Shot when ahead. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
 - **Skip from the build:** Active Reload, Kinetic Dash, Echo Shard, Boundless Spirit.
@@ -73,9 +73,9 @@ Base: 695 health (+35 per boon), 8.2m speed, 5.26 bullet damage at 9.52 shots pe
 
 ## Common builds
 
-The main build won 53.0% of 83,043 games, a little under the average Haze (54.6%). Its core is good, its early trio is not. The fix is in [builds.md](builds.md). Others for comparison:
+The main build won 53.0% of 83,043 games, a little under the average Haze (54.6%). Its middle and late items are good, its early trio is not. The fix is in [builds.md](builds.md). Others for comparison:
 
-| Build | Core | Win |
+| Build | Main items | Win |
 |---|---|---|
 | **Renon's Gun Haze (main)** | Swift Striker, then silence or hex, Fortitude, Burst Fire, then Raw Damage, Ricochet or Tank route | 53.0% |
 | Standard gun (most played, Parzelion) | Swift Striker, Battle Vest, Fortitude, Surge of Power, Burst Fire, Bullet Resist Shredder, Silencer, Ricochet | 55.5% |

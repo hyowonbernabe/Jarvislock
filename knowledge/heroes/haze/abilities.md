@@ -141,6 +141,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 
 **In practice**
 - It hits one target per shot and only what it can see. It is not a full circle any more: since 2026-04-10 it is a cone, so turn with the camera.
+- The +7 bullet damage is added after your weapon damage bonus, so items do not make it bigger (source: game files, December 2026).
 - It uses your bullets, so Fixation, Silencer, Lucky Shot, Toxic Bullets and lifesteal all work.
 - Best used on someone who already has stacks. Dagger, shoot to 40 or more, then press it.
 - You can slide and use items during it, for example Unstoppable or Metal Skin on yourself. (source: deadlock.wiki, 2026-12)

@@ -60,20 +60,20 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Apollo | 55.3% | +0.3 | 55.3% | +0.3 | Normal | silence, light | Silencer |
 | Infernus | 55.3% | 0.0 | 55.3% | 0.0 | Normal | plain | Silencer, Spirit Resilience, Dispel Magic if the burn is what kills you |
 | Vyper | 55.3% | -1.5 | 54.9% | -2.0 | Normal, counters you a bit | plain | Battle Vest early, Inhibitor late. Skip Unstoppable |
-| Mo & Krill | 56.0% | 0.0 | 56.0% | +0.1 | Normal | **Silence** | Unstoppable, then the tank route for the huge health |
+| Mo & Krill | 56.0% | 0.0 | 56.0% | +0.1 | Normal | **Silence** | Silencer, Unstoppable, then the tank route for the huge health |
 | Solomon | 56.0% | -0.1 | 55.7% | -0.4 | Normal | silence, light | Silencer, Unstoppable for the queen |
 | Silver | 56.4% | -0.7 | 56.2% | -0.9 | Normal | hex, light | Battle Vest early, Inhibitor late |
-| Bebop | 56.5% | +0.1 | 56.5% | +0.2 | Good | silence, light | Unstoppable, Silencer |
+| Bebop | 56.5% | +0.1 | 56.5% | +0.2 | Good | silence, light | Silencer, then Indomitable. Unstoppable instead if the hook ends your ults |
 | Celeste | 56.5% | +0.6 | 56.2% | +0.3 | Good | **Silence** | Silencer, Spirit Resilience |
 | Yamato | 56.7% | -0.2 | 56.4% | -0.5 | Good | **Silence** | Silencer, Unstoppable |
 | Kelvin | 56.8% | +1.4 | 57.7% | +2.3 | Good, you counter them | plain | Hollow Point, Siphon Bullets, Inhibitor against the dome healing |
 | Grey Talon | 57.1% | +0.4 | 56.9% | +0.2 | Good | **Silence** | Silencer, Spirit Resilience |
-| Holliday | 57.1% | -0.5 | 56.5% | -1.2 | Good | **Silence** | Unstoppable, Silencer |
-| Paradox | 57.3% | -0.6 | 57.1% | -0.9 | Good | silence, light | Reactive Barrier, later Indomitable |
-| Wraith | 57.5% | -0.4 | 57.2% | -0.8 | Good | hex, light | Battle Vest early, Reactive Barrier into Indomitable |
+| Holliday | 57.1% | -0.5 | 56.5% | -1.2 | Good | **Silence** | Silencer, Unstoppable |
+| Paradox | 57.3% | -0.6 | 57.1% | -0.9 | Good | silence, light | Silencer, then Indomitable |
+| Wraith | 57.5% | -0.4 | 57.2% | -0.8 | Good | hex, light | Battle Vest early, Silencer, then Indomitable |
 | Rem | 57.8% | +0.1 | 57.8% | +0.1 | Good | **Silence** | Silencer |
 | Venator | 57.9% | -1.2 | 57.8% | -1.3 | Good, counters you a bit | plain | Battle Vest early, Inhibitor late, Metal Skin only against the ult of a fed one |
-| The Doorman | 58.3% | -0.6 | 58.2% | -0.7 | Good | silence, light | Silencer, Reactive Barrier through Grit |
+| The Doorman | 58.3% | -0.6 | 58.2% | -0.7 | Good | silence, light | Silencer, then Indomitable |
 | Viscous | 58.3% | +0.3 | 58.5% | +0.4 | Good | silence, light | Unstoppable against the ball, Siphon Bullets |
 | Mina | 58.9% | -1.1 | 59.0% | -1.0 | Good, counters you a bit | **Hex** | Silencer, Spirit Resilience |
 | Shiv | 59.2% | +1.5 | 59.5% | +1.8 | Good, you counter them | **Hex** | Inhibitor for the healing, Dispel Magic for the bleed |
@@ -98,7 +98,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 
 ## Every enemy
 
-**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. Siphon Bullets and Ricochet come after Mercurial Magnum if your daggers hit. Spirit Resilience moves before Silencer if this enemy hits with spirit and is fed, or killed you the last two times ([routes.md](routes.md), step 3). **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
+**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. Siphon Bullets and Ricochet come after Mercurial Magnum if your daggers hit. Where Unstoppable is named, Silencer still goes first, unless the same stun ends your ult in every fight. Spirit Resilience moves before Silencer if this enemy hits with spirit and is fed, or killed you the last two times ([routes.md](routes.md), step 3). **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
 
 ### Abrams
 
@@ -145,9 +145,9 @@ Full route picker with worked teams: [routes.md](routes.md).
 
 - **Why:** Hook (30m) into uppercut and a bomb is his whole plan. He is big and slow with 830 health, so you stack him fast.
 - **Do:** Stand behind troopers or cover, not in the open. If hooked, dash after the uppercut, not before. Dispel Magic drops the sticky bomb. Smoke T3 removes the same kind of debuff, so it should too, but we did not find a test.
-- **Path:** Silence Wave path if this is the one hurting you, else plain: silence right after the hook lands stops the uppercut and the bomb.
-- **Later:** Unstoppable, Silencer.
-- **Buy:** Reactive Barrier in lane. Knockdown ends Hyper Beam. Silencer, later Unstoppable against the hook.
+- **Path:** Silence Wave path if this is the one hurting you, else plain: thrown first it stops the hook, right after the hook lands it stops the uppercut and the bomb.
+- **Later:** Silencer, then Indomitable. Unstoppable instead if the hook ends your ults.
+- **Buy:** Nothing extra in lane. The hook starts every death: Silence Wave, from 20,000 souls Silencer and then Indomitable (ready answer in [questions.md](questions.md)). Knockdown ends Hyper Beam.
 - **Ult:** after hook and uppercut.
 - **Fight when:** the hook has missed (23s).
 - **Leave when:** he stands at his own Guardian waiting to hook you in, or the beam is on you with no wall near.
@@ -266,8 +266,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Headshots with Crackshot, barrels that knock you up, and a lasso that drags you away. The lasso and barrels end your ult.
 - **Do:** Keep moving, push the wave fast and take the bridge from her. When lassoed alone, parry at the end.
 - **Path:** Silence Wave path: it stops barrels, bounce pad and lasso. The author names Holliday for it.
-- **Later:** Unstoppable, Silencer.
-- **Buy:** Reactive Barrier for the lasso. Counterspell beats it outright if you can time it. Silencer.
+- **Later:** Silencer, Unstoppable.
+- **Buy:** Silence Wave if the lasso starts every death. Counterspell beats it outright if you can time it. Silencer.
 - **Ult:** after barrels and lasso.
 - **Fight when:** barrels are gone.
 - **Leave when:** she stands above you with barrels and lasso ready.
@@ -384,8 +384,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Huge health, disarm for 2.5s, and Combo holds you for 2.4s. The disarm does not stop Bullet Dance, the hold does.
 - **Do:** Do not waste stacks on him unless he is the last one. If you hear digging while farming alone, leave. Save the dagger for after he surfaces.
 - **Path:** Silence Wave path: it stops Combo and the disarm. The author names this ult.
-- **Later:** Unstoppable, then the tank route for the huge health.
-- **Buy:** Reactive Barrier early. Siphon Bullets late for his health. Unstoppable before you dance.
+- **Later:** Silencer, Unstoppable, then the tank route for the huge health.
+- **Buy:** Silence Wave if Combo starts every death. Siphon Bullets late for his health. Unstoppable before you dance.
 - **Ult:** after Combo, or with Unstoppable. His disarm does not stop it.
 - **Fight when:** Combo has been used (150s).
 - **Leave when:** you are alone in the jungle and hear Burrow.
@@ -423,8 +423,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Carbine stops you for a moment, then the swap (25m) puts you in her team. Her wall freezes your bullets in the air.
 - **Do:** When the clock ticks, go behind cover until it is gone. Never shoot or dance into the wall, walk around it. Farm on the side away from her.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the swap and the wall.
-- **Later:** Reactive Barrier, later Indomitable.
-- **Buy:** Reactive Barrier. Debuff Reducer.
+- **Later:** Silencer, then Indomitable.
+- **Buy:** Silence Wave if the swap starts every death, from 20,000 souls Silencer and then Indomitable.
 - **Ult:** after the carbine and the swap, never into the wall.
 - **Fight when:** Carbine is used (28s).
 - **Leave when:** you hear the clock and stand in the open.
@@ -540,8 +540,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Bells slow and ruin accuracy, the cart drags you, and the ult takes one person out of the fight.
 - **Do:** Stay higher than him. Keep a dash for the cart. Kill him right after he opens doors.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops bells, cart and doors.
-- **Later:** Silencer, Reactive Barrier through Grit.
-- **Buy:** Reactive Barrier, through a cheap Grit in lane. Silencer, so he cannot place a door out.
+- **Later:** Silencer, then Indomitable.
+- **Buy:** Silencer, so he cannot place a door out. Then Indomitable, with it he cannot take you at all.
 - **Ult:** after the cart and the hotel ult.
 - **Fight when:** the cart is used (30s).
 - **Leave when:** you are alone within 7m of him near his team.
@@ -646,8 +646,8 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Telekinesis (10m, 16m maxed) lifts you out of Bullet Dance, and she can teleport on you. Her gun is slower to start.
 - **Do:** Fight early, she is weak in lane. Do not ult inside 16m of her unless the lift is used. Dagger after Project Mind.
 - **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the teleport. Silence stops the lift too, if you are quick.
-- **Later:** Battle Vest early, Reactive Barrier into Indomitable.
-- **Buy:** Battle Vest. Reactive Barrier. Slowing Hex stops her teleport.
+- **Later:** Battle Vest early, Silencer, then Indomitable.
+- **Buy:** Battle Vest in lane. Slowing Hex stops her teleport. Indomitable after Silencer if the lift keeps catching you.
 - **Ult:** after the lift.
 - **Fight when:** the lift is used (150s).
 - **Leave when:** she is fed, near you, and her ult is up.

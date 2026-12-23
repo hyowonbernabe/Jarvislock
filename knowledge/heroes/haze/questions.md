@@ -1,6 +1,6 @@
 # Haze: questions and spoken answers
 
-76 questions a Haze player really asks mid match, with an answer that can be read out as it is.
+78 questions a Haze player really asks mid match, with an answer that can be read out as it is.
 
 - The quoted line is the whole answer. It follows the coaching rules: items first and in order, then a short why. No percentages, no lists.
 - They assume the main build and an average game. **The answer fits the player's souls, items and slots? Say it, no other page needed.** Skip items the player owns. Only if it does not fit, open the swap table in [builds.md](builds.md).
@@ -193,11 +193,26 @@ From: builds.md, swap table
 From: matchups.md, Vindicta
 
 **They always group as five.**
-> Silencer, Mercurial Magnum, Ricochet. The bounces carry the silence to the people next to your target. If you miss most daggers, skip Magnum and go straight to Ricochet.
+> Silencer, Mercurial Magnum, Ricochet. The bounces carry the silence to the people next to your target. If you miss most daggers, skip Magnum and go straight to Ricochet. If one of them keeps healing, Inhibitor goes second.
 
 From: builds.md, Ricochet route
 
-**Someone keeps cursing or hooking me out of the ult.**
+**They group as five and one of them keeps healing.**
+> Silencer, Inhibitor, Mercurial Magnum. Inhibitor goes second, because a target that heals back never dies. Ricochet comes after Magnum. If the healer is Victor, take Crippling Headshot instead of Inhibitor, that's outside your build.
+
+From: routes.md, step 4, row 2 before rows 3 and 4
+
+**Bebop hooks me every time.**
+> Silence Wave, Burst Fire, Fortitude. Throw the wave when you see him, or right after the hook lands, then there is no uppercut and no bomb. Stand behind a trooper, the hook grabs the first body it touches. Fortitude is the upgrade of your Extra Health.
+
+That is the answer from 6,400 to 20,000 souls. The other two:
+
+- **Still in lane:** "Extra Health, Enchanter's Emblem, Bullet Resist Shredder. Nothing you can afford yet stops a hook, so stand behind a trooper. If he gets you, dash after the uppercut, not before."
+- **From 20,000 souls:** "Silencer, Indomitable, Mercurial Magnum. Shoot him and your bullets silence him, and Indomitable breaks the hold by itself. If the hook mostly ends your ult, take Unstoppable instead of Indomitable."
+
+From: routes.md, step 3
+
+**A curse or a hook keeps ending my ult.**
 > Unstoppable, Silencer, Spirit Resilience. Turn Unstoppable on first, it lasts longer than your whole ult. If it only happens now and then, Silencer goes first.
 
 From: abilities.md, Bullet Dance

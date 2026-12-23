@@ -6,7 +6,7 @@ For when the whole enemy team is known. One enemy only: [matchups.md](matchups.m
 
 1. **The opening never changes:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, one lane item, Bullet Resist Shredder.
 2. **At about 9 minutes, pick a path.** Count names (step 2). Most games end up on the **plain path**, and that is fine: about 8 of 10 enemy teams by names alone, about 6 of 10 once one enemy is fed (worked out from random teams, weighted by pick rate).
-3. **Burst Fire, Surge of Power and Fortitude**, then **Silencer**. Only three things go before it: the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, and Spirit Resilience against a fed enemy who hits with spirit (step 3).
+3. **The core: Burst Fire, Surge of Power and Fortitude**, then **Silencer**, the first big item. "Core" always means these three. Only three things go before Silencer: the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, and Spirit Resilience against a fed enemy who hits with spirit (step 3).
 4. **After Silencer, go down the list in step 4** and take the first "yes".
 5. **Look again** at 20 minutes, at 30 minutes, and after two deaths to the same thing.
 
@@ -18,7 +18,7 @@ For when the whole enemy team is known. One enemy only: [matchups.md](matchups.m
 |---|---|
 | at least one hurts you with spirit, or you do not know yet | Enchanter's Emblem |
 | both hurt you mostly with their guns, for example Venator and Wraith | Battle Vest |
-| a hook, lasso, swap or hold starts every death | Reactive Barrier, but it scores under average on Haze, so only then |
+| a hook, lasso, swap or hold starts every death | still one of the two above. Not Reactive Barrier: in minutes 5 to 10, at the same souls, it is 7.0 points behind Emblem and 4.8 behind Battle Vest, and it does not stop a pull (stats). Against a hook stand behind a trooper |
 
 ## Step 2: the path
 
@@ -31,7 +31,7 @@ A **bold** name in the Path column of matchups.md is one point, a light one half
 | both reached | the tool for the enemy who is winning the game. Still equal: silence | as above |
 | neither | **plain** | Burst Fire, Surge of Power, Fortitude |
 
-**One name can be enough:** the same enemy killed you twice with the same cast (silence) or got away or jumped you every time (hex). Then buy that tool, whatever the count says.
+**One name can be enough:** the same enemy killed you twice with the same cast (silence) or got away or jumped you every time (hex). Then buy that tool, whatever the count says. This counts while you own neither tool and have less than 20,000 souls. After that Silencer is the better buy: at the same souls, minute 16 to 24, it is 5.7 points ahead of Silence Wave (stats).
 
 **Go plain anyway when**
 - a teammate already owns that tool,
@@ -46,11 +46,13 @@ Several "this goes first" rules can be true in one match. Ask from the top, the 
 
 | # | Question | Buy first | When |
 |---|---|---|---|
-| 1 | Did the same thing kill you the last two times? | its answer. Spirit damage: Spirit Resilience. Guns: Battle Vest before 20 minutes, Inhibitor after. One cast: Silence Wave. Someone who jumps you: Slowing Hex. Caught while alone: Reactive Barrier | now, even before Burst Fire |
+| 1 | Did the same thing kill you the last two times? | its answer. Spirit damage: Spirit Resilience. Guns: Battle Vest before 20 minutes, Inhibitor after. One cast that starts it (hook, hold, swap): Silence Wave, from 20,000 souls Silencer and then Indomitable. Someone who jumps you: Slowing Hex, from 20,000 souls Silencer | now, even before Burst Fire |
 | 2 | Does the same stun end your ult in every fight? | Unstoppable | after the core, before Silencer |
 | 3 | Is an enemy who hits with spirit far ahead? | Spirit Resilience | after the core, before Silencer |
 | 4 | None of these | **Silencer** | after the core |
 
+- **Two answers fit the same enemy?** Answer what **starts** the death, not what finishes it. Bebop: the hook starts it, so Silence Wave. If his bombs or his beam kill you without a hook, Spirit Resilience. The cast is the damage itself, like Seven's cloud: Spirit Resilience too. At the same souls, minute 10 to 16, the two items are level (0.2, noise 1.0), so go by the cause. (stats, judgment)
+- **"Bebop hooks me every time"**, the one rule for it. In lane: nothing extra, stand behind a trooper. From 6,400 to 20,000 souls: Silence Wave, even before Burst Fire. From 20,000, or as soon as you can pay 6,400 at once: Silencer, then Indomitable, or Unstoppable if the hook ends your ults. You already own Slowing Hex: no second tool, save for Silencer. The same items go for Holliday's lasso, Paradox's swap and Mo & Krill's Combo, only the trooper does not help there. What to say: [questions.md](questions.md). (stats, judgment)
 - **Four or more spirit heroes, but nobody is fed and they are not what kills you:** Silencer first, Spirit Resilience right after it. That is about 4 of 10 enemy teams, so it cannot be an exception. Silencer also gives 12% spirit resist and makes the people you hit deal 25% less spirit damage.
 - **Much healing:** Silencer first, Inhibitor right after it. Bought in the same minutes at the same souls, Silencer does 4 to 5 points better (stats).
 - **A team of guns:** Silencer does just as well there (stats).
@@ -90,8 +92,8 @@ After Silencer, ask from the top. The first "yes" is your next big item. For the
 
 | What changed | Do this |
 |---|---|
-| someone is 20% richer than normal for the minute, and kills with it | count again with that enemy double. If the result is the other tool, do not buy it: go on to Silencer and the answer in step 4 |
-| you died twice in a row to the same thing | its answer is your next item, whatever the route says |
+| someone is 20% richer than normal for the minute, and kills with it | count again with that enemy double. You own neither tool and have less than 20,000 souls: buy the one the count says. You own one already, or you are past that: no other tool, go on to Silencer and the answer in step 4 |
+| you died twice in a row to the same thing | its answer is your next item, whatever the route says (step 3, row 1) |
 | the enemy you bought hex or silence for fell behind | sell the tool for the next big item |
 | they start moving as five, usually from 25 minutes | Ricochet is your next big item, once you own Silencer and Mercurial Magnum (skip Magnum if you miss most daggers) |
 | they split up to push lanes | Ricochet moves down |
@@ -259,7 +261,7 @@ Each one is a full enemy team. **"If your daggers hit"** means more than half of
 
 - **Signs:** all six can end Bullet Dance.
 - **Count:** silence 4.5, hex 0.5. Spirit heroes: 3. **Path: silence.**
-- **Lane item:** Enchanter's Emblem. Reactive Barrier instead if Bebop's hook or Holliday's lasso starts every death.
+- **Lane item:** Enchanter's Emblem. No item against the hook yet, stand behind troopers.
 - **Next three:** Silence Wave, Burst Fire, Fortitude.
 - **Route: Utility.** Big items: Silencer, Unstoppable, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** you get caught alone more often than you get stopped: Indomitable instead of Unstoppable. If the ult is stopped in every fight, Unstoppable even before Silencer.
@@ -427,7 +429,7 @@ Each one is a full enemy team. **"If your daggers hit"** means more than half of
 
 - **Signs:** five of the biggest health bars in the game, and every fight is long.
 - **Count:** silence 3.5, hex 0.5. Spirit heroes: 3. **Path: plain, half a point short of silence.**
-- **Lane item:** Enchanter's Emblem. Reactive Barrier if Bebop or Mo & Krill catches you in lane.
+- **Lane item:** Enchanter's Emblem. No item against the hook yet, stand behind troopers.
 - **Next three:** Burst Fire, Surge of Power, Fortitude.
 - **Route: Tank.** Big items: Silencer, Spirit Resilience, Mercurial Magnum if your daggers hit, then Siphon Bullets.
 - **Swap:** one of the three casters gets far ahead: Silence Wave instead of Surge of Power. Combo or the black hole ends your ult in every fight: Unstoppable instead of Spirit Resilience.
