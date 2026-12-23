@@ -238,7 +238,7 @@ Two good early buys are not on the build page: Grit instead of Extra Regen, and 
 | Item | Price | Does | Value | Take it over the others when | Sell for it |
 |---|---|---|---|---|---|
 | Extra Regen | 800 | 2.5 health per second | -1.0 | never first choice. Grit does the job better | nothing. Sell first |
-| Monster Rounds | 800 | +25% damage to non-players | +0.7 | always, first buy | nothing. Sell it for Spirit Shredder, around 25 minutes |
+| Monster Rounds | 800 | +25% damage to non-players | +0.7 | always, first buy | nothing. Sell it only when all slots are full, usually after 30 minutes |
 | Rapid Rounds | 800 | 9% fire rate | +0.3~ | always | nothing. Turns into Swift Striker |
 | Quicksilver Reload | 1,600 | chosen ability reloads your gun | -0.4 | always, on Card Trick, before 10 minutes | nothing. Turns into Mercurial Magnum |
 | Extra Health | 800 | 210 health | +0.0~ | you plan Fortitude | nothing |

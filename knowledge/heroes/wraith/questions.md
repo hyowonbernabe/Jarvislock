@@ -19,12 +19,12 @@ From: builds.md, core build
 From: builds.md, the build's items
 
 **I have Quicksilver, what next?**
-> Grit, Rapid Rounds, Extra Health. All cheap, and all three turn into something better later. After that, Bullet Resist Shredder and then Tesla Bullets.
+> Grit, Rapid Rounds, Extra Health. All cheap, and all three turn into something better later. After that, Bullet Resist Shredder and then Fortitude.
 
 From: builds.md, core build
 
 **It's ten minutes, what do I buy?**
-> Tesla Bullets, Swift Striker, Fortitude. Swift Striker upgrades your Rapid Rounds and Fortitude upgrades your Extra Health. If you already have Tesla, start with Swift Striker.
+> Fortitude, Spirit Shielding, Surge of Power. The first two are upgrades of Extra Health and Grit, and they keep you alive when you walk between camps. Shielding isn't on your build page. Tesla Bullets comes right after.
 
 From: builds.md, core build
 
@@ -39,7 +39,7 @@ From: builds.md, green slot
 From: builds.md, order questions
 
 **I finished Surge of Power, what now?**
-> Cheat Death, Spirit Shredder, Spirit Rend. Cheat Death is by far your best first big item, so save for it. Rend is the upgrade of Shredder. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
+> Tesla Bullets, Swift Striker, Cheat Death. Swift Striker upgrades your Rapid Rounds, and Cheat Death is by far your best first big item, so save for it. If you own the first two already, go straight for Cheat Death. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
 
 From: builds.md, next three items
 
@@ -54,7 +54,7 @@ From: builds.md, next three items
 From: builds.md, value tables
 
 **When do I buy Cheat Death?**
-> First big item, right after Surge of Power. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
+> First big item, as soon as you own Fortitude, Surge of Power, Tesla Bullets and Swift Striker. It has the best results of all your late items, so do not leave it for the end. Skip it only against Victor.
 
 From: builds.md, the fairer test
 
@@ -89,14 +89,14 @@ From: builds.md, imbue table
 From: builds.md, when you are ahead
 
 **I'm really behind, what do I buy?**
-> Tesla Bullets, Fortitude, Spirit Shredder. Tesla is how you farm your way back, and Fortitude upgrades your Extra Health. In the first ten minutes, buy Enchanter's Emblem against spirit or Battle Vest against guns before all of that.
+> Fortitude, Tesla Bullets, Surge of Power. Fortitude upgrades your Extra Health and stops the dying, then Tesla is how you farm your way back. In the first ten minutes, buy Enchanter's Emblem against spirit or Battle Vest against guns before all of that.
 
 From: builds.md, when you are behind
 
 ## Buying: against something
 
 **Two spirit heroes in lane, I keep dying.**
-> Enchanter's Emblem, Tesla Bullets, Extra Health. Emblem takes the edge off their spirit damage, then you farm your way back. If you already own Grit, upgrade it to Spirit Shielding instead of buying Emblem.
+> Enchanter's Emblem, Extra Health, Fortitude. Emblem takes the edge off their spirit damage, and Extra Health turns into Fortitude. If you already own Grit, upgrade it to Spirit Shielding instead of buying Emblem.
 
 From: builds.md, swap table
 
@@ -131,7 +131,7 @@ From: builds.md, swap table
 From: builds.md, optional groups. The Indomitable row there says when it goes before Cheat Death
 
 **They heal too much.**
-> Toxic Bullets, Spirit Rend, Crippling Headshot. Your gun fires fast, so Toxic builds up quickly. Rend upgrades your Spirit Shredder. Take the headshot item only if you hit heads.
+> Toxic Bullets, Spirit Rend, Crippling Headshot. Full Auto fills Toxic quickly. Rend upgrades your Spirit Shredder. Take the headshot item only if you hit heads.
 
 From: builds.md, swap table
 
@@ -141,7 +141,7 @@ From: builds.md, swap table
 From: matchups.md, Victor
 
 **Abrams jumps me every time.**
-> Reactive Barrier, Toxic Bullets, Cheat Death. The Barrier is a cheap upgrade if you have Grit. In lane, buy Tesla Bullets right after it, Toxic is only good after ten minutes. Stay off walls, and throw him away with your ult when he starts on you.
+> Reactive Barrier, Toxic Bullets, Cheat Death. The Barrier is a cheap upgrade if you have Grit. In lane, buy Fortitude right after it, Toxic is only good after ten minutes. Stay off walls, and throw him away with your ult when he starts on you.
 
 From: matchups.md, Abrams
 
@@ -349,6 +349,6 @@ From: matchups.md, big picture
 From: synergies.md
 
 **Is my build bad?**
-> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, make Cheat Death your first big item, and skip Capacitor.
+> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, buy Fortitude and Surge of Power before Tesla Bullets, make Cheat Death your first big item, and skip Capacitor.
 
 From: builds.md, how good is this build

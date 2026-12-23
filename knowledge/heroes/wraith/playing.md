@@ -99,11 +99,11 @@ High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first tw
 - Keep Hearts for when you are hurt. A Heart on your way out is worth more than a bit of damage.
 - Heavy melee gives the most card charge per hit. Use it on troopers you are finishing anyway.
 - Leave to base once rather than die once.
-- Losing lane: Enchanter's Emblem against spirit or Battle Vest against guns, then Tesla Bullets. Farm under the Guardian. See [builds.md](builds.md#when-you-are-behind).
+- Losing lane: Enchanter's Emblem against spirit or Battle Vest against guns, then Fortitude. Farm under the Guardian. See [builds.md](builds.md#when-you-are-behind).
 
 **Lanes to respect:** Paige, Rat King, Graves, Seven, Haze by plain win rate. Billy and Calico are a little worse than they look. Kelvin, Warden, Shiv and Graves go better than people think. See [matchups.md](matchups.md).
 
-**First power spike:** Tesla Bullets with Swift Striker, about 9,000 souls. Waves and camps die much faster and cards fill quicker.
+**First power spike:** Surge of Power, about 12,800 souls: every card hits harder and speeds up the gun. **The real one:** Tesla Bullets with Swift Striker on top, about 16,800 souls. Waves and camps die much faster and cards fill quicker. Until then Fortitude is what lets you farm without dying.
 
 ## Mid game (10 to 25 minutes)
 
@@ -127,7 +127,7 @@ This is where Wraith games are lost.
 |---|---|---|
 | Small camps | 2:00 | only when the wave is already pushed |
 | Medium camps | 5:00 | after Monster Rounds. One on each trip between waves |
-| Large camps, Sinner's Sacrifice | 8:00 | with Tesla Bullets, or with a friend near |
+| Large camps, Sinner's Sacrifice | 8:00 | with a friend near. Alone once you own Tesla Bullets |
 | Soul Urn | 10:00, then every 5:00 | you can shoot and throw cards while carrying. Any melee or stun makes you drop it, so go only with a pushed lane and one friend. Do not plan on Project Mind: whether it drops the urn is not known |
 | Unstable Rift | about 11:00 to 12:00 | go every time. It pays the whole team, and it is a fight at a place you know, so arrive early with a full hand and stand off to the side |
 | Mid Boss | after a won fight | Full Auto it, one teammate watches the door |
@@ -198,8 +198,8 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 | Your souls | Damage, normal aim | Damage, good aim | Soft hero dies below | Middle hero dies below | Tank dies below |
 |---|---|---|---|---|---|
 | 4,000, ult just unlocked | 870 | 970 | 65 to 75% health | 60 to 65% | 50 to 55% |
-| 10,400, Tesla and Swift Striker | 1,220 | 1,440 | 75 to 90% | 60 to 70% | 50 to 60% |
-| 16,800, Surge of Power | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
+| 12,800, Fortitude and Surge of Power | 1,330 | 1,480 | 70 to 80% | 55 to 65% | 45 to 50% |
+| 16,800, Tesla Bullets and Swift Striker | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
 | 23,200, Cheat Death | 1,620 | 1,890 | 65 to 75% | 50 to 60% | 40 to 45% |
 | 26,400, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
 | 32,800, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
@@ -212,7 +212,7 @@ Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
 - **Between 23,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.
 - **A soft hero at full health** needs about 4 seconds of shooting with good aim, not 2. That works when nobody comes to help. With normal aim, poke first or bring one friend.
-- **Best moments:** right after Tesla Bullets with Swift Striker, and right after Surge of Power. Late, Boundless Spirit is the next one.
+- **Best moments:** right after Surge of Power, and right after Tesla Bullets with Swift Striker. Late, Boundless Spirit is the next one.
 - **Seven:** headshots add little on him, but the table still fits. It drops by 1 to 2% (worked out). Aim for the body.
 - **Take off about 300** for a Reactive Barrier, and expect no kill through Indomitable, Unstoppable or a ready Spellbreaker. Look at their items before you jump someone.
 - About half of the damage is your cards. **With two cards in hand, do not go.**
@@ -272,7 +272,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 ### If your aim is good
 
-- **Lane:** Headshot Booster instead of Grit, unless you are being dived. Do not grow it into Headhunter, Tesla Bullets comes first.
+- **Lane:** Headshot Booster instead of Grit, unless you are being dived. Do not grow it into Headhunter, Fortitude and Tesla Bullets do more.
 - **Spirit Rend before Burst Fire.** Each headshot takes more spirit resist away, for your cards too.
 - **Weakening Headshot, later Crippling Headshot,** once you own Cheat Death. Details in [builds.md](builds.md#if-your-aim-is-good).
 - **Ricochet: still no.** Aim does not make bullets bounce better. It needs people standing close together.
@@ -295,7 +295,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 **Behind**
 - Safe waves and your own jungle first. You out farm people if you stop dying.
-- Tesla Bullets first if you do not have it, then Fortitude, Spirit Shredder, Dispel Magic. No saving for Ricochet.
+- Fortitude first if you do not have it, then Tesla Bullets, Surge of Power or Dispel Magic. No saving for a big item before that.
 - Trade: when they push five, take the opposite Walker and teleport out.
 - You still have a real chance as long as you stop giving up Walkers.
 

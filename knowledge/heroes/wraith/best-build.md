@@ -11,7 +11,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Mid-late, to about 32,000 souls, about minute 30:** Spirit Shredder, Spirit Rend, Spellslinger.
 - **Late, after that:** Boundless Spirit, then Mercurial Magnum out of the Quicksilver. **One enemy ult decides every fight?** Silencer first.
 - **Points:** Card Trick, Card Trick, Full Auto, Project Mind, Card Trick, Full Auto, Telekinesis, then Full Auto to the end, then Card Trick to the end.
-- **Weak:** the whole first 15 minutes. Wraith has the worst win rate of all heroes in games under 25 minutes. **First spike:** all three colours done, about 16,800 souls. **Second:** Cheat Death. **Peak:** from about 38,000 souls, minute 34, and it does not fade.
+- **Weak:** the whole first 15 minutes. Wraith loses most of the games that are over by minute 25. **First spike:** all three colours done, about 16,800 souls. **Second:** Cheat Death. **Peak:** from about 38,000 souls, minute 34, and it does not fade.
 - **Start farming:** from minute 8, wave, camp, wave. **Start picking people off:** at minute 13 with a full hand. **Start grouping:** with Cheat Death, minute 24.
 - **21,000 souls:** that is close to the end of mid game, not its start. Mid game starts at about 6,400.
 - **Do not buy:** Extra Regen, Capacitor. No Ricochet unless they stand together. Not Mercurial Magnum first.
@@ -26,15 +26,15 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 | Stage | Souls | Minute | You own at the end | Slots | Goal | Move on when |
 |---|---|---|---|---|---|---|
 | Early | 0 to 6,400 | 0 to 10 | Quicksilver Reload, Bullet Resist Shredder, Grit, Extra Health, Rapid Rounds, Monster Rounds | 6 of 9 | normal souls and at most one death | the next 2,400 souls are for Fortitude and the wave is pushed without you |
-| Mid | 6,400 to 23,200 | 10 to 24 | Fortitude, Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker, Cheat Death on top | 9 of 9 | out-farm everyone and still be in the fights close by | Cheat Death is in. Orange, green and purple are all at 4,800 or more |
-| Mid-late | 23,200 to 32,400 | 24 to 30 | Spirit Rend and Spellslinger on top, Monster Rounds sold | 10 of about 11 | play every fight with the team, lift the person who matters | two big items are in and you can fight at the front corner without dying first |
-| Late | 32,400 and up | 30 to the end | Boundless Spirit and Mercurial Magnum on top | 9, plus 1 for every enemy Walker your team destroyed, up to 12 | one lift, one kill, then the base | the game is over. Half of all games end before 36:30 |
+| Mid | 6,400 to 23,200 | 10 to 24 | Fortitude, Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker, Cheat Death on top | 9 of about 10 | out-farm everyone and still be in the fights close by | Cheat Death is in. Orange, green and purple are all at 4,800 or more |
+| Mid-late | 23,200 to 32,800 | 24 to 30 | Spirit Rend and Spellslinger on top | 11 of about 11 | play every fight with the team, lift the person who matters | two big items are in and you can fight at the front corner without dying first |
+| Late | 32,800 and up | 30 to the end | Boundless Spirit and Mercurial Magnum on top, Monster Rounds sold | 9, plus 1 for every enemy Walker your team destroyed, up to 12 | one lift, one kill, then the base | the game is over. Half of all games end before 36:30 |
 
 **Where these limits come from**
 
 - **6,400:** the price of the cheap items. Before it players hardly buy anything for 3,200 or more. A normal Wraith has 5,850 souls at minute 9 and 8,750 at minute 12.
 - **23,200:** the price of the core plus the first 6,400 item. Only a quarter of all 6,400 buys happen before 21,000 souls, half before 28,000.
-- **32,400:** two big items and the last upgrade for 3,200. From here you only replace or upgrade.
+- **32,800:** two big items and the last upgrade for 3,200. From here there is one more item, then only upgrades and swaps.
 - **About 21,000 souls as the start of mid game:** that counts up the price of a whole item group. By then a normal game is at minute 22. For playing decisions use 6,400 as the end of early and 23,200 as the end of mid.
 
 (stats: 2026-12-01 to 12-21, all normal games with a Wraith)
@@ -50,7 +50,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Why now:** It pays back only if it is early. After 10 minutes it is one of the worst buys.
 - **Skip when:** A partner clears the wave for you and you are fighting all the time. Then Headshot Booster or Grit first.
 - **Instead:** Headshot Booster if you hit heads: 1.7 points better than Extra Health in the first 10 minutes, 4.7 in high rank. Both together is also fine.
-- **Sell it:** First of all items, at step 13.
+- **Sell it:** First of all items, but only when your slots are full. That is at step 13 if no enemy Walker is down, at step 16 in a normal game.
 
 #### 2. Quicksilver Reload
 - **Facts:** 1,600 souls, total 2,400 at about minute 4, purple, 2 slots used. Purple now 1,600: +11 spirit power. Grows into Mercurial Magnum.
@@ -69,7 +69,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Why now:** The first real trades start around minute 4.
 - **Skip when:** You win the lane without being touched. Then Headshot Booster.
 - **Instead:** Headshot Booster.
-- **Sell it:** Never. It turns into Spirit Shielding, Weapon Shielding or Reactive Barrier.
+- **Sell it:** Never. It turns into Spirit Shielding or Reactive Barrier.
 
 #### 4. Rapid Rounds
 - **Facts:** 800 souls, total 4,000 at about minute 7, orange, 4 slots used. Orange now 1,600: +12% weapon damage. Grows into Swift Striker or Burst Fire.
@@ -115,7 +115,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Why here:** Green reaches 4,800: 38% more base health. It costs only 800 because you own Grit, and it works without a button.
 - **Why now:** Together with Fortitude it costs what one 3,200 item costs, takes no new slot, and gives you the green jump before you walk into the jungle alone.
 - **Skip when:** They have no burst from spirit.
-- **Instead:** Weapon Shielding against guns, Reactive Barrier against stuns, hooks and sleeps. Both grow out of Grit for the same 800.
+- **Instead:** Reactive Barrier against stuns, hooks and sleeps, out of Grit for the same 800. Do not take Weapon Shielding against guns: it is about 3 points worse, Battle Vest in lane does that job.
 - **Sell it:** Late, if you are full and need a slot. Fortitude and Cheat Death keep green high.
 
 #### 9. Surge of Power
@@ -133,7 +133,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Why here:** Clears waves and camps, and with Swift Striker it brings orange to 4,800, which jumps weapon damage from 12% to 46%. Cores that end up with both Tesla Bullets and Spirit Rend win 3 to 4 points more often than cores with only one of them, on the main build 5 to 6.
 - **Why now:** Not first. Bought at minute 9 to 13 in place of Fortitude it does 3 to 5 points worse, on the main build 7 worse at minute 11 to 13. Surge of Power before it is 1.6 better, on the main build 3.2.
 - **Skip when:** Never for good. If they hold you all the time, Dispel Magic goes before it.
-- **Instead:** Dispel Magic when they hold you. If you are rich and left alone, take Tesla Bullets first of all, see the routes.
+- **Instead:** Dispel Magic when they hold you. If you are far behind, Tesla Bullets goes first, see the routes.
 - **Sell it:** Never.
 
 #### 11. Swift Striker
@@ -157,8 +157,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 ### Mid-late
 
 #### 13. Spirit Shredder
-- **Facts:** 1,600 souls, total 24,400 at about minute 25, orange, 9 slots used. Orange now 6,400: +54% weapon damage. Grows into Spirit Rend.
-- **Sells:** Monster Rounds
+- **Facts:** 1,600 souls, total 24,800 at about minute 25, orange, 10 slots used. Orange now 7,200: +54% weapon damage. Grows into Spirit Rend.
 - **What:** Your bullets take 8% spirit resist off the target and give you and your team 10% healing from spirit damage on it.
 - **Why here:** Half of your damage is spirit, and the first half of the next item.
 - **Why now:** You reach it one wave after Cheat Death.
@@ -167,16 +166,16 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 - **Sell it:** Never. It turns into Spirit Rend.
 
 #### 14. Spirit Rend
-- **Facts:** 1,600 souls more (full price 3,200, uses up Spirit Shredder), total 26,000 at about minute 26, orange, 9 slots used. Orange now 8,000: +62% weapon damage. Does not grow into anything.
-- **What:** The same, plus 7% more spirit resist gone per headshot, up to 4 times. 75 health.
-- **Why here:** After the core it is the best 3,200 item you can add: 4.4 points better than Spirit Resilience or Dispel Magic, 1.2 better than Burst Fire, level with Toxic Bullets.
+- **Facts:** 1,600 souls more (full price 3,200, uses up Spirit Shredder), total 26,400 at about minute 26, orange, 10 slots used. Orange now 8,800: +62% weapon damage. Does not grow into anything.
+- **What:** The same, plus 7% more spirit resist gone per headshot, at most every 2 seconds, up to 4 times. 75 health.
+- **Why here:** After the core it is the best 3,200 item you can add. Among players who own this core it is about 4 points better than Spirit Resilience or Dispel Magic, 1.2 better than Burst Fire, level with Toxic Bullets.
 - **Why now:** Only 1,600 more, and it helps your whole team in the first big fights.
-- **Skip when:** You hit few heads and they have few spirit resist items. Then go straight to Silencer.
+- **Skip when:** You hit few heads and they have few spirit resist items. Then go straight to Spellslinger.
 - **Instead:** Toxic Bullets, or Spirit Resilience if spirit damage has killed you twice.
 - **Sell it:** Never.
 
 #### 15. Spellslinger
-- **Facts:** 6,400 souls, total 32,400 at about minute 30, orange, 10 slots used. Orange now 14,400: +74% weapon damage. Does not grow into anything.
+- **Facts:** 6,400 souls, total 32,800 at about minute 31, orange, 11 slots used. Orange now 15,200: +74% weapon damage. Does not grow into anything.
 - **What:** Every ability or item you use gives 11% fire rate and faster reloads for 18 seconds, up to 6 times. Every card counts.
 - **Why here:** You throw a card every few seconds, so in a real fight you shoot half as fast again. From minute 28 on it beats Boundless Spirit by 3.5 points at the same souls and Silencer by 1.7, on the main build by 5.3 and 8.2.
 - **Why now:** Fights are long now. Before minute 28 it is no better than Silencer. Few people buy it, so trust it a little less than Cheat Death.
@@ -188,6 +187,7 @@ The one build to follow when nothing special is going on, for a Wraith who shoot
 
 #### 16. Boundless Spirit
 - **Facts:** 6,400 souls, total 38,800 at about minute 35, purple, 11 slots used. Purple now 12,800: +59 spirit power. Does not grow into anything.
+- **Sells:** Monster Rounds
 - **What:** 30 spirit, and 15% more of all spirit you have. 75 health.
 - **Why here:** Adds the most damage to a lift kill, and works from the first card. People on the main build do 2.5 points better with it than other Wraiths.
 - **Why now:** The percent part is worth more, the more spirit you own.
@@ -218,17 +218,19 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 | Spirit hurts | the same from abilities | Enchanter's Emblem, Quicksilver Reload | step 4. Skip Spirit Shielding later |
 | Good aim | you hit heads and the lane is even | Quicksilver Reload, Headshot Booster | step 4. Grit is only bought if you need the shield |
 
-### Are you left alone to farm? (after step 6)
+### Are you far behind? (after step 7)
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Rich and safe | you can pay for it by minute 11 and nobody has hunted you yet | Tesla Bullets, Swift Striker | step 7. Before minute 10 Tesla Bullets is at its best (+2.0) |
+| Poor | you have less than 8,000 souls after minute 12. You need the waves back faster than you need the fights | Tesla Bullets | step 8, and step 10 is done. Here Tesla Bullets is 1.1 points ahead of Surge of Power for all Wraiths, not proven for the main build |
+
+**Rich and left alone is no reason for Tesla Bullets first.** Between minute 9 and 12, with 7,000 to 12,000 souls, Fortitude first is still 3.6 points better for all Wraiths and 4.2 on the main build.
 
 ### Do they hold you? (after step 8)
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Held | silences, roots, burns or a Slowing Hex start your deaths: Paige, Baba, Warden, Billy, Silver, Rem, Mirage, Infernus, anyone who owns Slowing Hex | Dispel Magic | step 9 |
+| Held | silences, roots, burns or a Slowing Hex start your deaths: Paige, Baba, Warden, Silver, Infernus, anyone who owns Slowing Hex. It does nothing against ults, so not for Billy's chain or Rem's sleep | Dispel Magic | step 9 |
 
 ### What killed you the last two times? (after step 11)
 
@@ -242,7 +244,7 @@ The line above is the answer when nobody forces you. "Joins again" names the ste
 
 | Branch | Take it when | Buy, in order | Joins again |
 |---|---|---|---|
-| Picks | you catch people alone with the lift and it is over in five seconds | Boundless Spirit, Spellslinger | step 17 |
+| Picks | you catch people alone with the lift and it is over in five seconds | Boundless Spirit | step 17. Spellslinger last, if the game goes on |
 | Team fights | five against five all the time, and one enemy ult decides them | Silencer | step 15 |
 | Long fights | you stand and shoot one target | Spiritual Overflow | step 16 |
 | Headshots | your aim is good, tanks and healers | Crippling Headshot | step 16 |
@@ -305,15 +307,15 @@ Points: `Card Trick, Card Trick T1, Full Auto, Project Mind, Card Trick T2, Full
 | 9,600 | 13 to 19 | Growing | Fortitude and Spirit Shielding: you live through the first hit. With Tesla Bullets at 16,000 waves fall in seconds | farm at full speed, lift one lonely soft hero a minute |
 | 16,800 | 19 to 24 | Growing | the core is done, cards come fast | join every fight within 10 seconds of you |
 | 23,200 | 24 to 30 | Strong | Cheat Death: you may stand where you could not before | group up, take Walkers |
-| 32,400 | 30 to 34 | Strong | Spellslinger and Spirit Rend, cards and bullets both hurt | force fights around the Rift and Shrines |
+| 32,800 | 30 to 34 | Strong | Spellslinger and Spirit Rend, cards and bullets both hurt | force fights around the Rift and Shrines |
 | 38,800 | 35 on | Peak | one lift is one kill | stay with the team, the game is yours to win |
 
-- Wraith wins 41% of games under 25 minutes, 45% between 30 and 35, 49% between 40 and 45 and 51% after 45, where it is ninth of all heroes. (stats) You do not fall off.
+- Wraiths who are still playing at minute 25 win 46.9%, at 35 49.1%, at 40 50.9% and at 45 51.2%. All other heroes stay at 49.7%. (stats) You really grow.
 - That does not mean dragging out lost games. It means getting through the first 25 minutes without gifts.
 
 ## Farm plan
 
-**When to start:** camps from minute 2 when your wave is pushed, real farming from minute 8 to 10. Wraith is richer than most heroes from minute 12, mostly through camps.
+**When to start:** camps from minute 2 when your wave is pushed, real farming from minute 8 to 10. Leave lane for good when their Guardian there is down, usually minute 10 to 13. Wraith is a little richer than most heroes from minute 15, mostly through camps.
 
 | Minute | Behind (15% under) | Normal | Ahead (top 10%) |
 |---|---|---|---|
@@ -340,7 +342,7 @@ Points: `Card Trick, Card Trick T1, Full Auto, Project Mind, Card Trick T2, Full
 - **Stop farming and go when:** a Walker is being fought over, the Rift opens (about minute 12, then every 7 minutes or so), or two of them are dead.
 - **Turn it round:** at about 23,200 souls, when Cheat Death is in. Fights and buildings first, but catch every wave in between.
 - **Behind:** your own side only, waves under your towers, the same order without Bullet Resist Shredder. No saving for a 6,400 item.
-- **Ahead:** their camps after pushing, and Full Auto on every Walker nobody watches.
+- **Ahead:** their camps after pushing, and Full Auto on a Walker nobody watches, but only together with your wave. Without troopers it takes 65% less damage and heals.
 
 ## Game plan
 
@@ -354,7 +356,7 @@ Points: `Card Trick, Card Trick T1, Full Auto, Project Mind, Card Trick T2, Full
 - This is where Wraith games are lost. Who is missing? If Haze, Drifter, Mo & Krill, Calico or Bebop is off the map, farm on your side.
 - **The pick:** full hand, Diamond, lift from 10m, throw them behind you, Full Auto as they land, then a card every half second. Works alone on a soft hero under about 70% health, a middle one under 60%, a tank under half.
 - With two cards in hand, do not go.
-- Three or more of them on the other side: Full Auto on a Walker, Project Mind to leave.
+- Three or more of them on the other side: push your wave in and use Full Auto on the Walker, Project Mind to leave.
 
 ### Mid-late: minute 24 to 30
 - Fight from a corner, 15m behind the front. One target until it is dead or gone.
@@ -373,7 +375,7 @@ Points against expected are in brackets. Nobody truly counters Wraith, the worst
 | Enemy | Why it hurts | What to buy, and when | How to play it |
 |---|---|---|---|
 | Venator (-0.7) | strong close gun, stuns near walls, traps, a finishing shot | Battle Vest in lane, Reactive Barrier out of Grit at step 8 | 18m and more, away from walls. Lift him when he loads the stakes |
-| Billy (-0.6) | ties you to him, blocks Project Mind | Battle Vest in lane, Dispel Magic after Spirit Shielding | shoot from 18m, break his chain behind a wall |
+| Billy (-0.6) | ties you to him, blocks Project Mind | Battle Vest in lane, Reactive Barrier out of Grit at step 8 | shoot from 18m, break his chain behind a wall. Dispel Magic does not remove it, it is an ult |
 | Sinclair (-0.5) | turns you into a rabbit, can copy your lift | Spirit Shielding, later Spellbreaker | get inside 15m, do not show the lift |
 | Silver, Solomon, Paradox (-0.4) | hold you in place | Dispel Magic, or Reactive Barrier at step 8 | corner next to you, never the open street |
 
@@ -455,7 +457,7 @@ All five are level for the average player. Changing the build does not fix this 
 - **The set test:** players who end up with a whole set of items, at the same souls. It kept Tesla Bullets in the core: alone it looks weak, but cores without it did worse. It says nothing about the order.
 - **Differences under about 1 point are a tie.** Grit or Headshot Booster, and Boundless Spirit or Spiritual Overflow are ties.
 - **Clear:** no Extra Regen, no Capacitor, Shredder early, Fortitude before Tesla Bullets, Cheat Death before Mercurial Magnum, Card Trick and Full Auto before Project Mind.
-- **Not proven, judgment:** Spirit Shielding as the default out of Grit, Surge of Power before Tesla Bullets (clear in the tests for all ranks and for the main build, but Tesla Bullets clears waves better, so swap them if you live from farming), the order of steps 15 to 17, the sell order.
+- **Not proven, judgment:** Spirit Shielding as the default out of Grit, Surge of Power before Tesla Bullets (clear for all Wraiths, weaker for the main build alone. A second test from the other end agrees: Wraiths who are still missing Surge at 15,000 to 20,000 souls also do worse than those still missing Tesla Bullets), the order of steps 15 to 17, the sell order.
 - **Early Cheat Death has few buyers** (4,435 before 26 minutes). Calm players may be more likely to buy it. The gap is too big, and in every group, for that to be all of it.
 
 ## Sources
