@@ -102,7 +102,7 @@ def snapshot(broadcast, my_steam=None):
         return None
     try:
         seconds = max(p["tick"] for p in players) / 64 - start_of(broadcast)
-    except LookupError:
+    except (LookupError, OSError):
         seconds = None
     return describe(players, seconds, my_steam)
 
@@ -116,7 +116,8 @@ def broadcast_url(match):
 def is_live(broadcast):
     try:
         with get(broadcast + "/sync", 8) as r:
-            return "tick" in json.load(r)
+            now = json.load(r)
+            return "tick" in now and now.get("rcvage", 0) < 60      # seconds since the last data: a stalled one is not live
     except (urllib.error.HTTPError, ValueError):
         return False
 

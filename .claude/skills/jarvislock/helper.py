@@ -60,8 +60,8 @@ class Voice:
               "$s=New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.Rate=[int]$env:JL_SPEED;"
               "$s.SelectVoiceByHints('NotSet','NotSet',0,'en-US'); if($env:JL_VOICE){$s.SelectVoice($env:JL_VOICE)};"
               "if($env:JL_WAV){$s.SetOutputToWaveFile($env:JL_WAV)};"
-              "while($null -ne ($l=[Console]::In.ReadLine())){if($l -eq '?'){[Console]::Out.WriteLine($s.State); continue};"
-              " $s.SpeakAsyncCancelAll(); if($l){[void]$s.SpeakAsync($l)}};"
+              "while($null -ne ($l=[Console]::In.ReadLine())){if($l -eq '?'){[Console]::Out.WriteLine($p -and -not $p.IsCompleted); continue};"
+              " $s.SpeakAsyncCancelAll(); $p=if($l){$s.SpeakAsync($l)}};"
               "$s.SpeakAsyncCancelAll(); $s.Dispose()")
 
     def __init__(self):
@@ -77,7 +77,7 @@ class Voice:
         """True if it was speaking."""
         try:
             self.say("?")
-            speaking = self.process.stdout.readline().strip() == "Speaking"
+            speaking = self.process.stdout.readline().strip() == "True"
             self.say("")
         except OSError:         # the voice is gone, the text on screen still works
             return False
@@ -202,7 +202,7 @@ class Window:
         user32.SetForegroundWindow(handle)
         self.entry.focus_force()
         if tries and user32.GetForegroundWindow() != handle:
-            self.root.after(60, self.take_keyboard, tries - 1)
+            self.root.after(60, lambda: self.box.state() == "normal" and self.take_keyboard(tries - 1))    # not once it is closed
 
     def close(self, send_it):
         text = self.entry.get().strip()
@@ -233,24 +233,24 @@ def watch_key(mic, voice, recordings):
     while user32.GetMessageW(ctypes.byref(message), None, 0, 0) > 0:
         if message.message != 0x0312:
             continue
-        pressed, was_speaking, held = time.time(), voice.stop(), False
+        pressed, was_speaking, held, works = time.time(), voice.stop(), False, True
         try:
             mic.start()
-        except OSError as error:
+        except OSError as error:        # a tap still opens the box
+            works = False
             trouble(f"Microphone: {error}")
         while user32.GetAsyncKeyState(code) & 0x8000 and time.time() - pressed < 60:
             if not held and time.time() - pressed > TAP:
                 held = True
-                screen.put(("show", "Listening...", 0))
+                if works:
+                    screen.put(("show", "Listening...", 0))
             time.sleep(0.01)
         try:
-            file = mic.stop(held)
-        except OSError as error:
-            if held:
-                trouble(f"Microphone: {error}")
-        else:
-            if held:
+            if works and (file := mic.stop(held)) and held:
+                screen.put(("show", "One moment...", 0))
                 recordings.put(file)
+        except OSError as error:
+            trouble(f"Microphone: {error}")
         if not held:
             screen.put(("show", "", 0) if was_speaking else ("type",))
 
@@ -258,8 +258,9 @@ def watch_key(mic, voice, recordings):
 def understand(ears, mic, recordings):
     while True:
         file = recordings.get()
-        screen.put(("show", "...", 0))
         try:
+            if not ears:
+                raise OSError("speech recognition did not start")
             text = ears.text(file)
         except Exception as error:
             status(f"Talking does not work: {error}. Tap to type instead.", 8)
@@ -285,25 +286,28 @@ def find_game():
 
 def follow_match():
     """Looks for a running match, then renews the facts every 20 seconds."""
-    known, addresses, greeted, next_try, wait = None, {}, set(), 0, 120
+    addresses, greeted, lookups, told = {}, set(), [], ""
     while True:
         try:
             me, logs = find_game()
             log = max((l for l in logs if l.exists()), key=lambda l: l.stat().st_mtime, default=None)
             match = live.running_match(log.read_text("utf8", "replace")) if log else None
-            if match != known:
-                known, next_try, wait = match, 0, 120
-            if known and known not in addresses and time.time() > next_try:
-                next_try, wait = time.time() + wait, 700        # the server allows six of these an hour
-                addresses[known] = live.broadcast_url(known)
-            broadcast = addresses.get(known)
+            now = time.time()
+            lookups = [t for t in lookups if now - t < 3600]        # the server allows six an hour
+            if match and match not in addresses and len(lookups) < 5 and now - max(lookups, default=0) > 180:
+                lookups.append(now)
+                addresses[match] = live.broadcast_url(match)
+            broadcast = addresses.get(match)
             facts = live.snapshot(broadcast, me) if broadcast and live.is_live(broadcast) else None
-            send(facts=facts or "")     # nothing new: old facts would mislead, so drop them
-            if facts and "\nMe: " in facts and known not in greeted:
-                greeted.add(known)
+            state = "Live match facts are on." if facts else "Match found, no live facts yet." if match else "No match running. The key works."
+            if facts and "\nMe: " in facts and match not in greeted:
+                greeted.add(match)
+                send(facts=facts)
                 ask(FIRST)
         except Exception as error:      # no internet, server busy
-            send(facts="", status=f"No live match data right now ({type(error).__name__}). The coach still works.")
+            facts, state = None, f"No live match data right now ({type(error).__name__}). The coach still works."
+        send(facts=facts or "", **({"status": state} if state != told else {}))     # old facts would mislead, so drop them
+        told = state
         time.sleep(20)
 
 
@@ -320,6 +324,8 @@ def main():
     if ctypes.get_last_error() == 183:
         kernel32.SetEvent(leave)
         kernel32.WaitForSingleObject(mutex, 8000)
+    for old in Path(tempfile.gettempdir()).glob("jarvislock-*.wav"):       # left behind if the last run ended badly
+        old.unlink(missing_ok=True)
     kernel32.SetPriorityClass(ctypes.c_void_p(-1), 0x4000)      # below normal, so the game goes first
     # Read Claude's lines from a copy of the input. While a thread waits on the real one, Windows blocks every library
     # that looks at it as it loads, and the speech model would never get ready.
@@ -332,20 +338,20 @@ def main():
         # The key works at once. What is said before the speech model is loaded waits in line.
         threading.Thread(target=watch_key, args=(mic, voice, recordings), daemon=True).start()
         ready = f"Ready. Tap {KEY} to type, hold it to talk."
+        hint = ""
+        try:
+            if not any(l.exists() for l in find_game()[1]):
+                hint = " Live match facts are off: add -condebug to Deadlock's launch options in Steam."
+            threading.Thread(target=follow_match, daemon=True).start()
+        except OSError:
+            hint = " No Steam found here, so no live match facts."
         try:
             threading.Thread(target=understand, args=(Ears(), mic, recordings), daemon=True).start()
         except Exception as error:
             trouble(f"Speech recognition did not start: {error}")
             ready = f"Tap {KEY} to type. Talking does not work, speech recognition did not start."
             threading.Thread(target=understand, args=(None, mic, recordings), daemon=True).start()
-        try:
-            logs = find_game()[1]
-        except OSError:
-            return status(ready + " No Steam found here, so no live match facts.", 12)
-        threading.Thread(target=follow_match, daemon=True).start()
-        if not any(l.exists() for l in logs):
-            ready += " Live match facts are off: add -condebug to Deadlock's launch options in Steam."
-        status(ready, 12)
+        status(ready + hint, 12)
 
     def listen():
         for line in lines:
@@ -353,7 +359,10 @@ def main():
             if text:
                 text = plain(text)
                 screen.put(("show", text, 5 + len(text) / 11))
-                voice.say(text)
+                try:
+                    voice.say(text)
+                except OSError:         # the voice is gone, the text on screen still works
+                    pass
         screen.put(("quit",))           # the session closed or /jarvis was typed again
 
     def replaced():
@@ -365,7 +374,11 @@ def main():
     threading.Thread(target=start, daemon=True).start()
     threading.Thread(target=listen, daemon=True).start()
     window.root.mainloop()
-    voice.process.stdin.close()
+    try:
+        voice.process.stdin.close()
+    except OSError:
+        pass
+    os._exit(0)         # at once, also in the middle of a download, so a newer session gets the key
 
 
 if __name__ == "__main__":
