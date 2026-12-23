@@ -21,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/example-dark.svg">
-    <img src="assets/example-light.svg" width="760" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers on a theatre marquee: 1 Silencer, 2 Inhibitor, 3 Ricochet. Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. They stand close together, so Ricochet then spreads both to two more enemies.">
+    <img src="assets/example-light.svg" width="760" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers on a theatre marquee: 1 Silencer, 2 Inhibitor, 3 Mercurial Magnum. Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. Magnum is your damage, and since they stand together, Ricochet comes after it.">
   </picture>
   <br>
   <sub>An example, not a screenshot. The items and the reason come from the notes in this folder on 24 December 2026.</sub>
