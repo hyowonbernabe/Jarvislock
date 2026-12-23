@@ -165,7 +165,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 |---|---|
 | Ricochet | the closest thing you have to area damage. Bounces to 2 enemies within 13m for 65% damage and carries bullet effects. No bounce off objectives. It cannot set off Tesla Bullets or Capacitor. Community sources say it works in Bullet Dance; we found no hard test |
 | Silencer | needs about 11 landed bullets, about a second of fire. 2.5s silence, 25% less spirit damage from them for 6s, then 10s immune. In the ult it silences one person after another |
-| Inhibitor | about 9 bullets. The target deals 30% less and heals 40% less for 5s |
+| Inhibitor | about 15 landed bullets, a third more than Silencer. The target deals 30% less and heals 40% less for 5s |
 | Tesla Bullets | 15% chance per bullet to shock and jump to others. Spirit damage, so bullet resist does not matter. Players buy it against Metal Skin; we found no hard test of that |
 | Capacitor | the same shock at 20%, plus a button: 60% slow, no stamina and no movement abilities for 3s |
 | Lucky Shot | 25% chance of double bullet damage. Goes through dodge and Plated Armor when it triggers |
@@ -173,7 +173,7 @@ Numbers are from `data/heroes.json` (current patch) unless a line says otherwise
 | Surge of Power | goes on Sleep Dagger. After a dagger: +20% fire rate, +1.75m speed and no slowdown while shooting for 8s |
 | Mercurial Magnum | goes on Sleep Dagger. Dagger refills the gun, +22% fire rate, and bullets deal extra spirit damage until you reload |
 | Rapid Recharge | 2 more Smoke charges after T2, faster refill. Most useful with Smoke T3 |
-| Fury Trance | silences **you** for 6.5s and blocks stamina. Dagger and smoke first, and you cannot start the ult during it |
+| Fury Trance | silences **you** for 6.5s and blocks stamina, so you cannot start the ult during it. Ult first, then Trance works and does not end the ult (source: deadlock.wiki, 2026-12-24) |
 | Healing Tempo | only works off real heals: needs Siphon Bullets or a healing button. Lifesteal does not count |
 | Frenzy | below half health you gain 40% fire rate and speed. Smoke T3 lifesteal in that window is your best comeback |
 

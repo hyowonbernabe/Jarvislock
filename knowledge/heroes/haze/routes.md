@@ -1,0 +1,469 @@
+# Haze: pick the path and the route
+
+For when the whole enemy team is known. One enemy only: [matchups.md](matchups.md). What each item does: [builds.md](builds.md).
+
+## The short version
+
+1. **The opening never changes:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, one lane item, Bullet Resist Shredder.
+2. **At about 9 minutes, pick a path.** Count names (step 2). Most games end up on the **plain path**, and that is fine.
+3. **Burst Fire and Fortitude**, then **Silencer**. Four or more spirit heroes, or a fed hero who hits with spirit: Spirit Resilience before Silencer.
+4. **After Silencer, go down the list in step 4** and take the first "yes".
+5. **Look again** at 20 minutes, at 30 minutes, and after two deaths to the same thing.
+
+**What happens in your match beats every name on a list.** We tested it: which heroes are on the other team hardly changes how well an item does on Haze (see "What the numbers say"). Who is rich, how you die, and whether they stand together matters more.
+
+## Step 1: the lane item
+
+| Your two lane enemies | Buy |
+|---|---|
+| at least one hits with spirit | Enchanter's Emblem |
+| both shoot | Battle Vest |
+| a hook, lasso, swap or hold starts every death | Reactive Barrier, but it scores under average on Haze, so only then |
+
+## Step 2: the path
+
+A **bold** name in the Path column of matchups.md is one point, a light one half a point. Whoever is far ahead, or keeps killing you, counts double. The points of every enemy are in the table below.
+
+| Count | Path | Next three |
+|---|---|---|
+| silence 3 or more | **Silence Wave** | Silence Wave, Burst Fire, Fortitude |
+| hex 2 or more | **Slowing Hex** | Slowing Hex, Surge of Power, Burst Fire |
+| both reached | the tool for the enemy who is winning the game. Still equal: silence | as above |
+| neither | **plain** | Surge of Power, Burst Fire, Fortitude |
+
+**Go plain anyway when**
+- a teammate already owns that tool,
+- you are behind: cheap health and resist first,
+- you know you will forget to press it. An item with a button is worth nothing in your bag.
+
+Why the bar for silence is higher: Silence Wave costs 3,200, twice as much as Slowing Hex, and does the worst of the three paths.
+
+## Step 3: Spirit Resilience or Silencer first?
+
+- Four or more spirit heroes, or a fed hero who hits with spirit: **Spirit Resilience**, then Silencer. It costs half and it keeps you alive.
+- Everything else: **Silencer**. Also against a team of guns: it does just as well there (stats).
+- The only thing that comes before both: the same stun ends your ult in **every** fight. Then Unstoppable first.
+
+## Step 4: the route
+
+After Silencer, ask from the top. The first "yes" is your next big item. For the item after that, start at the top again.
+
+| # | Question | Item | Route it belongs to |
+|---|---|---|---|
+| 1 | Does the same stun, lift or pull end your ult or kill you most fights? | Unstoppable. Indomitable if it catches you alone, not in the ult | Utility, Anti-Spirit |
+| 2 | Is one enemy far ahead, do guns keep killing you, or is healing the reason nobody dies? | Inhibitor. Not against Victor: Lucky Shot | Ricochet group |
+| 3 | Do two or more of them stand within 13m of your target in most fights? | Ricochet | Ricochet |
+| 4 | Do two or more have huge health? | Siphon Bullets, then Healing Tempo | Tank |
+| 5 | Do two or more own big bullet armour? | Armor Piercer | Utility |
+| 6 | Are you ahead, and can nobody reach you? | Lucky Shot. Hollow Point only before 20 minutes | Raw Damage |
+| 7 | Nothing fits? | Frenzy, if you often fight on below half health. Else Lucky Shot | Tank, Raw Damage |
+
+- **One defensive item before the second damage item.** Spirit Resilience, Inhibitor, Unstoppable and Fortitude count as defensive.
+- **You do not marry a route.** Mixing is normal. A usual full build is Silencer, one defensive answer and two route items.
+
+## When the signs disagree
+
+| Conflict | Do this |
+|---|---|
+| silence and hex both reached | the enemy who is winning decides. Never buy both |
+| names say one thing, your deaths say another | your deaths win |
+| they stand together **and** have huge health | you live under half health for a few seconds: Frenzy. You go from 60% to dead at once: Ricochet, Frenzy never switches on |
+| many spirit heroes **and** many stuns | Spirit Resilience, Silencer, Unstoppable, in that order. Cheapest first |
+| guns **and** spirit | buy for whatever killed you last. Fortitude helps against both |
+| healing **and** armour | Inhibitor first. A target that does not heal dies through armour too |
+| Silencer **or** Unstoppable first | stopped in every fight: Unstoppable. Otherwise Silencer |
+| no free slot for the next route item | sell the path item, then the lane item |
+
+## When to switch in the middle of a match
+
+| What changed | Do this |
+|---|---|
+| someone is 20% richer than normal for the minute, and kills with it | count again with that enemy double. If the result is the other tool, do not buy it: go on to Silencer and the answer in step 4 |
+| you died twice in a row to the same thing | its answer is your next item, whatever the route says |
+| the enemy you bought hex or silence for fell behind | sell the tool for the next big item |
+| they start moving as five, usually from 25 minutes | Ricochet moves up, if you own Silencer |
+| they split up to push lanes | Ricochet moves down |
+| two of them bought Plated Armor, Juggernaut or Bullet Resilience | Armor Piercer, after 20 minutes |
+| one of them uses Metal Skin on you | buy nothing. Change target for 5 seconds |
+| you were ahead and now you are not | stop saving for 6,400. Take the 3,200 defensive item |
+| 30 minutes are over | sell Battle Vest or Enchanter's Emblem for the next big item |
+
+Never sell a route item to change the route, you only get half back. Make the **next** item a different one.
+
+## What the numbers say
+
+**Paths.** Games with this exact build, 2026-12-01 to 12-21: plain 53.4% wins (35,170 games), hex 53.2% (24,537), silence 52.5% (19,239). High rank games with any Haze build: plain 53.2%, silence 52.7%, hex 50.7%. (stats)
+
+**Names.** We compared each item against the heroes it is meant for and against everyone else:
+
+| Claim | Gain when the named heroes are there | Proven? |
+|---|---|---|
+| Silence Wave against one bold silence hero | +0.25 | no |
+| Silence Wave against two of them | about +0.2 | no |
+| Slowing Hex against one or two bold hex heroes | 0.0 | no gain at all |
+| Silencer against silence heroes | +0.2 | yes, but tiny |
+| Spirit Resilience against spirit heroes | +0.2 | a hint |
+| Siphon Bullets against huge health | 0.0 | no gain |
+| Frenzy against huge health | +0.25 | no |
+| Unstoppable against heroes who end your ult | -0.1 | no gain |
+| Inhibitor against healers | 0.0, and clearly worse against Victor | no gain |
+
+So the lists in this file are common sense, not proof. They tell you **what the item is for and when to press it**. If two rules pull in different directions, do not think long: the difference is small. (stats, our own count, deadlock-api.com)
+
+What is worth caring about instead: getting Silencer, not saving for a big item while you keep dying, and buying the answer to whatever killed you twice. (judgment)
+
+**Late items.** Win rate of games in which the item was bought at that time, corrected for how rich the buyer was. Compare inside one column only.
+
+| Item | All Haze, 20 to 30 min | All Haze, after 30 min | High rank, 20 to 30 min | Players of this build's early items, 20 to 30 min | Same, after 30 min |
+|---|---|---|---|---|---|
+| Silencer | **63.2** | 60.7 | 59.9 | 69.4 | 65.0 |
+| Lucky Shot | 61.6 | 60.6 | **60.3** | 68.6 | 64.0 |
+| Frenzy | 60.8 | 60.9 | too few | **69.7** | 64.9 |
+| Siphon Bullets | 60.8 | 59.9 | 55.5 | 65.4 | 63.5 |
+| Healing Tempo | 60.6 | **62.2** | too few | too few | **67.1** |
+| Ricochet | 59.6 | 59.0 | 56.5 | 68.2 | 62.9 |
+| Armor Piercer | 58.5 | 58.2 | 57.2 | 70.3 | 62.3 |
+| Inhibitor | 57.6 | 58.0 | 56.6 | 64.3 | 62.6 |
+| Unstoppable | 55.7 | 56.2 | 55.0 | 68.9 | 60.2 |
+
+(stats, 2026-12-08 to 12-21, deadlock-api.com. "This build's early items": Active Reload in lane and Hollow Point before 20 minutes. Those players were mostly winning already, so their whole column is high)
+
+- **Silencer first** holds up everywhere. In a direct test, players with Silencer and no Ricochet won more than players with Ricochet and no Silencer: 60.3% to 54.2% on this build, and by about 10 points in high rank. Silencer against Lucky Shot was a tie on this build and 2.4 points better in high rank.
+- **Ricochet needs a real reason.** It is behind Lucky Shot in every column, and behind Siphon Bullets in three of five. Buy it when they stand together and you own Silencer. The popular habit of buying it first is not supported.
+- **Lucky Shot is mixed.** Good in this table and in direct tests, but players of this exact build do 2.9 points worse with it than other Hazes. Treat it as equal to Frenzy, not better.
+- **Tank ends strongest** after 30 minutes, with Healing Tempo on top of Siphon Bullets. Few people play it, so be a little careful.
+- Inhibitor and Unstoppable look weak because people buy them when they are already in trouble. Players of this build do 1.9 points better with Inhibitor than other Hazes.
+- Direct tests between big items compare games with the same length and the same final souls. They still favour items that need no farm, so read them as a direction, not as exact numbers.
+
+## Signs of every enemy
+
+Read the six rows of the match once and you have the whole picture. **Path points:** what the enemy adds to the count in step 2. **Hits with:** what most of the damage is, "both" means spirit plus gun or melee. **Huge:** among the 11 biggest health bars late in the game. **Ends your ult:** what does it, so you know what to wait for.
+
+| Enemy | Path points | Hits with | Huge | Heals | Ends your ult |
+|---|---|---|---|---|---|
+| Abrams | hex 1 | both | yes | yes | charge into a wall, leap |
+| Apollo | silence half | spirit |  |  | freeze ult (not confirmed) |
+| Baba | silence half | both |  |  | pigeon ult (not confirmed) |
+| Bebop | silence half | both | yes |  | hook, uppercut |
+| Billy | hex half | both | yes |  | ram, chain |
+| Calico | hex 1 | spirit |  |  |  |
+| Celeste | silence 1 | spirit |  |  |  |
+| Deadman Danny | hex 1 | both |  |  | grab |
+| Drifter | hex half | gun |  |  |  |
+| Dynamo | silence 1 | spirit | yes | yes | black hole, pulse |
+| Graves | silence half | spirit |  |  |  |
+| Grey Talon | silence 1 | spirit |  |  | trap |
+| Holliday | silence 1 | both |  |  | lasso, barrels |
+| Infernus | none | spirit |  |  | ult |
+| Ivy | silence half | gun |  | yes | stone form |
+| Kelvin | none | spirit | yes | yes |  |
+| Lady Geist | silence 1 | spirit | yes | yes |  |
+| Lash | hex 1 | spirit | yes |  | slam |
+| McGinnis | silence half | spirit | yes |  |  |
+| Mina | hex 1 | spirit |  |  |  |
+| Mirage | hex half | spirit |  |  | tornado |
+| Mo & Krill | silence 1 | spirit | yes | yes | Combo |
+| Nurse Harrow | silence half | spirit |  | yes | fear ult (not confirmed) |
+| Paige | silence 1 | spirit |  | yes | knights |
+| Paradox | silence half | both |  |  | carbine, swap |
+| Pocket | silence 1 | spirit |  |  |  |
+| Rat King | none | gun | yes |  |  |
+| Rem | silence 1 | spirit |  | yes | pillow |
+| Seven | silence 1 | spirit |  |  | stun, only if charged before |
+| Shiv | hex 1 | both |  |  |  |
+| Silver | hex half | gun |  |  | wolf leap, maxed only |
+| Sinclair | silence half | spirit |  |  |  |
+| Solomon | silence half | spirit |  |  | queen |
+| The Doorman | silence half | spirit |  |  | cart, hotel |
+| Venator | none | gun |  |  | Gutshot at a wall |
+| Victor | none | spirit |  | yes | coming back |
+| Vindicta | hex 1 | both |  |  |  |
+| Violet | silence half | both |  |  | drawing |
+| Viscous | silence half | spirit |  |  | ball, punch |
+| Vyper | none | gun |  |  | Petrify |
+| Warden | silence 1 | both | yes | yes |  |
+| Wraith | hex half | both |  |  | lift |
+| Yamato | silence 1 | spirit |  |  |  |
+
+(path points: [matchups.md](matchups.md). Damage, health and control: `data/heroes.json` and the hero files. Judgment where a hero does two things)
+
+## Worked teams
+
+Each one is a full enemy team. All of them assume a normal game where you own the first six buys (Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, the lane item, Bullet Resist Shredder) at about 9 minutes, unless it says something else. **Next three** is what to say at that moment. **Big items** is the order after Burst Fire and Fortitude. The picks are judgment, made with the rules above.
+
+### 1. Three casters and a healer
+
+**Seven, Lady Geist, Yamato, Abrams, Vyper, Rat King**
+
+- **Signs:** three big casts that win fights, and Geist trades health with you.
+- **Count:** silence 3, hex 1. Spirit heroes: 3. **Path: silence.**
+- **Lane item:** Enchanter's Emblem, unless you stand against Vyper and Rat King together: then Battle Vest.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: Ricochet group, but Inhibitor instead of Ricochet.** Big items: Silencer, Inhibitor, Siphon Bullets.
+- **Swap:** nobody on your team has a stun and the cloud wins every fight: Knockdown instead of Siphon Bullets.
+- **Sell:** Silence Wave for Siphon Bullets.
+
+> Silence Wave, Burst Fire, Fortitude. Seven, Geist and Yamato all win with one cast, so silence them from smoke before they start. Fortitude is the upgrade of your Extra Health.
+
+### 2. Runners that burst you
+
+**Calico, Lash, Shiv, Infernus, McGinnis, Paige**
+
+- **Signs:** three who jump in and out, and almost everything they do is spirit damage.
+- **Count:** silence 1.5, hex 3. Spirit heroes: 5. **Path: hex.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Slowing Hex, Surge of Power, Burst Fire.
+- **Route: Anti-Spirit first, then Utility.** Big items: Spirit Resilience, Silencer, Unstoppable.
+- **Swap:** the burn kills you more than the jumps: Dispel Magic instead of Unstoppable.
+- **Sell:** Slowing Hex for Unstoppable, once Silencer is up.
+
+> Slowing Hex, Surge of Power, Burst Fire. Calico, Lash and Shiv live by jumping, and hex takes that away for a few seconds. Surge is the upgrade of your Extra Spirit.
+
+### 3. Nobody asks for a tool
+
+**Venator, Victor, Kelvin, Vyper, Infernus, Rat King**
+
+- **Signs:** no name in either list, two close range guns, two huge bodies.
+- **Count:** silence 0, hex 0. Spirit heroes: 3. **Path: plain.**
+- **Lane item:** Battle Vest against Venator, Vyper or Rat King. Emblem against the other three.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Tank.** Big items: Silencer, Siphon Bullets, Healing Tempo.
+- **Swap:** Venator is fed and kills you first: Inhibitor instead of Healing Tempo. Not Unstoppable, it did a little worse against Vyper.
+- **Sell:** Battle Vest after 30 minutes.
+
+> Surge of Power, Burst Fire, Fortitude. No silence or hex wins you anything here, so spend on damage and health. Surge and Fortitude are upgrades of items you own.
+
+### 4. Everything stops your ult
+
+**Dynamo, Mo & Krill, Holliday, Bebop, Grey Talon, Wraith**
+
+- **Signs:** all six can end Bullet Dance.
+- **Count:** silence 4.5, hex 0.5. Spirit heroes: 3. **Path: silence.**
+- **Lane item:** Enchanter's Emblem. Reactive Barrier instead if Bebop's hook or Holliday's lasso starts every death.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: Utility.** Big items: Silencer, Unstoppable, Siphon Bullets.
+- **Swap:** you get caught alone more often than you get stopped: Indomitable instead of Unstoppable. If the ult is stopped in every fight, Unstoppable even before Silencer.
+- **Sell:** Silence Wave for Siphon Bullets.
+
+> Silence Wave, Burst Fire, Fortitude. All six can stop your ult, and hex does nothing against a stun. Keep the ult for after their stuns until you own Unstoppable.
+
+### 5. All guns
+
+**Drifter, Silver, Wraith, Venator, Vyper, Ivy**
+
+- **Signs:** almost no spirit damage, four of them strongest inside 15 to 20 metres.
+- **Count:** silence 0.5, hex 1.5. Spirit heroes: 0. **Path: plain.**
+- **Lane item:** Battle Vest.
+- **Next three:** Fortitude, Surge of Power, Burst Fire.
+- **Route: Anti-Gun first.** Big items: Silencer, Inhibitor, Frenzy.
+- **Swap:** two of them always shoot you at once: Juggernaut instead of Frenzy (outside the build). If guns kill you in every fight, Inhibitor before Silencer.
+- **Sell:** Battle Vest after 30 minutes, never the item that keeps green at 4,800.
+
+> Fortitude, Surge of Power, Burst Fire. They are all guns, so health comes first, and neither silence nor hex stops a bullet. Fortitude and Surge are upgrades of items you own.
+
+### 6. They fight in one ball
+
+**Paige, Rem, Celeste, Solomon, Nurse Harrow, Warden**
+
+- **Signs:** they want to stand together, five of them deal spirit damage, and three keep others alive.
+- **Count:** silence 5, hex 0. Spirit heroes: 5. **Path: silence.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: Ricochet.** Big items: Spirit Resilience, Silencer, Ricochet.
+- **Swap:** you do your damage and they heal it back: Inhibitor instead of Ricochet.
+- **Sell:** Enchanter's Emblem for Ricochet, Spirit Resilience does its job now.
+
+> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several of them. Later Silencer and Ricochet do the same with your bullets.
+
+### 7. Two flyers, one of them fed
+
+**Vindicta, Deadman Danny, Mina, Paradox, Kelvin, Sinclair**
+
+- **Signs:** Vindicta is far ahead and shoots from the air, Danny drops on you.
+- **Count:** silence 1, hex 4 (Vindicta counts double). Spirit heroes: 3. **Path: hex.**
+- **Lane item:** Enchanter's Emblem. Extra Health early, it keeps you above half, where her finishing shot does less.
+- **Next three:** Slowing Hex, Surge of Power, Burst Fire.
+- **Route: Anti-Spirit first, then Inhibitor for the one fed gun.** Big items: Spirit Resilience, Silencer, Inhibitor.
+- **Swap:** nobody can bring Vindicta down and your daggers miss: Knockdown instead of Inhibitor.
+- **Sell:** Enchanter's Emblem first. Keep Slowing Hex as long as Vindicta decides fights.
+
+> Slowing Hex, Surge of Power, Burst Fire. Hex stops Vindicta from taking off, and it works on Danny and Mina too. If she is already up there, your dagger brings her down. Surge is the upgrade of your Extra Spirit.
+
+### 8. Both paths fit
+
+**Seven, Dynamo, Lash, Abrams, Graves, Ivy**
+
+- **Signs:** two big casts, two runners, and Seven is fed.
+- **Count:** silence 4, hex 2 (Seven counts double). Spirit heroes: 4. **Path: silence, because Seven is the one who is winning the game.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: Anti-Spirit, then Utility.** Big items: Spirit Resilience, Silencer, Unstoppable.
+- **Swap:** Lash is the fed one instead of Seven: Slowing Hex, Surge of Power, Burst Fire, and never both tools.
+- **Sell:** Silence Wave for Unstoppable.
+
+> Silence Wave, Burst Fire, Fortitude. Hex would fit Lash and Abrams, but Seven is winning this game and hex does nothing to him. Silence him before the cloud, not after.
+
+### 9. One fed runner decides it
+
+**Lash, Infernus, Kelvin, Victor, Viscous, The Doorman**
+
+- **Signs:** without the fed Lash this is a plain game. All six deal spirit damage.
+- **Count:** silence 1, hex 2 (Lash counts double). Spirit heroes: 6. **Path: hex.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Slowing Hex, Surge of Power, Burst Fire.
+- **Route: Anti-Spirit, then Tank.** Big items: Spirit Resilience, Silencer, Siphon Bullets.
+- **Swap:** his slam keeps ending your ult: Unstoppable instead of Siphon Bullets.
+- **Sell:** Slowing Hex as soon as Lash falls behind.
+
+> Slowing Hex, Surge of Power, Burst Fire. Lash is the whole problem, and without his grapple he cannot start anything. Surge is the upgrade of your Extra Spirit.
+
+### 10. You are ahead
+
+**Apollo, Paradox, Violet, Vyper, McGinnis, Shiv**
+
+- **Signs:** soft or slow targets, nobody in bold except Shiv, and you are rich.
+- **Count:** silence 2, hex 1. Spirit heroes: 2. **Path: plain.**
+- **Lane item:** Enchanter's Emblem, or Battle Vest against Vyper.
+- **Next three:** Surge of Power, Burst Fire, Silencer.
+- **Route: Raw Damage.** Big items: Silencer, Spirit Resilience, Lucky Shot.
+- **Swap:** two of them buy bullet armour: Armor Piercer instead of Lucky Shot.
+- **Sell:** the lane item for Lucky Shot. Buy Fortitude as soon as you start dying.
+
+> Surge of Power, Burst Fire, Silencer. You are ahead, so skip the health for now and get Silencer early, that is when it is worth most. Surge is the upgrade of your Extra Spirit.
+
+### 11. You are behind
+
+**Warden, Pocket, Grey Talon, Calico, Billy, Infernus**
+
+- **Signs:** four spirit heroes are killing you and you are under 16,000 souls at 20 minutes.
+- **Count:** silence 3, hex 1.5. Spirit heroes: 4. **Path: plain for now: the count says silence, but you are losing and need to stay alive first.**
+- **Lane item:** Enchanter's Emblem. Finish it now if you skipped it.
+- **Next three:** Spirit Resilience, Surge of Power, Burst Fire.
+- **Route: none until you have caught up, then Inhibitor.** Big items: Spirit Resilience, Silencer, Inhibitor.
+- **Swap:** one of Warden, Pocket or Talon is far ahead: Silence Wave instead of Burst Fire.
+- **Sell:** lane sustain only. Never sell Fortitude or the Shredder to save for something big.
+
+> Spirit Resilience, Surge of Power, Burst Fire. You are losing to spirit damage, so live first, and buy things you can afford now. Surge is the upgrade of your Extra Spirit.
+
+### 12. A teammate already has the silence
+
+**Holliday, Pocket, Yamato, Mina, Silver, Venator**
+
+- **Signs:** three casters worth a silence, but the tool is on your team already. Holliday's lasso ends your ult.
+- **Count:** silence 3, hex 1.5. Spirit heroes: 3. **Path: plain, because a teammate already owns Silence Wave.**
+- **Lane item:** Enchanter's Emblem against the casters, Battle Vest against Silver or Venator.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Utility, then Tank.** Big items: Silencer, Unstoppable, Frenzy.
+- **Swap:** Yamato becomes the richest: Spirit Resilience instead of Frenzy.
+- **Sell:** the lane item for Frenzy.
+
+> Surge of Power, Burst Fire, Fortitude. Your teammate has the silence, so a second one is wasted money. Go in right after they press it.
+
+### 13. Healing everywhere
+
+**Ivy, Nurse Harrow, Kelvin, Mo & Krill, Abrams, Baba**
+
+- **Signs:** five healers and three huge bodies. Silence is half a point short.
+- **Count:** silence 2.5, hex 1. Spirit heroes: 3. **Path: plain.**
+- **Lane item:** Enchanter's Emblem, or Battle Vest against Ivy and Baba.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Ricochet group for Inhibitor, then Tank.** Big items: Silencer, Inhibitor, Siphon Bullets.
+- **Swap:** you hit a lot of heads: Crippling Headshot instead of Inhibitor (outside the build, same price).
+- **Sell:** the lane item for Siphon Bullets.
+
+> Surge of Power, Burst Fire, Fortitude. The healing cut in your build is a big item, so get your damage first. Inhibitor comes right after Silencer.
+
+### 14. Fed Victor
+
+**Victor, Dynamo, Bebop, Drifter, Rat King, Sinclair**
+
+- **Signs:** the richest enemy heals, burns at 8 metres and comes back from the dead.
+- **Count:** silence 2, hex 0.5 (Victor counts double). Spirit heroes: 3. **Path: plain.**
+- **Lane item:** Battle Vest against Drifter or Rat King, else Enchanter's Emblem.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Anti-Spirit, then Raw Damage.** Big items: Spirit Resilience, Silencer, Lucky Shot.
+- **Swap:** he still outheals you: Toxic Bullets instead of Lucky Shot. Never Inhibitor, it is proven worse against him.
+- **Sell:** the lane item for Lucky Shot.
+
+> Surge of Power, Burst Fire, Fortitude. No tool stops Victor's aura or his second life, so shoot his friends first and stay fifteen metres away from him.
+
+### 15. They split up all game
+
+**Lash, Mirage, Drifter, Vindicta, Grey Talon, Silver**
+
+- **Signs:** everyone moves alone and gets away fast. Nobody stands next to anybody.
+- **Count:** silence 1, hex 3.5. Spirit heroes: 3. **Path: hex.**
+- **Lane item:** Enchanter's Emblem, or Battle Vest against Drifter and Silver.
+- **Next three:** Slowing Hex, Surge of Power, Burst Fire.
+- **Route: Tank without Siphon Bullets. Not Ricochet, there is nothing to bounce to.** Big items: Silencer, Spirit Resilience, Frenzy.
+- **Swap:** after 25 minutes they start standing together at objectives: Ricochet instead of Frenzy.
+- **Sell:** Slowing Hex for Frenzy.
+
+> Slowing Hex, Surge of Power, Burst Fire. You will meet them one at a time, and hex decides whether that one gets away. Surge is the upgrade of your Extra Spirit.
+
+### 16. Big slow bodies
+
+**Mo & Krill, Warden, Dynamo, Billy, Bebop, Victor**
+
+- **Signs:** five of the biggest health bars in the game, and every fight is long.
+- **Count:** silence 3.5, hex 0.5. Spirit heroes: 3. **Path: silence.**
+- **Lane item:** Enchanter's Emblem. Reactive Barrier if Bebop or Mo & Krill catches you in lane.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: Tank.** Big items: Silencer, Siphon Bullets, Healing Tempo.
+- **Swap:** Combo or the black hole ends your ult in every fight: Unstoppable instead of Healing Tempo.
+- **Sell:** Silence Wave for Siphon Bullets.
+
+> Silence Wave, Burst Fire, Fortitude. Mo and Krill, Warden and Dynamo each need one cast to kill you, so take that cast away. After Silencer you go tank, because these fights last long.
+
+### 17. They block or armour up
+
+**Apollo, Rat King, Paradox, Viscous, Graves, The Doorman**
+
+- **Signs:** guard, armour, wall and cube eat your bullets, and two of them already bought bullet armour.
+- **Count:** silence 2.5, hex 0. Spirit heroes: 4. **Path: plain.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Anti-Spirit, then Utility for the armour.** Big items: Spirit Resilience, Silencer, Armor Piercer.
+- **Swap:** one carry answers your ult with Metal Skin: Mercurial Magnum instead of Armor Piercer, which does nothing against it.
+- **Sell:** Enchanter's Emblem for Armor Piercer.
+
+> Surge of Power, Burst Fire, Fortitude. Most of them can block your bullets for a moment, so wait that out and then unload. Armor Piercer comes later, once two of them own armour.
+
+### 18. No strong sign at all
+
+**Baba, Ivy, Silver, Kelvin, Shiv, Solomon**
+
+- **Signs:** a bit of everything, both counts at one and a half, nobody ahead.
+- **Count:** silence 1.5, hex 1.5. Spirit heroes: 2. **Path: plain.**
+- **Lane item:** Battle Vest if both lane enemies shoot, else Enchanter's Emblem.
+- **Next three:** Surge of Power, Burst Fire, Fortitude.
+- **Route: Tank, the normal ending when nothing else asks.** Big items: Silencer, Frenzy, Siphon Bullets.
+- **Swap:** you always die from more than half health: Lucky Shot instead of Frenzy, which would never switch on.
+- **Sell:** the lane item for Siphon Bullets.
+
+> Surge of Power, Burst Fire, Fortitude. Nobody on their team needs a special answer, so just get strong. Surge and Fortitude are upgrades of items you own.
+
+### 19. The match changes at 22 minutes
+
+**Seven, Rem, Paige, Wraith, Vyper, Shiv**
+
+- **Signs:** three casters early. At 22 minutes Wraith is far ahead, and your last two deaths were bullets.
+- **Count:** silence 3, hex 1.5. Spirit heroes: 3. **Path: silence.**
+- **Lane item:** Enchanter's Emblem.
+- **Next three:** Silence Wave, Burst Fire, Fortitude.
+- **Route: starts as Ricochet, turns into Anti-Gun.** Big items: Silencer, Inhibitor, Ricochet.
+- **Swap:** Inhibitor instead of Ricochet as second big item, from the moment Wraith is the problem. Before that it was the other way round.
+- **Sell:** Silence Wave for Inhibitor. The casters are not the ones killing you any more, and Silencer covers them.
+
+> Silence Wave, Burst Fire, Fortitude. Seven, Rem and Paige each win a fight with one cast. That is for now, we look again when somebody gets rich.
+
+## What the examples have in common
+
+- Seven of the nineteen go plain by the count alone, and two more go plain although the count says silence.
+- Silencer is first or second in all nineteen.
+- The path item is the first thing sold, or the lane item.
+
+## Sources
+
+- `data/stats/vs/haze.json`, `data/stats/style/haze.json`, `data/stats/items/haze.json`, and our own counts from deadlock-api.com, 2026-12-01 to 12-21.
+- Kits: `data/heroes.json` and the hero files. Author's own path names: Renon's Gun Haze, version 308, 2026-12-09.

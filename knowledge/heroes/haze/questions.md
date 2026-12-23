@@ -29,7 +29,7 @@ From: builds.md, buy order
 From: builds.md, late routes
 
 **I can afford a big item and nobody is a problem.**
-> Silencer, Hollow Point, Lucky Shot. Silencer is good in every game, and the other two are your raw damage route for when you're ahead.
+> Silencer, Spirit Resilience, Frenzy. Silencer is good in every game, the second keeps you alive, and Frenzy is your ending when nothing special is asked.
 
 From: builds.md, late routes
 
@@ -49,7 +49,7 @@ From: builds.md, Ricochet route
 From: builds.md, utility options
 
 **What about the Fury Trance and ult combo?**
-> Those two don't mix. Fury Trance silences you, so you can't start the ult. Throw dagger and smoke first, then press it, and only when you don't need the ult.
+> Only in one order, ult first and then Fury Trance. The other way round it silences you and you can't ult. It's still a weak buy on you.
 
 From: abilities.md, item effects
 
@@ -61,7 +61,7 @@ From: builds.md, what to sell
 ## Your build: path and route
 
 **They have Seven, Lady Geist and Yamato.**
-> Silence Wave, Burst Fire, Silencer. All three have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in.
+> Silence Wave, Burst Fire, Fortitude. All three have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in. Fortitude is the upgrade of your Extra Health.
 
 From: matchups.md, path count
 
@@ -76,12 +76,12 @@ From: matchups.md, path count
 From: matchups.md, path count
 
 **They have Dynamo, Lash and Abrams.**
-> Slowing Hex, Surge of Power, Unstoppable. Hex keeps Lash and Abrams off you, Surge is the upgrade of your Extra Spirit, and Unstoppable is for Dynamo's ult.
+> Slowing Hex, Surge of Power, Burst Fire. Hex keeps Lash and Abrams off you, and Surge is the upgrade of your Extra Spirit. Unstoppable comes later, for Dynamo's ult.
 
 From: matchups.md, path count and utility options
 
 **Two of them ask for silence and one for hex.**
-> Silence. A dash is an ability too, so silence covers all three.
+> Neither yet, two isn't enough for silence. If one of those two is running the game, then take silence, it stops their dashes that are abilities too.
 
 From: builds.md, decision 2
 
@@ -96,9 +96,9 @@ From: builds.md, decision 1
 From: builds.md, buy order
 
 **Which route after Silencer?**
-> Ricochet if they stand together, tank if fights go long and you live on low health, raw damage if you're ahead. If something keeps killing you, buy the answer to that first.
+> First the answer to whatever keeps killing you. Then Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead. If nothing fits, Frenzy.
 
-From: builds.md, decision 3
+From: routes.md, step 4
 
 **When do I go tank route?**
 > When fights are long and they have a lot of health. Frenzy, then Siphon Bullets, then Healing Tempo, and only in that order, because Tempo needs Siphon.
@@ -106,7 +106,7 @@ From: builds.md, decision 3
 From: builds.md, tank route
 
 **When do I go Hollow Point and Lucky Shot?**
-> When you're ahead and nobody dives you. Hollow Point turns off once you drop to about two thirds health.
+> When you're ahead and nobody dives you, and Hollow Point only before twenty minutes. It turns off once you drop to about two thirds health.
 
 From: builds.md, raw damage
 
@@ -138,17 +138,17 @@ From: builds.md, how good is this build
 ## Buying: against their team
 
 **They have lots of spirit users, what do I buy?**
-> Spirit Resilience, Silencer, Ricochet. The first keeps you alive, and the other two silence whole groups and make their spells softer, which helps your team too.
+> Spirit Resilience, Silencer, Ricochet. The first is cheap and keeps you alive, and the other two silence whole groups. If they don't stand together, take Unstoppable or Frenzy instead of Ricochet.
 
 From: builds.md, decision 2
 
 **They keep stunning me.**
-> Silence Wave, Silencer, Unstoppable. Lots of stuns means the silence route, not Slowing Hex, because hex doesn't stop a stun. Press Unstoppable just before your ult.
+> Silence Wave, Silencer, Unstoppable. Hex doesn't stop a stun, silence does. Press Unstoppable just before your ult, and if one stun ends it every single fight, buy Unstoppable before Silencer.
 
 From: builds.md, decision 2 and utility options
 
 **They have both, Seven, Infernus and Dynamo.**
-> Silence Wave, Spirit Resilience, Silencer. Silence before they start, live through the rest, and get Unstoppable after that so your ult can't be stopped.
+> Spirit Resilience, Silencer, Unstoppable. First you live through the burn and the cloud, then your bullets silence them, then your ult can't be stopped. Add Silence Wave only if a third caster is with them.
 
 From: builds.md, spirit users or stuns
 
@@ -158,9 +158,9 @@ From: builds.md, spirit users or stuns
 From: builds.md, swap table
 
 **Silence or Slowing Hex this game?**
-> Silence if they beat you with abilities or stuns, hex if they get away with a dash or a jump. If it's both, go silence. If it's neither, skip both and rush Silencer.
+> Silence if three of them beat you with big casts, hex if two of them always jump away. If it's both, follow the one who's winning. Most games it's neither, then skip both.
 
-From: builds.md, decision 2; matchups.md, path column
+From: routes.md, step 2
 
 **Do I go silence or hex against Seven?**
 > Silence. Hex does nothing to him, he has no movement ability to block. But silence him before the cloud, because it won't stop one that's already running.
@@ -173,7 +173,7 @@ From: builds.md, silence, hex, curse or knockdown
 From: matchups.md, Calico
 
 **He pops Metal Skin every time I ult.**
-> Don't buy for it yet, change target for five seconds, then go again. If it's one carry doing it, get Cursed Relic. Armor Piercer does not beat Metal Skin.
+> Don't buy for it, wait it out for five seconds or shoot someone else, then go again. It's down for a while after that. Armor Piercer does not beat Metal Skin.
 
 From: builds.md, swap table; abilities.md, Fixation
 
@@ -183,12 +183,12 @@ From: builds.md, swap table; abilities.md, Fixation
 From: builds.md, swap table
 
 **They heal too much.**
-> Inhibitor, Silencer, Ricochet. Inhibitor is the healing cut in your build, and Ricochet puts it on more people. If the healer is Victor, take Toxic Bullets instead.
+> Silencer, Inhibitor, Siphon Bullets. Inhibitor is the healing cut in your build, get it first if healing is the whole problem. If the healer is Victor, take Toxic Bullets instead, that's outside your build.
 
 From: builds.md, swap table
 
 **Vindicta is killing me from the sky.**
-> Knockdown, Spirit Resilience, Silencer. Your dagger also takes her out of the air, so smoke under her and throw it.
+> Slowing Hex, Spirit Resilience, Silencer. Hex stops her next take off, and your dagger brings her down if she's already flying, so smoke under her and throw it.
 
 From: matchups.md, Vindicta
 
@@ -198,14 +198,44 @@ From: matchups.md, Vindicta
 From: builds.md, Ricochet route
 
 **Someone keeps cursing or hooking me out of the ult.**
-> Unstoppable, Silencer, Spirit Resilience. Turn Unstoppable on first, it lasts longer than your whole ult.
+> Unstoppable, Silencer, Spirit Resilience. Turn Unstoppable on first, it lasts longer than your whole ult. If it only happens now and then, Silencer goes first.
 
 From: abilities.md, Bullet Dance
+
+**I told you all six, which path and which route?**
+> Count them. Three big casters means Silence Wave, two runners means Slowing Hex, anything else is plain. Then Burst Fire, Fortitude, Silencer, and we pick the ending when we see how fights go.
+
+From: routes.md, steps 2 to 4
+
+**They have Paige, Rem, Celeste, Solomon, Harrow and Warden.**
+> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Later Spirit Resilience, Silencer and Ricochet.
+
+From: routes.md, example 6
+
+**They're all guns.**
+> Fortitude, Surge of Power, Burst Fire. Neither silence nor hex stops a bullet, so health comes first. Fortitude and Surge are upgrades of items you own.
+
+From: routes.md, example 5
+
+**The one I bought hex for is useless now.**
+> Sell it when you need the slot, and put the souls in your next big item. Don't buy the other tool instead.
+
+From: routes.md, switching in the middle
+
+**Now somebody else is killing me.**
+> Tell me who and how you died. Two deaths to the same thing and its answer is your next item, whatever we planned.
+
+From: routes.md, switching in the middle
+
+**My aim is good, what do I change?**
+> Almost nothing, the whole build gets better by itself. Skip the magazines and the cheap headshot items, and take Crippling Headshot after Silencer, that's the one that pays for hitting heads.
+
+From: builds.md, if your aim is good
 
 ## Ahead and behind
 
 **I'm fed, what do I rush?**
-> Silencer, Spirit Resilience, Crippling Headshot. Silencer is worth even more early. Get one defensive item before the second big gun item, your death pays them the most.
+> Silencer, Spirit Resilience, Lucky Shot. Silencer is worth even more early. Get one defensive item before the second big gun item, your death pays them the most. If you hit a lot of heads, take Crippling Headshot instead of Lucky Shot, that's outside your build.
 
 From: builds.md, when you are ahead
 
@@ -262,7 +292,7 @@ From: abilities.md, Smoke Bomb
 From: abilities.md, Sleep Dagger
 
 **Which ults can I stop with the dagger?**
-> Ivy's flight, Rat King's banner while he places it, and Grey Talon's owl. It also knocks Vindicta out of her flight. Not Seven, Bebop, Dynamo or Warden.
+> Ivy's flight and Grey Talon's owl, and it knocks Vindicta out of her flight. On Rat King it only stops the slam, the banner still lands. Not Seven, Bebop, Dynamo or Warden.
 
 From: abilities.md, Sleep Dagger
 
@@ -344,6 +374,18 @@ From: README.md, Quick
 > Leave, right now, unless a teammate is with you. They can hold you still until their team arrives.
 
 From: matchups.md, Mo & Krill
+
+## Getting better
+
+**How do I get better at this hero?**
+> Farm more between fights. The best players don't do more damage than you, they take twice the camps before fifteen minutes and are three thousand souls ahead at twenty.
+
+From: playing.md, what better players do differently
+
+**What should I practise?**
+> One thing at a time. First ten thousand souls at twelve minutes, then two camps between every two waves, then hitting more bullets.
+
+From: playing.md, practice plan
 
 ## Moving and farming
 

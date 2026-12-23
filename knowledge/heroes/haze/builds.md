@@ -13,6 +13,8 @@ The main build is **Renon's Gun Haze** (id 239009), version 308 of 2026-12-09. E
 5. **First big item:** Silencer
 6. **Then a route:** Ricochet, Tank, Raw Damage, or an answer from Anti-Spirit, Anti-Gun or Utility
 
+Whole enemy team known? [routes.md](routes.md) picks the path and the route, with 19 worked teams.
+
 Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (source: deadlockitembuilder.com, 2026-12).
 
 ## How good is this build?
@@ -26,7 +28,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 | # | Change | Why |
 |---|---|---|
 | 1 | Enchanter's Emblem or Battle Vest instead of Active Reload | +2.6 (+3.8) or +1.0 (+1.0) against -1.5 (-2.8). Same price |
-| 2 | Skip Kinetic Dash, buy Bullet Resist Shredder there, on every path | +1.5 (+1.3) against -3.0 (-3.2). The build has the Shredder only on the silence path |
+| 2 | A lean, not a must: skip Kinetic Dash, buy Bullet Resist Shredder there, on every path | +1.5 (+1.3) against -3.0 (-3.2). The build has the Shredder only on the silence path. For players of this exact build the two are much closer, see below |
 | 3 | Silencer in the core, as the first 6,400 item | +1.5 (+1.6) against 0.0~ (-0.4) for Lucky Shot and -0.2~ (-1.2) for Ricochet. The build keeps it in an optional group |
 | 4 | No path at all when nobody asks for it | Silence Wave -0.7 (-1.6), Slowing Hex -0.8 (-1.4). They need a name |
 
@@ -34,6 +36,22 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 
 - Bought in the first 10 minutes, at the same price and about the same minute: Battle Vest 56.5% wins, Active Reload 53.8%. Bullet Resist Shredder 58.2%, Kinetic Dash 56.0%. That speaks for changes 1 (with the Vest) and 2.
 - Not everything agrees. In games with **both** items, Kinetic Dash first did better than Shredder first (52.3% to 46.9% in this build, 52.8% to 50.7% over all Haze games), and Active Reload first did better than Vest first over all Haze games (55.0% to 54.1%), but not in this build (52.4% to 54.7%). These games only cover people who bought both, so they do not test skipping one, but they are a reason to call this mixed evidence.
+- **How items do for players of this exact build**, compared with all Hazes. Add it to the item's own value. Only proven rows:
+
+| Better on this build | | Worse on this build | |
+|---|---|---|---|
+| Quicksilver Reload | +4.4 | Boundless Spirit | -3.3 |
+| Vampiric Burst | +3.3 | Lucky Shot | -2.9 |
+| Extra Stamina | +3.3 | Bullet Resist Shredder | -1.8 |
+| Glass Cannon | +3.1 | Silence Wave | -1.4 |
+| Capacitor | +2.8 | | |
+| Spirit Shielding | +2.4 | | |
+| Kinetic Dash | +2.2 | | |
+| Inhibitor | +1.9 | | |
+| Bullet Lifesteal | +1.8 | | |
+
+- What to take from it: **Inhibitor or a tank item before Lucky Shot**, and Vampiric Burst is a real option if you have a free button. Kinetic Dash (-3.0 and +2.2) and the Shredder (+1.5 and -1.8) end up only half a point apart, so change 2 is a lean. The numbers say little about items that nearly everyone buys. (stats, `data/stats/style/haze.json`)
+- Direct test of skipping: with Shredder and without Kinetic Dash 55.2% wins (10,122 games), the other way round 52.9% (32,325). Battle Vest without Active Reload 54.6% (1,712), Active Reload without Emblem or Vest 53.0% (60,857), Emblem without Active Reload 58.1% (only 489). The Shredder is usually bought later than Kinetic Dash, so some short lost games land in the group without it and make that gap look bigger than it is.
 - Slowing Hex bought in the first 10 minutes won 57.2%. That is no worse than its neighbours, so change 4 rests on the general numbers only.
 - Enchanter's Emblem: only about 1,800 players of this build bought it, mostly late, and won 52.0%. Its good number comes from all Haze games in lane.
 - First big buys between 20 and 30 minutes: Silencer 66.1%, Lucky Shot 59.2%, Ricochet 58.9%. Part of this gap is that richer players get to Silencer.
@@ -51,7 +69,7 @@ The first six buys are the same on every path. "About when" is a normal Haze (st
 | 1,600 | 2 min | Rapid Rounds | 800 | more shots means more Fixation stacks |
 | 2,400 | 4 min | Swift Striker | 800 more | 20% fire rate, the best cheap damage you can buy |
 | 3,200 | 5 min | Extra Health | 800 | you are fragile. Turns into Fortitude |
-| 4,800 | 7 min | Enchanter's Emblem or Battle Vest | 1,600 | Emblem against spirit lanes, Vest against gun lanes. Both need you above 65% health |
+| 4,800 | 7 min | Enchanter's Emblem or Battle Vest | 1,600 | Emblem against spirit lanes, Vest against gun lanes. Under 65% health they keep the 18% resist and lose the rest |
 | 6,400 | 9 min | Bullet Resist Shredder | 1,600 | dagger and Fixation T1 both switch it on |
 
 Then your path:
@@ -66,6 +84,7 @@ Then your path:
 | 6 | second route item (33,600, 30 min) | first route item (28,800, 27 min) | first route item (30,400, 28 min) |
 
 - Surge of Power always goes on Sleep Dagger.
+- **Four or more spirit heroes, or a fed hero who hits with spirit:** Spirit Resilience (3,200) goes in right before Silencer, on every path. Everything after it moves back by about 3 minutes.
 - Fortitude may also come before Surge of Power. Over all Haze games that order wins one point more, and it is the safer one. Delay Fortitude only when you are ahead and hunting (see below).
 - All three paths reach 4,800 in every colour by 17 or 18 minutes. That is the point of this order.
 - On the silence path you may go straight from Fortitude to Silencer and skip Surge for now (21,600, about 22 min), if one caster is winning the game.
@@ -96,7 +115,7 @@ The shop pays a bonus for how much you have spent in each colour, and it jumps a
 
 ## Decision 2: silence, hex, or plain?
 
-Decide around 9 minutes, when you have the Shredder. Per enemy: the "Path" column in [matchups.md](matchups.md).
+Decide around 9 minutes, when you have the Shredder. Count points with the "Path" column in [matchups.md](matchups.md): bold 1, light a half, fed counts double. **Silence from 3, hex from 2, else plain.** Whole teams worked out: [routes.md](routes.md).
 
 | | Silence Wave path | Slowing Hex path | Plain path |
 |---|---|---|---|
@@ -108,21 +127,21 @@ Decide around 9 minutes, when you have the Shredder. Per enemy: the "Path" colum
 | Too late when | the ult is already running | they already left | |
 | Later | sell it for Silencer or Cursed Relic | sell it for a big item or Cursed Relic | |
 
-- **"They have lots of crowd control":** silence, not hex. A stun is an ability, and hex does not stop it. Add Unstoppable late.
+- **"They have lots of crowd control":** silence if the count allows it, never hex. A stun is an ability, and hex does not stop it. Add Unstoppable late.
 - **"They have lots of spirit users":** plain or silence, then **Silencer and Ricochet**. The bounces silence the people next to your target and make their spirit damage 25% softer, which helps your whole team.
-- **Both kinds:** silence. A dash is an ability too.
+- **Both kinds:** the enemy who is winning the game decides. Still equal: silence, because a hero's own dash is an ability too. Their normal stamina dash and items like Warp Stone still work.
 - **Never both items.** Together they cost 4,800 for two tools that both score under average.
 - **When to press it:** silence before they start, from smoke or right before the dagger wakes them. Hex when they turn to leave, or as they jump at you.
 
 ## Decision 3: which late route?
 
-After Silencer, look at how fights go:
+After Silencer, look at how fights go. The full list of questions, the order to ask them in and the test results are in [routes.md](routes.md), step 4.
 
 | The game looks like this | Route | Order |
 |---|---|---|
-| They stand together, or they have many spirit users | **Ricochet** | Silencer, Ricochet, Inhibitor |
+| Two or more stand near your target in most fights | **Ricochet** | Silencer, Ricochet, Inhibitor. One fed hero or much healing: Inhibitor before Ricochet |
 | Long fights, enemies with 2,500 health or more, you often live at low health | **Tank** | Frenzy, Siphon Bullets, Healing Tempo |
-| You are ahead, they have little armour, you win by picking people | **Raw Damage** | Hollow Point, Lucky Shot |
+| You are ahead, they have little armour, you win by picking people | **Raw Damage** | Lucky Shot. Hollow Point only before 20 minutes |
 | You die to spells | **Anti-Spirit** first | Spirit Resilience, then back to a route |
 | You die to guns | **Anti-Gun** first | Inhibitor, then back to a route |
 | You die while stunned, or your ult keeps getting stopped | **Utility** | Unstoppable, then back to a route |
@@ -132,7 +151,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 
 | Group | Against | It takes the place of | Sell for it when full | Order inside |
 |---|---|---|---|---|
-| Ricochet | teams that stand together or cast a lot: Paige, Seven, Rem, Celeste, Solomon. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Ricochet, Inhibitor |
+| Ricochet | teams that stand together: Paige, Rem, Celeste, Solomon, Harrow. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Ricochet, Inhibitor |
 | Tank | big health: Abrams, Mo & Krill, Kelvin, Rat King, Viscous | Ricochet | Emblem or Vest, then the path item | Frenzy, Siphon Bullets, Healing Tempo. Against one huge hero Siphon first |
 | Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis. Lucky Shot also into Victor | Ricochet | the path item, then Titanic Magazine | Hollow Point, Lucky Shot |
 | Anti-Spirit | Seven, Infernus, Celeste, Graves, Grey Talon, Mina, Calico, Pocket, Lash, Vindicta | in lane the Vest and Active Reload, later one damage item | lane sustain first, then Emblem once Spirit Resilience is there | Emblem in lane, Spirit Resilience, then Dispel Magic or Spellbreaker |
@@ -143,6 +162,9 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 
 - You can mix. A usual full build is Silencer, one defensive answer, and two route items.
 - One defensive item before the second damage item. You are fragile.
+- They stand together **and** fights are long: Frenzy if you often live on under half health, Ricochet if you go from 60% to dead at once.
+- No free slot for the next route item? Sell the path item. On the silence and hex paths the first route item takes the ninth and last slot.
+- Nothing fits: Frenzy.
 
 ### Ricochet route
 
@@ -162,7 +184,7 @@ Ricochet only spreads what your bullets already carry. Bought first and alone it
 | Siphon Bullets | 6,400 | +0.2~ (+0.9) | enemies have 2,500 health or more, or fights last long. Steals 2.5% of max health per tick | quick fights against fragile heroes |
 | Healing Tempo | 6,400 | +1.5 | only after Siphon Bullets: the stolen health counts as a heal and keeps its 35% fire rate running | without Siphon. Lifesteal does not set it off |
 
-Few people play this route, and it tests better than the other two. If you like staying in the fight, make it your normal ending. (stats, judgment)
+Few people play this route, and it tests best after 30 minutes. If you like staying in the fight, make it your normal ending. (stats, judgment)
 
 ### Raw Damage
 
@@ -171,7 +193,7 @@ Few people play this route, and it tests better than the other two. If you like 
 | Hollow Point | 3,200 | +0.1~ (-1.0) | you shoot from range and stay healthy: 35% weapon damage and 10% armour shred, only above 65% health | they dive you: then it is off most of the time |
 | Lucky Shot | 6,400 | 0.0~ (-0.4) | you have all your fire rate already. A quarter of your bullets hit twice as hard, plus 30% ammo | you still miss a defensive item |
 
-Fine, never special. The build puts both straight after Burst Fire. Hollow Point there is all right when you are ahead: players who had it before Silencer did not do worse. Lucky Shot costs the same as Silencer and adds less, so Silencer first. (stats)
+Fine, never special. The build puts both straight after Burst Fire. Hollow Point there is all right when you are ahead: players who had it before Silencer did not do worse. Lucky Shot is mixed evidence: it holds up well in tests at equal souls, but players of this exact build do 2.9 points worse with it than other Hazes. Silencer first, then Inhibitor or a tank item, then Lucky Shot. (stats)
 
 ### Utility options
 
@@ -180,11 +202,11 @@ Fine, never special. The build puts both straight after Burst Fire. Hollow Point
 | Unstoppable | 6,400 | -0.7 (-0.9) | a stun, lift or curse keeps ending your ult: Dynamo, Lash, Bebop, Danny, Mo & Krill, Holliday, Yamato, Solomon, Billy. Press it right before the ult. Hint: skip it against Vyper | Ricochet or Lucky Shot. Build it from Debuff Reducer |
 | Armor Piercer | 6,400 | +0.4~ (+0.5) | two or more of them stack bullet armour or own Plated Armor. Bad before 20 minutes, and against Victor | Siphon Bullets. Start with High-Velocity Rounds |
 | Cursed Relic | 6,400 | -2.8 (-1.1) | one fed carry or a Metal Skin user decides every fight and you can get within 20m. Poor for most players, but Parzelion seems to build it in both recent videos (heard in the voice chat captions) to hold one person during a pick | sell Silence Wave or Slowing Hex for it, as the author says |
-| Vampiric Burst | 6,400 | +0.1~ (-0.8) | you die in the middle of fights and have a free button. 5s of 75% lifesteal and 34% fire rate | a damage item |
+| Vampiric Burst | 6,400 | +0.1~ (-0.8) | you die in the middle of fights and have a free button. 5s of 75% lifesteal and 34% fire rate. Players of this build do 3.3 points better with it than other Hazes. Built from Bullet Lifesteal | a damage item |
 | Titanic Magazine | 1,600 | -0.1~ (-0.2) | you run dry in every fight and hit few heads. Does nothing for the ult, which uses no ammo | Extended Magazine turns into it |
 | Capacitor | 6,400 | -0.8 (-0.5) | before 20 minutes only, against one very slippery hero. +1.0 early, about -1.1 after | Slowing Hex |
 | Glass Cannon | 6,400 | -0.6 (-0.2) | far ahead before 20 minutes (+1.4), and they cannot reach you | not together with a losing team: a death takes a stack |
-| Fury Trance | 3,200 | -1.2 (-2.0) | almost never. It silences you for 6.5s, so no ult | - |
+| Fury Trance | 3,200 | -1.2 (-2.0) | almost never. It silences you for 6.5s, so press it only after the ult has started | - |
 
 ### Anti-Spirit
 
@@ -214,8 +236,8 @@ Fine, never special. The build puts both straight after Burst Fire. Hollow Point
 
 | Item | Cost | Value | Take it when | Skip it when |
 |---|---|---|---|---|
-| Mercurial Magnum | 6,400 | +0.3~ (+1.5) | you max Sleep Dagger, or they use Metal Skin. On Sleep Dagger: it refills the gun and adds spirit damage to bullets | you max Fixation and rarely hit daggers |
-| Spiritual Overflow | 6,400 | +0.2~ (+1.8) | you can have it before 20 minutes (+2.9). After that zero | late |
+| Mercurial Magnum | 6,400 | +0.3~ (+1.5) | you max Sleep Dagger, or they use Metal Skin. On Sleep Dagger: it refills the gun and adds spirit damage to bullets. Built from Quicksilver Reload (1,600), which does well on this build | you max Fixation and rarely hit daggers |
+| Spiritual Overflow | 6,400 | +0.2~ (+1.8) | you can have it before 20 minutes (+2.9). After that zero. Built from Spirit Lifesteal | late |
 | Rapid Recharge | 3,200 | -0.4~ (+1.2) | Smoke T3 is done and they cover you in debuffs. More smokes, more cleanses | before Smoke T3 |
 | Boundless Spirit | 6,400 | -1.6 (-0.9) | no | always: you do not scale with spirit enough |
 | Echo Shard | 6,400 | -5.9 | no | always. A second dagger is not worth 6,400 |
@@ -254,7 +276,7 @@ Good items the build does not list:
 
 | Item | Cost | Value | When |
 |---|---|---|---|
-| Crippling Headshot | 6,400 | +1.3 (+1.7) | you hit heads and they heal or stack armour. As good as Silencer in high rank games |
+| Crippling Headshot | 6,400 | +1.3 (+1.7) | you hit heads and they heal or stack armour. The best item to leave the build for if your aim is good |
 | Weakening Headshot | 1,600 | +0.9 (-0.8) | the first step to it. Good from 10 minutes |
 | Cheat Death | 6,400 | +0.7~ (+0.3) | you die first in every late fight. Not against Victor (proven worse, -2.5) |
 | Toxic Bullets | 3,200 | -0.8 (-2.1) | only for one hero with huge health and healing, when you do not hit heads |
@@ -262,6 +284,33 @@ Good items the build does not list:
 | Juggernaut | 6,400 | +0.5~ (+0.2) | two or more guns on you late. Built from Enduring Speed |
 
 Answer items (Unstoppable, Metal Skin, Cursed Relic, Counterspell, Knockdown, Dispel Magic) look worse than they are, because people buy them when a game is already going badly. Use them for a named enemy, and do not skip them when that enemy is winning the game. (judgment)
+
+## If your aim is good
+
+**Buy the same build.** Good aim makes all of it stronger, but it hardly changes which items are best. High rank games are the closest proof we have, and none of the aim items gets better there.
+
+**What good means:** a normal Haze lands 57% of the bullets and 13% of those are headshots. High rank: 63% and 14%. The best tenth of single matches: 65% and 19%. (stats, 2026-12)
+
+**What it is worth:** 65% hits with 19% headshots is roughly 27% more damage than normal, with the same items. That is like owning one more big item. A headshot is 1.65 times damage and gives three Fixation stacks, so you reach 40 stacks after about 29 landed bullets instead of 32. (judgment, own simple math)
+
+Value of each item by rank, from low to top. The last column is small, so the ranges there are wide:
+
+| Item | Up to Acolyte | Sentinel, Mystic | Ritualist, Emissary | Phantom and up | With good aim |
+|---|---|---|---|---|---|
+| Extended Magazine | +0.1 | -0.6 | -0.6 | -0.4 | a crutch. More bullets help people who miss. Extra Spirit instead, it goes +0.8, +1.1, +1.3, +1.8 |
+| Titanic Magazine | -0.1 | -0.9 | -0.1 | +1.0 | fine, not needed |
+| Active Reload | -1.4 | -1.6 | -2.5 | -1.4 | not about aim but about timing. On paper huge in long fights, in real games under average at every rank |
+| Headshot Booster | -3.2 | -4.4 | -1.2 | too few | a crutch. Its bonus is on a timer, one headshot now and then is enough, so more headshots add nothing |
+| Headhunter | -2.1 | -1.3 | too few | too few | same |
+| Hollow Point | +0.1 | -0.2 | -0.9 | -3.3 | rewards staying above 65% health, not aim |
+| Lucky Shot | +0.1 | -0.6 | -0.3 | 0.0 | works on every hit, the same for everyone |
+| High-Velocity Rounds | -0.2 | -0.3 | -0.9 | too few | makes leading a target easier. Only as the first step to Armor Piercer, or against flyers |
+| Fleetfoot | -0.8 | -0.3 | +0.9 | +4.2 | rises with rank: full speed while you shoot. A hint, the one pick from Aim Training worth trying in lane |
+| Crippling Headshot | +1.3 | +1.2 | +2.1 | too few | **the one headshot item that pays.** Outside the build. After Silencer, instead of Inhibitor or Lucky Shot |
+
+(stats, own count per rank, 2026-12-08 to 12-21, deadlock-api.com)
+
+So with good aim: skip the magazines, skip the headshot bonus items, and spend on things that let you keep shooting: Fortitude, Spirit Resilience, Silencer, then Crippling Headshot. Dembek's build for people who hit heads (Titanic Magazine, Hollow Point, Lucky Shot) wins 57.0%, but that is a whole build with its own players, not proof for the items.
 
 ## Skill order for this build
 
@@ -295,7 +344,7 @@ You have 9 item slots, plus 3 more when your team destroys enemy Walkers (`knowl
 1. Lane sustain: Grit, Extra Regen, Healing Rite, Restorative Shot.
 2. **Active Reload and Kinetic Dash**, if you bought them.
 3. **Slowing Hex or Silence Wave**, once Silencer is up or the hero you bought it for stops mattering. The author sells it for Cursed Relic.
-4. **Battle Vest and Enchanter's Emblem** after 30 minutes. Both stop working under 65% health and both turn negative late.
+4. **Battle Vest and Enchanter's Emblem** after 30 minutes. Under 65% health they keep the resist and lose the rest, and both turn negative late.
 5. Extended or Titanic Magazine, Bullet Lifesteal.
 6. **Swift Striker** last, for a 6,400 item, once you also have Burst Fire and another fire rate item.
 
@@ -307,29 +356,29 @@ Watch the bonus table: selling the item that keeps a colour at 4,800 costs you 2
 
 - You can hold at most 4 items that need a button. During the Christmas Broker event his gifts get 4 extra slots of their own and a 5th key (`knowledge/game/economy.md`). Realistically 1 or 2 on Haze: the path item, then Unstoppable or Cursed Relic. You already have a dagger, two smokes and a channel to manage. (judgment)
 - Best pairs: Unstoppable before the ult. Slowing Hex or Capacitor on the runner. Vampiric Burst during the ult. Metal Skin on yourself when a gun hero jumps you.
-- Fury Trance and Bullet Dance cannot be combined.
+- Fury Trance and Bullet Dance only work in one order: ult first, then Trance. The other way round you cannot ult for 6.5s. It is still a poor buy on Haze. (source: deadlock.wiki, 2026-12-24)
 
 ## Swap table: if they have this, buy that
 
 | They have | Buy | Instead of | Because |
 |---|---|---|---|
 | Two spirit damage heroes in your lane | Enchanter's Emblem, then Spirit Shielding only if one burst keeps killing you | Battle Vest | 18% spirit resist, 15 spirit, and a 300 barrier on burst |
-| Mostly spirit damage on the whole team | Spirit Resilience before Burst Fire, later Spellbreaker | Ricochet or Lucky Shot | 30% spirit resist, 45% when low. One big hit reduced by 65% every 9s |
+| Four or more spirit heroes, or a fed one | Spirit Resilience before Silencer, later Spellbreaker | Ricochet or Lucky Shot | 30% spirit resist, 45% when low. One big hit reduced by 65% every 9s |
 | Two gun heroes on you | Battle Vest, later Inhibitor or Juggernaut | Enchanter's Emblem | their fire rate drops 40% on you, or their damage drops 30% |
 | One stun that ruins your ult | Unstoppable | Ricochet | 5.5s of immunity covers the whole ult |
 | Many short stuns, roots and silences | Debuff Reducer, then Indomitable or Unstoppable | Extended or Titanic Magazine | 25% shorter, then the next one is removed |
 | Burns, bleeds, marks and slows | Smoke T3 with Rapid Recharge, or Dispel Magic | Lucky Shot | several cleanses per fight |
-| Big healers | Crippling Headshot if you hit heads, Toxic Bullets if not | Lucky Shot | 40% less healing. Healbane at 1,600 is the cheap early version, your dagger and Fixation T1 apply it |
+| Big healers | **Inhibitor**, it is in the build. Crippling Headshot is as good if you hit heads, but outside the build. Victor only: Toxic Bullets | Lucky Shot | 40% less healing for each of the three. Before you can afford one: shoot someone else |
 | Metal Skin | nothing at first: change target for 5s. Then Mercurial Magnum or Cursed Relic | Armor Piercer | Armor Piercer does not beat Metal Skin |
 | Plated Armor | Armor Piercer | Siphon Bullets | half your bullet effects fail against it |
 | Return Fire | nothing: stop shooting for 6.5s | | 65% of your own damage comes back |
 | Bullet Resilience, Juggernaut, big armour | Armor Piercer, Crippling Headshot, Bullet Resist Shredder | Lucky Shot | shred first, then ignore |
-| Vindicta or Danny in the air | Slowing Hex, or Knockdown | Silence Wave | Hex stops take off, Knockdown stuns them in the air |
-| Grey Talon or Ivy in the air | Silence Wave, or Knockdown | Slowing Hex | silence stops the flight and also the trap, owl or stone form |
+| Vindicta or Danny in the air | Slowing Hex. Knockdown only if nobody can bring her down | Silence Wave | Hex stops the next take off and ends Danny's jetpack. Your dagger brings Vindicta down |
+| Grey Talon or Ivy in the air | Silence Wave | Slowing Hex | silence stops the flight and also the trap, owl or stone form |
 | Runners whose dash is the whole problem (Calico, Mina, Lash, Shiv, Abrams) | Slowing Hex | Silence Wave | see the next section |
 | Casters who kill with one combo | Silencer first, Silence Wave if you need it before 6,400 | Ricochet | see the next section |
 | They always fight as five | Silencer, then Ricochet | Armor Piercer | bounces carry the silence build up |
-| They split up and farm | Superior Duration or faster Smoke, Capacitor | Ricochet | you want picks, not spread |
+| They split up and farm | faster Smoke, Frenzy | Ricochet | you want picks, not spread |
 
 ## Silence, hex, curse or knockdown?
 
@@ -341,7 +390,7 @@ Four different tools. Ask what the enemy does to beat you.
 | Silencer 6,400 (2.5s, automatic) | same, and takes 25% of their spirit damage for 6s | same, and they are immune for 10s after | casters you are shooting anyway |
 | Slowing Hex 1,600 (3.5s, one target) | movement abilities and movement items | every other ability, dashes | runners and jumpers |
 | Capacitor 6,400 (3s, one target) | the same plus stamina, with a 60% slow | other abilities | the most slippery hero in the game |
-| Cursed Relic 6,400 (3.25s, one target, 20m) | everything: abilities, guns, items. Also breaks a running ult and removes buffs | Unstoppable, and you deal 25% less meanwhile | one fed carry, Metal Skin, a big channel |
+| Cursed Relic 6,400 (3.25s, one target, 20m) | everything: abilities, guns, items. Also breaks a running ult and removes buffs | Unstoppable should hold against it, not confirmed. You deal 25% less meanwhile | one fed carry, Metal Skin, a big channel |
 | Knockdown 3,200 (stun after 2s, 45m) | a running ult, a flyer | quick things, because of the 2s delay | Seven, McGinnis, Bebop, Vindicta |
 
 - **They kill you with a gun:** none of these. Inhibitor, Juggernaut or Battle Vest.
@@ -362,7 +411,9 @@ They feel the same (you die to abilities) but the answer is different.
 | Skills | Dagger max, kill the caster first | Smoke T2 and T3 earlier, ult last |
 | How to play | come from the side, silence the one who hurts most | wait. Count the stuns used on others, then go |
 
-- Both at once (say Seven, Infernus and Dynamo): Silence Wave, Spirit Resilience, Silencer, then Unstoppable. Debuff Reducer turns into both Unstoppable and Spellbreaker, so it never wastes souls.
+- Both at once (say Seven, Infernus and Dynamo): Spirit Resilience, Silencer, then Unstoppable. Silence Wave before them only if the count reaches three. Debuff Reducer turns into either Unstoppable or Spellbreaker, so it never wastes souls.
+- Unstoppable before Silencer only if the same stun ends your ult in every fight.
+- Indomitable does nothing against Dynamo's black hole and Apollo's freeze. Unstoppable, pressed first, stops both. (source: deadlock.wiki, 2026-12-24)
 - Indomitable is worth +0.6 and Unstoppable -0.7 on Haze on average (stats). Pick Unstoppable for diving with the ult, Indomitable for not getting picked.
 
 ## Other real styles, in short
@@ -383,9 +434,9 @@ There is no popular pure spirit Haze. Sites that list one ("Big Gordo AP") mixed
 
 1. Is there an 800 or 1,600 item left from the first six buys? Buy it.
 2. What killed me the last two times? Spirit, gun, or being held. Take the first item of that group if I do not own an answer yet.
-3. At about 9 minutes: silence, hex or plain? Count the names.
+3. At about 9 minutes: silence, hex or plain? Count the points.
 4. Nobody is killing me: next step of the path, up to Silencer.
-5. After Silencer: pick the route, one defensive item before the second damage item.
+5. After Silencer: go down the questions in [routes.md](routes.md), one defensive item before the second damage item.
 6. Check slots, buttons and what I already own before saying it.
 
 ## Christmas Broker picks

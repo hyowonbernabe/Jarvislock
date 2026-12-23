@@ -18,11 +18,14 @@
 
 The main build ([builds.md](builds.md)) makes you choose after lane: **Silence Wave path**, **Slowing Hex path**, or the **plain path** with neither. Count it like this:
 
-1. Look only at the names in bold in the "Path" column. Light ones break a tie.
-2. More silence names, or one fed silence name: Silence Wave. More hex names, or one fed: Slowing Hex.
-3. A tie: follow the enemy with the most souls. Still a tie: silence, because a dash is an ability too.
-4. Nobody in bold is hurting you by 10 minutes: plain path. Both tools score slightly under average on Haze, so they need a reason.
-5. Never both. Silencer later does most of the silence job by itself.
+1. Count the names. A bold one is one point, a light one half a point. The one who is far ahead or keeps killing you counts double.
+2. **Silence Wave** from three points of silence names.
+3. **Slowing Hex** from two points of hex names.
+4. Both reached: follow the enemy who is winning the game. Still equal: silence, because their hero dash is an ability too (the stamina dash still works).
+5. Neither reached: **plain path**. In games with this exact build plain wins 53.4%, hex 53.2%, silence 52.5%. In high rank, with any Haze build, plain 53.2%, silence 52.7%, hex 50.7%. So a tool needs a real reason. (stats)
+6. Never both. Silencer later does most of the silence job by itself.
+
+Full route picker with worked teams: [routes.md](routes.md).
 
 - **Bold silence:** Celeste, Dynamo, Grey Talon, Holliday, Lady Geist, Mo & Krill, Paige, Pocket, Rem, Seven, Warden, Yamato.
 - **Bold hex:** Abrams, Calico, Deadman Danny, Lash, Mina, Shiv, Vindicta.
@@ -39,13 +42,13 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 | Rat King | 49.5% | +0.9 | 49.8% | +1.2 | Hard | plain | Siphon Bullets, Unstoppable, Silencer |
 | Baba | 50.8% | -0.4 | 50.8% | -0.4 | Hard | silence, light | Silencer |
 | Victor | 51.2% | -0.5 | 51.1% | -0.6 | Uphill | plain | Silencer, Lucky Shot. No Inhibitor, no Armor Piercer (proven worse here) |
-| Dynamo | 51.6% | -0.4 | 51.5% | -0.5 | Uphill | **Silence** | Unstoppable first, then Silencer |
+| Dynamo | 51.6% | -0.4 | 51.5% | -0.5 | Uphill | **Silence** | Unstoppable before Silencer if the black hole or the lift stops you every fight, else Silencer first |
 | Drifter | 52.0% | -0.7 | 51.9% | -0.8 | Uphill | hex, light | Battle Vest early, Inhibitor late |
 | Lash | 52.0% | -0.3 | 52.1% | -0.2 | Uphill | **Hex** | Unstoppable, Spirit Resilience |
 | Abrams | 52.3% | -0.7 | 52.1% | -0.9 | Uphill | **Hex** | Siphon Bullets for the health, Inhibitor for the healing |
 | Lady Geist | 52.4% | +0.5 | 52.2% | +0.3 | Uphill | **Silence** | Inhibitor (proven here), Silencer, Spellbreaker |
 | Deadman Danny | 52.5% | -0.8 | 52.2% | -1.1 | Uphill | **Hex** | Unstoppable against the grab, Inhibitor |
-| Warden | 52.7% | -0.2 | 53.5% | +0.5 | Uphill | **Silence** | Silencer, Inhibitor for the healing |
+| Warden | 52.7% | -0.2 | 53.5% | +0.5 | Uphill | **Silence** | Silencer, then Inhibitor for the healing |
 | Ivy | 53.2% | -0.3 | 53.5% | 0.0 | Uphill | silence, light | Silencer, Inhibitor for the healing |
 | McGinnis | 53.3% | -0.2 | 53.1% | -0.4 | Uphill | silence, light | Hollow Point, Lucky Shot |
 | Nurse Harrow | 53.6% | 0.0 | 53.7% | +0.2 | Uphill | silence, light | Silencer, Inhibitor for the healing |
@@ -81,20 +84,20 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 | Type | Who | What to remember |
 |---|---|---|
-| Ends Bullet Dance | Abrams, Bebop, Billy, Danny, Dynamo, Grey Talon, Harrow's fear (not confirmed), Holliday, Infernus, Ivy, Lash, Mirage, Mo & Krill, Paige T3, Paradox, Rem's pillow, Seven, Solomon, The Doorman, Venator, Victor's return, Violet, Viscous, Vyper, Wraith | wait for it to be used on someone else, or Unstoppable first |
-| Can silence you | Baba, Celeste, Grey Talon, Ivy, Mina, Violet, and with upgrades Drifter, Lady Geist, Paradox, Warden | use smoke and ult early in the fight |
+| Ends Bullet Dance | Abrams, Bebop, Billy, Danny, Dynamo, Grey Talon, Harrow's fear (not confirmed, Unstoppable blocks it), Holliday, Infernus, Ivy, Lash, Mirage, Mo & Krill, Paige, Paradox, Rem's pillow, Seven, Silver (maxed wolf leap), Solomon, The Doorman, Venator, Victor's return, Violet, Viscous, Vyper, Wraith | wait for it to be used on someone else, or Unstoppable first |
+| Can silence you | Baba, Celeste, Grey Talon, Mina, Violet, and with upgrades Drifter, Ivy, Lady Geist, Paradox, Warden | use smoke and ult early in the fight |
 | Sends bullets back or blocks them | Apollo (Riposte), Rat King (armour), Paradox (wall), Viscous (cube) | stop shooting |
 | Finds you while invisible | Venator's traps, Mirage's marks, Silver's claws and bite, Violet's ink, any area damage | walk around, not through |
 | Runs away, and that is the main problem | Abrams, Calico, Danny, Drifter, Lash, Mina, Mirage, Shiv, Silver, Vindicta, Wraith | Slowing Hex, or save the dagger for after the escape |
 | Runs away, but casts worse things too | Apollo, Dynamo, Ivy, Pocket, Rem, Sinclair, Yamato | Silence Wave, it stops the escape as well |
 | Runs away, neither tool pays | Infernus, Kelvin, Vyper | save the dagger for after the escape |
-| Heals a lot | Abrams, Dynamo, Harrow, Ivy, Kelvin, Lady Geist, Mo & Krill, Paige, Rem, Victor, Warden | Crippling Headshot, Toxic Bullets, Healbane |
+| Heals a lot | Abrams, Dynamo, Harrow, Ivy, Kelvin, Lady Geist, Mo & Krill, Paige, Rem, Victor, Warden | Inhibitor (in the build). Crippling Headshot is as good if you hit heads. Against Victor Toxic Bullets, Inhibitor is worse there |
 
 (kits from `data/heroes.json`, the pairing with your kit is judgment)
 
 ## Every enemy
 
-**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
+**Path** is which side of the main build to take and why. **Later** is what to pick from its optional groups after the core, best first. **Numbers** only appears where match data shows an item doing better or worse than usual against this enemy: win rate points, "proven" or "a hint only" (stats, `data/stats/vs/haze.json`). **Buy** adds answers from the whole shop, also ones the build does not list. **Ult** says when Bullet Dance is safe against them. Everything else in these blocks is judgment from the ability numbers, checked against the counter guide listed in Sources.
 
 ### Abrams
 
@@ -104,7 +107,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Stay out of his 8m and away from walls. Stack Fixation on him from range, or ignore him and shoot his partner. Sleep him when he charges at a teammate.
 - **Path:** Slowing Hex path: it stops the charge and the leap. The build's author names Abrams for it.
 - **Later:** Siphon Bullets for the health, Inhibitor for the healing.
-- **Buy:** Crippling Headshot or Toxic Bullets for the healing. Slowing Hex stops the charge and the jump..
+- **Buy:** Inhibitor for the healing, or Crippling Headshot if you hit heads. Slowing Hex stops the charge and the jump.
+- **Ult:** after the charge, or with Unstoppable.
 - **Fight when:** the charge has just missed (33s cooldown).
 - **Leave when:** your back is to a wall, or he pops his ult: T3 makes him immune to control for 5s.
 
@@ -113,10 +117,11 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 55.3% win (+0.3), lane 55.3% (+0.3). Normal. Do not shoot the parry.
 
 - **Why:** Riposte sends every bullet back at you since 2026-11-26 and makes him untouchable for a moment. Flawless Advance can give him 60% bullet resist. His ult ignores your sleep.
-- **Do:** Stop firing the moment he raises the guard (0.8s). Bait it with a single bullet, not with your dagger, then unload during its 20s cooldown. Never open with Bullet Dance.
+- **Do:** Stop firing the moment he raises the guard, wait out its 0.8s, then unload during its 20s cooldown. Never open with Bullet Dance.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the guard that sends your bullets back, and the lunges.
 - **Later:** Silencer.
 - **Buy:** Silencer. If you already own Slowing Hex it stops his lunges and his ult start, but not Riposte.
+- **Ult:** only while Riposte is on cooldown.
 - **Fight when:** Riposte is on cooldown and you are outside his 6.5m sigil.
 - **Leave when:** he still has Riposte and you are the only target.
 
@@ -129,8 +134,9 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops thread, bench and brew, not a bread channel that is already running.
 - **Later:** Silencer.
 - **Buy:** Spirit Resilience. Silencer.
+- **Ult:** free. Leave if she channels the birds.
 - **Fight when:** she is alone and past 20m.
-- **Leave when:** she starts Feed The Birds and you cannot leave 20m, or she has long legs and you are close.
+- **Leave when:** she starts Feed The Birds and you cannot leave 20m (25m once her ult is upgraded), or she has long legs and you are close.
 
 ### Bebop
 
@@ -141,6 +147,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path if this is the one hurting you, else plain: silence right after the hook lands stops the uppercut and the bomb.
 - **Later:** Unstoppable, Silencer.
 - **Buy:** Reactive Barrier in lane. Knockdown ends Hyper Beam. Silencer, later Unstoppable against the hook.
+- **Ult:** after hook and uppercut.
 - **Fight when:** the hook has missed (23s).
 - **Leave when:** he stands at his own Guardian waiting to hook you in, or the beam is on you with no wall near.
 
@@ -152,7 +159,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Keep 20m away. Walk off when Blasted is up (8s or more). Parry the quick punch after Bashdown.
 - **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops Rising Ram, the only way to close the gap.
 - **Later:** Unstoppable against the chain.
-- **Buy:** Unstoppable if he is their starter. Crippling Headshot.
+- **Buy:** Unstoppable if he is their starter.
+- **Ult:** after the ram and the chain, or with Unstoppable.
 - **Fight when:** Blasted has ended (25s cooldown).
 - **Leave when:** he is Blasted, or teammates are close enough to be chained with you (12m).
 
@@ -165,6 +173,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Slowing Hex path: it stops the slash, the cat and the movement in the ult. First name on the author's list.
 - **Later:** Spirit Resilience, Silencer.
 - **Buy:** Slowing Hex: it shuts off her leap, her cat form and her ult. Enchanter's Emblem in lane, Spirit Shielding only if her burst keeps killing you.
+- **Ult:** after Return to Shadows, else it hits nothing.
 - **Fight when:** she has just used leap and bombs (13 to 14s).
 - **Leave when:** you hear paws near your camp and are under 60% health.
 
@@ -176,7 +185,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Hold fire while the prism is up (4s) or break it from more than 14m. Do not stand next to teammates or troopers when her orb flies.
 - **Path:** Silence Wave path: everything dangerous is a cast, and there is no movement ability to hex.
 - **Later:** Silencer, Spirit Resilience.
-- **Buy:** Silencer. Knockdown while she floats.
+- **Buy:** Silencer.
+- **Ult:** free. Start it before her shield breaks: a silence cannot stop a running dance.
 - **Fight when:** the shield is down (38s).
 - **Leave when:** Light Eater has hit you: she heals from every shot for 8s.
 
@@ -184,12 +194,13 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 52.5% win (-0.8), lane 52.2% (-1.1). Uphill. Flyer who falls on your head.
 
-- **Why:** He stays in the air, dives for burst and stun, and grabs one person for a big drop.
-- **Do:** When the jetpack screams, step under a roof or around a corner. If he misses he stuns himself for 1.3s: that is your full magazine. Your sleep does not break his grab, a teammate's stun or root does.
+- **Why:** He stays in the air, dives for burst and throws you in the air, and grabs one person for a big drop that stuns.
+- **Do:** When the jetpack screams, step under a roof or around a corner. If he misses he stuns himself for 1.3s: that is half of your magazine. Your sleep does not break his grab, a teammate's stun or root does.
 - **Path:** Slowing Hex path: it ends the jetpack in the air.
 - **Later:** Unstoppable against the grab, Inhibitor.
-- **Buy:** Slowing Hex while he flies makes him blow up in the air. Unstoppable against the grab.
+- **Buy:** Slowing Hex while he flies ends the jetpack. Unstoppable against the grab.
 - **Numbers:** Unstoppable +1.0, a hint only.
+- **Ult:** after the grab.
 - **Fight when:** he has just crashed.
 - **Leave when:** he is above you and overheated, and there is no cover.
 
@@ -202,6 +213,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the teleport to a marked target.
 - **Later:** Battle Vest early, Inhibitor late.
 - **Buy:** Slowing Hex on the mark stops the teleport. Battle Vest: much of the damage is the gun.
+- **Ult:** free, nothing he has stops it.
 - **Fight when:** he has teleported to you and your team is near.
 - **Leave when:** you are marked, alone and below 60% health, or his night is up and you are off by yourself.
 
@@ -212,8 +224,9 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Why:** Singularity stuns everyone in 7m for 2.75s. Kinetic Pulse lifts you for 1s, which also ends Bullet Dance.
 - **Do:** Do not stand close to teammates once his ult is up. Double jump over the pulse. Your sleep will not stop a running Singularity, but it stops him from starting one.
 - **Path:** Silence Wave path: a silenced Dynamo cannot start Singularity or the knock-up. Hex only stops the teleport.
-- **Later:** Unstoppable first, then Silencer.
+- **Later:** Unstoppable before Silencer if the black hole or the lift stops you every fight, else Silencer first.
 - **Buy:** Unstoppable before you go in. Knockdown or Cursed Relic to break the ult.
+- **Ult:** after Singularity and the pulse, or with Unstoppable.
 - **Fight when:** he has used the ult (250s cooldown).
 - **Leave when:** you cannot see him and your team is grouped.
 
@@ -222,11 +235,12 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 48.4% win (+0.7), lane 48.2% (+0.5). Hard. Strong hero for everyone, not a counter.
 
 - **Why:** Skulls chase you, hands hold you, her gun steals weapon damage, and the fight happens on her ground. She wins against everyone.
-- **Do:** Her gun only reaches about 8 to 17m. Fight from 20m and never inside the rift. Shoot or punch the skulls. Two heavy punches break the ult's gravestone.
+- **Do:** Her gun only reaches about 8 to 17m. In lane fight from 20m, later come by surprise. Never stand on the line her wall of hands leaves on the ground. Shoot or punch the skulls. Two heavy punches break the ult's gravestone.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the wall, the hands and the gravestone from going down.
 - **Later:** Spirit Resilience, Silencer. Ricochet is fine but not first: some bounces go into skulls.
-- **Buy:** Spirit Resilience. Rusted Barrel in lane. Monster Rounds only if the skulls are all you ever shoot.
+- **Buy:** Enchanter's Emblem in lane, then Spirit Resilience.
 - **Numbers:** Ricochet +0.6, a hint only.
+- **Ult:** free, her hands only root you.
 - **Fight when:** she is out in the open and you have 20m.
 - **Leave when:** you are in a corridor with skulls on you, or her gravestone is up.
 
@@ -238,8 +252,9 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Do not trade across the lane. Smoke in, dagger, shoot. Look for the trap circle (6.5m) before you ult. Your sleep does stop him steering the owl.
 - **Path:** Silence Wave path: it stops the trap, the jump and the owl.
 - **Later:** Silencer, Spirit Resilience.
-- **Buy:** Enchanter's Emblem in lane. Silence Wave or Silencer..
+- **Buy:** Enchanter's Emblem in lane. Silence Wave or Silencer.
 - **Numbers:** Silence Wave +1.9, a hint only.
+- **Ult:** free if you are not standing in a trap.
 - **Fight when:** you reach him from invisibility, or he has just landed (25s).
 - **Leave when:** he is in the air, or you are under a quarter health with the owl up.
 
@@ -252,6 +267,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path: it stops barrels, bounce pad and lasso. The author names Holliday for it.
 - **Later:** Unstoppable, Silencer.
 - **Buy:** Reactive Barrier for the lasso. Counterspell beats it outright if you can time it. Silencer.
+- **Ult:** after barrels and lasso.
 - **Fight when:** barrels are gone.
 - **Leave when:** she stands above you with barrels and lasso ready.
 
@@ -264,6 +280,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** plain path, neither tool is worth it here: burn is already on you when you silence, and hex only stops the dash.
 - **Later:** Dispel Magic, Spirit Resilience, Silencer.
 - **Buy:** Debuff Reducer in lane. Dispel Magic or Smoke T3 clears the burn.
+- **Ult:** free until he turns into a bomb.
 - **Fight when:** before the burn bar fills.
 - **Leave when:** he presses his ult next to you.
 
@@ -271,11 +288,12 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 53.2% win (-0.3), lane 53.5% (0.0). Uphill. Stop her flight, sleep works.
 
-- **Why:** Slows, a stone form that stuns for 0.75s (1.5s with T2), and an ult that drops a fed carry on you and silences.
+- **Why:** Slows, a stone form that stuns for 0.75s (1.5s with T2), and an ult that drops a fed carry on you (maxed it also silences for 3s).
 - **Do:** Kill her before the big fight. A dagger that hits her during Air Drop cancels it. Do not stand near where she lands.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops both the flight and the stone form. Hex at half price stops only the flight.
 - **Later:** Silencer, Inhibitor for the healing.
-- **Buy:** Silence Wave or Knockdown against the flight. Crippling Headshot or Toxic Bullets for the healing.
+- **Buy:** Silence Wave before she takes off. Inhibitor for the healing, or Crippling Headshot if you hit heads.
+- **Ult:** after stone form.
 - **Fight when:** she is alone clearing a wave.
 - **Leave when:** stone form is ready and you want to ult close to her.
 
@@ -287,7 +305,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Shoot him on sight. Get stacks before he skates. If the dome closes with only you and him inside, you can usually win it: 90 health a second is less than you deal with full stacks.
 - **Path:** plain path, neither tool is worth it here: you win this anyway, spend on damage.
 - **Later:** Hollow Point, Siphon Bullets, Inhibitor against the dome healing.
-- **Buy:** Toxic Bullets or Crippling Headshot. Knockdown when he skates in the air. Inhibitor also cuts the dome's healing.
+- **Buy:** Inhibitor, it also cuts the dome's healing. Crippling Headshot if you hit heads.
+- **Ult:** free, but not into the dome from outside.
 - **Fight when:** almost always, above all in lane.
 - **Leave when:** the beam is slowing you and his team is around the dome.
 
@@ -301,6 +320,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Later:** Inhibitor (proven here), Silencer, Spellbreaker.
 - **Buy:** Silencer, or Silence Wave earlier: a silenced Geist cannot swap. Inhibitor late, it also cuts her healing.
 - **Numbers:** Inhibitor +1.2, proven; Spellbreaker +1.1, a hint only.
+- **Ult:** free, best after her swap.
 - **Fight when:** she has just thrown bombs and is half health with no swap.
 - **Leave when:** her ult is up and she runs at you.
 
@@ -313,6 +333,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Slowing Hex path: it stops the grapple, so no stomp from above and no easy ult. On the author's list.
 - **Later:** Unstoppable, Spirit Resilience.
 - **Buy:** Slowing Hex stops the grapple. Counterspell if you can time it. Unstoppable before a big ult. Metal Skin does nothing here.
+- **Ult:** after Death Slam, or with Unstoppable.
 - **Fight when:** he has just landed.
 - **Leave when:** he is above you with the ult ready and there is no roof.
 
@@ -324,7 +345,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Do not fight inside the turret nest. Smoke behind her: up close she is weak. Push the wave fast, because her turrets eat towers.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the wall and the rockets before they start, not rockets already flying.
 - **Later:** Hollow Point, Lucky Shot.
-- **Buy:** Slowing Hex does nothing useful here. Knockdown ends Heavy Barrage. Battle Vest if she is on a gun build.
+- **Buy:** Slowing Hex does nothing useful here. Battle Vest if she is on a gun build.
+- **Ult:** free once you are past the wall.
 - **Fight when:** she is out of position without the healing spirit.
 - **Leave when:** three turrets are up and she has a wall ready.
 
@@ -336,7 +358,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Win the lane hard, 630 health is the lowest start in the game. Dagger after Sanguine Retreat, not before. Back off right when the bite is about to trigger, then turn.
 - **Path:** Slowing Hex path: no Retreat means a dead Mina.
 - **Later:** Spirit Resilience, Silencer.
-- **Buy:** Slowing Hex: no Retreat. Enchanter's Emblem, later Spirit Resilience. Spirit Shielding only if the bite keeps killing you..
+- **Buy:** Slowing Hex: no Retreat. Enchanter's Emblem, later Spirit Resilience. Spirit Shielding only if the bite keeps killing you.
+- **Ult:** after Retreat, else she leaves.
 - **Fight when:** Retreat is used (32s).
 - **Leave when:** the bite bar is full or the bats are out and you are alone.
 
@@ -349,6 +372,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the tornado and the teleport.
 - **Later:** Armor Piercer goes through the dodge, Dispel Magic for the marks.
 - **Buy:** Slowing Hex stops the tornado. Dispel Magic if he is fed.
+- **Ult:** after the tornado.
 - **Fight when:** he used the tornado (36s).
 - **Leave when:** you carry several marks and are low: they also reveal you.
 
@@ -360,7 +384,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Do not waste stacks on him unless he is the last one. If you hear digging while farming alone, leave. Save the dagger for after he surfaces.
 - **Path:** Silence Wave path: it stops Combo and the disarm. The author names this ult.
 - **Later:** Unstoppable, then the tank route for the huge health.
-- **Buy:** Reactive Barrier early. Toxic Bullets late for his health. Unstoppable before you dance.
+- **Buy:** Reactive Barrier early. Siphon Bullets late for his health. Unstoppable before you dance.
+- **Ult:** after Combo, or with Unstoppable. His disarm does not stop it.
 - **Fight when:** Combo has been used (150s).
 - **Leave when:** you are alone in the jungle and hear Burrow.
 
@@ -372,7 +397,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Pull leeches off away from her so she cannot collect them. Do not shoot whoever has just been drugged: wait 4s, then they take 30% more. Do not look at the open bag.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the potion and the leeches.
 - **Later:** Silencer, Inhibitor for the healing.
-- **Buy:** Crippling Headshot or Toxic Bullets. Rusted Barrel in lane. Inhibitor from the main build does the same job.
+- **Buy:** Inhibitor for the healing, or Crippling Headshot if you hit heads. Rusted Barrel in lane.
+- **Ult:** with your back to the open bag, or with Unstoppable.
 - **Fight when:** her potion is on cooldown (40s).
 - **Leave when:** her bag is open and you are inside 35m.
 
@@ -380,11 +406,12 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 48.5% win (+0.4), lane 48.5% (+0.5). Hard. Strong for everyone, fragile herself.
 
-- **Why:** She shields whoever you shoot, holds you in place for 1s, and her ult comes from across the map, with a stun when maxed.
+- **Why:** She shields whoever you shoot, holds you in place for 1s, and her ult comes from across the map and stuns for 1s (1.5s maxed).
 - **Do:** Shoot the one without the barrier. If she shields a teammate, turn on her. Smoke behind the team: she has 650 health and no escape.
 - **Path:** Silence Wave path: it stops the shield, the hold and the ult, and reaches Paige through the team.
 - **Later:** Silencer, then Ricochet.
-- **Buy:** Silencer. Spirit Resilience. Unstoppable when the ult is maxed.
+- **Buy:** Silencer. Spirit Resilience. Unstoppable against her knights.
+- **Ult:** after her knights, or with Unstoppable.
 - **Fight when:** she has just used Plot Armor (28s).
 - **Leave when:** you are in a narrow street with her dragon coming.
 
@@ -397,6 +424,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the swap and the wall.
 - **Later:** Reactive Barrier, later Indomitable.
 - **Buy:** Reactive Barrier. Debuff Reducer.
+- **Ult:** after the carbine and the swap, never into the wall.
 - **Fight when:** Carbine is used (28s).
 - **Leave when:** you hear the clock and stand in the open.
 
@@ -409,6 +437,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path: no suitcase, no cloak and no ult. Hex stops only the cloak.
 - **Later:** Spirit Resilience, Spellbreaker.
 - **Buy:** Spirit Resilience and Spellbreaker. Silence Wave or Silencer before the suitcase.
+- **Ult:** after the suitcase.
 - **Fight when:** suitcase and cloak are both used.
 - **Leave when:** the ult is on you and you are below half health: walk away, do not shoot back.
 
@@ -417,10 +446,11 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 49.5% win (+0.9), lane 49.8% (+1.2). Hard. Strong for everyone, the banner is the fight.
 
 - **Why:** Rats strip your bullet resist, his armour sends bullets back at you, and the banner gives his team speed and less damage.
-- **Do:** Stop shooting while the scrappy armour is on (6s) or shoot someone else. A sleep while he places the banner costs him the whole ult.
-- **Path:** plain path, neither tool is worth it here: the bullets and the banner are the problem, and dagger stops the banner.
+- **Do:** Stop shooting while the scrappy armour is on (6s) or shoot someone else. A sleep while he raises the banner takes away the slam, but the banner still lands.
+- **Path:** plain path, neither tool is worth it here: the bullets and the banner are the problem, and neither tool stops the shooting.
 - **Later:** Siphon Bullets, Unstoppable, Silencer.
-- **Buy:** Siphon Bullets or Toxic Bullets for the health pool. Unstoppable is fine.
+- **Buy:** Siphon Bullets for the health pool. Unstoppable is fine.
+- **Ult:** not while his armour is on or the banner comes down.
 - **Fight when:** the armour has just run out (22s).
 - **Leave when:** the banner is down with his team around it (20m): wait 12s.
 
@@ -433,6 +463,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path: it stops naps, pillow and the sleeping ult. Hex stops only the hop onto an ally.
 - **Later:** Silencer.
 - **Buy:** Silence Wave or Silencer. Counterspell for the ult if you can time it.
+- **Ult:** after the pillow.
 - **Fight when:** Rem has no ally within 23m.
 - **Leave when:** you are low on health in a fight near their nap.
 
@@ -441,10 +472,11 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 48.8% win (+0.7), lane 48.9% (+0.9). Hard. The strongest late enemy you will meet.
 
 - **Why:** The ball blocks streets, the stun (0.9s, 2s maxed) ends your ult, and Storm Cloud wins fights if nobody stops it.
-- **Do:** Hunt him early and often in his jungle: he is weak before his items. When charged, step away from friends and do not ult: the stun comes 3.5s later and cuts it short. Charged after you started dancing, you usually finish first. Kill or sleep him before he presses the ult. Once it runs, sleep and silence do nothing: break sight.
+- **Do:** Hunt him early and often in his jungle: he is weak before his items. When charged, step away from friends and do not ult: the stun comes 3.5s later and cuts it short. Charged after you started dancing, you usually finish first. Kill or sleep him before he presses the ult. Once it runs, sleep and silence do nothing: break sight. Headshots do little extra to him, aim for the body.
 - **Path:** Silence Wave path: the only path that helps before the cloud goes up. Hex does nothing to Seven.
 - **Later:** Silencer, Spirit Resilience, Unstoppable against the stun.
-- **Buy:** Silencer first. Spirit Resilience. Knockdown for the ult if nobody else has a stun. Slowing Hex does nothing to him.
+- **Buy:** Silence Wave, then Silencer. Four or more spirit heroes: Spirit Resilience between the two. Knockdown for the ult only if nobody else has a stun. Slowing Hex does nothing to him.
+- **Ult:** free if you are not charged.
 - **Fight when:** his stun is used (42s) and you come from the side.
 - **Leave when:** the cloud is up and there is no wall, or he farmed freely for 20 minutes.
 
@@ -456,7 +488,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Shoot from the far side of your 20m. Never fight him in stairs or small rooms. Break line of sight at 3 stacks of bleed.
 - **Path:** Slowing Hex path: it stops both dashes. On the author's list.
 - **Later:** Inhibitor for the healing, Dispel Magic for the bleed.
-- **Buy:** Debuff Reducer cuts the bleed. Slowing Hex stops both dashes. Healbane or Toxic Bullets.
+- **Buy:** Slowing Hex stops both dashes. Dispel Magic or Smoke T3 takes the bleed off.
+- **Ult:** free.
 - **Fight when:** early and at range.
 - **Leave when:** you are under 30% health and his ult is up.
 
@@ -464,11 +497,12 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 56.4% win (-0.7), lane 56.2% (-0.9). Normal. Kill her before the wolf.
 
-- **Why:** Weak early, frightening as a wolf: more health, faster than you, fire rate that grows. Claws and bite hit you while invisible since 2026-11-26.
-- **Do:** Jump on her after she used stamina and Slam Fire. When the wolf appears, sleep it and leave: it only lasts 15s. Smoke will not save you.
-- **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the kick and the leaps in both forms.
+- **Why:** Weak early, frightening as a wolf: more health, as fast as you (much faster once upgraded), fire rate that grows. Claws and bite hit you while invisible since 2026-11-26.
+- **Do:** Jump on her after she used stamina and Slam Fire. When the wolf appears, sleep it and leave: it lasts 15s, longer while she hits you. Smoke will not save you.
+- **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the kick, and the bite leap as a wolf.
 - **Later:** Battle Vest early, Inhibitor late.
-- **Buy:** Rusted Barrel in lane. Battle Vest. Slowing Hex stops the kick.
+- **Buy:** Rusted Barrel in lane. Battle Vest. Slowing Hex stops the kick and the wolf's bite leap.
+- **Ult:** free, unless a maxed wolf is next to you.
 - **Fight when:** she is human and low on stamina.
 - **Leave when:** she has just turned and you are alone.
 
@@ -477,10 +511,11 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 59.3% win (+0.8), lane 59.3% (+0.7). Good. Good target.
 
 - **Why:** Rabbit Hex makes you harmless for 2s and take 15% more, but it does not cancel an ult that is already running. He can copy Bullet Dance.
-- **Do:** Dodge the bolt with a double jump. Ult in his face only if he has not copied it. Shoot the man, not the assistant.
+- **Do:** Dodge the bolt with a double jump. Ult in his face only if he has not copied it. Shoot the real Sinclair, not the assistant.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the hex bolt and the copied ult.
 - **Later:** Silencer.
 - **Buy:** Silencer or Silence Wave, above all while he glows with a copied ult.
+- **Ult:** free, unless your own ult is copied.
 - **Fight when:** Hex is used (26s).
 - **Leave when:** he has your ult copied and stands within 16m.
 
@@ -493,6 +528,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path if this is the one hurting you, else plain: no commands means the pieces stand still.
 - **Later:** Silencer, Unstoppable for the queen.
 - **Buy:** Silencer. Unstoppable for the queen. Debuff Reducer.
+- **Ult:** after the queen has landed.
 - **Fight when:** the knight is used (25s).
 - **Leave when:** you are low and the queen is falling.
 
@@ -505,6 +541,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops bells, cart and doors.
 - **Later:** Silencer, Reactive Barrier through Grit.
 - **Buy:** Reactive Barrier, through a cheap Grit in lane. Silencer, so he cannot place a door out.
+- **Ult:** after the cart and the hotel ult.
 - **Fight when:** the cart is used (30s).
 - **Leave when:** you are alone within 7m of him near his team.
 
@@ -517,6 +554,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Path:** plain path, neither tool is worth it here: it is a gun fight, buy armour instead.
 - **Later:** Battle Vest early, Inhibitor late, Metal Skin only against the ult of a fed one.
 - **Buy:** Battle Vest. Rusted Barrel in lane, into Disarming Hex if his ult decides fights. Inhibitor.
+- **Ult:** away from walls.
 - **Fight when:** Gutshot is used (20s).
 - **Leave when:** you hear the crossbow load and are under 70% health.
 
@@ -530,6 +568,7 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Later:** Silencer, Lucky Shot. No Inhibitor, no Armor Piercer (proven worse here).
 - **Buy:** Silencer. For his healing Toxic Bullets, not Inhibitor: do not try to outlast him.
 - **Numbers:** Armor Piercer -1.0, proven; Inhibitor -2.1, proven; Cheat Death -2.5, proven.
+- **Ult:** free, but be 18m away when he comes back.
 - **Fight when:** early in lane, he is weak before items.
 - **Leave when:** he has the big circle on and you are inside 8m.
 
@@ -539,9 +578,10 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 - **Why:** Flying sniper with percent damage and a finishing shot below half health.
 - **Do:** A dagger, stun or root ends her flight. Smoke under her, sleep, shoot. Stay above half health or behind cover when the scope is out.
-- **Path:** Slowing Hex path: it ends the flight and stops the next one.
+- **Path:** Slowing Hex path: it stops the next flight. Sleep Dagger ends one that is running.
 - **Later:** Silencer, Spirit Resilience.
-- **Buy:** Knockdown or Slowing Hex. High-Velocity Rounds makes her easier to hit. Extra Health in lane keeps you above half.
+- **Buy:** Slowing Hex before she takes off, then Spirit Resilience. Extra Health in lane keeps you above half. Knockdown only if nobody can bring her down.
+- **Ult:** free once she is on the ground.
 - **Fight when:** Flight is used or she has landed (42s).
 - **Leave when:** she is in the air at long range and you are below half health.
 
@@ -553,19 +593,21 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Break line of sight during the sketch. Keep one dash for it. Sleep her as she walks up, before she starts.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the sketch and the ink.
 - **Later:** Dispel Magic, Silencer.
-- **Buy:** Dispel Magic takes the sketch off you..
+- **Buy:** Dispel Magic takes the sketch off you.
+- **Ult:** not while she draws you.
 - **Fight when:** the sketch failed (35s).
 - **Leave when:** you are inside the ink with your ult not used: leave and be silenced, or fight her inside.
 
 ### Viscous
 
-58.3% win (+0.3), lane 58.5% (+0.4). Good. Focus him first, not his friend.
+58.3% win (+0.3), lane 58.5% (+0.4). Good. Make him use the cube first, then switch.
 
 - **Why:** He cubes the one you are killing (3s of no damage) and rolls through you with stuns.
 - **Do:** Do not start on a teammate standing next to him. Force the cube first, then swap. Parry the fist. Never dance next to the ball.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: silence Viscous first and nobody gets cubed. Hex only helps if they always roll away.
 - **Later:** Unstoppable against the ball, Siphon Bullets.
-- **Buy:** Cursed Relic ruins a cube. Toxic Bullets. Unstoppable against the ball.
+- **Buy:** Unstoppable against the ball. Silence Wave before he can cube somebody.
+- **Ult:** after the cube, away from the ball.
 - **Fight when:** the cube is used (42s).
 - **Leave when:** the ball is rolling and you have no height.
 
@@ -575,10 +617,11 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 - **Why:** She out-damages you up close, slides past your aim, and Petrify stops Bullet Dance and turns you to stone for 2.2s. Low health triggers her venom.
 - **Do:** Fight past 20m: her gun starts fading at 15m and is nearly gone at 33m. Attack when she reloads, her magazine is tiny. Never ult while Petrify is up. Stay healthy.
-- **Path:** plain path, neither tool is worth it here: a slide is not clearly stopped by hex, and Slowing Hex did a little worse here.
+- **Path:** plain path, neither tool is worth it here: hex does not stop her slide, and Slowing Hex did a little worse here.
 - **Later:** Battle Vest early, Inhibitor late. Skip Unstoppable.
-- **Buy:** Rusted Barrel in lane, Battle Vest, later Inhibitor or Juggernaut. Metal Skin when she commits..
+- **Buy:** Rusted Barrel in lane, Battle Vest, later Inhibitor, or Juggernaut against two guns.
 - **Numbers:** Slowing Hex -0.8, a hint only; Unstoppable -1.3, a hint only.
+- **Ult:** only after Petrify.
 - **Fight when:** she is reloading or Petrify is used (115s).
 - **Leave when:** you are under half health inside 15m.
 
@@ -589,8 +632,9 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Why:** Flask takes 30% (55% later) of your weapon damage and a stamina, the cage holds you, and the ult heals him while he is nearly unkillable.
 - **Do:** When caged, run 20m away at once. Stay above him. When he charges the ult you have 2s to leave its 11m. Only a stun stops it.
 - **Path:** Silence Wave path: a silenced Warden cannot throw the flask, cage or start the ult.
-- **Later:** Silencer, Inhibitor for the healing.
-- **Buy:** Silencer: a silenced Warden cannot cage or ult. Crippling Headshot.
+- **Later:** Silencer, then Inhibitor for the healing.
+- **Buy:** Silencer: a silenced Warden cannot cage or ult. Inhibitor for the healing, or Crippling Headshot if you hit heads.
+- **Ult:** free until he is in Last Stand.
 - **Fight when:** cage is used (34s).
 - **Leave when:** Last Stand has started and he has more than a quarter health.
 
@@ -602,7 +646,8 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 - **Do:** Fight early, she is weak in lane. Do not ult inside 16m of her unless the lift is used. Dagger after Project Mind.
 - **Path:** Slowing Hex path if this is the one hurting you, else plain: it stops the teleport. Silence stops the lift too, if you are quick.
 - **Later:** Battle Vest early, Reactive Barrier into Indomitable.
-- **Buy:** Battle Vest. Reactive Barrier. Slowing Hex stops her teleport..
+- **Buy:** Battle Vest. Reactive Barrier. Slowing Hex stops her teleport.
+- **Ult:** after the lift.
 - **Fight when:** the lift is used (150s).
 - **Leave when:** she is fed, near you, and her ult is up.
 
@@ -610,11 +655,12 @@ The main build ([builds.md](builds.md)) makes you choose after lane: **Silence W
 
 56.7% win (-0.2), lane 56.4% (-0.5). Good. Two dangerous windows.
 
-- **Why:** She pulls herself to you, slows your fire rate by 30%, heals, and in her ult she cannot be controlled at all.
+- **Why:** She pulls herself to you, Crimson Slash slows your fire rate by 30% for 4s and heals her, and in her ult she cannot be controlled at all.
 - **Do:** Sleep her before the ult, never during it. Keep away while she charges the long slash (1.4s). Leave for 5 to 8s when she transforms.
 - **Path:** Silence Wave path: the slash and the ult have to be stopped before they start. The author names Yamato for it.
 - **Later:** Silencer, Unstoppable.
-- **Buy:** Silence Wave or Silencer before the slash and the ult. Crippling Headshot.
+- **Buy:** Silence Wave or Silencer before the slash and the ult.
+- **Ult:** before she transforms, never after.
 - **Fight when:** grapple is used (36s).
 - **Leave when:** she has just transformed.
 
