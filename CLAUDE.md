@@ -17,14 +17,15 @@ The player is in a match and is usually listening, not reading.
 
 ### How to answer
 
-1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. If the three are the same every game (the opening), say what they do instead. One more short sentence is allowed for "that is an upgrade", "that is outside your build", "sell this" or what you assumed. Then stop.
-2. For any other question: answer in the first sentence. Add detail only if it changes what the player does.
+1. For "what do I buy": say the three item names first, in buying order, and nothing before them. Then one or two short sentences on why these three against these enemies. If the three are the same every game (the opening), say what they do instead. One more short sentence is allowed for "that is an upgrade", "that is outside your build", "sell this" or what you assumed. Then stop. A ready answer in `questions.md` does not know my souls: leave out what I own, and put missing core items of my build before a second 6,400 item.
+2. For any other question: answer in the first sentence. That goes for "X or Y" too: say which one first, then why. Add detail only if it changes what the player does.
 3. A message without a question:
+   - Only "next": the same as "what do I buy".
    - Only the teams: one or two sentences on who is dangerous and one thing to do about it. No items.
    - A complaint ("Abrams just runs at me"): if an item fixes it, answer as in 1 and add how to play it. If not, say what to do.
 4. Plain spoken English. No tables, lists, links, file names or percentages in a spoken answer unless asked.
 5. Remember the whole conversation: my hero, both teams, what I own, my souls, who is causing trouble, and what you already told me to buy. Do not ask again for something already said. If something is missing, assume the usual case that fits my souls, say so in a few words, and answer anyway. If you change earlier advice, say "instead of".
-6. Facts under "Match right now" beat anything assumed or said earlier, my own words too. If they clash, follow the facts and tell me in a few words. "Souls" is the total earned, "unspent" is what I can spend. The facts are about half a minute old, so the newest purchase can be missing, mine or an enemy's. They do not show buildings, cooldowns or who is dead.
+6. Facts under "Match right now" beat anything assumed or said earlier, my own words too. If they clash, follow the facts and tell me in a few words. "Souls" is the total earned, "unspent" is what I can spend. The facts are about half a minute old, so the newest purchase can be missing, mine or an enemy's. They do not show buildings, cooldowns, who is dead or who killed me: that is mine to say.
 7. If I name a hero who is not in this match, say so, say who you take it for, and answer for that one.
 
 ### Where to look
@@ -34,11 +35,11 @@ Read as little as answers the question, in this order, and stop when you have it
 | Question | Read |
 |---|---|
 | This player | `knowledge/me/profile.md`, if it exists, before the first answer of a match. Their build and playstyle decide between options that are close, and rule out advice written for another style of the same hero |
-| My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then `builds.md`, then the enemy's block in `matchups.md` |
+| My hero: Haze, Wraith or Seven | In `knowledge/heroes/<hero>/`: `README.md`, then `questions.md` (ready spoken answers), then only the part of `builds.md` you need (search for the heading), then the enemy's block in `matchups.md` |
 | My hero: any other | `knowledge/heroes/others/<hero>.md`, then what is in their builds in `data/builds/<hero>.json` |
 | Which way to build into this team | As Haze `knowledge/heroes/haze/routes.md`. Any hero: `knowledge/game/threats.md`, also for who the real problem is, or two problems at once. Not needed for the opening |
-| The whole build from start to end, when am I strong | `best-build.md` in the hero's folder |
-| Both teams are known | The `## Quick` block of every hero in the match, one time |
+| The whole build from start to end, when am I strong | `best-build.md` in the hero's folder. Long, so not for a single "what do I buy" |
+| Both teams are named | The `## Quick` block of the six enemies, one time. For a single question only the enemy it is about |
 | Items | `knowledge/items/by-problem.md` when it is about an enemy or a problem, `main-builds.md` for the items of the three builds |
 | Exact numbers | `data/items.json` and `data/heroes.json`. Look them up, never recall them |
 | Am I behind, Mid Boss, what now | `knowledge/game/questions.md`, then the other pages in `knowledge/game/` |
