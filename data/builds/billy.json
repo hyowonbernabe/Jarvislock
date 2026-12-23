@@ -1,0 +1,682 @@
+[
+ {
+  "name": "ttvcrayon_fps punchy compy donkey",
+  "id": 613001,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 165381,
+  "win": 51.0,
+  "groups": [
+   {
+    "title": "bad early",
+    "optional": false,
+    "items": [
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Close Quarters",
+     "Restorative Shot",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Enduring Speed",
+     "Spirit Strike",
+     "Healbane",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Spirit Snatch",
+     "Rapid Recharge",
+     "Spirit Resilience",
+     "Crushing Fists",
+     "Greater Expansion",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "buy 2 or 3 to not die every game",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Warp Stone",
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Plated Armor",
+     "Spellbreaker",
+     "Phantom Strike",
+     "Witchmail",
+     "Diviner's Kevlar",
+     "Weakening Headshot",
+     "Crippling Headshot",
+     "Stalker",
+     "Lifestrike",
+     "Melee Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "good items sometimes",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Ethereal Shift",
+     "Refresher",
+     "Weighted Shots",
+     "Berserker",
+     "Inhibitor",
+     "Frenzy",
+     "Siphon Bullets",
+     "Silencer",
+     "Divine Barrier",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 8",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "HipsterLion 70% WinRate 1 Shot G.O.A.T",
+  "id": 435330,
+  "updated": "2026-12-05",
+  "outdated": false,
+  "matches": 161994,
+  "win": 49.2,
+  "groups": [
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Melee Lifesteal",
+     "Battle Vest",
+     "Point Blank",
+     "Slowing Bullets",
+     "Lifestrike",
+     "Melee Charge",
+     "Spirit Resilience",
+     "Slowing Hex",
+     "Enduring Speed",
+     "Weighted Shots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane sustain",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Rusted Barrel",
+     "Grit",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid_End Core",
+    "optional": false,
+    "items": [
+     "Crushing Fists",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Disables",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Cursed Relic",
+     "Silence Wave",
+     "Decay",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "you can buy 1 defense item vs something that is killing you or skip for 6.4 k defense Items, Offense options are situational",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Metal Skin",
+     "Warp Stone",
+     "Counterspell",
+     "Unstoppable",
+     "Spirit Snatch",
+     "Burst Fire",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "That's Why He's The GOAT, THE GOAT",
+    "optional": true,
+    "items": [
+     "Berserker",
+     "Frenzy",
+     "Crippling Headshot",
+     "Silencer",
+     "Siphon Bullets",
+     "Spellbreaker",
+     "Plated Armor",
+     "Colossus",
+     "Juggernaut",
+     "Scourge",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Trash Bin",
+    "optional": true,
+    "items": [
+     "Cultist Sacrifice",
+     "Torment Pulse",
+     "Compress Cooldown",
+     "Bullet Resilience",
+     "Cold Front",
+     "Fortitude",
+     "Transcendent Cooldown",
+     "Indomitable",
+     "Toxic Bullets",
+     "Spirit Strike",
+     "Extra Charge",
+     "Hunter's Aura",
+     "Fleetfoot",
+     "Bullet Resist Shredder",
+     "Knockdown",
+     "Sprint Boots",
+     "Stalker",
+     "Monster Rounds",
+     "Reactive Barrier",
+     "Weapon Shielding"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Chain Gang"
+    }
+   }
+  ]
+ },
+ {
+  "name": "ttv/ShiroRz billy carry build",
+  "id": 612896,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 152080,
+  "win": 48.2,
+  "groups": [
+   {
+    "title": "L-R",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Cultist Sacrifice",
+     "Battle Vest",
+     "Weakening Headshot",
+     "Melee Charge",
+     "Spirit Snatch",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "spirit spike whenever (buy 1)",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Suppressor",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core items",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Crippling Headshot",
+     "Lifestrike",
+     "Greater Expansion",
+     "Crushing Fists",
+     "Siphon Bullets",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "do not ignore these when needed",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Plated Armor",
+     "Phantom Strike",
+     "Spellbreaker",
+     "Unstoppable",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "very situational",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Refresher",
+     "Transcendent Cooldown",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "can buy",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Point Blank",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Billy - Melee Gun Build [59% WR] [tracklock.gg]",
+  "id": 317853,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 108576,
+  "win": 49.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Cultist Sacrifice",
+     "Battle Vest",
+     "Spirit Strike",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Spirit Snatch",
+     "Melee Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Spirit Resilience",
+     "Crushing Fists",
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Juggernaut",
+     "Debuff Reducer",
+     "Plated Armor",
+     "Spirit Shielding",
+     "Colossus",
+     "Spellbreaker",
+     "Unstoppable",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Healbane",
+     "Slowing Hex",
+     "Enduring Speed",
+     "Weakening Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Point Blank",
+     "Weighted Shots",
+     "Berserker",
+     "Warp Stone",
+     "Scourge"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BeepBeepBilly |1v12| 12/22★ Annotations on ALL",
+  "id": 493224,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 105111,
+  "win": 50.8,
+  "groups": [
+   {
+    "title": "Early Core 1) ; Order Situational",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Melee Lifesteal",
+     "Monster Rounds",
+     "Stalker",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2)",
+    "optional": false,
+    "items": [
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Cultist SWAP / Substitution",
+    "optional": true,
+    "items": [
+     "Melee Charge",
+     "Point Blank",
+     "Weakening Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3) Purple Spike 4.8k | Dont Skip Snatch!!!",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Spirit Snatch",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Slowing Hex",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Bashdown"
+    }
+   },
+   {
+    "title": "[Greens / Counters]",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit",
+     "Dispel Magic",
+     "Healbane",
+     "Debuff Reducer",
+     "Spirit Shielding",
+     "Counterspell",
+     "Enduring Speed",
+     "Reactive Barrier",
+     "Metal Skin",
+     "Vortex Web",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4) Midgame / Late Game; Order Situational",
+    "optional": false,
+    "items": [
+     "Crushing Fists",
+     "Warp Stone",
+     "Greater Expansion",
+     "Witchmail",
+     "Scourge",
+     "Berserker",
+     "Colossus",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Tank Alternatives",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Unstoppable",
+     "Plated Armor",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other good items | Consider These Mid to Lategame",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Hunter's Aura",
+     "Phantom Strike",
+     "Divine Barrier",
+     "Crippling Headshot",
+     "Silencer",
+     "Escalating Resilience",
+     "Surge of Power",
+     "Tankbuster",
+     "Torment Pulse"
+    ],
+    "imbue": {
+     "Surge of Power": "Rising Ram"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Billerson",
+  "id": 696713,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 72184,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Close Quarters",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Bullet Resist Shredder",
+     "Enduring Speed",
+     "Spirit Strike",
+     "Spirit Snatch",
+     "Enchanter's Emblem",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pick 1",
+    "optional": true,
+    "items": [
+     "Heroic Aura",
+     "Berserker",
+     "Escalating Resilience",
+     "Weighted Shots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Rapid Recharge",
+     "Melee Charge",
+     "Crushing Fists",
+     "Greater Expansion",
+     "Colossus",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Tankbuster",
+     "Ethereal Shift",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Melee Lifesteal",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Restorative Locket",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Indomitable",
+     "Phantom Strike",
+     "Unstoppable",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Warp Stone",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Frenzy",
+     "Silencer",
+     "Stalker"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

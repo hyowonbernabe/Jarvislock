@@ -1,0 +1,724 @@
+[
+ {
+  "name": "The World's Craziest Pillow Fight, But Crazier",
+  "id": 421857,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 149512,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "Rem's Putting On His Jammies",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Charge",
+     "Grit",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Improved Spirit",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Rem Need Protection",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Rem Go Pew Pew",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Recharging Rush"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Rem's Fluffing Up His Pillows",
+    "optional": false,
+    "items": [
+     "Guardian Ward",
+     "Rapid Recharge",
+     "Greater Expansion",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Healing Booster",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Pillow Toss"
+    }
+   },
+   {
+    "title": "ENEMIES ARE HURTING US!",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Restorative Locket",
+     "Dispel Magic",
+     "Knockdown"
+    ],
+    "imbue": {
+     "Duration Extender": "Tag Along"
+    }
+   },
+   {
+    "title": "Rem's Pillows Are Made of Bricks",
+    "optional": false,
+    "items": [
+     "Torment Pulse",
+     "Healing Tempo",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Rem Craves Violence",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Lightning Scroll",
+     "Cursed Relic",
+     "Scourge"
+    ],
+    "imbue": {
+     "Surge of Power": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Rem No Like Spirit",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Rem No Like Bullets",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Plated Armor",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Rem No Like Melee",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ENEMY, NO HEAL!",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "SITUATIONAL SPIRIT ITEMS",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Echo Shard",
+     "Refresher",
+     "Vortex Web"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "SITUATIONAL GUN ITEMS",
+    "optional": true,
+    "items": [
+     "Spiritual Overflow",
+     "Spellslinger",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "SITUATIONAL GREEN ITEMS",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Rescue Beam",
+     "Infuser",
+     "Counterspell"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Rem (twitch.tv/piggyxdd)",
+  "id": 426058,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 101328,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Grit",
+     "Extra Charge",
+     "Extra Spirit",
+     "Heroic Aura",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Misc early",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Rusted Barrel",
+     "Rebuttal",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CORE",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Extra Health",
+     "Cold Front",
+     "Arctic Blast",
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy actives depending on games",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Restorative Locket",
+     "Healing Nova",
+     "Spirit Sap",
+     "Knockdown",
+     "Decay",
+     "Silence Wave",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "chonk",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Guardian Ward",
+     "Divine Barrier",
+     "Echo Shard",
+     "Cursed Relic",
+     "Scourge",
+     "Duration Extender",
+     "Superior Duration",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Cheat Death",
+     "Healing Tempo"
+    ],
+    "imbue": {
+     "Echo Shard": "Tag Along",
+     "Duration Extender": "Tag Along"
+    }
+   },
+   {
+    "title": "TORMENT",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Suppressor",
+     "Mystic Vulnerability",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pillow Damage",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Tankbuster",
+     "Mystic Reverb",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pillow Toss"
+    }
+   }
+  ]
+ },
+ {
+  "name": "The World's Craziest Pillow Fight (L --> R)",
+  "id": 425142,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 100095,
+  "win": 48.5,
+  "groups": [
+   {
+    "title": "Rem's Putting On His Jammies",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Charge",
+     "Grit",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Improved Spirit",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Rem's Fluffing Up His Pillows",
+    "optional": false,
+    "items": [
+     "Guardian Ward",
+     "Rapid Recharge",
+     "Greater Expansion",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Healing Booster",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Rem's Pillows Are Made of Bricks",
+    "optional": false,
+    "items": [
+     "Torment Pulse",
+     "Healing Tempo",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Mystic Reverb"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HA, YOU CANT GET ME!",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Cursed Relic",
+     "Scourge",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BULLETS HURT? USE THESE.",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Metal Skin",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "TOO MUCH SPIRIT DAMAGE? USE THESE.",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "PUNCHES HURT?",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ENEMY HEALS?",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Sleepy little guy!!!",
+  "id": 420583,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 62614,
+  "win": 47.4,
+  "groups": [
+   {
+    "title": "Start of lane!",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Grit",
+     "Extra Charge",
+     "Extra Spirit",
+     "Rusted Barrel",
+     "Guardian Ward"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pick 1!",
+    "optional": false,
+    "items": [
+     "Healing Booster",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "teamfight slop,",
+    "optional": false,
+    "items": [
+     "Arcane Surge",
+     "Decay",
+     "Healing Nova",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Finishing up core :3",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Improved Spirit",
+     "Superior Cooldown",
+     "Echo Shard",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Pillow Toss",
+     "Echo Shard": "Tag Along"
+    }
+   },
+   {
+    "title": "Rich!!!",
+    "optional": false,
+    "items": [
+     "Divine Barrier",
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Scourge",
+     "Healing Tempo",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Options!!!",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Golden Goose Egg",
+     "Healing Rite",
+     "Slowing Hex",
+     "Spirit Sap",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Eat your greens!!!",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Rescue Beam",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Knockdown",
+     "Heroic Aura",
+     "Disarming Hex",
+     "Vortex Web",
+     "Spirit Burn",
+     "Alchemical Fire",
+     "Silence Wave",
+     "Focus Lens",
+     "Refresher",
+     "Rapid Recharge",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ur early pushing power is insane, so you can abuse ur good prio to take enemy boxes, deny orbs, and force out damage on guardian or force abilities on ur enhanced troopers so ur trades are better :3 Later into lane the prio will allow u to steal sinners,;",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "you will be missed",
+    "optional": false,
+    "items": [
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "67 new touys,,..",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Best Support Rem Build - deadlocked.gg",
+  "id": 722353,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 57633,
+  "win": 44.6,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Grit",
+     "Extra Spirit",
+     "Sprint Boots",
+     "Mystic Expansion",
+     "Trophy Collector",
+     "Guardian Ward",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Pillow Toss"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Restorative Locket",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Healbane",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Healing Booster",
+     "Rapid Recharge",
+     "Divine Barrier",
+     "Greater Expansion",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Healing Nova",
+     "Rescue Beam",
+     "Knockdown",
+     "Dispel Magic",
+     "Counterspell",
+     "Debuff Reducer",
+     "Disarming Hex",
+     "Silence Wave",
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Healing Tempo",
+     "Echo Shard",
+     "Superior Duration",
+     "Boundless Spirit",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Echo Shard": "Tag Along"
+    }
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Scourge",
+     "Vortex Web",
+     "Spellbreaker",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pillow Toss"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Gun down the ops",
+  "id": 789328,
+  "updated": "2026-11-13",
+  "outdated": true,
+  "matches": 54803,
+  "win": 40.9,
+  "groups": [
+   {
+    "title": "Early Game (L->R)",
+    "optional": false,
+    "items": [
+     "Golden Goose Egg",
+     "High-Velocity Rounds",
+     "Headshot Booster",
+     "Extended Magazine",
+     "Sprint Boots",
+     "Shadow Weave",
+     "Ricochet",
+     "Titanic Magazine",
+     "Quicksilver Reload",
+     "Bullet Lifesteal"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Pillow Toss"
+    }
+   },
+   {
+    "title": "Not Early Game (L->R generally, idk im not your dad)",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Leech",
+     "Burst Fire",
+     "Vampiric Burst",
+     "Express Shot",
+     "Mercurial Magnum",
+     "Surge of Power",
+     "Frenzy",
+     "Lucky Shot",
+     "Healing Tempo"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Pillow Toss",
+     "Surge of Power": "Pillow Toss"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Glass Cannon"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "I hate Haze (Haze/Gun Counters) (replace any of the greens that isn't Siphon)",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Counter (same thing)",
+    "optional": true,
+    "items": [
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Resist Counters",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,703 @@
+[
+ {
+  "name": "Jiggah Scaling Vyper (Rank 1)",
+  "id": 412508,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 115760,
+  "win": 49.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Quicksilver Reload",
+     "Bullet Resist Shredder",
+     "Tesla Bullets",
+     "Rapid Rounds",
+     "Extra Stamina",
+     "Stamina Mastery",
+     "Split Shot"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Mercurial Magnum",
+     "Unstoppable",
+     "Spellslinger"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "Green options",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Healbane",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late buys",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Ricochet",
+     "Capacitor",
+     "Armor Piercer",
+     "Inhibitor",
+     "Vampiric Burst",
+     "Crippling Headshot",
+     "Leech",
+     "Plated Armor",
+     "Spellbreaker",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Good options",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Mystic Expansion",
+     "Slowing Hex",
+     "Swift Striker",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Return Fire",
+     "Escalating Resilience",
+     "Cursed Relic"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Petrifying Bola"
+    }
+   },
+   {
+    "title": "DO NOT BUY THIS ITEM IT'S SO BAD, DON'T FALL FOR THE PROPAGANDA",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "im \"vyper\" brick",
+  "id": 757970,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 51158,
+  "win": 49.1,
+  "groups": [
+   {
+    "title": "1)  Early",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Extra Spirit",
+     "Quicksilver Reload",
+     "Bullet Resist Shredder",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "Optional lane",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "thinking ab you <3",
+    "optional": true,
+    "items": [
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2)  Mid Game",
+    "optional": false,
+    "items": [
+     "Tesla Bullets",
+     "Fleetfoot",
+     "Enduring Speed",
+     "Extra Health",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3)  Burst + Merc",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "4)  Rico",
+    "optional": false,
+    "items": [
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "5)  Late Game",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Inhibitor",
+     "Vampiric Burst",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Spiritual Overflow",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Unstop <3",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Indomitable",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "THE COWARD ITEM",
+    "optional": true,
+    "items": [
+     "Split Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Options for any point in game, L-R based on how late game it is",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Counterspell",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Stamina Mastery",
+     "Boundless Spirit",
+     "Juggernaut",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Thanos Combo",
+    "optional": false,
+    "items": [
+     "Glass Cannon",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Vyper - Hybrid Build [58% WR] [tracklock.gg]",
+  "id": 317846,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 39824,
+  "win": 46.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Quicksilver Reload",
+     "Bullet Resist Shredder",
+     "Tesla Bullets",
+     "Rapid Rounds"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Split Shot",
+     "Stamina Mastery",
+     "Burst Fire",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Capacitor",
+     "Silencer",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spirit Shielding",
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Monster Rounds",
+     "Restorative Shot",
+     "Bullet Lifesteal",
+     "Swift Striker",
+     "Intensifying Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Vampiric Burst",
+     "Spellslinger",
+     "Ricochet",
+     "Lucky Shot",
+     "Leech"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "I got a gun. This baby writes itself.",
+  "id": 644277,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 38181,
+  "win": 47.0,
+  "groups": [
+   {
+    "title": "Lane:",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Rapid Rounds",
+     "Grit",
+     "Intensifying Magazine",
+     "Extra Stamina"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Grit Upgrades:",
+    "optional": false,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Quality of Life",
+    "optional": true,
+    "items": [
+     "Split Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Meta?",
+    "optional": true,
+    "items": [
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game:",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Point Blank",
+     "Stamina Mastery",
+     "Quicksilver Reload",
+     "Mercurial Magnum",
+     "Vampiric Burst"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Screwjab Dagger",
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "Late:",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Resilience",
+     "Unstoppable",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late:",
+    "optional": true,
+    "items": [
+     "Blood Tribute",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late:",
+    "optional": true,
+    "items": [
+     "Ricochet",
+     "Silencer",
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Indomitable",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late:",
+    "optional": true,
+    "items": [
+     "Lucky Shot",
+     "Glass Cannon",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Everything Niche",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Healbane",
+     "Enduring Speed",
+     "Fortitude",
+     "Juggernaut",
+     "Plated Armor",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Slowing Hex",
+     "Disarming Hex",
+     "Knockdown",
+     "Silence Wave",
+     "Focus Lens",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late:",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Spirit Rend",
+     "Escalating Exposure",
+     "Cursed Relic",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "A Vyper TailJob would fix me :3",
+  "id": 432841,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 30522,
+  "win": 49.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Rusted Barrel",
+     "Active Reload",
+     "Battle Vest",
+     "Intensifying Magazine",
+     "Split Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If no BV",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spooky lane",
+    "optional": true,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Vyper can 100% Purr",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Bullet Lifesteal",
+     "Debuff Reducer",
+     "Hollow Point",
+     "Vampiric Burst",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Goodly items i think",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Silencer",
+     "Ricochet",
+     "Indomitable",
+     "Inhibitor",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "PURPLE NO NO",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ANTI PEW PEW",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Plated Armor",
+     "Disarming Hex",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "She is green because she can be placed here!",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Add some WHIMSY",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Point Blank",
+     "Weighted Shots",
+     "Blood Tribute",
+     "Toxic Bullets",
+     "Glass Cannon",
+     "Capacitor",
+     "Mercurial Magnum",
+     "Cursed Relic",
+     "Magic Carpet",
+     "Colossus",
+     "Siphon Bullets"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "She is green because she can be placed here!",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "firefly_512 in Deadlock Discords DMs should be open if you have something to say... im not very good at this game so tips or anything of the sort are a little harder....",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Vyper Deadlock is my transition goals <3",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Thank you for using A Vyper TailJob would fix me :3 Enjoy your time in the Cursed Apple!",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "MAXINE_DL FIRERATE OBLITERATION",
+  "id": 659446,
+  "updated": "2026-12-07",
+  "outdated": false,
+  "matches": 25469,
+  "win": 48.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Improved Spirit",
+     "Bullet Resist Shredder",
+     "Quicksilver Reload",
+     "Rapid Rounds",
+     "Split Shot",
+     "Burst Fire",
+     "Swift Striker",
+     "Extra Health"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "Early Sustain",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Grit",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early dmg replaceables",
+    "optional": true,
+    "items": [
+     "Tesla Bullets",
+     "Point Blank",
+     "Weakening Headshot",
+     "Active Reload",
+     "Intensifying Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mercurial Magnum",
+     "Stamina Mastery",
+     "Fortitude",
+     "Unstoppable",
+     "Spirit Resilience",
+     "Spiritual Overflow",
+     "Crippling Headshot",
+     "Frenzy"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Screwjab Dagger"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Glass Cannon",
+     "Capacitor",
+     "Lucky Shot",
+     "Armor Piercer",
+     "Vampiric Burst",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Sustain",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

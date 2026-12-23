@@ -1,0 +1,811 @@
+[
+ {
+  "name": "Joechuck's DOOR MAXING: Fire and Ice Man",
+  "id": 610355,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 102680,
+  "win": 44.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Alchemical Fire",
+     "Cold Front"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Doorway"
+    }
+   },
+   {
+    "title": "Survival",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Trophy Collector",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Vortex Web",
+     "Cheat Death",
+     "Arctic Blast",
+     "Tankbuster",
+     "Greater Expansion",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Melee",
+    "optional": true,
+    "items": [
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More good gun Items",
+    "optional": true,
+    "items": [
+     "Recharging Rush",
+     "Kinetic Dash",
+     "Opening Rounds",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "TANK/Support",
+    "optional": true,
+    "items": [
+     "Rescue Beam",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Spellbreaker",
+     "Witchmail",
+     "Spirit Resilience",
+     "Indomitable",
+     "Dispel Magic",
+     "Guardian Ward",
+     "Counterspell",
+     "Divine Barrier",
+     "Return Fire",
+     "Warp Stone",
+     "Plated Armor",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-heal + Damage + Cooldown",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Spirit Burn",
+     "Decay",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Doorway"
+    }
+   },
+   {
+    "title": "Disruption",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Echo Shard",
+     "Superior Duration",
+     "Suppressor",
+     "Cursed Relic",
+     "Silence Wave",
+     "Disarming Hex",
+     "Ethereal Shift",
+     "Knockdown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Call Bell",
+     "Echo Shard": "Luggage Cart"
+    }
+   },
+   {
+    "title": "???",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Scourge",
+     "Heroic Aura",
+     "Monster Rounds",
+     "Grit",
+     "Mystic Burst",
+     "Sprint Boots",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lines to use",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Choose 1 ONLY",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Egg Jail",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Doorman’s Welcome v2",
+  "id": 522941,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 66562,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "1. Early Game",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Charge",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Rapid Recharge",
+     "Improved Spirit",
+     "Trophy Collector"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Call Bell"
+    }
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Guardian Ward",
+     "Enduring Speed",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Extra Health",
+     "Fortitude",
+     "Recharging Rush",
+     "Tankbuster",
+     "Greater Expansion",
+     "Ballistic Enchantment",
+     "Boundless Spirit",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Call Bell"
+    }
+   },
+   {
+    "title": "Gun : Good Alternatives",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Heroic Aura",
+     "Sharpshooter"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. Late CORE (A)",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Call Bell"
+    }
+   },
+   {
+    "title": "3. Late CORE (B)",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Vortex Web",
+     "Cheat Death",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Tier 4 Greens",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Damage",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Cold Front",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Surge of Power": "Call Bell"
+    }
+   },
+   {
+    "title": "Spirit Utilities",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Disarming Hex",
+     "Decay",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Tier 3 Greens",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Warp Stone",
+     "Counterspell"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Satoru Gojo Build",
+  "id": 511013,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 54759,
+  "win": 47.4,
+  "groups": [
+   {
+    "title": "Pick one to start",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Grit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Rapid Recharge",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Doorway"
+    }
+   },
+   {
+    "title": "Early Optional",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Extra Regen",
+     "Opening Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Reactive Barrier",
+     "Compress Cooldown",
+     "Greater Expansion",
+     "Tankbuster",
+     "Cheat Death"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Call Bell"
+    }
+   },
+   {
+    "title": "Curse Technique Lapse Blue",
+    "optional": true,
+    "items": [
+     "Vortex Web"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Optional",
+    "optional": true,
+    "items": [
+     "Heroic Aura",
+     "Cultist Sacrifice",
+     "Fortitude",
+     "Alchemical Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Transcendent Cooldown",
+     "Spirit Burn",
+     "Indomitable",
+     "Boundless Spirit",
+     "Witchmail"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Call Bell"
+    }
+   },
+   {
+    "title": "Late Optional",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Spirit Resilience",
+     "Counterspell",
+     "Divine Barrier",
+     "Unstoppable",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Escalating Exposure",
+     "Disarming Hex",
+     "Rescue Beam",
+     "Ethereal Shift",
+     "Dispel Magic",
+     "Majestic Leap",
+     "Juggernaut",
+     "Plated Armor",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If you hate that mf",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Melee Demons",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Close Quarters",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Cart buff | Patch 10/30",
+    "optional": true,
+    "items": [
+     "Echo Shard",
+     "Superior Duration",
+     "Melee Charge",
+     "Crushing Fists"
+    ],
+    "imbue": {
+     "Echo Shard": "Luggage Cart"
+    }
+   },
+   {
+    "title": "Ult Hybrid",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Focus Lens"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Restorative Locket",
+     "Veil Walker",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Spirit Lifesteal",
+     "Cold Front",
+     "Debuff Reducer",
+     "Guardian Ward"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Invest Early",
+    "optional": true,
+    "items": [
+     "Long Range",
+     "Mystic Shot",
+     "Ballistic Enchantment",
+     "Recharging Rush",
+     "Sharpshooter",
+     "Monster Rounds"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Call Bell"
+    }
+   },
+   {
+    "title": "Don't you dare...",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL TWITCH ABLKZ (HYBRID)",
+  "id": 475657,
+  "updated": "2026-12-11",
+  "outdated": false,
+  "matches": 39524,
+  "win": 42.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Mystic Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "only one",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Healbane",
+     "Grit",
+     "Guardian Ward"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Mystic Expansion",
+     "Warp Stone",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Alchemical Fire",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Doorway",
+     "Compress Cooldown": "Doorway"
+    }
+   },
+   {
+    "title": "dmg",
+    "optional": true,
+    "items": [
+     "Tankbuster",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Call Bell"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Vortex Web",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Cheat Death",
+     "Indomitable",
+     "Spellbreaker",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DOORMAN BELL BOMBER [52% WR] [deadlocklabs.gg]",
+  "id": 923625,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 39442,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Extra Spirit",
+     "Extra Health"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Doorway"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "High-Velocity Rounds",
+     "Grit",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Rebuttal",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Tankbuster",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Doorway"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Rapid Recharge",
+     "Rescue Beam",
+     "Surge of Power",
+     "Heroic Aura"
+    ],
+    "imbue": {
+     "Surge of Power": "Call Bell"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Boundless Spirit",
+     "Transcendent Cooldown",
+     "Echo Shard",
+     "Cheat Death"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Call Bell",
+     "Echo Shard": "Luggage Cart"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Indomitable",
+     "Dispel Magic",
+     "Divine Barrier",
+     "Counterspell",
+     "Knockdown",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Doorman (twitch.tv/piggyxdd)",
+  "id": 291314,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 38028,
+  "win": 45.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Mystic Burst",
+     "Grit",
+     "Guardian Ward",
+     "Mystic Expansion",
+     "Extra Charge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Doorway"
+    }
+   },
+   {
+    "title": "Lane misc",
+    "optional": true,
+    "items": [
+     "Long Range",
+     "Sharpshooter",
+     "Rusted Barrel",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Extra Health",
+     "Alchemical Fire",
+     "Fortitude",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "UTILITY",
+    "optional": true,
+    "items": [
+     "Heroic Aura",
+     "Slowing Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Decay",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "GREEN",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Warp Stone",
+     "Veil Walker",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Greater Expansion",
+     "Spirit Burn",
+     "Cursed Relic",
+     "Phantom Strike",
+     "Echo Shard",
+     "Vortex Web",
+     "Cheat Death",
+     "Indomitable",
+     "Healbane"
+    ],
+    "imbue": {
+     "Echo Shard": "Luggage Cart"
+    }
+   },
+   {
+    "title": "GUN",
+    "optional": true,
+    "items": [
+     "Melee Charge",
+     "Recharging Rush",
+     "Mystic Shot",
+     "Kinetic Dash",
+     "Hunter's Aura",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Random stuff",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "NOTES",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ }
+]

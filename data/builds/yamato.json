@@ -1,0 +1,618 @@
+[
+ {
+  "name": "FREDTHEFINCH YAMATO",
+  "id": 541388,
+  "updated": "2026-12-17",
+  "outdated": false,
+  "matches": 169870,
+  "win": 50.3,
+  "groups": [
+   {
+    "title": "CORE",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Shot",
+     "Melee Lifesteal",
+     "Spirit Strike",
+     "Improved Spirit",
+     "Spirit Snatch",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Torment Pulse",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EAT YOUR VEGGIES",
+    "optional": true,
+    "items": [
+     "Healing Booster",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Battle Vest",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Counterspell",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MISC SITUATIONALS",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Monster Rounds",
+     "Rebuttal",
+     "Healing Rite",
+     "Rusted Barrel",
+     "Suppressor",
+     "Recharging Rush",
+     "Close Quarters",
+     "Weighted Shots",
+     "Hunter's Aura"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flying Slash"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Mystic Reverb",
+     "Tankbuster",
+     "Spirit Burn",
+     "Witchmail",
+     "Leech",
+     "Spellbreaker",
+     "Refresher",
+     "Diviner's Kevlar",
+     "Plated Armor",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Power Slash"
+    }
+   },
+   {
+    "title": "NICHE LATE GAME OPTIONS",
+    "optional": false,
+    "items": [
+     "Scourge",
+     "Juggernaut",
+     "Spiritual Overflow",
+     "Indomitable",
+     "Escalating Exposure",
+     "Ethereal Shift",
+     "Phantom Strike",
+     "Focus Lens",
+     "Colossus",
+     "Crippling Headshot",
+     "Infuser"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL (twitch ablkz)",
+  "id": 720681,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 94440,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Spirit Strike",
+     "Cold Front",
+     "Spirit Snatch",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Healing Booster",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Close Quarters",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Arctic Blast",
+     "Tankbuster",
+     "Spirit Rend",
+     "Diviner's Kevlar",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Scourge",
+     "Leech",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Power Slash"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Indomitable",
+     "Reactive Barrier",
+     "Warp Stone",
+     "Witchmail"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ONE SLASH IS ENOUGH - deadlocked.gg",
+  "id": 722336,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 72806,
+  "win": 45.8,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Spirit Strike",
+     "Melee Lifesteal",
+     "Mystic Shot",
+     "Cold Front",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Stalker",
+     "Close Quarters",
+     "Spirit Shredder",
+     "Mystic Burst",
+     "Extra Spirit",
+     "Grit",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Spirit Snatch",
+     "Spirit Lifesteal",
+     "Improved Spirit",
+     "Healing Booster",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Counterspell",
+     "Dispel Magic",
+     "Debuff Reducer",
+     "Superior Cooldown",
+     "Lifestrike",
+     "Bullet Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Tankbuster",
+     "Mystic Reverb",
+     "Arctic Blast",
+     "Spirit Burn",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Power Slash"
+    }
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Witchmail",
+     "Transcendent Cooldown",
+     "Leech",
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable",
+     "Infuser",
+     "Scourge"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : TENKA MUSOU (天下無双)",
+  "id": 596430,
+  "updated": "2026-12-02",
+  "outdated": false,
+  "matches": 58940,
+  "win": 48.3,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Spirit Strike",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Spirit Snatch",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4.8K Gun Spike",
+    "optional": true,
+    "items": [
+     "Stalker",
+     "Spirit Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Mystic Shot",
+     "Boundless Spirit",
+     "Torment Pulse",
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Tankbuster",
+     "Refresher",
+     "Diviner's Kevlar",
+     "Witchmail"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Power Slash"
+    }
+   },
+   {
+    "title": "Armors",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Indomitable",
+     "Colossus",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Spirit",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Scourge",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Escalating Exposure",
+     "Decay",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Divine Barrier",
+     "Juggernaut",
+     "Infuser",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3200 Greens",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Spirit Shielding",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Akaraien Yamato Build",
+  "id": 667774,
+  "updated": "2026-12-14",
+  "outdated": false,
+  "matches": 54752,
+  "win": 48.2,
+  "groups": [
+   {
+    "title": "Core Build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Spirit Strike",
+     "Trophy Collector",
+     "Mystic Shot",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Spirit Snatch",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Torment Pulse",
+     "Compress Cooldown",
+     "Spirit Lifesteal",
+     "Mystic Reverb",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Shadow Transformation",
+     "Mystic Reverb": "Power Slash"
+    }
+   },
+   {
+    "title": "Pick 1",
+    "optional": false,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Witchmail",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter Items",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Counterspell",
+     "Metal Skin",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Alternatives",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Spirit Burn",
+     "Crushing Fists",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Counter Items",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Infuser",
+     "Colossus",
+     "Scourge",
+     "Refresher",
+     "Arctic Blast",
+     "Transcendent Cooldown",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "FredTheFinch Melee Yamato",
+  "id": 814069,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 49741,
+  "win": 48.3,
+  "groups": [
+   {
+    "title": "CORE",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Stalker",
+     "Slowing Bullets",
+     "Recharging Rush",
+     "Lifestrike",
+     "Healing Booster",
+     "Bullet Resist Shredder",
+     "Spirit Snatch",
+     "Healbane",
+     "Hunter's Aura",
+     "Weighted Shots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Restorative Locket",
+     "Metal Skin",
+     "Dispel Magic",
+     "Warp Stone",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Crushing Fists",
+     "Arctic Blast",
+     "Witchmail",
+     "Refresher",
+     "Transcendent Cooldown",
+     "Siphon Bullets",
+     "Colossus",
+     "Plated Armor",
+     "Diviner's Kevlar",
+     "Indomitable",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Niche",
+    "optional": false,
+    "items": [
+     "Scourge",
+     "Spiritual Overflow",
+     "Juggernaut",
+     "Phantom Strike",
+     "Ethereal Shift",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Focus Lens",
+     "Crippling Headshot",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Potentials",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Ballistic Enchantment",
+     "Spellslinger",
+     "Point Blank",
+     "Frenzy",
+     "Inhibitor",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Surge of Power": "Crimson Slash",
+     "Ballistic Enchantment": "Crimson Slash"
+    }
+   }
+  ]
+ }
+]

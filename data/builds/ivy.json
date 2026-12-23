@@ -1,0 +1,811 @@
+[
+ {
+  "name": "Highdocker's Gun Ivy Build",
+  "id": 235098,
+  "updated": "2026-11-26",
+  "outdated": false,
+  "matches": 74251,
+  "win": 52.9,
+  "groups": [
+   {
+    "title": "Laning",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Tesla Bullets",
+     "Capacitor",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Sustain/Greens",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Sprint Boots",
+     "Healbane",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Extra",
+    "optional": true,
+    "items": [
+     "Headshot Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Rapid Rounds",
+     "Swift Striker",
+     "Active Reload",
+     "Bullet Resist Shredder",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Survival",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Extra",
+    "optional": true,
+    "items": [
+     "Burst Fire",
+     "Slowing Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Healing Booster",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HP 6.4ks",
+    "optional": true,
+    "items": [
+     "Leech",
+     "Spellbreaker",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Debuffs",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Silencer",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Extra",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Weighted Shots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Survival",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Indomitable",
+     "Plated Armor",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Mystic Slow",
+     "Compress Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Air Drop"
+    }
+   },
+   {
+    "title": "BRS Swaps",
+    "optional": true,
+    "items": [
+     "Hunter's Aura",
+     "Weakening Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "TESTING | CAN BE GOOD | FULL IVY GUIDE BELOW - SCROLL DOWN",
+    "optional": true,
+    "items": [
+     "Bullet Lifesteal",
+     "Spirit Lifesteal",
+     "Debuff Reducer",
+     "Healing Rite",
+     "Metal Skin",
+     "Headhunter",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Patch Overview September 2026",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "CRITICAL UPDATE - OCTOBER 09 2026",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Tip 1 - Active Reload",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Tip 2 - Flight Dash Cancel",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Tip 3 - Healing Tempo + Team",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Tip 4 - Stone Form Height Cancel",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Tip 5 - Thorns Through Walls",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Kudzu Bomb Conservation - Laning",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Build Notes",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Important Soul Counts",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Where is the rest of the build?",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Brazilian Chudzu Dealer 3",
+  "id": 588336,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 62863,
+  "win": 52.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Tesla Bullets",
+     "Titanic Magazine",
+     "Active Reload",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Restorative Shot",
+     "Rebuttal",
+     "Extra Charge",
+     "Extra Health",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "purple spike",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Extra Spirit",
+     "Mystic Vulnerability",
+     "Mystic Slow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "green spike",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Vortex Web",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Greater Expansion",
+     "Lightning Scroll"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Entangling Thorns"
+    }
+   },
+   {
+    "title": "spike replacements",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game goodies",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Rapid Recharge",
+     "Toxic Bullets",
+     "Crippling Headshot",
+     "Silencer",
+     "Spellslinger",
+     "Siphon Bullets",
+     "Leech",
+     "Diviner's Kevlar",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "hard support pivot",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Disarming Hex",
+     "Cursed Relic",
+     "Decay",
+     "Suppressor",
+     "Bullet Resist Shredder",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "miscellaneous greens",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Enduring Speed",
+     "Stamina Mastery",
+     "Enchanter's Emblem",
+     "Debuff Reducer",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 10",
+    "optional": true,
+    "items": [
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Entangling Thorns"
+    }
+   },
+   {
+    "title": "tingus",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Recharging Rush",
+     "Spirit Rend",
+     "Melee Lifesteal",
+     "Trophy Collector",
+     "Battle Vest",
+     "Witchmail",
+     "Spirit Snatch",
+     "Radiant Regeneration"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "IVY THE SUPPORT THAT KILLS - deadlocked.gg",
+  "id": 722334,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 52276,
+  "win": 48.9,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Monster Rounds",
+     "Titanic Magazine",
+     "Tesla Bullets",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Entangling Thorns"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Grit",
+     "Healbane",
+     "Slowing Hex",
+     "Rusted Barrel",
+     "Rebuttal",
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Active Reload",
+     "Bullet Resist Shredder",
+     "Healing Booster",
+     "Capacitor",
+     "Mystic Slow",
+     "Improved Spirit",
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Rescue Beam",
+     "Healing Nova",
+     "Guardian Ward",
+     "Knockdown",
+     "Disarming Hex",
+     "Counterspell",
+     "Dispel Magic",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Healing Tempo",
+     "Lightning Scroll",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Vortex Web",
+     "Cursed Relic",
+     "Siphon Bullets",
+     "Leech",
+     "Silencer",
+     "Diviner's Kevlar",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 816348,
+  "updated": "2026-11-27",
+  "outdated": false,
+  "matches": 51985,
+  "win": 52.0,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Tesla Bullets",
+     "Monster Rounds",
+     "Titanic Magazine",
+     "Capacitor",
+     "Active Reload",
+     "Rapid Rounds",
+     "Bullet Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick green invest on choice",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Healbane",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Swift Striker",
+     "Suppressor",
+     "Improved Spirit",
+     "Spirit Lifesteal",
+     "Leech",
+     "Healing Tempo",
+     "Boundless Spirit",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Blood Tribute",
+     "Armor Piercer",
+     "Frenzy",
+     "Ricochet",
+     "Silencer",
+     "Inhibitor",
+     "Unstoppable",
+     "Plated Armor",
+     "Indomitable",
+     "Juggernaut",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Support Ivy (twitch.tv/piggyxdd)",
+  "id": 512979,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 48483,
+  "win": 49.4,
+  "groups": [
+   {
+    "title": "Lane / Early",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Rusted Barrel",
+     "Titanic Magazine",
+     "Weakening Headshot",
+     "Stalker",
+     "Healing Nova",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Misc",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Healing Rite",
+     "Battle Vest",
+     "Headshot Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Compress Cooldown",
+     "Mystic Expansion",
+     "Vortex Web",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Air Drop",
+     "Mystic Expansion": "Air Drop"
+    }
+   },
+   {
+    "title": "UTIL",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Heroic Aura",
+     "Rescue Beam",
+     "Divine Barrier",
+     "Disarming Hex",
+     "Decay",
+     "Knockdown",
+     "Silence Wave",
+     "Cursed Relic",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Chonk",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Counterspell",
+     "Bullet Resilience",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "debuffs",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Mystic Slow",
+     "Mystic Vulnerability",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Random late",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Crippling Headshot",
+     "Lightning Scroll",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Echo Shard",
+     "Silencer",
+     "Spirit Burn",
+     "Siphon Bullets",
+     "Capacitor"
+    ],
+    "imbue": {
+     "Echo Shard": "Stone Form"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Tesla Bullets",
+     "Toxic Bullets",
+     "Headhunter",
+     "Duration Extender",
+     "Healing Booster",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Air Drop"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Decay! AShires Ivy build",
+  "id": 699410,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 39035,
+  "win": 52.4,
+  "groups": [
+   {
+    "title": "i HATE decay",
+    "optional": true,
+    "items": [
+     "Titanic Magazine",
+     "Tesla Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Laning phase",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Decay",
+     "Trophy Collector",
+     "Extra Charge",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Stone Form"
+    }
+   },
+   {
+    "title": "Choose 1 before rift",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "\"ok we go mid\"",
+    "optional": false,
+    "items": [
+     "Echo Shard",
+     "Alchemical Fire"
+    ],
+    "imbue": {
+     "Echo Shard": "Stone Form"
+    }
+   },
+   {
+    "title": "Core items post-lane",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Greater Expansion",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Duration Extender": "Stone Form"
+    }
+   },
+   {
+    "title": "Late item pickups",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Stone Form"
+    }
+   },
+   {
+    "title": "Sometimes NOT L>R, CHOOSE",
+    "optional": true,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Mystic Slow",
+     "Lightning Scroll",
+     "Slowing Hex",
+     "Vortex Web",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "unusual items that are good",
+    "optional": true,
+    "items": [
+     "Guardian Ward",
+     "Divine Barrier",
+     "Disarming Hex",
+     "Knockdown",
+     "Scourge",
+     "Rescue Beam",
+     "Spirit Resilience",
+     "Heroic Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "VERY unusual items that CAN be good",
+    "optional": false,
+    "items": [
+     "Healing Rite",
+     "Dispel Magic",
+     "Counterspell",
+     "Bullet Resilience",
+     "Rusted Barrel",
+     "Healing Tempo",
+     "Healing Nova",
+     "Refresher",
+     "Metal Skin",
+     "Plated Armor",
+     "Juggernaut",
+     "Stamina Mastery",
+     "Warp Stone",
+     "Cursed Relic",
+     "Golden Goose Egg",
+     "Indomitable",
+     "Enchanter's Emblem",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

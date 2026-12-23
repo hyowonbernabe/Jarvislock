@@ -1,0 +1,722 @@
+[
+ {
+  "name": "Jamlex Tank Graves",
+  "id": 872212,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 299382,
+  "win": 60.4,
+  "groups": [
+   {
+    "title": "Early [20k]",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Split Shot",
+     "Extra Spirit",
+     "Tesla Bullets",
+     "Extra Stamina",
+     "Torment Pulse",
+     "Improved Spirit",
+     "Weapon Shielding",
+     "Stamina Mastery",
+     "Toxic Bullets",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core [27.2k]",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Core [40k]",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit [49.6k]",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If you go past 52k I have added replacements you can pick below. Example sell weapon shielding and buy 1 of the items, then Sell Enchanters Emblem and buy one of those items! If you somehow go past 70k you can't upgrade.",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Upgrade",
+    "optional": true,
+    "items": [
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Weapon Shield Replacements",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Juggernaut",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Enchanter Emblem Replacements",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Spirit Resilience",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mystic Shot Replacements",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Inhibitor",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Replace T Pulse",
+    "optional": true,
+    "items": [
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Full Graves Ability Guide + Explanation is now in my Discord: discord.gg/jamlex feel free to ask q's!",
+    "optional": false,
+    "items": [
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Ignore",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Titanic Magazine",
+     "Dispel Magic",
+     "Metal Skin",
+     "Ethereal Shift",
+     "Surge of Power",
+     "Reactive Barrier",
+     "Golden Goose Egg",
+     "Extra Stamina",
+     "Spirit Burn",
+     "Suppressor",
+     "Escalating Resilience",
+     "Unstoppable",
+     "Spirit Sap",
+     "Counterspell",
+     "Extended Magazine",
+     "Extra Regen",
+     "Divine Barrier",
+     "Mystic Vulnerability",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Restorative Shot",
+     "Tesla Bullets",
+     "Heroic Aura",
+     "Mystic Shot",
+     "Infuser",
+     "Spirit Shredder",
+     "Debuff Reducer",
+     "Transcendent Cooldown",
+     "Spirit Shielding"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Grasping Hands"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Jamlex Tank Graves but Tankier",
+  "id": 908388,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 116658,
+  "win": 59.1,
+  "groups": [
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early  [17.6k]",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Tesla Bullets",
+     "Torment Pulse",
+     "Extra Stamina",
+     "Mystic Vulnerability",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Toxic Bullets",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core [27.2k]",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Escalating Exposure",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Sustain [40k]",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Siphon Bullets",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "[46.4k]",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Final Item Choices",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Boundless Spirit",
+     "Magic Carpet",
+     "Inhibitor",
+     "Silencer",
+     "Ricochet",
+     "Plated Armor",
+     "Spellbreaker",
+     "Indomitable",
+     "Phantom Strike",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Full Graves Ability Guide + Explanation is now in my Discord: discord.gg/jamlex feel free to ask q's!",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Sprint Boots",
+     "Enduring Speed",
+     "Split Shot",
+     "Lifestrike",
+     "Spirit Snatch",
+     "Counterspell",
+     "Surge of Power",
+     "Warp Stone",
+     "Melee Charge",
+     "Divine Barrier",
+     "Extra Health",
+     "Leech",
+     "Debuff Reducer",
+     "Cursed Relic",
+     "Unstoppable",
+     "Frenzy",
+     "Crushing Fists",
+     "Mystic Vulnerability",
+     "Spirit Strike",
+     "Extended Magazine",
+     "Suppressor",
+     "Cheat Death",
+     "Transcendent Cooldown",
+     "Extra Spirit",
+     "Spirit Shredder",
+     "Improved Spirit",
+     "Extra Stamina",
+     "Reactive Barrier",
+     "Scourge",
+     "Bullet Lifesteal",
+     "Melee Lifesteal",
+     "Bullet Resist Shredder",
+     "Mystic Shot",
+     "Tesla Bullets",
+     "Escalating Resilience",
+     "Spirit Shielding",
+     "Restorative Shot",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Extra Regen",
+     "Spirit Sap",
+     "Heroic Aura",
+     "Mystic Shot",
+     "Monster Rounds",
+     "Infuser"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Grasping Hands"
+    }
+   }
+  ]
+ },
+ {
+  "name": "eido graves",
+  "id": 930338,
+  "updated": "2026-11-26",
+  "outdated": false,
+  "matches": 103887,
+  "win": 56.3,
+  "groups": [
+   {
+    "title": "build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Extra Spirit",
+     "Split Shot",
+     "Extended Magazine",
+     "Tesla Bullets",
+     "Spirit Shielding",
+     "Extra Stamina",
+     "Extra Health",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4.8k green spike",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Stamina Mastery",
+     "Boundless Spirit",
+     "Ricochet",
+     "Spirit Resilience",
+     "Capacitor",
+     "Leech",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Disarming Hex"
+    ],
+    "imbue": {
+     "Duration Extender": "Borrowed Decree"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Plated Armor",
+     "Silencer",
+     "Ethereal Shift",
+     "Refresher",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Borrowed Decree"
+    }
+   },
+   {
+    "title": "surv",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "larp larp sahur",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Mercurial Magnum",
+     "Spiritual Overflow",
+     "Siphon Bullets",
+     "Heroic Aura",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg]",
+  "id": 923531,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 96237,
+  "win": 55.5,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Extra Spirit",
+     "Mystic Shot",
+     "Extra Stamina"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Extended Magazine",
+     "Extra Health",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Toxic Bullets",
+     "Mystic Vulnerability",
+     "Spirit Lifesteal",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Superior Duration",
+     "Heroic Aura",
+     "Improved Spirit",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spiritual Overflow",
+     "Siphon Bullets",
+     "Silencer",
+     "Diviner's Kevlar",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spellbreaker",
+     "Debuff Reducer",
+     "Counterspell",
+     "Indomitable",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Chemical Burns | Dr. Spooki",
+  "id": 783060,
+  "updated": "2026-12-17",
+  "outdated": false,
+  "matches": 76082,
+  "win": 56.6,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Grit",
+     "Tesla Bullets",
+     "Mystic Shot",
+     "Weapon Shielding",
+     "Enchanter's Emblem",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If Needed",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. Mid (~12 min)",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Spirit Lifesteal",
+     "Stamina Mastery",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Borrowed Decree"
+    }
+   },
+   {
+    "title": "If Needed",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. Late (~25 min)",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Ricochet",
+     "Siphon Bullets",
+     "Boundless Spirit",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If Needed",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4. Ultra Late (~40 min)",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spiritual Overflow",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If Needed",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Graves - Spirit Build [58% WR] [tracklock.gg]",
+  "id": 430181,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 65449,
+  "win": 58.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Extra Spirit",
+     "Tesla Bullets",
+     "Extra Stamina",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Weapon Shielding",
+     "Stamina Mastery",
+     "Enchanter's Emblem",
+     "Toxic Bullets",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Capacitor",
+     "Siphon Bullets",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Spirit Resilience",
+     "Battle Vest",
+     "Extra Health",
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Debuff Reducer",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extended Magazine",
+     "Healbane",
+     "Mystic Shot",
+     "Split Shot",
+     "Titanic Magazine",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Heroic Aura",
+     "Silencer",
+     "Boundless Spirit",
+     "Leech"
+    ],
+    "imbue": {
+     "Surge of Power": "Jar of Dead"
+    }
+   }
+  ]
+ }
+]

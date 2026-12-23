@@ -1,0 +1,701 @@
+[
+ {
+  "name": "Piggy`s Support Harrow (twitch.tv/piggyxdd)",
+  "id": 918450,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 98456,
+  "win": 52.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Kinetic Dash",
+     "Healing Booster",
+     "Arcane Surge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Leech Therapy"
+    }
+   },
+   {
+    "title": "Lane Misc",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Rusted Barrel",
+     "Extra Health",
+     "Extra Regen",
+     "Rebuttal",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Extra Charge",
+     "Cheat Death",
+     "Healing Tempo",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy"
+    }
+   },
+   {
+    "title": "Util",
+    "optional": true,
+    "items": [
+     "Healing Nova",
+     "Rescue Beam",
+     "Heroic Aura",
+     "Disarming Hex",
+     "Slowing Hex",
+     "Decay",
+     "Knockdown",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Greens",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Guardian Ward",
+     "Restorative Locket",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "For ult",
+    "optional": true,
+    "items": [
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late random",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Divine Barrier",
+     "Ricochet",
+     "Boundless Spirit",
+     "Cursed Relic",
+     "Spiritual Overflow",
+     "Scourge",
+     "Inhibitor",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Improved Spirit",
+     "Duration Extender",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Lurking Terrors",
+     "Compress Cooldown": "Lurking Terrors"
+    }
+   },
+   {
+    "title": "Random gun",
+    "optional": true,
+    "items": [
+     "Rapid Rounds",
+     "Recharging Rush",
+     "Active Reload",
+     "Toxic Bullets",
+     "Blood Tribute"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "HARROWING MY NURSE  | GUN + HEAL  | L > R |",
+  "id": 916079,
+  "updated": "2026-11-27",
+  "outdated": false,
+  "matches": 81368,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "Early Game | L > R |",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Titanic Magazine",
+     "Kinetic Dash",
+     "Mystic Expansion",
+     "Healing Booster",
+     "Arcane Surge",
+     "Toxic Bullets",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Leech Therapy",
+     "Duration Extender": "Wretched Vapors"
+    }
+   },
+   {
+    "title": "Mid Game | L > R |",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Superior Cooldown",
+     "Ricochet",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game | NOT L > R |",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Indomitable",
+     "Boundless Spirit",
+     "Unstoppable",
+     "Spirit Burn",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Damage Items",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Escalating Exposure",
+     "Greater Expansion",
+     "Active Reload",
+     "Opening Rounds",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Support Items",
+    "optional": true,
+    "items": [
+     "Rescue Beam",
+     "Suppressor",
+     "Mystic Slow",
+     "Disarming Hex",
+     "Knockdown",
+     "Guardian Ward"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Green Items",
+    "optional": true,
+    "items": [
+     "Trophy Collector",
+     "Counterspell",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Warp Stone",
+     "Metal Skin",
+     "Stamina Mastery",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Situational Items",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Diviner's Kevlar",
+     "Plated Armor",
+     "Transcendent Cooldown",
+     "Lightning Scroll",
+     "Refresher"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "carry v2 | most dmg every game. guaranteed.",
+  "id": 980060,
+  "updated": "2026-12-10",
+  "outdated": false,
+  "matches": 80811,
+  "win": 55.8,
+  "groups": [
+   {
+    "title": "v5",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Compress Cooldown",
+     "Titanic Magazine",
+     "Enduring Speed",
+     "Battle Vest",
+     "Healbane",
+     "Toxic Bullets",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Leech Therapy"
+    }
+   },
+   {
+    "title": "higher prio mid game",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "If you auto-buy, it will queue the build I currently use. | all other builds except current is max 1,4,2,3 with no other points elsewhere",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "(ALL BUILDS) Late Game Options",
+    "optional": true,
+    "items": [
+     "Cheat Death",
+     "Lightning Scroll",
+     "Unstoppable",
+     "Spirit Burn",
+     "Refresher",
+     "Boundless Spirit",
+     "Indomitable",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "v4",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Titanic Magazine",
+     "Toxic Bullets",
+     "Quicksilver Reload",
+     "Duration Extender",
+     "Extra Health",
+     "Torment Pulse",
+     "Reactive Barrier",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy",
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "v3",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Duration Extender",
+     "Extra Health",
+     "Torment Pulse",
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Superior Duration",
+     "Leech"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy",
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "v2",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Duration Extender",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy",
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "v1",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Duration Extender",
+     "Healbane",
+     "Warp Stone",
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy",
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "1600 replacement options",
+    "optional": true,
+    "items": [
+     "Bullet Resist Shredder",
+     "Mystic Slow",
+     "Improved Spirit",
+     "Suppressor",
+     "Arcane Surge",
+     "Melee Charge",
+     "Kinetic Dash",
+     "Swift Striker",
+     "Trophy Collector",
+     "Restorative Locket",
+     "Enduring Speed",
+     "Debuff Reducer",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "never ever ever buy.",
+    "optional": true,
+    "items": [
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Leech Therapy"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Nurse Joyless | Heal Max (Dr. Spooki von S.)",
+  "id": 919461,
+  "updated": "2026-10-27",
+  "outdated": true,
+  "matches": 45472,
+  "win": 46.7,
+  "groups": [
+   {
+    "title": "First Aid",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Healing Booster",
+     "Quicksilver Reload",
+     "Kinetic Dash"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Crash Kit",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Improved Spirit",
+     "Toxic Bullets",
+     "Burst Fire",
+     "Surge of Power",
+     "Healing Tempo"
+    ],
+    "imbue": {
+     "Surge of Power": "Healing Needles"
+    }
+   },
+   {
+    "title": "Trauma Care",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Ricochet",
+     "Boundless Spirit",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More Healing Sources",
+    "optional": true,
+    "items": [
+     "Healing Nova",
+     "Counterspell",
+     "Dispel Magic",
+     "Rescue Beam"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "spirit carry | put the leeches in the bag bro.",
+  "id": 959491,
+  "updated": "2026-11-22",
+  "outdated": true,
+  "matches": 43658,
+  "win": 56.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Improved Spirit",
+     "Mystic Vulnerability",
+     "Trophy Collector",
+     "Healbane",
+     "Debuff Reducer",
+     "Duration Extender",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Duration Extender": "Leech Therapy"
+    }
+   },
+   {
+    "title": "1600 alt",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Enchanter's Emblem",
+     "Enduring Speed",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Guardian Ward"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "loose l-r",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spirit Burn",
+     "Unstoppable",
+     "Boundless Spirit",
+     "Ethereal Shift",
+     "Refresher",
+     "Indomitable",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Superior Cooldown",
+     "Lightning Scroll",
+     "Mercurial Magnum",
+     "Transcendent Cooldown",
+     "Infuser",
+     "Spellbreaker"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Leech Therapy"
+    }
+   },
+   {
+    "title": "replacement/addition options",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg",
+     "Mystic Expansion",
+     "Bullet Resist Shredder",
+     "Compress Cooldown",
+     "Mystic Slow",
+     "Quicksilver Reload",
+     "Suppressor",
+     "Swift Striker",
+     "Kinetic Dash",
+     "Melee Charge",
+     "Decay",
+     "Greater Expansion",
+     "Alchemical Fire"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Leech Therapy",
+     "Compress Cooldown": "Leech Therapy",
+     "Quicksilver Reload": "Leech Therapy"
+    }
+   },
+   {
+    "title": "1. get aggressive in lane with leeches. Seriously. Use it off cooldown and hit someone every time. Even if you dont pick up the leech because they run back to their guardian, once you stack 3-5 leeches under their guardian you can just dive the guardian &",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "heal back all the damage you take + recover stam",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "3. unstop = multiple cc sources. indom = one targeted cc source OR youre going for CD reduction.",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "DO NOT EVER BUY THIS FOR YOUR 1. AT MOST ADDS 250 DAMAGE / GAME",
+    "optional": true,
+    "items": [
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Leech Therapy"
+    }
+   }
+  ]
+ },
+ {
+  "name": "NA #1 NURSE - Shmuck",
+  "id": 880632,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 36618,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Arcane Surge",
+     "Healbane",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Healing Booster",
+     "Improved Spirit",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Leech Therapy"
+    }
+   },
+   {
+    "title": "Lane Extras",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Blood Tribute",
+     "Superior Duration",
+     "Spirit Resilience",
+     "Greater Expansion",
+     "Healing Tempo",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Juggernaut",
+     "Spellbreaker",
+     "Indomitable",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Boundless Spirit",
+     "Spiritual Overflow",
+     "Echo Shard",
+     "Leech",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Refresher",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

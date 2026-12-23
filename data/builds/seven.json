@@ -1,0 +1,1560 @@
+[
+ {
+  "name": "SPAM BALLS AND SUPER ULTIMATE - deadlocked.gg",
+  "id": 722319,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 212239,
+  "win": 57.3,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Extra Spirit",
+     "Cultist Sacrifice",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Lightning Ball"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Intensifying Magazine",
+     "Extra Regen",
+     "Arcane Surge",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Improved Spirit",
+     "Mystic Vulnerability",
+     "Superior Duration",
+     "Greater Expansion",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Metal Skin",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Counterspell",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Leech",
+     "Unstoppable",
+     "Refresher",
+     "Spiritual Overflow",
+     "Plated Armor",
+     "Spellbreaker",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Parzelion's Seven Build",
+  "id": 242723,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 159740,
+  "win": 58.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Battle Vest",
+     "Arcane Surge",
+     "Cultist Sacrifice",
+     "Enchanter's Emblem",
+     "Spirit Shredder",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CORE ITEMS",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Toxic Bullets",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Carry build finish L->R",
+    "optional": true,
+    "items": [
+     "Spirit Rend",
+     "Spiritual Overflow",
+     "Spirit Resilience",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Ult build finish L->R",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Infuser",
+     "Greater Expansion",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ORDERED OF IMPORTANCE BUY WHAT YOU NEED",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Crippling Headshot",
+     "Plated Armor",
+     "Counterspell",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Spellbreaker",
+     "Transcendent Cooldown",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "DERP",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Mystic Slow",
+     "Cheat Death",
+     "Spirit Burn",
+     "Weighted Shots",
+     "Juggernaut",
+     "Metal Skin",
+     "Improved Spirit",
+     "Opening Rounds",
+     "Refresher",
+     "Fleetfoot",
+     "Superior Cooldown",
+     "Spirit Resilience",
+     "Spirit Resilience",
+     "Spirit Resilience",
+     "Spirit Resilience",
+     "Spirit Resilience",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Ball Out with Seven",
+  "id": 87795,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 126783,
+  "win": 58.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Battle Vest",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Cultist Sacrifice",
+     "Suppressor",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Duration Extender",
+     "Superior Duration",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Duration Extender": "Power Surge",
+     "Mystic Expansion": "Lightning Ball"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Spirit Lifesteal",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Alt",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End Game",
+    "optional": false,
+    "items": [
+     "Quicksilver Reload",
+     "Mercurial Magnum",
+     "Infuser",
+     "Greater Expansion",
+     "Transcendent Cooldown",
+     "Crippling Headshot",
+     "Spiritual Overflow",
+     "Refresher"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Lightning Ball",
+     "Mercurial Magnum": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Defensive Core",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Metal Skin",
+     "Dispel Magic",
+     "Counterspell",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut",
+     "Bullet Resilience",
+     "Indomitable",
+     "Ethereal Shift",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Replacement/Rare items",
+    "optional": true,
+    "items": [
+     "Ballistic Enchantment",
+     "Arcane Surge",
+     "Titanic Magazine",
+     "Extra Health",
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Toxic Bullets",
+     "Fleetfoot",
+     "Enduring Speed",
+     "Leech",
+     "Echo Shard",
+     "Lightning Scroll"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Lightning Ball",
+     "Echo Shard": "Static Charge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "JonJon",
+  "id": 985834,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 86112,
+  "win": 56.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Monster Rounds",
+     "Enchanter's Emblem",
+     "Extended Magazine",
+     "Cultist Sacrifice",
+     "Arcane Surge",
+     "Healbane",
+     "Suppressor",
+     "Mystic Vulnerability",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spirit Lifesteal",
+     "Rapid Recharge",
+     "Unstoppable",
+     "Infuser",
+     "Spirit Burn",
+     "Leech",
+     "Spellbreaker",
+     "Boundless Spirit",
+     "Diviner's Kevlar",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Fortitude",
+     "Warp Stone",
+     "Dispel Magic",
+     "Metal Skin",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 4",
+    "optional": false,
+    "items": [
+     "Juggernaut",
+     "Ethereal Shift",
+     "Colossus",
+     "Plated Armor",
+     "Duration Extender",
+     "Improved Spirit",
+     "Bullet Resist Shredder",
+     "Recharging Rush",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 5",
+    "optional": false,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shredder",
+     "Enduring Speed",
+     "Spirit Rend",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "RANK 1 SEVEN SHAWBH T.TV/SHAWBH",
+  "id": 418191,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 71944,
+  "win": 54.4,
+  "groups": [
+   {
+    "title": "Early Game: Buy as Necessary | Left to Right in General Priority Order",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds",
+     "Extra Spirit",
+     "Titanic Magazine",
+     "Cultist Sacrifice",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Enduring Speed",
+     "Arcane Surge",
+     "Surge of Power",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Surge of Power": "Power Surge"
+    }
+   },
+   {
+    "title": "OFFENCE",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Capacitor",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "DEFENCE",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Infuser",
+     "Spellbreaker",
+     "Plated Armor",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "PICK UP IF GOOD GAME FOR THEM",
+    "optional": true,
+    "items": [
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Suppressor",
+     "Mystic Slow",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "PICK UP IF GOOD GAME FOR THEM",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Counterspell",
+     "Dispel Magic",
+     "Warp Stone",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": true,
+    "items": [
+     "Spirit Sap",
+     "Vortex Web",
+     "Cheat Death",
+     "Ethereal Shift",
+     "Mercurial Magnum",
+     "Echo Shard",
+     "Slowing Hex"
+    ],
+    "imbue": {
+     "Echo Shard": "Static Charge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Sensu Rank 1 Seven Build | ALL ROUNDER STRONGEST",
+  "id": 655134,
+  "updated": "2026-12-10",
+  "outdated": false,
+  "matches": 70726,
+  "win": 56.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Grit",
+     "Suppressor",
+     "Extended Magazine",
+     "Cultist Sacrifice",
+     "Titanic Magazine",
+     "Spirit Shielding",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Arcane Surge",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Laning Optionals",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Reactive Barrier",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "buy at least 1 after ee",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Counterspell",
+     "Metal Skin",
+     "Plated Armor",
+     "Spellbreaker",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid to Late",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Escalating Exposure",
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Indomitable",
+     "Ballistic Enchantment",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Unstoppable",
+     "Lightning Scroll",
+     "Spiritual Overflow",
+     "Transcendent Cooldown",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Power Surge",
+     "Ballistic Enchantment": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Optionals",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Divine Barrier",
+     "Diviner's Kevlar",
+     "Infuser",
+     "Cheat Death",
+     "Superior Duration",
+     "Greater Expansion",
+     "Leech"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SUPER ULT SEVEN - SHMUCK",
+  "id": 283398,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 70628,
+  "win": 56.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Grit",
+     "Arcane Surge",
+     "Intensifying Magazine",
+     "Cultist Sacrifice",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Reactive Barrier",
+     "Duration Extender",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {
+     "Duration Extender": "Power Surge"
+    }
+   },
+   {
+    "title": "OPTIONAL",
+    "optional": true,
+    "items": [
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Unstoppable",
+     "Spirit Resilience",
+     "Toxic Bullets",
+     "Superior Duration",
+     "Spirit Rend",
+     "Infuser",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter Picks",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Plated Armor",
+     "Counterspell",
+     "Juggernaut",
+     "Spellbreaker",
+     "Cheat Death",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Crippling Headshot",
+     "Spiritual Overflow",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Testing",
+    "optional": true,
+    "items": [
+     "Recharging Rush",
+     "Fleetfoot",
+     "Witchmail",
+     "Fortitude",
+     "Leech",
+     "Lightning Scroll",
+     "Surge of Power",
+     "Rapid Recharge",
+     "Spirit Shredder",
+     "Weakening Headshot",
+     "Opening Rounds",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Surge of Power": "Power Surge",
+     "Ballistic Enchantment": "Power Surge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 378177,
+  "updated": "2026-12-16",
+  "outdated": false,
+  "matches": 58022,
+  "win": 56.0,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Battle Vest",
+     "Suppressor",
+     "Cultist Sacrifice",
+     "Warp Stone",
+     "Fleetfoot",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Arcane Surge",
+     "Toxic Bullets",
+     "Escalating Exposure",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Spirit Lifesteal",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick next items on choice",
+    "optional": true,
+    "items": [
+     "Spiritual Overflow",
+     "Escalating Resilience",
+     "Colossus",
+     "Spellbreaker",
+     "Infuser",
+     "Inhibitor",
+     "Divine Barrier",
+     "Boundless Spirit",
+     "Crippling Headshot",
+     "Indomitable",
+     "Refresher",
+     "Lightning Scroll",
+     "Spirit Burn",
+     "Plated Armor",
+     "Juggernaut",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Storm Cloud"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Counterspell",
+     "Metal Skin",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Seven - Spirit Build [58% WR] [tracklock.gg]",
+  "id": 317822,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 43659,
+  "win": 54.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Enchanter's Emblem",
+     "Arcane Surge",
+     "Suppressor",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Spirit Lifesteal",
+     "Escalating Exposure",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Infuser",
+     "Boundless Spirit",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Resilience",
+     "Spirit Shielding",
+     "Metal Skin",
+     "Spellbreaker",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extended Magazine",
+     "Restorative Shot",
+     "Grit",
+     "Bullet Resist Shredder",
+     "Titanic Magazine",
+     "Duration Extender",
+     "Fleetfoot"
+    ],
+    "imbue": {
+     "Duration Extender": "Power Surge"
+    }
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Superior Duration",
+     "Greater Expansion",
+     "Indomitable",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BurgerCat's | Electricity Storm",
+  "id": 267109,
+  "updated": "2026-12-17",
+  "outdated": false,
+  "matches": 26743,
+  "win": 58.2,
+  "groups": [
+   {
+    "title": "Lane - Early  21K :",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Opening Rounds",
+     "Monster Rounds",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Improved Spirit",
+     "Duration Extender",
+     "Mystic Vulnerability",
+     "Enchanter's Emblem",
+     "Escalating Exposure",
+     "Healbane",
+     "Fleetfoot"
+    ],
+    "imbue": {
+     "Duration Extender": "Power Surge"
+    }
+   },
+   {
+    "title": "Lane Options",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Rebuttal",
+     "Debuff Reducer",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid  + Late 32K |  Electricity Storm   Buy Green Items From The Right To Help You When needed",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Boundless Spirit",
+     "Spirit Lifesteal",
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Unstoppable",
+     "Infuser",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Static Charge"
+    }
+   },
+   {
+    "title": "Survivablity [Top Row = Input, Bottom Row = 0 Input]",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Tanks",
+    "optional": true,
+    "items": [
+     "Siphon Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ult Maxing",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Infuser",
+     "Lightning Scroll",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Misc + Replacements",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Echo Shard",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Silencer",
+     "Spiritual Overflow",
+     "Juggernaut",
+     "Leech"
+    ],
+    "imbue": {
+     "Echo Shard": "Static Charge"
+    }
+   },
+   {
+    "title": "Thanks For Choosing My Build, If You Have Any Questions Or Feedback, Lemme Know In The Seven Chat Of The Deadlock Server, My Ping Is .burgercat My Name Is Burgercat , I am mostly active there, Have Fun  ♥",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "dropped",
+    "optional": true,
+    "items": [
+     "Arcane Surge",
+     "Surge of Power",
+     "Enduring Speed",
+     "Sprint Boots"
+    ],
+    "imbue": {
+     "Surge of Power": "Power Surge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "ДЛЯ НОВИЧКОВ (И НЕ ТОЛЬКО!) | МОЛНИИ И ШАРИКИ",
+  "id": 757442,
+  "updated": "2026-10-05",
+  "outdated": true,
+  "matches": 23069,
+  "win": 58.6,
+  "groups": [
+   {
+    "title": "Начало игры!",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Mystic Expansion",
+     "Extra Charge",
+     "Compress Cooldown",
+     "Improved Spirit",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Lightning Ball",
+     "Compress Cooldown": "Lightning Ball",
+     "Duration Extender": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Живите",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Начинаем фармить \"лес\"!",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Greater Expansion",
+     "Spirit Lifesteal",
+     "Mystic Slow",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Mystic Vulnerability",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Заканчиваем шоу!",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Leech",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ситуативные",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Arcane Surge",
+     "Quicksilver Reload",
+     "Suppressor",
+     "Mercurial Magnum",
+     "Ballistic Enchantment",
+     "Infuser"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Power Surge",
+     "Mercurial Magnum": "Power Surge"
+    }
+   },
+   {
+    "title": "Активки",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Disarming Hex",
+     "Slowing Hex",
+     "Cursed Relic",
+     "Dispel Magic",
+     "Knockdown",
+     "Cultist Sacrifice",
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "СТАВЛЮ ДУШУ СВОЕЙ МАТЕРИ НА УЛЬТУ 3.0",
+  "id": 217713,
+  "updated": "2026-12-05",
+  "outdated": false,
+  "matches": 22926,
+  "win": 55.8,
+  "groups": [
+   {
+    "title": "ЛАЙНИНГ",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "ДОП ИНФА ПРО ЛАЙН",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "СТАРТ ЛАЙНА (3.200) [≈5 мин]",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Spirit",
+     "Extra Stamina",
+     "Arcane Surge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "СОБРАТЬ ДО 1 РИФТА (8.000) [≈10-13 мин]",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Mystic Vulnerability",
+     "Mystic Slow",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Storm Cloud"
+    }
+   },
+   {
+    "title": "! ВАЖНО !",
+    "optional": false,
+    "items": [
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Storm Cloud"
+    }
+   },
+   {
+    "title": "КОМПАЧИ",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ЧТО ДАЛЬШЕ?",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "КОР АЙТЕМЫ",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "ОСНОВА",
+    "optional": false,
+    "items": [
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ГАРАНТ УЛЬТА",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "СТАН",
+    "optional": false,
+    "items": [
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2 УЛЬТ",
+    "optional": false,
+    "items": [
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ЖИТЬ",
+    "optional": false,
+    "items": [
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "АНТИХИЛ",
+    "optional": false,
+    "items": [
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "УРОН",
+    "optional": false,
+    "items": [
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "КОВРИК)",
+    "optional": false,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "!!!ОБЯЗАТЕЛЬНО БЕРЕМ ЕСЛИ ЕСТЬ ЛИШНИЕ ДУШИ!!!",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Duration Extender": "Storm Cloud"
+    }
+   },
+   {
+    "title": "КРАЙНЕ СИТУАТИВНО",
+    "optional": true,
+    "items": [
+     "Infuser",
+     "Spellbreaker",
+     "Bullet Resilience",
+     "Witchmail",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1 СЛОТ",
+    "optional": true,
+    "items": [
+     "Close Quarters"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ФИШКИ (ГЕЙМПЛЕЙ)",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "ФИШКИ (АЙТЕМЫ)",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "ФИШКИ (СИТУАТИВНАЯ)",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Я тучка-тучка-тучка! Гайд для новичков",
+  "id": 520876,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 18841,
+  "win": 55.3,
+  "groups": [
+   {
+    "title": "Маленькая тучка с маленькими шарами",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Cultist Sacrifice",
+     "Mystic Expansion",
+     "Extra Charge"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Lightning Ball",
+     "Duration Extender": "Lightning Ball",
+     "Mystic Expansion": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Полезные утилити",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Plated Armor",
+     "Metal Skin",
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Тучка фармит лес. Но шары у неё уже большие...",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Superior Cooldown",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Unstoppable",
+     "Greater Expansion",
+     "Superior Duration",
+     "Refresher",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ОГРОМНАЯ ТАКАЯ ТУЧА, С БОЛЬШИМИ ТАКИМИ ШАРАМИ",
+    "optional": false,
+    "items": [
+     "Infuser",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "2bStron9er ~ BEST CARRY is BACK ~ [PRO]",
+  "id": 990781,
+  "updated": "2026-11-20",
+  "outdated": true,
+  "matches": 18434,
+  "win": 54.5,
+  "groups": [
+   {
+    "title": "L - R",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Spirit",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Arcane Surge",
+     "Fleetfoot",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Enchanter's / Battle Vest flex",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Restorative Shot",
+     "Rusted Barrel",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "L - R",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Surge of Power",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Surge of Power": "Power Surge"
+    }
+   },
+   {
+    "title": "Choose 1 Needed",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Enduring Speed",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "L - R but variaty prefer",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Unstoppable",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Mercurial Magnum",
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Категория 9",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Spellbreaker",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "YT - Deadlock Aura 2bStron9er",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Siphon Bullets",
+     "Ethereal Shift",
+     "Cheat Death",
+     "Echo Shard",
+     "Vortex Web",
+     "Diviner's Kevlar",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Echo Shard": "Static Charge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Копия «[Седьмой через большие яйца (шары)]»",
+  "id": 820711,
+  "updated": "2026-09-22",
+  "outdated": true,
+  "matches": 15777,
+  "win": 59.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Restorative Shot",
+     "Extra Charge",
+     "Trophy Collector",
+     "Mystic Slow",
+     "Mystic Expansion",
+     "Arcane Surge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Lightning Ball"
+    }
+   },
+   {
+    "title": "Если больно в начале",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Rebuttal",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Fortitude",
+     "Mystic Vulnerability",
+     "Improved Spirit",
+     "Escalating Exposure",
+     "Rapid Recharge",
+     "Greater Expansion",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Lightning Scroll",
+     "Transcendent Cooldown",
+     "Unstoppable",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Если больно всю игру",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Plated Armor",
+     "Spellbreaker",
+     "Indomitable"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

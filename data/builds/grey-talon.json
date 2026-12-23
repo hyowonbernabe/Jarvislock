@@ -1,0 +1,620 @@
+[
+ {
+  "name": "SN|P3R : Spirit Godshot v2",
+  "id": 755740,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 95146,
+  "win": 48.6,
+  "groups": [
+   {
+    "title": "1. Early L-R",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Charge",
+     "Swift Striker",
+     "Long Range",
+     "Sharpshooter",
+     "Improved Spirit",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Guided Owl"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Mystic Shot",
+     "Extra Regen",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE L-R",
+    "optional": false,
+    "items": [
+     "Enchanter's Emblem",
+     "Tankbuster",
+     "Recharging Rush",
+     "Stamina Mastery",
+     "Rapid Recharge",
+     "Boundless Spirit",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Mid Game Greens",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. Late CORE",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Indomitable",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "Late Greens",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Warp Stone",
+     "Metal Skin",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Surge of Power",
+     "Superior Duration",
+     "Greater Expansion",
+     "Refresher"
+    ],
+    "imbue": {
+     "Surge of Power": "Charged Shot"
+    }
+   },
+   {
+    "title": "Spirit Utilities",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Disarming Hex",
+     "Decay"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Spiritual Overflow",
+     "Crippling Headshot",
+     "Alchemical Fire",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "It's a bird It's a plane no wait IT'S A NUKE!!!",
+  "id": 671384,
+  "updated": "2026-12-07",
+  "outdated": false,
+  "matches": 66344,
+  "win": 47.9,
+  "groups": [
+   {
+    "title": "Early Game L<R",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Burst",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Enchanter's Emblem",
+     "Stamina Mastery"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Charged Shot"
+    }
+   },
+   {
+    "title": "Optional Early",
+    "optional": true,
+    "items": [
+     "Trophy Collector",
+     "Reactive Barrier",
+     "Rebuttal",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Rapid Recharge",
+     "Boundless Spirit",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy One",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Resists",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Spiritual Overflow"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "Good Counterbuys",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Disarming Hex",
+     "Knockdown",
+     "Silence Wave",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Super Late",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Unstoppable",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More Bird Options",
+    "optional": true,
+    "items": [
+     "Greater Expansion",
+     "Superior Duration",
+     "Lightning Scroll",
+     "Refresher",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun 4.8k Early",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Long Range",
+     "Recharging Rush",
+     "Mystic Shot",
+     "Sharpshooter",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Charged Shot"
+    }
+   }
+  ]
+ },
+ {
+  "name": "MikaelS Greentalon [Lockbuilds.com]",
+  "id": 581110,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 64622,
+  "win": 49.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Enchanter's Emblem",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Game [Optional]",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Restorative Shot",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Recharging Rush",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Rapid Recharge",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game [Optional]",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Mystic Reverb",
+     "Spiritual Overflow",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "Late Game [Optional]",
+    "optional": false,
+    "items": [
+     "Echo Shard",
+     "Refresher",
+     "Spellbreaker",
+     "Witchmail",
+     "Cursed Relic",
+     "Silence Wave"
+    ],
+    "imbue": {
+     "Echo Shard": "Spirit Snare"
+    }
+   },
+   {
+    "title": "Defense Items.",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Extra Regen",
+     "Metal Skin",
+     "Debuff Reducer",
+     "Indomitable",
+     "Plated Armor",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Surge of Power": "Charged Shot"
+    }
+   },
+   {
+    "title": "If you care about dealing gun damage. I personally don't.",
+    "optional": true,
+    "items": [
+     "Sharpshooter"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL SPIRIT TALON (twitch ablkz)",
+  "id": 949996,
+  "updated": "2026-11-09",
+  "outdated": true,
+  "matches": 56873,
+  "win": 47.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Rusted Barrel",
+     "Extra Charge",
+     "Long Range",
+     "High-Velocity Rounds",
+     "Sharpshooter",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Battle Vest",
+     "Extra Stamina",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "can rush tank buster",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Mystic Shot",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Diviner's Kevlar",
+     "Crippling Headshot",
+     "Spirit Rend",
+     "Ethereal Shift",
+     "Scourge",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "salty's spirit talon 12/10",
+  "id": 126856,
+  "updated": "2026-12-10",
+  "outdated": false,
+  "matches": 39148,
+  "win": 48.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Charge",
+     "Rusted Barrel",
+     "Rapid Rounds",
+     "Long Range",
+     "Sharpshooter",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Help",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Restorative Shot",
+     "Extra Spirit",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Spirit Snare"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Enchanter's Emblem",
+     "Tankbuster",
+     "Stamina Mastery",
+     "Compress Cooldown",
+     "Improved Spirit",
+     "Rapid Recharge",
+     "Boundless Spirit",
+     "Reactive Barrier",
+     "Counterspell",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Recharging Rush",
+     "Opening Rounds",
+     "Battle Vest",
+     "Restorative Locket",
+     "Mystic Vulnerability",
+     "Spirit Sap",
+     "Duration Extender",
+     "Disarming Hex",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Spirit Snare"
+    }
+   },
+   {
+    "title": "Luxury 6ks.",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Spellbreaker",
+     "Focus Lens",
+     "Ethereal Shift",
+     "Transcendent Cooldown",
+     "Indomitable",
+     "Crippling Headshot",
+     "Escalating Exposure",
+     "Spellslinger",
+     "Divine Barrier",
+     "Cheat Death",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Grey Talon - Spirit Build [54% WR] [tracklock.gg]",
+  "id": 317835,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 36361,
+  "win": 48.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Enchanter's Emblem",
+     "Extra Stamina"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Guided Owl"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Tankbuster",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Charged Shot"
+    }
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Battle Vest",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "High-Velocity Rounds",
+     "Restorative Shot",
+     "Healbane",
+     "Mystic Shot",
+     "Swift Striker",
+     "Long Range"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Sharpshooter",
+     "Surge of Power",
+     "Indomitable",
+     "Spiritual Overflow",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Surge of Power": "Charged Shot",
+     "Mercurial Magnum": "Charged Shot"
+    }
+   }
+  ]
+ }
+]

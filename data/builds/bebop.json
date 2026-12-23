@@ -1,0 +1,648 @@
+[
+ {
+  "name": "prez54 Bomba",
+  "id": 701040,
+  "updated": "2026-12-16",
+  "outdated": false,
+  "matches": 239690,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Battle Vest META RN!",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Veil Walker",
+     "Spirit Strike",
+     "Mystic Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "This = Dispel",
+    "optional": false,
+    "items": [
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "This is not L-R",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Spirit Snatch",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Surge of Power",
+     "Superior Cooldown",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Sticky Bomb",
+     "Surge of Power": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "Pick 1 EACH GAME!",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Cursed Relic",
+     "Focus Lens"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Greens",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Plated Armor",
+     "Spellbreaker",
+     "Spirit Shielding",
+     "Indomitable",
+     "Metal Skin",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pick one",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun",
+    "optional": true,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Headshot Booster",
+     "Headhunter",
+     "Burst Fire",
+     "Swift Striker",
+     "Siphon Bullets",
+     "Vampiric Burst",
+     "Stalker",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun",
+    "optional": true,
+    "items": [
+     "Greater Expansion",
+     "Refresher",
+     "Compress Cooldown",
+     "Transcendent Cooldown",
+     "Phantom Strike",
+     "Warp Stone",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DOUBLE BOMB CARRY BEBOP - deadlocked.gg",
+  "id": 722329,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 176959,
+  "win": 48.0,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Spirit Strike",
+     "Extra Spirit",
+     "Sprint Boots",
+     "Enchanter's Emblem",
+     "Trophy Collector",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Healbane",
+     "Extra Regen",
+     "Healing Rite",
+     "Spirit Shielding",
+     "Spirit Sap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Echo Shard",
+     "Tankbuster",
+     "Spirit Snatch",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Echo Shard": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Dispel Magic",
+     "Counterspell",
+     "Debuff Reducer",
+     "Warp Stone",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Witchmail",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Focus Lens",
+     "Spellbreaker",
+     "Plated Armor",
+     "Unstoppable",
+     "Juggernaut",
+     "Refresher"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Goober Solved Tankbop (Fully Annotated)",
+  "id": 1022444,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 155507,
+  "win": 50.6,
+  "groups": [
+   {
+    "title": "Early Game Core (Read Annotations)",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Battle Vest",
+     "Spirit Strike",
+     "Stalker",
+     "Headhunter",
+     "Bullet Resist Shredder",
+     "Spirit Snatch"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Lane Items (Read Annotations)",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Restorative Shot",
+     "Monster Rounds",
+     "Melee Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game Core",
+    "optional": false,
+    "items": [
+     "Veil Walker",
+     "Enduring Speed",
+     "Spirit Resilience",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Core 6ks (Read Annotations)",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Juggernaut",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Warp Stone Alternatives (Read Annotations)",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Luxury/Optionals (Read Annotations)",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Inhibitor",
+     "Colossus",
+     "Silencer",
+     "Crippling Headshot",
+     "Phantom Strike",
+     "Escalating Resilience",
+     "Toxic Bullets",
+     "Ethereal Shift",
+     "Metal Skin",
+     "Divine Barrier",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slowing Hex",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "aga aga aga aga",
+    "optional": true,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Erebus GunBebop",
+  "id": 414980,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 108280,
+  "win": 48.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Melee Lifesteal",
+     "Spirit Strike",
+     "Headshot Booster",
+     "Stalker",
+     "Headhunter",
+     "Veil Walker",
+     "Spirit Snatch",
+     "Slowing Hex",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 4",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Burst Fire",
+     "Spirit Resilience",
+     "Juggernaut",
+     "Crippling Headshot",
+     "Silencer",
+     "Vampiric Burst",
+     "Cursed Relic",
+     "Inhibitor",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "good",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "good",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": false,
+    "items": [
+     "Disarming Hex",
+     "Knockdown",
+     "Weakening Headshot",
+     "Swift Striker",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "stuff",
+    "optional": false,
+    "items": [
+     "Rebuttal",
+     "Mystic Burst",
+     "Bullet Resist Shredder",
+     "Rapid Rounds",
+     "Extra Health",
+     "Berserker",
+     "Weighted Shots",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Bebop? WE BEBOMBIN' THESE FOOLS",
+  "id": 234272,
+  "updated": "2026-12-07",
+  "outdated": false,
+  "matches": 106308,
+  "win": 45.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Trophy Collector",
+     "Mystic Burst",
+     "Spirit Strike",
+     "Slowing Hex",
+     "Arcane Surge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Veil Walker",
+     "Surge of Power",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Warp Stone",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Surge of Power": "Sticky Bomb",
+     "Echo Shard": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "Fun!",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Escalating Exposure",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Compress Cooldown",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Arctic Blast",
+     "Boundless Spirit",
+     "Cursed Relic",
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Sticky Bomb",
+     "Mystic Reverb": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Counterspell",
+     "Spirit Resilience",
+     "Divine Barrier",
+     "Indomitable",
+     "Plated Armor",
+     "Spellbreaker",
+     "Unstoppable",
+     "Decay",
+     "Disarming Hex",
+     "Knockdown",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip #1",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip #2",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip #3",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip #4",
+    "optional": false,
+    "items": [
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Sticky Bomb"
+    }
+   }
+  ]
+ },
+ {
+  "name": "The REAL Shadow Bebop",
+  "id": 790041,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 98283,
+  "win": 48.9,
+  "groups": [
+   {
+    "title": "Egg.",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The Shadow Grows",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Melee Lifesteal",
+     "Trophy Collector",
+     "Spirit Strike",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Enduring Speed",
+     "Fleetfoot",
+     "Lifestrike",
+     "Spirit Snatch",
+     "Veil Walker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Sustenance",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Healbane",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "I see you.",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Mystic Reverb",
+     "Warp Stone",
+     "Witchmail",
+     "Spirit Burn",
+     "Juggernaut",
+     "Transcendent Cooldown",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "Other defensive options",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Radiant Regeneration",
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Shadowy Beast",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Ethereal Shift",
+     "Phantom Strike",
+     "Magic Carpet",
+     "Echo Shard",
+     "Majestic Leap"
+    ],
+    "imbue": {
+     "Echo Shard": "Sticky Bomb"
+    }
+   },
+   {
+    "title": "Among us",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Rusted Barrel",
+     "Rebuttal",
+     "Divine Barrier",
+     "Slowing Hex",
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Disarming Hex",
+     "Knockdown",
+     "Cursed Relic",
+     "Unstoppable"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Sticky Bomb"
+    }
+   }
+  ]
+ }
+]

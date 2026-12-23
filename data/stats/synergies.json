@@ -1,0 +1,9556 @@
+{
+ "window": [
+  "2026-12-01",
+  "2026-12-21"
+ ],
+ "with": {
+  "Abrams": {
+   "Lady Geist": {
+    "win": 55.4,
+    "vs_expected": 1.1,
+    "matches": 39067
+   },
+   "Rat King": {
+    "win": 58.7,
+    "vs_expected": 1.1,
+    "matches": 33360
+   },
+   "Lash": {
+    "win": 54.9,
+    "vs_expected": 1.0,
+    "matches": 45360
+   },
+   "Pocket": {
+    "win": 47.1,
+    "vs_expected": 1.0,
+    "matches": 30274
+   },
+   "Grey Talon": {
+    "win": 50.3,
+    "vs_expected": 0.8,
+    "matches": 31360
+   },
+   "Mirage": {
+    "win": 47.0,
+    "vs_expected": 0.8,
+    "matches": 20245
+   },
+   "Paradox": {
+    "win": 48.9,
+    "vs_expected": 0.7,
+    "matches": 31975
+   },
+   "Baba": {
+    "win": 55.7,
+    "vs_expected": 0.7,
+    "matches": 9703
+   },
+   "Infernus": {
+    "win": 51.4,
+    "vs_expected": 0.5,
+    "matches": 54556
+   },
+   "McGinnis": {
+    "win": 53.2,
+    "vs_expected": 0.5,
+    "matches": 24665
+   },
+   "Sinclair": {
+    "win": 48.1,
+    "vs_expected": 0.5,
+    "matches": 20014
+   },
+   "Bebop": {
+    "win": 50.2,
+    "vs_expected": 0.4,
+    "matches": 47862
+   },
+   "Warden": {
+    "win": 53.7,
+    "vs_expected": 0.4,
+    "matches": 28909
+   },
+   "Mina": {
+    "win": 46.5,
+    "vs_expected": 0.4,
+    "matches": 59936
+   },
+   "Solomon": {
+    "win": 50.5,
+    "vs_expected": 0.4,
+    "matches": 21699
+   },
+   "Yamato": {
+    "win": 49.6,
+    "vs_expected": 0.3,
+    "matches": 31283
+   },
+   "Celeste": {
+    "win": 50.6,
+    "vs_expected": 0.3,
+    "matches": 40446
+   },
+   "Shiv": {
+    "win": 48.7,
+    "vs_expected": 0.2,
+    "matches": 52612
+   },
+   "Vyper": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 30565
+   },
+   "The Doorman": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 31173
+   },
+   "Dynamo": {
+    "win": 54.3,
+    "vs_expected": 0.1,
+    "matches": 30249
+   },
+   "Kelvin": {
+    "win": 50.9,
+    "vs_expected": 0.1,
+    "matches": 13167
+   },
+   "Victor": {
+    "win": 54.6,
+    "vs_expected": 0.1,
+    "matches": 28959
+   },
+   "Paige": {
+    "win": 58.2,
+    "vs_expected": 0.1,
+    "matches": 51498
+   },
+   "Violet": {
+    "win": 50.9,
+    "vs_expected": 0.1,
+    "matches": 34428
+   },
+   "Seven": {
+    "win": 58.1,
+    "vs_expected": 0.0,
+    "matches": 69637
+   },
+   "Graves": {
+    "win": 58.5,
+    "vs_expected": 0.0,
+    "matches": 54515
+   },
+   "Vindicta": {
+    "win": 50.6,
+    "vs_expected": -0.1,
+    "matches": 63561
+   },
+   "Rem": {
+    "win": 48.3,
+    "vs_expected": -0.1,
+    "matches": 64347
+   },
+   "Wraith": {
+    "win": 48.0,
+    "vs_expected": -0.2,
+    "matches": 40334
+   },
+   "Haze": {
+    "win": 56.0,
+    "vs_expected": -0.2,
+    "matches": 86223
+   },
+   "Holliday": {
+    "win": 48.2,
+    "vs_expected": -0.3,
+    "matches": 23923
+   },
+   "Calico": {
+    "win": 50.9,
+    "vs_expected": -0.3,
+    "matches": 30004
+   },
+   "Ivy": {
+    "win": 52.4,
+    "vs_expected": -0.3,
+    "matches": 29965
+   },
+   "Viscous": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 22625
+   },
+   "Deadman Danny": {
+    "win": 52.6,
+    "vs_expected": -0.3,
+    "matches": 32177
+   },
+   "Nurse Harrow": {
+    "win": 52.4,
+    "vs_expected": -0.3,
+    "matches": 46117
+   },
+   "Drifter": {
+    "win": 53.0,
+    "vs_expected": -0.5,
+    "matches": 78028
+   },
+   "Apollo": {
+    "win": 50.7,
+    "vs_expected": -0.5,
+    "matches": 28256
+   },
+   "Venator": {
+    "win": 46.2,
+    "vs_expected": -0.8,
+    "matches": 67053
+   },
+   "Silver": {
+    "win": 48.0,
+    "vs_expected": -1.1,
+    "matches": 38645
+   },
+   "Billy": {
+    "win": 48.7,
+    "vs_expected": -1.8,
+    "matches": 32110
+   },
+   "Mo & Krill": {
+    "win": 48.3,
+    "vs_expected": -1.9,
+    "matches": 7379
+   }
+  },
+  "Apollo": {
+   "Rat King": {
+    "win": 56.6,
+    "vs_expected": 1.0,
+    "matches": 32573
+   },
+   "Paige": {
+    "win": 56.9,
+    "vs_expected": 0.8,
+    "matches": 39894
+   },
+   "Viscous": {
+    "win": 46.8,
+    "vs_expected": 0.7,
+    "matches": 16409
+   },
+   "Haze": {
+    "win": 54.8,
+    "vs_expected": 0.6,
+    "matches": 52123
+   },
+   "Kelvin": {
+    "win": 49.3,
+    "vs_expected": 0.5,
+    "matches": 11285
+   },
+   "Shiv": {
+    "win": 46.9,
+    "vs_expected": 0.4,
+    "matches": 45055
+   },
+   "Graves": {
+    "win": 56.9,
+    "vs_expected": 0.4,
+    "matches": 45240
+   },
+   "Infernus": {
+    "win": 49.2,
+    "vs_expected": 0.3,
+    "matches": 40440
+   },
+   "Silver": {
+    "win": 47.4,
+    "vs_expected": 0.3,
+    "matches": 38647
+   },
+   "Solomon": {
+    "win": 48.4,
+    "vs_expected": 0.3,
+    "matches": 16090
+   },
+   "McGinnis": {
+    "win": 50.9,
+    "vs_expected": 0.2,
+    "matches": 17434
+   },
+   "Grey Talon": {
+    "win": 47.7,
+    "vs_expected": 0.2,
+    "matches": 16518
+   },
+   "Lash": {
+    "win": 52.1,
+    "vs_expected": 0.2,
+    "matches": 33339
+   },
+   "Mirage": {
+    "win": 44.4,
+    "vs_expected": 0.2,
+    "matches": 16456
+   },
+   "Calico": {
+    "win": 49.3,
+    "vs_expected": 0.1,
+    "matches": 17124
+   },
+   "Sinclair": {
+    "win": 45.7,
+    "vs_expected": 0.1,
+    "matches": 13728
+   },
+   "Drifter": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 47027
+   },
+   "Violet": {
+    "win": 48.9,
+    "vs_expected": 0.1,
+    "matches": 24160
+   },
+   "Vindicta": {
+    "win": 48.7,
+    "vs_expected": -0.0,
+    "matches": 33298
+   },
+   "Lady Geist": {
+    "win": 52.3,
+    "vs_expected": 0.0,
+    "matches": 29677
+   },
+   "Warden": {
+    "win": 51.3,
+    "vs_expected": 0.0,
+    "matches": 28115
+   },
+   "Dynamo": {
+    "win": 52.1,
+    "vs_expected": -0.1,
+    "matches": 39076
+   },
+   "Ivy": {
+    "win": 50.6,
+    "vs_expected": -0.1,
+    "matches": 23353
+   },
+   "Venator": {
+    "win": 44.9,
+    "vs_expected": -0.1,
+    "matches": 49223
+   },
+   "Bebop": {
+    "win": 47.6,
+    "vs_expected": -0.2,
+    "matches": 36876
+   },
+   "Mina": {
+    "win": 43.9,
+    "vs_expected": -0.2,
+    "matches": 35234
+   },
+   "Baba": {
+    "win": 52.8,
+    "vs_expected": -0.2,
+    "matches": 9621
+   },
+   "Wraith": {
+    "win": 45.9,
+    "vs_expected": -0.3,
+    "matches": 25255
+   },
+   "Rem": {
+    "win": 46.1,
+    "vs_expected": -0.3,
+    "matches": 42139
+   },
+   "The Doorman": {
+    "win": 44.9,
+    "vs_expected": -0.4,
+    "matches": 22967
+   },
+   "Deadman Danny": {
+    "win": 50.5,
+    "vs_expected": -0.4,
+    "matches": 18252
+   },
+   "Seven": {
+    "win": 55.6,
+    "vs_expected": -0.5,
+    "matches": 46438
+   },
+   "Abrams": {
+    "win": 50.7,
+    "vs_expected": -0.5,
+    "matches": 28256
+   },
+   "Pocket": {
+    "win": 43.6,
+    "vs_expected": -0.5,
+    "matches": 22676
+   },
+   "Victor": {
+    "win": 52.0,
+    "vs_expected": -0.5,
+    "matches": 30203
+   },
+   "Nurse Harrow": {
+    "win": 50.2,
+    "vs_expected": -0.5,
+    "matches": 24044
+   },
+   "Paradox": {
+    "win": 45.6,
+    "vs_expected": -0.6,
+    "matches": 24908
+   },
+   "Vyper": {
+    "win": 46.7,
+    "vs_expected": -0.6,
+    "matches": 18023
+   },
+   "Yamato": {
+    "win": 46.6,
+    "vs_expected": -0.7,
+    "matches": 24981
+   },
+   "Celeste": {
+    "win": 47.6,
+    "vs_expected": -0.7,
+    "matches": 34431
+   },
+   "Mo & Krill": {
+    "win": 47.0,
+    "vs_expected": -1.2,
+    "matches": 10529
+   },
+   "Holliday": {
+    "win": 45.2,
+    "vs_expected": -1.3,
+    "matches": 15192
+   },
+   "Billy": {
+    "win": 47.2,
+    "vs_expected": -1.3,
+    "matches": 34749
+   }
+  },
+  "Baba": {
+   "The Doorman": {
+    "win": 51.0,
+    "vs_expected": 1.9,
+    "matches": 7903
+   },
+   "Mo & Krill": {
+    "win": 53.5,
+    "vs_expected": 1.5,
+    "matches": 4793
+   },
+   "McGinnis": {
+    "win": 55.8,
+    "vs_expected": 1.3,
+    "matches": 5161
+   },
+   "Violet": {
+    "win": 53.9,
+    "vs_expected": 1.3,
+    "matches": 5622
+   },
+   "Yamato": {
+    "win": 52.1,
+    "vs_expected": 1.0,
+    "matches": 8711
+   },
+   "Kelvin": {
+    "win": 53.5,
+    "vs_expected": 0.9,
+    "matches": 2701
+   },
+   "Nurse Harrow": {
+    "win": 55.4,
+    "vs_expected": 0.9,
+    "matches": 8562
+   },
+   "Abrams": {
+    "win": 55.7,
+    "vs_expected": 0.7,
+    "matches": 9703
+   },
+   "Rem": {
+    "win": 50.9,
+    "vs_expected": 0.7,
+    "matches": 12680
+   },
+   "Solomon": {
+    "win": 52.6,
+    "vs_expected": 0.7,
+    "matches": 4614
+   },
+   "Ivy": {
+    "win": 55.1,
+    "vs_expected": 0.6,
+    "matches": 5220
+   },
+   "Mina": {
+    "win": 48.5,
+    "vs_expected": 0.6,
+    "matches": 9936
+   },
+   "Venator": {
+    "win": 49.4,
+    "vs_expected": 0.6,
+    "matches": 15300
+   },
+   "Paige": {
+    "win": 60.5,
+    "vs_expected": 0.6,
+    "matches": 10218
+   },
+   "Sinclair": {
+    "win": 49.6,
+    "vs_expected": 0.2,
+    "matches": 5221
+   },
+   "Calico": {
+    "win": 53.1,
+    "vs_expected": 0.1,
+    "matches": 7584
+   },
+   "Lash": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 12502
+   },
+   "Billy": {
+    "win": 52.4,
+    "vs_expected": 0.1,
+    "matches": 10717
+   },
+   "Dynamo": {
+    "win": 56.0,
+    "vs_expected": -0.0,
+    "matches": 6709
+   },
+   "Holliday": {
+    "win": 50.3,
+    "vs_expected": 0.0,
+    "matches": 8792
+   },
+   "Drifter": {
+    "win": 55.3,
+    "vs_expected": -0.0,
+    "matches": 14902
+   },
+   "Rat King": {
+    "win": 59.4,
+    "vs_expected": 0.0,
+    "matches": 13802
+   },
+   "Bebop": {
+    "win": 51.5,
+    "vs_expected": -0.1,
+    "matches": 16696
+   },
+   "Vyper": {
+    "win": 51.0,
+    "vs_expected": -0.1,
+    "matches": 5260
+   },
+   "Graves": {
+    "win": 60.2,
+    "vs_expected": -0.1,
+    "matches": 15402
+   },
+   "Apollo": {
+    "win": 52.8,
+    "vs_expected": -0.2,
+    "matches": 9621
+   },
+   "Haze": {
+    "win": 57.7,
+    "vs_expected": -0.3,
+    "matches": 13775
+   },
+   "Grey Talon": {
+    "win": 51.0,
+    "vs_expected": -0.3,
+    "matches": 6894
+   },
+   "Victor": {
+    "win": 56.0,
+    "vs_expected": -0.3,
+    "matches": 7711
+   },
+   "Infernus": {
+    "win": 52.3,
+    "vs_expected": -0.4,
+    "matches": 9267
+   },
+   "Paradox": {
+    "win": 49.6,
+    "vs_expected": -0.4,
+    "matches": 9929
+   },
+   "Celeste": {
+    "win": 51.7,
+    "vs_expected": -0.4,
+    "matches": 11657
+   },
+   "Viscous": {
+    "win": 49.4,
+    "vs_expected": -0.5,
+    "matches": 4628
+   },
+   "Silver": {
+    "win": 50.4,
+    "vs_expected": -0.5,
+    "matches": 11286
+   },
+   "Seven": {
+    "win": 59.3,
+    "vs_expected": -0.6,
+    "matches": 12383
+   },
+   "Deadman Danny": {
+    "win": 54.0,
+    "vs_expected": -0.7,
+    "matches": 6948
+   },
+   "Lady Geist": {
+    "win": 55.3,
+    "vs_expected": -0.8,
+    "matches": 8632
+   },
+   "Shiv": {
+    "win": 49.5,
+    "vs_expected": -0.8,
+    "matches": 12256
+   },
+   "Pocket": {
+    "win": 46.8,
+    "vs_expected": -1.1,
+    "matches": 5879
+   },
+   "Mirage": {
+    "win": 46.9,
+    "vs_expected": -1.1,
+    "matches": 3039
+   },
+   "Wraith": {
+    "win": 48.8,
+    "vs_expected": -1.2,
+    "matches": 6766
+   },
+   "Warden": {
+    "win": 53.9,
+    "vs_expected": -1.2,
+    "matches": 7228
+   },
+   "Vindicta": {
+    "win": 50.8,
+    "vs_expected": -1.7,
+    "matches": 10099
+   }
+  },
+  "Bebop": {
+   "Vyper": {
+    "win": 46.9,
+    "vs_expected": 1.0,
+    "matches": 36804
+   },
+   "Drifter": {
+    "win": 50.9,
+    "vs_expected": 0.8,
+    "matches": 112518
+   },
+   "Graves": {
+    "win": 55.9,
+    "vs_expected": 0.8,
+    "matches": 66025
+   },
+   "Infernus": {
+    "win": 47.9,
+    "vs_expected": 0.4,
+    "matches": 87650
+   },
+   "Abrams": {
+    "win": 50.2,
+    "vs_expected": 0.4,
+    "matches": 47862
+   },
+   "Victor": {
+    "win": 51.5,
+    "vs_expected": 0.4,
+    "matches": 59147
+   },
+   "Warden": {
+    "win": 50.2,
+    "vs_expected": 0.3,
+    "matches": 47241
+   },
+   "McGinnis": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 39719
+   },
+   "Yamato": {
+    "win": 46.1,
+    "vs_expected": 0.2,
+    "matches": 42564
+   },
+   "Nurse Harrow": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 38557
+   },
+   "Wraith": {
+    "win": 44.9,
+    "vs_expected": 0.1,
+    "matches": 47898
+   },
+   "Shiv": {
+    "win": 45.2,
+    "vs_expected": 0.1,
+    "matches": 94922
+   },
+   "Mina": {
+    "win": 42.8,
+    "vs_expected": 0.1,
+    "matches": 66023
+   },
+   "Billy": {
+    "win": 47.2,
+    "vs_expected": 0.1,
+    "matches": 54836
+   },
+   "Lady Geist": {
+    "win": 50.9,
+    "vs_expected": -0.0,
+    "matches": 59412
+   },
+   "Dynamo": {
+    "win": 50.8,
+    "vs_expected": -0.0,
+    "matches": 68874
+   },
+   "Kelvin": {
+    "win": 47.4,
+    "vs_expected": -0.0,
+    "matches": 20650
+   },
+   "Violet": {
+    "win": 47.4,
+    "vs_expected": 0.0,
+    "matches": 41366
+   },
+   "Vindicta": {
+    "win": 47.2,
+    "vs_expected": -0.1,
+    "matches": 63113
+   },
+   "Baba": {
+    "win": 51.5,
+    "vs_expected": -0.1,
+    "matches": 16696
+   },
+   "Seven": {
+    "win": 54.5,
+    "vs_expected": -0.2,
+    "matches": 84623
+   },
+   "Apollo": {
+    "win": 47.6,
+    "vs_expected": -0.2,
+    "matches": 36876
+   },
+   "Silver": {
+    "win": 45.5,
+    "vs_expected": -0.2,
+    "matches": 60684
+   },
+   "Haze": {
+    "win": 52.5,
+    "vs_expected": -0.3,
+    "matches": 96529
+   },
+   "Calico": {
+    "win": 47.5,
+    "vs_expected": -0.3,
+    "matches": 36130
+   },
+   "Mo & Krill": {
+    "win": 46.5,
+    "vs_expected": -0.3,
+    "matches": 15162
+   },
+   "Pocket": {
+    "win": 42.4,
+    "vs_expected": -0.3,
+    "matches": 36063
+   },
+   "Lash": {
+    "win": 50.1,
+    "vs_expected": -0.4,
+    "matches": 61902
+   },
+   "Venator": {
+    "win": 43.2,
+    "vs_expected": -0.4,
+    "matches": 88174
+   },
+   "Paradox": {
+    "win": 44.3,
+    "vs_expected": -0.5,
+    "matches": 41812
+   },
+   "Mirage": {
+    "win": 42.3,
+    "vs_expected": -0.5,
+    "matches": 34218
+   },
+   "Celeste": {
+    "win": 46.4,
+    "vs_expected": -0.5,
+    "matches": 54467
+   },
+   "Rat King": {
+    "win": 53.7,
+    "vs_expected": -0.5,
+    "matches": 61463
+   },
+   "Rem": {
+    "win": 44.4,
+    "vs_expected": -0.6,
+    "matches": 60791
+   },
+   "Solomon": {
+    "win": 46.0,
+    "vs_expected": -0.7,
+    "matches": 26565
+   },
+   "Ivy": {
+    "win": 48.5,
+    "vs_expected": -0.8,
+    "matches": 46189
+   },
+   "Viscous": {
+    "win": 43.8,
+    "vs_expected": -0.9,
+    "matches": 30024
+   },
+   "Paige": {
+    "win": 53.8,
+    "vs_expected": -0.9,
+    "matches": 54426
+   },
+   "The Doorman": {
+    "win": 43.0,
+    "vs_expected": -0.9,
+    "matches": 35272
+   },
+   "Holliday": {
+    "win": 44.0,
+    "vs_expected": -1.1,
+    "matches": 20198
+   },
+   "Sinclair": {
+    "win": 43.0,
+    "vs_expected": -1.2,
+    "matches": 18755
+   },
+   "Deadman Danny": {
+    "win": 48.3,
+    "vs_expected": -1.2,
+    "matches": 32493
+   },
+   "Grey Talon": {
+    "win": 44.5,
+    "vs_expected": -1.6,
+    "matches": 32624
+   }
+  },
+  "Billy": {
+   "Paige": {
+    "win": 56.9,
+    "vs_expected": 1.5,
+    "matches": 59062
+   },
+   "Vindicta": {
+    "win": 49.3,
+    "vs_expected": 1.3,
+    "matches": 66812
+   },
+   "Seven": {
+    "win": 56.6,
+    "vs_expected": 1.2,
+    "matches": 60973
+   },
+   "Dynamo": {
+    "win": 52.5,
+    "vs_expected": 1.0,
+    "matches": 26653
+   },
+   "Lady Geist": {
+    "win": 52.5,
+    "vs_expected": 0.9,
+    "matches": 39419
+   },
+   "Grey Talon": {
+    "win": 47.7,
+    "vs_expected": 0.9,
+    "matches": 40979
+   },
+   "McGinnis": {
+    "win": 50.8,
+    "vs_expected": 0.8,
+    "matches": 29143
+   },
+   "Pocket": {
+    "win": 44.2,
+    "vs_expected": 0.8,
+    "matches": 34776
+   },
+   "Mirage": {
+    "win": 44.3,
+    "vs_expected": 0.8,
+    "matches": 20035
+   },
+   "Infernus": {
+    "win": 48.8,
+    "vs_expected": 0.6,
+    "matches": 57930
+   },
+   "Rat King": {
+    "win": 55.5,
+    "vs_expected": 0.6,
+    "matches": 46082
+   },
+   "Wraith": {
+    "win": 46.0,
+    "vs_expected": 0.5,
+    "matches": 35621
+   },
+   "Sinclair": {
+    "win": 45.4,
+    "vs_expected": 0.5,
+    "matches": 24245
+   },
+   "Lash": {
+    "win": 51.6,
+    "vs_expected": 0.4,
+    "matches": 47589
+   },
+   "Celeste": {
+    "win": 48.0,
+    "vs_expected": 0.4,
+    "matches": 50527
+   },
+   "Nurse Harrow": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 58048
+   },
+   "Kelvin": {
+    "win": 48.4,
+    "vs_expected": 0.3,
+    "matches": 12932
+   },
+   "Haze": {
+    "win": 53.8,
+    "vs_expected": 0.3,
+    "matches": 73249
+   },
+   "Mina": {
+    "win": 43.7,
+    "vs_expected": 0.3,
+    "matches": 70290
+   },
+   "Deadman Danny": {
+    "win": 50.5,
+    "vs_expected": 0.3,
+    "matches": 40922
+   },
+   "Solomon": {
+    "win": 47.7,
+    "vs_expected": 0.3,
+    "matches": 25220
+   },
+   "Ivy": {
+    "win": 50.2,
+    "vs_expected": 0.2,
+    "matches": 31678
+   },
+   "Vyper": {
+    "win": 46.8,
+    "vs_expected": 0.2,
+    "matches": 27839
+   },
+   "Bebop": {
+    "win": 47.2,
+    "vs_expected": 0.1,
+    "matches": 54836
+   },
+   "Victor": {
+    "win": 51.9,
+    "vs_expected": 0.1,
+    "matches": 27565
+   },
+   "Baba": {
+    "win": 52.4,
+    "vs_expected": 0.1,
+    "matches": 10717
+   },
+   "Shiv": {
+    "win": 45.8,
+    "vs_expected": -0.0,
+    "matches": 62882
+   },
+   "Rem": {
+    "win": 45.7,
+    "vs_expected": -0.0,
+    "matches": 83000
+   },
+   "Paradox": {
+    "win": 45.4,
+    "vs_expected": -0.1,
+    "matches": 38752
+   },
+   "Warden": {
+    "win": 50.4,
+    "vs_expected": -0.2,
+    "matches": 23354
+   },
+   "Viscous": {
+    "win": 45.2,
+    "vs_expected": -0.2,
+    "matches": 25926
+   },
+   "Graves": {
+    "win": 55.6,
+    "vs_expected": -0.2,
+    "matches": 66790
+   },
+   "The Doorman": {
+    "win": 44.3,
+    "vs_expected": -0.3,
+    "matches": 34125
+   },
+   "Violet": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 39033
+   },
+   "Holliday": {
+    "win": 45.2,
+    "vs_expected": -0.6,
+    "matches": 33219
+   },
+   "Venator": {
+    "win": 43.7,
+    "vs_expected": -0.6,
+    "matches": 54697
+   },
+   "Yamato": {
+    "win": 45.7,
+    "vs_expected": -0.9,
+    "matches": 39480
+   },
+   "Calico": {
+    "win": 47.5,
+    "vs_expected": -1.0,
+    "matches": 40230
+   },
+   "Drifter": {
+    "win": 49.8,
+    "vs_expected": -1.0,
+    "matches": 95381
+   },
+   "Mo & Krill": {
+    "win": 46.3,
+    "vs_expected": -1.2,
+    "matches": 7469
+   },
+   "Apollo": {
+    "win": 47.2,
+    "vs_expected": -1.3,
+    "matches": 34749
+   },
+   "Silver": {
+    "win": 45.1,
+    "vs_expected": -1.3,
+    "matches": 43933
+   },
+   "Abrams": {
+    "win": 48.7,
+    "vs_expected": -1.8,
+    "matches": 32110
+   }
+  },
+  "Calico": {
+   "McGinnis": {
+    "win": 52.1,
+    "vs_expected": 1.4,
+    "matches": 16159
+   },
+   "Lady Geist": {
+    "win": 53.6,
+    "vs_expected": 1.3,
+    "matches": 19506
+   },
+   "Vindicta": {
+    "win": 49.4,
+    "vs_expected": 0.7,
+    "matches": 21491
+   },
+   "Paradox": {
+    "win": 46.9,
+    "vs_expected": 0.7,
+    "matches": 23075
+   },
+   "Shiv": {
+    "win": 47.2,
+    "vs_expected": 0.7,
+    "matches": 34864
+   },
+   "Holliday": {
+    "win": 47.0,
+    "vs_expected": 0.5,
+    "matches": 13492
+   },
+   "Grey Talon": {
+    "win": 48.0,
+    "vs_expected": 0.5,
+    "matches": 12334
+   },
+   "Rat King": {
+    "win": 56.1,
+    "vs_expected": 0.5,
+    "matches": 20439
+   },
+   "Seven": {
+    "win": 56.5,
+    "vs_expected": 0.4,
+    "matches": 42356
+   },
+   "Celeste": {
+    "win": 48.7,
+    "vs_expected": 0.4,
+    "matches": 24820
+   },
+   "Infernus": {
+    "win": 49.2,
+    "vs_expected": 0.3,
+    "matches": 39444
+   },
+   "Wraith": {
+    "win": 46.5,
+    "vs_expected": 0.3,
+    "matches": 22501
+   },
+   "Warden": {
+    "win": 51.6,
+    "vs_expected": 0.3,
+    "matches": 25333
+   },
+   "Lash": {
+    "win": 52.2,
+    "vs_expected": 0.3,
+    "matches": 34698
+   },
+   "Kelvin": {
+    "win": 49.0,
+    "vs_expected": 0.2,
+    "matches": 10798
+   },
+   "Yamato": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 15721
+   },
+   "Mo & Krill": {
+    "win": 48.3,
+    "vs_expected": 0.1,
+    "matches": 14564
+   },
+   "Paige": {
+    "win": 56.2,
+    "vs_expected": 0.1,
+    "matches": 31894
+   },
+   "Graves": {
+    "win": 56.6,
+    "vs_expected": 0.1,
+    "matches": 30632
+   },
+   "Apollo": {
+    "win": 49.3,
+    "vs_expected": 0.1,
+    "matches": 17124
+   },
+   "Baba": {
+    "win": 53.1,
+    "vs_expected": 0.1,
+    "matches": 7584
+   },
+   "Pocket": {
+    "win": 44.1,
+    "vs_expected": 0.0,
+    "matches": 16221
+   },
+   "Victor": {
+    "win": 52.5,
+    "vs_expected": 0.0,
+    "matches": 25715
+   },
+   "Haze": {
+    "win": 54.0,
+    "vs_expected": -0.2,
+    "matches": 46782
+   },
+   "Mina": {
+    "win": 43.9,
+    "vs_expected": -0.2,
+    "matches": 27904
+   },
+   "Abrams": {
+    "win": 50.9,
+    "vs_expected": -0.3,
+    "matches": 30004
+   },
+   "Bebop": {
+    "win": 47.5,
+    "vs_expected": -0.3,
+    "matches": 36130
+   },
+   "Vyper": {
+    "win": 47.0,
+    "vs_expected": -0.3,
+    "matches": 15786
+   },
+   "Viscous": {
+    "win": 45.7,
+    "vs_expected": -0.4,
+    "matches": 13967
+   },
+   "Mirage": {
+    "win": 43.8,
+    "vs_expected": -0.4,
+    "matches": 15094
+   },
+   "Violet": {
+    "win": 48.4,
+    "vs_expected": -0.4,
+    "matches": 18030
+   },
+   "Nurse Harrow": {
+    "win": 50.2,
+    "vs_expected": -0.5,
+    "matches": 14294
+   },
+   "Sinclair": {
+    "win": 45.0,
+    "vs_expected": -0.6,
+    "matches": 10695
+   },
+   "Solomon": {
+    "win": 47.5,
+    "vs_expected": -0.6,
+    "matches": 12945
+   },
+   "Dynamo": {
+    "win": 51.5,
+    "vs_expected": -0.7,
+    "matches": 35754
+   },
+   "Venator": {
+    "win": 44.3,
+    "vs_expected": -0.7,
+    "matches": 41050
+   },
+   "Silver": {
+    "win": 46.4,
+    "vs_expected": -0.7,
+    "matches": 26249
+   },
+   "Drifter": {
+    "win": 50.7,
+    "vs_expected": -0.8,
+    "matches": 35771
+   },
+   "Ivy": {
+    "win": 49.7,
+    "vs_expected": -1.0,
+    "matches": 21921
+   },
+   "Billy": {
+    "win": 47.5,
+    "vs_expected": -1.0,
+    "matches": 40230
+   },
+   "Deadman Danny": {
+    "win": 49.8,
+    "vs_expected": -1.1,
+    "matches": 11508
+   },
+   "The Doorman": {
+    "win": 44.0,
+    "vs_expected": -1.3,
+    "matches": 20907
+   },
+   "Rem": {
+    "win": 45.0,
+    "vs_expected": -1.4,
+    "matches": 26323
+   }
+  },
+  "Celeste": {
+   "Mirage": {
+    "win": 44.4,
+    "vs_expected": 1.1,
+    "matches": 19143
+   },
+   "Haze": {
+    "win": 54.0,
+    "vs_expected": 0.7,
+    "matches": 60414
+   },
+   "Mo & Krill": {
+    "win": 48.0,
+    "vs_expected": 0.7,
+    "matches": 17870
+   },
+   "Silver": {
+    "win": 46.9,
+    "vs_expected": 0.7,
+    "matches": 52513
+   },
+   "Shiv": {
+    "win": 46.2,
+    "vs_expected": 0.6,
+    "matches": 58522
+   },
+   "Viscous": {
+    "win": 45.8,
+    "vs_expected": 0.6,
+    "matches": 24379
+   },
+   "Holliday": {
+    "win": 46.0,
+    "vs_expected": 0.4,
+    "matches": 23106
+   },
+   "Calico": {
+    "win": 48.7,
+    "vs_expected": 0.4,
+    "matches": 24820
+   },
+   "Billy": {
+    "win": 48.0,
+    "vs_expected": 0.4,
+    "matches": 50527
+   },
+   "Deadman Danny": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 22291
+   },
+   "Abrams": {
+    "win": 50.6,
+    "vs_expected": 0.3,
+    "matches": 40446
+   },
+   "Kelvin": {
+    "win": 48.2,
+    "vs_expected": 0.3,
+    "matches": 14817
+   },
+   "Grey Talon": {
+    "win": 46.8,
+    "vs_expected": 0.2,
+    "matches": 21062
+   },
+   "Drifter": {
+    "win": 50.8,
+    "vs_expected": 0.2,
+    "matches": 62076
+   },
+   "Graves": {
+    "win": 55.8,
+    "vs_expected": 0.2,
+    "matches": 60162
+   },
+   "Infernus": {
+    "win": 48.0,
+    "vs_expected": -0.0,
+    "matches": 51140
+   },
+   "Ivy": {
+    "win": 49.8,
+    "vs_expected": 0.0,
+    "matches": 30287
+   },
+   "Yamato": {
+    "win": 46.4,
+    "vs_expected": -0.0,
+    "matches": 30420
+   },
+   "The Doorman": {
+    "win": 44.4,
+    "vs_expected": 0.0,
+    "matches": 30379
+   },
+   "Vindicta": {
+    "win": 47.7,
+    "vs_expected": -0.1,
+    "matches": 43389
+   },
+   "Dynamo": {
+    "win": 51.2,
+    "vs_expected": -0.1,
+    "matches": 49385
+   },
+   "Vyper": {
+    "win": 46.3,
+    "vs_expected": -0.1,
+    "matches": 22359
+   },
+   "Nurse Harrow": {
+    "win": 49.7,
+    "vs_expected": -0.1,
+    "matches": 33147
+   },
+   "Wraith": {
+    "win": 45.1,
+    "vs_expected": -0.2,
+    "matches": 29972
+   },
+   "McGinnis": {
+    "win": 49.5,
+    "vs_expected": -0.3,
+    "matches": 25260
+   },
+   "Lash": {
+    "win": 50.7,
+    "vs_expected": -0.3,
+    "matches": 46844
+   },
+   "Sinclair": {
+    "win": 44.4,
+    "vs_expected": -0.3,
+    "matches": 20116
+   },
+   "Solomon": {
+    "win": 46.9,
+    "vs_expected": -0.3,
+    "matches": 19562
+   },
+   "Rat King": {
+    "win": 54.3,
+    "vs_expected": -0.4,
+    "matches": 52860
+   },
+   "Violet": {
+    "win": 47.5,
+    "vs_expected": -0.4,
+    "matches": 28494
+   },
+   "Baba": {
+    "win": 51.7,
+    "vs_expected": -0.4,
+    "matches": 11657
+   },
+   "Bebop": {
+    "win": 46.4,
+    "vs_expected": -0.5,
+    "matches": 54467
+   },
+   "Warden": {
+    "win": 49.9,
+    "vs_expected": -0.5,
+    "matches": 32557
+   },
+   "Pocket": {
+    "win": 42.7,
+    "vs_expected": -0.5,
+    "matches": 28669
+   },
+   "Paige": {
+    "win": 54.7,
+    "vs_expected": -0.5,
+    "matches": 54793
+   },
+   "Rem": {
+    "win": 45.0,
+    "vs_expected": -0.5,
+    "matches": 58090
+   },
+   "Mina": {
+    "win": 42.6,
+    "vs_expected": -0.6,
+    "matches": 40294
+   },
+   "Venator": {
+    "win": 43.5,
+    "vs_expected": -0.6,
+    "matches": 64162
+   },
+   "Paradox": {
+    "win": 44.6,
+    "vs_expected": -0.7,
+    "matches": 34911
+   },
+   "Apollo": {
+    "win": 47.6,
+    "vs_expected": -0.7,
+    "matches": 34431
+   },
+   "Seven": {
+    "win": 54.3,
+    "vs_expected": -0.9,
+    "matches": 54064
+   },
+   "Lady Geist": {
+    "win": 50.3,
+    "vs_expected": -1.1,
+    "matches": 36557
+   },
+   "Victor": {
+    "win": 50.5,
+    "vs_expected": -1.1,
+    "matches": 40957
+   }
+  },
+  "Deadman Danny": {
+   "McGinnis": {
+    "win": 53.7,
+    "vs_expected": 1.3,
+    "matches": 13913
+   },
+   "Graves": {
+    "win": 59.3,
+    "vs_expected": 1.1,
+    "matches": 29053
+   },
+   "Rat King": {
+    "win": 58.2,
+    "vs_expected": 0.9,
+    "matches": 35104
+   },
+   "Ivy": {
+    "win": 53.1,
+    "vs_expected": 0.7,
+    "matches": 17743
+   },
+   "Victor": {
+    "win": 54.9,
+    "vs_expected": 0.7,
+    "matches": 26541
+   },
+   "Seven": {
+    "win": 58.4,
+    "vs_expected": 0.6,
+    "matches": 25988
+   },
+   "Lady Geist": {
+    "win": 54.6,
+    "vs_expected": 0.6,
+    "matches": 17742
+   },
+   "Celeste": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 22291
+   },
+   "Kelvin": {
+    "win": 50.8,
+    "vs_expected": 0.3,
+    "matches": 9056
+   },
+   "The Doorman": {
+    "win": 47.3,
+    "vs_expected": 0.3,
+    "matches": 16607
+   },
+   "Billy": {
+    "win": 50.5,
+    "vs_expected": 0.3,
+    "matches": 40922
+   },
+   "Dynamo": {
+    "win": 54.1,
+    "vs_expected": 0.2,
+    "matches": 33256
+   },
+   "Infernus": {
+    "win": 50.6,
+    "vs_expected": 0.0,
+    "matches": 27681
+   },
+   "Haze": {
+    "win": 55.9,
+    "vs_expected": 0.0,
+    "matches": 28441
+   },
+   "Shiv": {
+    "win": 48.2,
+    "vs_expected": -0.0,
+    "matches": 38385
+   },
+   "Warden": {
+    "win": 53.0,
+    "vs_expected": 0.0,
+    "matches": 20268
+   },
+   "Paige": {
+    "win": 57.8,
+    "vs_expected": -0.0,
+    "matches": 26464
+   },
+   "Solomon": {
+    "win": 49.8,
+    "vs_expected": 0.0,
+    "matches": 10197
+   },
+   "Wraith": {
+    "win": 47.8,
+    "vs_expected": -0.1,
+    "matches": 13386
+   },
+   "Mo & Krill": {
+    "win": 49.8,
+    "vs_expected": -0.1,
+    "matches": 18408
+   },
+   "Mirage": {
+    "win": 45.8,
+    "vs_expected": -0.1,
+    "matches": 11105
+   },
+   "Silver": {
+    "win": 48.7,
+    "vs_expected": -0.1,
+    "matches": 29173
+   },
+   "Abrams": {
+    "win": 52.6,
+    "vs_expected": -0.3,
+    "matches": 32177
+   },
+   "Sinclair": {
+    "win": 47.0,
+    "vs_expected": -0.3,
+    "matches": 10469
+   },
+   "Drifter": {
+    "win": 52.9,
+    "vs_expected": -0.3,
+    "matches": 31417
+   },
+   "Rem": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 26570
+   },
+   "Yamato": {
+    "win": 48.6,
+    "vs_expected": -0.4,
+    "matches": 16602
+   },
+   "Vyper": {
+    "win": 48.6,
+    "vs_expected": -0.4,
+    "matches": 11368
+   },
+   "Venator": {
+    "win": 46.3,
+    "vs_expected": -0.4,
+    "matches": 33435
+   },
+   "Apollo": {
+    "win": 50.5,
+    "vs_expected": -0.4,
+    "matches": 18252
+   },
+   "Viscous": {
+    "win": 47.2,
+    "vs_expected": -0.6,
+    "matches": 13347
+   },
+   "Paradox": {
+    "win": 47.2,
+    "vs_expected": -0.7,
+    "matches": 17968
+   },
+   "Holliday": {
+    "win": 47.5,
+    "vs_expected": -0.7,
+    "matches": 11309
+   },
+   "Mina": {
+    "win": 45.1,
+    "vs_expected": -0.7,
+    "matches": 17840
+   },
+   "Baba": {
+    "win": 54.0,
+    "vs_expected": -0.7,
+    "matches": 6948
+   },
+   "Nurse Harrow": {
+    "win": 51.5,
+    "vs_expected": -0.9,
+    "matches": 15261
+   },
+   "Lash": {
+    "win": 52.6,
+    "vs_expected": -1.0,
+    "matches": 28282
+   },
+   "Calico": {
+    "win": 49.8,
+    "vs_expected": -1.1,
+    "matches": 11508
+   },
+   "Bebop": {
+    "win": 48.3,
+    "vs_expected": -1.2,
+    "matches": 32493
+   },
+   "Pocket": {
+    "win": 44.4,
+    "vs_expected": -1.4,
+    "matches": 12826
+   },
+   "Violet": {
+    "win": 49.1,
+    "vs_expected": -1.4,
+    "matches": 13647
+   },
+   "Grey Talon": {
+    "win": 47.7,
+    "vs_expected": -1.5,
+    "matches": 11147
+   },
+   "Vindicta": {
+    "win": 48.8,
+    "vs_expected": -1.6,
+    "matches": 18365
+   }
+  },
+  "Drifter": {
+   "Seven": {
+    "win": 60.0,
+    "vs_expected": 1.6,
+    "matches": 84082
+   },
+   "Rat King": {
+    "win": 59.4,
+    "vs_expected": 1.5,
+    "matches": 56198
+   },
+   "Lady Geist": {
+    "win": 56.0,
+    "vs_expected": 1.4,
+    "matches": 38356
+   },
+   "Victor": {
+    "win": 56.0,
+    "vs_expected": 1.2,
+    "matches": 46167
+   },
+   "Vindicta": {
+    "win": 51.9,
+    "vs_expected": 0.9,
+    "matches": 51124
+   },
+   "Bebop": {
+    "win": 50.9,
+    "vs_expected": 0.8,
+    "matches": 112518
+   },
+   "Warden": {
+    "win": 54.4,
+    "vs_expected": 0.8,
+    "matches": 48437
+   },
+   "Paige": {
+    "win": 59.0,
+    "vs_expected": 0.6,
+    "matches": 77798
+   },
+   "Grey Talon": {
+    "win": 50.3,
+    "vs_expected": 0.5,
+    "matches": 34743
+   },
+   "Sinclair": {
+    "win": 48.4,
+    "vs_expected": 0.5,
+    "matches": 31620
+   },
+   "Paradox": {
+    "win": 48.8,
+    "vs_expected": 0.3,
+    "matches": 67681
+   },
+   "Dynamo": {
+    "win": 54.8,
+    "vs_expected": 0.3,
+    "matches": 60014
+   },
+   "Lash": {
+    "win": 54.5,
+    "vs_expected": 0.3,
+    "matches": 93420
+   },
+   "Solomon": {
+    "win": 50.7,
+    "vs_expected": 0.3,
+    "matches": 26694
+   },
+   "Venator": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 83464
+   },
+   "Celeste": {
+    "win": 50.8,
+    "vs_expected": 0.2,
+    "matches": 62076
+   },
+   "Ivy": {
+    "win": 53.1,
+    "vs_expected": 0.1,
+    "matches": 39908
+   },
+   "Apollo": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 47027
+   },
+   "Wraith": {
+    "win": 48.5,
+    "vs_expected": -0.0,
+    "matches": 39675
+   },
+   "McGinnis": {
+    "win": 53.0,
+    "vs_expected": 0.0,
+    "matches": 34989
+   },
+   "Holliday": {
+    "win": 48.8,
+    "vs_expected": -0.0,
+    "matches": 46045
+   },
+   "Mirage": {
+    "win": 46.5,
+    "vs_expected": 0.0,
+    "matches": 27412
+   },
+   "Baba": {
+    "win": 55.3,
+    "vs_expected": -0.0,
+    "matches": 14902
+   },
+   "Shiv": {
+    "win": 48.7,
+    "vs_expected": -0.1,
+    "matches": 73247
+   },
+   "Viscous": {
+    "win": 48.3,
+    "vs_expected": -0.1,
+    "matches": 32842
+   },
+   "Nurse Harrow": {
+    "win": 52.9,
+    "vs_expected": -0.1,
+    "matches": 39051
+   },
+   "Kelvin": {
+    "win": 50.9,
+    "vs_expected": -0.2,
+    "matches": 22889
+   },
+   "Mo & Krill": {
+    "win": 50.3,
+    "vs_expected": -0.2,
+    "matches": 45199
+   },
+   "Yamato": {
+    "win": 49.4,
+    "vs_expected": -0.2,
+    "matches": 38722
+   },
+   "Haze": {
+    "win": 56.2,
+    "vs_expected": -0.3,
+    "matches": 87208
+   },
+   "Deadman Danny": {
+    "win": 52.9,
+    "vs_expected": -0.3,
+    "matches": 31417
+   },
+   "Pocket": {
+    "win": 46.0,
+    "vs_expected": -0.4,
+    "matches": 37622
+   },
+   "Vyper": {
+    "win": 49.2,
+    "vs_expected": -0.4,
+    "matches": 26177
+   },
+   "Mina": {
+    "win": 46.0,
+    "vs_expected": -0.4,
+    "matches": 63197
+   },
+   "Abrams": {
+    "win": 53.0,
+    "vs_expected": -0.5,
+    "matches": 78028
+   },
+   "Rem": {
+    "win": 48.1,
+    "vs_expected": -0.6,
+    "matches": 73041
+   },
+   "Infernus": {
+    "win": 50.5,
+    "vs_expected": -0.7,
+    "matches": 76629
+   },
+   "The Doorman": {
+    "win": 46.9,
+    "vs_expected": -0.7,
+    "matches": 53900
+   },
+   "Graves": {
+    "win": 58.1,
+    "vs_expected": -0.7,
+    "matches": 86327
+   },
+   "Calico": {
+    "win": 50.7,
+    "vs_expected": -0.8,
+    "matches": 35771
+   },
+   "Violet": {
+    "win": 50.3,
+    "vs_expected": -0.8,
+    "matches": 38436
+   },
+   "Billy": {
+    "win": 49.8,
+    "vs_expected": -1.0,
+    "matches": 95381
+   },
+   "Silver": {
+    "win": 48.1,
+    "vs_expected": -1.3,
+    "matches": 63835
+   }
+  },
+  "Dynamo": {
+   "McGinnis": {
+    "win": 56.0,
+    "vs_expected": 2.3,
+    "matches": 10876
+   },
+   "Mirage": {
+    "win": 49.0,
+    "vs_expected": 1.8,
+    "matches": 10352
+   },
+   "Kelvin": {
+    "win": 53.0,
+    "vs_expected": 1.2,
+    "matches": 3732
+   },
+   "Shiv": {
+    "win": 50.7,
+    "vs_expected": 1.2,
+    "matches": 50024
+   },
+   "Nurse Harrow": {
+    "win": 54.9,
+    "vs_expected": 1.2,
+    "matches": 9989
+   },
+   "Billy": {
+    "win": 52.5,
+    "vs_expected": 1.0,
+    "matches": 26653
+   },
+   "Seven": {
+    "win": 60.0,
+    "vs_expected": 0.9,
+    "matches": 45187
+   },
+   "Wraith": {
+    "win": 50.1,
+    "vs_expected": 0.9,
+    "matches": 26200
+   },
+   "Violet": {
+    "win": 52.6,
+    "vs_expected": 0.8,
+    "matches": 23909
+   },
+   "Victor": {
+    "win": 56.2,
+    "vs_expected": 0.7,
+    "matches": 22737
+   },
+   "Infernus": {
+    "win": 52.4,
+    "vs_expected": 0.5,
+    "matches": 32919
+   },
+   "Grey Talon": {
+    "win": 51.0,
+    "vs_expected": 0.5,
+    "matches": 33377
+   },
+   "Ivy": {
+    "win": 54.2,
+    "vs_expected": 0.5,
+    "matches": 10037
+   },
+   "Paige": {
+    "win": 59.6,
+    "vs_expected": 0.5,
+    "matches": 10721
+   },
+   "Viscous": {
+    "win": 49.5,
+    "vs_expected": 0.4,
+    "matches": 6700
+   },
+   "Haze": {
+    "win": 57.5,
+    "vs_expected": 0.3,
+    "matches": 64455
+   },
+   "Drifter": {
+    "win": 54.8,
+    "vs_expected": 0.3,
+    "matches": 60014
+   },
+   "Graves": {
+    "win": 59.8,
+    "vs_expected": 0.3,
+    "matches": 64718
+   },
+   "Vyper": {
+    "win": 50.5,
+    "vs_expected": 0.2,
+    "matches": 18669
+   },
+   "Sinclair": {
+    "win": 48.8,
+    "vs_expected": 0.2,
+    "matches": 12633
+   },
+   "Deadman Danny": {
+    "win": 54.1,
+    "vs_expected": 0.2,
+    "matches": 33256
+   },
+   "Silver": {
+    "win": 50.3,
+    "vs_expected": 0.2,
+    "matches": 41976
+   },
+   "Abrams": {
+    "win": 54.3,
+    "vs_expected": 0.1,
+    "matches": 30249
+   },
+   "Rem": {
+    "win": 49.5,
+    "vs_expected": 0.1,
+    "matches": 15908
+   },
+   "Rat King": {
+    "win": 58.7,
+    "vs_expected": 0.1,
+    "matches": 48933
+   },
+   "Solomon": {
+    "win": 51.2,
+    "vs_expected": 0.1,
+    "matches": 9175
+   },
+   "Bebop": {
+    "win": 50.8,
+    "vs_expected": -0.0,
+    "matches": 68874
+   },
+   "Warden": {
+    "win": 54.3,
+    "vs_expected": -0.0,
+    "matches": 27098
+   },
+   "Baba": {
+    "win": 56.0,
+    "vs_expected": -0.0,
+    "matches": 6709
+   },
+   "Vindicta": {
+    "win": 51.6,
+    "vs_expected": -0.1,
+    "matches": 52616
+   },
+   "Lady Geist": {
+    "win": 55.2,
+    "vs_expected": -0.1,
+    "matches": 28012
+   },
+   "Venator": {
+    "win": 47.9,
+    "vs_expected": -0.1,
+    "matches": 59918
+   },
+   "Apollo": {
+    "win": 52.1,
+    "vs_expected": -0.1,
+    "matches": 39076
+   },
+   "Celeste": {
+    "win": 51.2,
+    "vs_expected": -0.1,
+    "matches": 49385
+   },
+   "Lash": {
+    "win": 54.6,
+    "vs_expected": -0.3,
+    "matches": 68045
+   },
+   "Pocket": {
+    "win": 46.7,
+    "vs_expected": -0.4,
+    "matches": 33437
+   },
+   "Mina": {
+    "win": 46.7,
+    "vs_expected": -0.4,
+    "matches": 57247
+   },
+   "Paradox": {
+    "win": 48.7,
+    "vs_expected": -0.5,
+    "matches": 45761
+   },
+   "Yamato": {
+    "win": 49.7,
+    "vs_expected": -0.6,
+    "matches": 42512
+   },
+   "Holliday": {
+    "win": 48.8,
+    "vs_expected": -0.7,
+    "matches": 47332
+   },
+   "Calico": {
+    "win": 51.5,
+    "vs_expected": -0.7,
+    "matches": 35754
+   },
+   "Mo & Krill": {
+    "win": 50.5,
+    "vs_expected": -0.7,
+    "matches": 9524
+   },
+   "The Doorman": {
+    "win": 46.5,
+    "vs_expected": -1.8,
+    "matches": 11879
+   }
+  },
+  "Graves": {
+   "McGinnis": {
+    "win": 59.9,
+    "vs_expected": 1.9,
+    "matches": 2582
+   },
+   "The Doorman": {
+    "win": 53.9,
+    "vs_expected": 1.3,
+    "matches": 31022
+   },
+   "Deadman Danny": {
+    "win": 59.3,
+    "vs_expected": 1.1,
+    "matches": 29053
+   },
+   "Ivy": {
+    "win": 59.0,
+    "vs_expected": 1.0,
+    "matches": 39942
+   },
+   "Viscous": {
+    "win": 54.4,
+    "vs_expected": 1.0,
+    "matches": 28708
+   },
+   "Lash": {
+    "win": 60.1,
+    "vs_expected": 0.9,
+    "matches": 53906
+   },
+   "Sinclair": {
+    "win": 53.8,
+    "vs_expected": 0.9,
+    "matches": 17640
+   },
+   "Mina": {
+    "win": 52.3,
+    "vs_expected": 0.9,
+    "matches": 50221
+   },
+   "Bebop": {
+    "win": 55.9,
+    "vs_expected": 0.8,
+    "matches": 66025
+   },
+   "Solomon": {
+    "win": 56.2,
+    "vs_expected": 0.8,
+    "matches": 21238
+   },
+   "Violet": {
+    "win": 56.9,
+    "vs_expected": 0.8,
+    "matches": 31498
+   },
+   "Kelvin": {
+    "win": 56.8,
+    "vs_expected": 0.7,
+    "matches": 20028
+   },
+   "Grey Talon": {
+    "win": 55.4,
+    "vs_expected": 0.6,
+    "matches": 26323
+   },
+   "Mo & Krill": {
+    "win": 56.1,
+    "vs_expected": 0.6,
+    "matches": 21579
+   },
+   "Mirage": {
+    "win": 51.9,
+    "vs_expected": 0.4,
+    "matches": 25493
+   },
+   "Apollo": {
+    "win": 56.9,
+    "vs_expected": 0.4,
+    "matches": 45240
+   },
+   "Dynamo": {
+    "win": 59.8,
+    "vs_expected": 0.3,
+    "matches": 64718
+   },
+   "Venator": {
+    "win": 52.5,
+    "vs_expected": 0.2,
+    "matches": 76464
+   },
+   "Paige": {
+    "win": 63.6,
+    "vs_expected": 0.2,
+    "matches": 58520
+   },
+   "Celeste": {
+    "win": 55.8,
+    "vs_expected": 0.2,
+    "matches": 60162
+   },
+   "Vindicta": {
+    "win": 56.1,
+    "vs_expected": 0.1,
+    "matches": 46709
+   },
+   "Calico": {
+    "win": 56.6,
+    "vs_expected": 0.1,
+    "matches": 30632
+   },
+   "Rem": {
+    "win": 53.8,
+    "vs_expected": 0.1,
+    "matches": 65577
+   },
+   "Rat King": {
+    "win": 63.0,
+    "vs_expected": 0.1,
+    "matches": 82990
+   },
+   "Abrams": {
+    "win": 58.5,
+    "vs_expected": 0.0,
+    "matches": 54515
+   },
+   "Holliday": {
+    "win": 53.8,
+    "vs_expected": -0.0,
+    "matches": 22361
+   },
+   "Infernus": {
+    "win": 56.1,
+    "vs_expected": -0.1,
+    "matches": 67142
+   },
+   "Seven": {
+    "win": 63.3,
+    "vs_expected": -0.1,
+    "matches": 74062
+   },
+   "Haze": {
+    "win": 61.4,
+    "vs_expected": -0.1,
+    "matches": 70884
+   },
+   "Baba": {
+    "win": 60.2,
+    "vs_expected": -0.1,
+    "matches": 15402
+   },
+   "Lady Geist": {
+    "win": 59.4,
+    "vs_expected": -0.2,
+    "matches": 58012
+   },
+   "Yamato": {
+    "win": 54.4,
+    "vs_expected": -0.2,
+    "matches": 47167
+   },
+   "Victor": {
+    "win": 59.6,
+    "vs_expected": -0.2,
+    "matches": 61091
+   },
+   "Billy": {
+    "win": 55.6,
+    "vs_expected": -0.2,
+    "matches": 66790
+   },
+   "Paradox": {
+    "win": 53.2,
+    "vs_expected": -0.3,
+    "matches": 41667
+   },
+   "Shiv": {
+    "win": 53.5,
+    "vs_expected": -0.3,
+    "matches": 88056
+   },
+   "Pocket": {
+    "win": 50.9,
+    "vs_expected": -0.5,
+    "matches": 35339
+   },
+   "Silver": {
+    "win": 53.9,
+    "vs_expected": -0.5,
+    "matches": 69001
+   },
+   "Nurse Harrow": {
+    "win": 57.5,
+    "vs_expected": -0.5,
+    "matches": 37887
+   },
+   "Wraith": {
+    "win": 52.8,
+    "vs_expected": -0.7,
+    "matches": 40795
+   },
+   "Vyper": {
+    "win": 53.9,
+    "vs_expected": -0.7,
+    "matches": 30762
+   },
+   "Drifter": {
+    "win": 58.1,
+    "vs_expected": -0.7,
+    "matches": 86327
+   },
+   "Warden": {
+    "win": 57.5,
+    "vs_expected": -1.1,
+    "matches": 47828
+   }
+  },
+  "Grey Talon": {
+   "Victor": {
+    "win": 52.1,
+    "vs_expected": 1.3,
+    "matches": 28594
+   },
+   "Viscous": {
+    "win": 45.3,
+    "vs_expected": 0.9,
+    "matches": 12271
+   },
+   "Billy": {
+    "win": 47.7,
+    "vs_expected": 0.9,
+    "matches": 40979
+   },
+   "Abrams": {
+    "win": 50.3,
+    "vs_expected": 0.8,
+    "matches": 31360
+   },
+   "Lady Geist": {
+    "win": 51.3,
+    "vs_expected": 0.7,
+    "matches": 22469
+   },
+   "Graves": {
+    "win": 55.4,
+    "vs_expected": 0.6,
+    "matches": 26323
+   },
+   "Silver": {
+    "win": 46.0,
+    "vs_expected": 0.6,
+    "matches": 26595
+   },
+   "Dynamo": {
+    "win": 51.0,
+    "vs_expected": 0.5,
+    "matches": 33377
+   },
+   "Haze": {
+    "win": 53.0,
+    "vs_expected": 0.5,
+    "matches": 37600
+   },
+   "Calico": {
+    "win": 48.0,
+    "vs_expected": 0.5,
+    "matches": 12334
+   },
+   "Vyper": {
+    "win": 46.1,
+    "vs_expected": 0.5,
+    "matches": 12103
+   },
+   "Drifter": {
+    "win": 50.3,
+    "vs_expected": 0.5,
+    "matches": 34743
+   },
+   "Warden": {
+    "win": 49.9,
+    "vs_expected": 0.3,
+    "matches": 23270
+   },
+   "Yamato": {
+    "win": 45.9,
+    "vs_expected": 0.3,
+    "matches": 16635
+   },
+   "Apollo": {
+    "win": 47.7,
+    "vs_expected": 0.2,
+    "matches": 16518
+   },
+   "Celeste": {
+    "win": 46.8,
+    "vs_expected": 0.2,
+    "matches": 21062
+   },
+   "Mo & Krill": {
+    "win": 46.6,
+    "vs_expected": 0.1,
+    "matches": 17019
+   },
+   "Rat King": {
+    "win": 53.9,
+    "vs_expected": 0.0,
+    "matches": 27189
+   },
+   "Infernus": {
+    "win": 47.1,
+    "vs_expected": -0.1,
+    "matches": 32069
+   },
+   "Wraith": {
+    "win": 44.4,
+    "vs_expected": -0.1,
+    "matches": 17016
+   },
+   "Shiv": {
+    "win": 44.6,
+    "vs_expected": -0.2,
+    "matches": 41492
+   },
+   "Venator": {
+    "win": 43.0,
+    "vs_expected": -0.3,
+    "matches": 34526
+   },
+   "Baba": {
+    "win": 51.0,
+    "vs_expected": -0.3,
+    "matches": 6894
+   },
+   "Paige": {
+    "win": 54.0,
+    "vs_expected": -0.4,
+    "matches": 22709
+   },
+   "The Doorman": {
+    "win": 43.2,
+    "vs_expected": -0.4,
+    "matches": 15292
+   },
+   "Seven": {
+    "win": 53.9,
+    "vs_expected": -0.5,
+    "matches": 30609
+   },
+   "McGinnis": {
+    "win": 48.5,
+    "vs_expected": -0.5,
+    "matches": 13725
+   },
+   "Lash": {
+    "win": 49.7,
+    "vs_expected": -0.5,
+    "matches": 29580
+   },
+   "Ivy": {
+    "win": 48.4,
+    "vs_expected": -0.6,
+    "matches": 17363
+   },
+   "Mina": {
+    "win": 41.8,
+    "vs_expected": -0.6,
+    "matches": 23601
+   },
+   "Rem": {
+    "win": 44.1,
+    "vs_expected": -0.6,
+    "matches": 20786
+   },
+   "Mirage": {
+    "win": 41.6,
+    "vs_expected": -0.9,
+    "matches": 12978
+   },
+   "Nurse Harrow": {
+    "win": 48.1,
+    "vs_expected": -0.9,
+    "matches": 11305
+   },
+   "Kelvin": {
+    "win": 46.0,
+    "vs_expected": -1.1,
+    "matches": 10297
+   },
+   "Solomon": {
+    "win": 45.3,
+    "vs_expected": -1.1,
+    "matches": 9039
+   },
+   "Holliday": {
+    "win": 43.5,
+    "vs_expected": -1.3,
+    "matches": 10177
+   },
+   "Violet": {
+    "win": 45.8,
+    "vs_expected": -1.3,
+    "matches": 13807
+   },
+   "Deadman Danny": {
+    "win": 47.7,
+    "vs_expected": -1.5,
+    "matches": 11147
+   },
+   "Bebop": {
+    "win": 44.5,
+    "vs_expected": -1.6,
+    "matches": 32624
+   },
+   "Paradox": {
+    "win": 42.8,
+    "vs_expected": -1.7,
+    "matches": 19563
+   },
+   "Pocket": {
+    "win": 40.7,
+    "vs_expected": -1.7,
+    "matches": 12241
+   },
+   "Vindicta": {
+    "win": 45.2,
+    "vs_expected": -1.8,
+    "matches": 21305
+   },
+   "Sinclair": {
+    "win": 42.0,
+    "vs_expected": -1.9,
+    "matches": 8245
+   }
+  },
+  "Haze": {
+   "Lady Geist": {
+    "win": 59.2,
+    "vs_expected": 1.9,
+    "matches": 44676
+   },
+   "Seven": {
+    "win": 62.5,
+    "vs_expected": 1.4,
+    "matches": 42640
+   },
+   "Solomon": {
+    "win": 54.3,
+    "vs_expected": 1.2,
+    "matches": 20397
+   },
+   "Lash": {
+    "win": 57.6,
+    "vs_expected": 0.7,
+    "matches": 69124
+   },
+   "Celeste": {
+    "win": 54.0,
+    "vs_expected": 0.7,
+    "matches": 60414
+   },
+   "Apollo": {
+    "win": 54.8,
+    "vs_expected": 0.6,
+    "matches": 52123
+   },
+   "Vindicta": {
+    "win": 54.2,
+    "vs_expected": 0.5,
+    "matches": 44525
+   },
+   "Grey Talon": {
+    "win": 53.0,
+    "vs_expected": 0.5,
+    "matches": 37600
+   },
+   "Paige": {
+    "win": 61.6,
+    "vs_expected": 0.5,
+    "matches": 70371
+   },
+   "Ivy": {
+    "win": 56.1,
+    "vs_expected": 0.4,
+    "matches": 42095
+   },
+   "The Doorman": {
+    "win": 50.7,
+    "vs_expected": 0.4,
+    "matches": 38771
+   },
+   "Dynamo": {
+    "win": 57.5,
+    "vs_expected": 0.3,
+    "matches": 64455
+   },
+   "Kelvin": {
+    "win": 54.1,
+    "vs_expected": 0.3,
+    "matches": 25006
+   },
+   "Warden": {
+    "win": 56.6,
+    "vs_expected": 0.3,
+    "matches": 32182
+   },
+   "Victor": {
+    "win": 57.8,
+    "vs_expected": 0.3,
+    "matches": 47957
+   },
+   "Billy": {
+    "win": 53.8,
+    "vs_expected": 0.3,
+    "matches": 73249
+   },
+   "Yamato": {
+    "win": 52.5,
+    "vs_expected": 0.2,
+    "matches": 56197
+   },
+   "Pocket": {
+    "win": 49.3,
+    "vs_expected": 0.2,
+    "matches": 31838
+   },
+   "Sinclair": {
+    "win": 50.8,
+    "vs_expected": 0.2,
+    "matches": 26752
+   },
+   "Venator": {
+    "win": 50.2,
+    "vs_expected": 0.2,
+    "matches": 48670
+   },
+   "Rem": {
+    "win": 51.6,
+    "vs_expected": 0.2,
+    "matches": 80310
+   },
+   "McGinnis": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 34538
+   },
+   "Paradox": {
+    "win": 51.3,
+    "vs_expected": 0.1,
+    "matches": 46895
+   },
+   "Holliday": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 38182
+   },
+   "Deadman Danny": {
+    "win": 55.9,
+    "vs_expected": 0.0,
+    "matches": 28441
+   },
+   "Mina": {
+    "win": 49.0,
+    "vs_expected": -0.1,
+    "matches": 50096
+   },
+   "Graves": {
+    "win": 61.4,
+    "vs_expected": -0.1,
+    "matches": 70884
+   },
+   "Violet": {
+    "win": 53.7,
+    "vs_expected": -0.1,
+    "matches": 31644
+   },
+   "Nurse Harrow": {
+    "win": 55.6,
+    "vs_expected": -0.1,
+    "matches": 48153
+   },
+   "Infernus": {
+    "win": 53.7,
+    "vs_expected": -0.2,
+    "matches": 65549
+   },
+   "Abrams": {
+    "win": 56.0,
+    "vs_expected": -0.2,
+    "matches": 86223
+   },
+   "Calico": {
+    "win": 54.0,
+    "vs_expected": -0.2,
+    "matches": 46782
+   },
+   "Mirage": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 20002
+   },
+   "Silver": {
+    "win": 51.9,
+    "vs_expected": -0.2,
+    "matches": 59448
+   },
+   "Wraith": {
+    "win": 50.9,
+    "vs_expected": -0.3,
+    "matches": 23588
+   },
+   "Bebop": {
+    "win": 52.5,
+    "vs_expected": -0.3,
+    "matches": 96529
+   },
+   "Viscous": {
+    "win": 50.8,
+    "vs_expected": -0.3,
+    "matches": 37512
+   },
+   "Drifter": {
+    "win": 56.2,
+    "vs_expected": -0.3,
+    "matches": 87208
+   },
+   "Baba": {
+    "win": 57.7,
+    "vs_expected": -0.3,
+    "matches": 13775
+   },
+   "Shiv": {
+    "win": 51.1,
+    "vs_expected": -0.4,
+    "matches": 124834
+   },
+   "Vyper": {
+    "win": 51.9,
+    "vs_expected": -0.4,
+    "matches": 18804
+   },
+   "Mo & Krill": {
+    "win": 52.7,
+    "vs_expected": -0.5,
+    "matches": 45743
+   },
+   "Rat King": {
+    "win": 60.1,
+    "vs_expected": -0.5,
+    "matches": 94144
+   }
+  },
+  "Holliday": {
+   "McGinnis": {
+    "win": 48.8,
+    "vs_expected": 0.8,
+    "matches": 19064
+   },
+   "Ivy": {
+    "win": 48.6,
+    "vs_expected": 0.6,
+    "matches": 25579
+   },
+   "Calico": {
+    "win": 47.0,
+    "vs_expected": 0.5,
+    "matches": 13492
+   },
+   "Wraith": {
+    "win": 43.9,
+    "vs_expected": 0.4,
+    "matches": 21554
+   },
+   "Mina": {
+    "win": 41.8,
+    "vs_expected": 0.4,
+    "matches": 25945
+   },
+   "Celeste": {
+    "win": 46.0,
+    "vs_expected": 0.4,
+    "matches": 23106
+   },
+   "Lady Geist": {
+    "win": 49.9,
+    "vs_expected": 0.3,
+    "matches": 33674
+   },
+   "Victor": {
+    "win": 50.1,
+    "vs_expected": 0.3,
+    "matches": 40299
+   },
+   "Infernus": {
+    "win": 46.4,
+    "vs_expected": 0.2,
+    "matches": 40327
+   },
+   "Silver": {
+    "win": 44.6,
+    "vs_expected": 0.2,
+    "matches": 30514
+   },
+   "Seven": {
+    "win": 53.5,
+    "vs_expected": 0.1,
+    "matches": 34786
+   },
+   "Vindicta": {
+    "win": 46.1,
+    "vs_expected": 0.1,
+    "matches": 21438
+   },
+   "Haze": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 38182
+   },
+   "Shiv": {
+    "win": 43.9,
+    "vs_expected": 0.1,
+    "matches": 56329
+   },
+   "Yamato": {
+    "win": 44.7,
+    "vs_expected": 0.1,
+    "matches": 19422
+   },
+   "Drifter": {
+    "win": 48.8,
+    "vs_expected": -0.0,
+    "matches": 46045
+   },
+   "Graves": {
+    "win": 53.8,
+    "vs_expected": -0.0,
+    "matches": 22361
+   },
+   "Violet": {
+    "win": 46.1,
+    "vs_expected": 0.0,
+    "matches": 17869
+   },
+   "Baba": {
+    "win": 50.3,
+    "vs_expected": 0.0,
+    "matches": 8792
+   },
+   "Pocket": {
+    "win": 41.3,
+    "vs_expected": -0.1,
+    "matches": 14366
+   },
+   "Lash": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 20343
+   },
+   "Abrams": {
+    "win": 48.2,
+    "vs_expected": -0.3,
+    "matches": 23923
+   },
+   "Mirage": {
+    "win": 41.2,
+    "vs_expected": -0.3,
+    "matches": 19143
+   },
+   "Warden": {
+    "win": 48.2,
+    "vs_expected": -0.4,
+    "matches": 25201
+   },
+   "Sinclair": {
+    "win": 42.5,
+    "vs_expected": -0.4,
+    "matches": 6989
+   },
+   "Venator": {
+    "win": 41.9,
+    "vs_expected": -0.4,
+    "matches": 38306
+   },
+   "Vyper": {
+    "win": 44.1,
+    "vs_expected": -0.5,
+    "matches": 18214
+   },
+   "Kelvin": {
+    "win": 45.5,
+    "vs_expected": -0.6,
+    "matches": 11089
+   },
+   "Billy": {
+    "win": 45.2,
+    "vs_expected": -0.6,
+    "matches": 33219
+   },
+   "Dynamo": {
+    "win": 48.8,
+    "vs_expected": -0.7,
+    "matches": 47332
+   },
+   "Mo & Krill": {
+    "win": 44.8,
+    "vs_expected": -0.7,
+    "matches": 7887
+   },
+   "Deadman Danny": {
+    "win": 47.5,
+    "vs_expected": -0.7,
+    "matches": 11309
+   },
+   "Rem": {
+    "win": 42.9,
+    "vs_expected": -0.8,
+    "matches": 23017
+   },
+   "Solomon": {
+    "win": 44.6,
+    "vs_expected": -0.8,
+    "matches": 10343
+   },
+   "Rat King": {
+    "win": 52.0,
+    "vs_expected": -0.9,
+    "matches": 31219
+   },
+   "Paradox": {
+    "win": 42.4,
+    "vs_expected": -1.1,
+    "matches": 13123
+   },
+   "Bebop": {
+    "win": 44.0,
+    "vs_expected": -1.1,
+    "matches": 20198
+   },
+   "Paige": {
+    "win": 52.3,
+    "vs_expected": -1.1,
+    "matches": 24830
+   },
+   "Nurse Harrow": {
+    "win": 46.8,
+    "vs_expected": -1.2,
+    "matches": 13743
+   },
+   "Grey Talon": {
+    "win": 43.5,
+    "vs_expected": -1.3,
+    "matches": 10177
+   },
+   "Apollo": {
+    "win": 45.2,
+    "vs_expected": -1.3,
+    "matches": 15192
+   },
+   "The Doorman": {
+    "win": 41.2,
+    "vs_expected": -1.4,
+    "matches": 12324
+   },
+   "Viscous": {
+    "win": 41.6,
+    "vs_expected": -1.8,
+    "matches": 13435
+   }
+  },
+  "Infernus": {
+   "Ivy": {
+    "win": 51.5,
+    "vs_expected": 1.1,
+    "matches": 26189
+   },
+   "Solomon": {
+    "win": 48.8,
+    "vs_expected": 1.0,
+    "matches": 17645
+   },
+   "Billy": {
+    "win": 48.8,
+    "vs_expected": 0.6,
+    "matches": 57930
+   },
+   "Nurse Harrow": {
+    "win": 51.0,
+    "vs_expected": 0.6,
+    "matches": 33897
+   },
+   "Abrams": {
+    "win": 51.4,
+    "vs_expected": 0.5,
+    "matches": 54556
+   },
+   "McGinnis": {
+    "win": 50.9,
+    "vs_expected": 0.5,
+    "matches": 25511
+   },
+   "Dynamo": {
+    "win": 52.4,
+    "vs_expected": 0.5,
+    "matches": 32919
+   },
+   "Kelvin": {
+    "win": 48.9,
+    "vs_expected": 0.4,
+    "matches": 15413
+   },
+   "Bebop": {
+    "win": 47.9,
+    "vs_expected": 0.4,
+    "matches": 87650
+   },
+   "The Doorman": {
+    "win": 45.4,
+    "vs_expected": 0.4,
+    "matches": 35128
+   },
+   "Rem": {
+    "win": 46.5,
+    "vs_expected": 0.4,
+    "matches": 55639
+   },
+   "Calico": {
+    "win": 49.2,
+    "vs_expected": 0.3,
+    "matches": 39444
+   },
+   "Warden": {
+    "win": 51.3,
+    "vs_expected": 0.3,
+    "matches": 33228
+   },
+   "Venator": {
+    "win": 45.0,
+    "vs_expected": 0.3,
+    "matches": 64176
+   },
+   "Paige": {
+    "win": 56.1,
+    "vs_expected": 0.3,
+    "matches": 42955
+   },
+   "Apollo": {
+    "win": 49.2,
+    "vs_expected": 0.3,
+    "matches": 40440
+   },
+   "Violet": {
+    "win": 48.8,
+    "vs_expected": 0.3,
+    "matches": 23038
+   },
+   "Holliday": {
+    "win": 46.4,
+    "vs_expected": 0.2,
+    "matches": 40327
+   },
+   "Yamato": {
+    "win": 47.2,
+    "vs_expected": 0.2,
+    "matches": 40528
+   },
+   "Mo & Krill": {
+    "win": 48.0,
+    "vs_expected": 0.1,
+    "matches": 26521
+   },
+   "Mina": {
+    "win": 43.9,
+    "vs_expected": 0.1,
+    "matches": 48268
+   },
+   "Vyper": {
+    "win": 47.0,
+    "vs_expected": -0.0,
+    "matches": 22656
+   },
+   "Deadman Danny": {
+    "win": 50.6,
+    "vs_expected": 0.0,
+    "matches": 27681
+   },
+   "Celeste": {
+    "win": 48.0,
+    "vs_expected": -0.0,
+    "matches": 51140
+   },
+   "Grey Talon": {
+    "win": 47.1,
+    "vs_expected": -0.1,
+    "matches": 32069
+   },
+   "Lash": {
+    "win": 51.5,
+    "vs_expected": -0.1,
+    "matches": 66027
+   },
+   "Graves": {
+    "win": 56.1,
+    "vs_expected": -0.1,
+    "matches": 67142
+   },
+   "Haze": {
+    "win": 53.7,
+    "vs_expected": -0.2,
+    "matches": 65549
+   },
+   "Viscous": {
+    "win": 45.6,
+    "vs_expected": -0.2,
+    "matches": 23924
+   },
+   "Rat King": {
+    "win": 55.1,
+    "vs_expected": -0.2,
+    "matches": 61248
+   },
+   "Seven": {
+    "win": 55.5,
+    "vs_expected": -0.3,
+    "matches": 55332
+   },
+   "Baba": {
+    "win": 52.3,
+    "vs_expected": -0.4,
+    "matches": 9267
+   },
+   "Wraith": {
+    "win": 45.4,
+    "vs_expected": -0.5,
+    "matches": 31159
+   },
+   "Victor": {
+    "win": 51.7,
+    "vs_expected": -0.5,
+    "matches": 37500
+   },
+   "Silver": {
+    "win": 46.3,
+    "vs_expected": -0.5,
+    "matches": 47301
+   },
+   "Lady Geist": {
+    "win": 51.4,
+    "vs_expected": -0.6,
+    "matches": 38816
+   },
+   "Paradox": {
+    "win": 45.3,
+    "vs_expected": -0.6,
+    "matches": 48872
+   },
+   "Vindicta": {
+    "win": 47.7,
+    "vs_expected": -0.7,
+    "matches": 44563
+   },
+   "Drifter": {
+    "win": 50.5,
+    "vs_expected": -0.7,
+    "matches": 76629
+   },
+   "Pocket": {
+    "win": 42.8,
+    "vs_expected": -1.0,
+    "matches": 24942
+   },
+   "Sinclair": {
+    "win": 44.3,
+    "vs_expected": -1.0,
+    "matches": 20939
+   },
+   "Mirage": {
+    "win": 42.7,
+    "vs_expected": -1.2,
+    "matches": 15996
+   },
+   "Shiv": {
+    "win": 44.9,
+    "vs_expected": -1.3,
+    "matches": 66621
+   }
+  },
+  "Ivy": {
+   "Infernus": {
+    "win": 51.5,
+    "vs_expected": 1.1,
+    "matches": 26189
+   },
+   "Violet": {
+    "win": 51.4,
+    "vs_expected": 1.1,
+    "matches": 14795
+   },
+   "Graves": {
+    "win": 59.0,
+    "vs_expected": 1.0,
+    "matches": 39942
+   },
+   "Rem": {
+    "win": 48.8,
+    "vs_expected": 0.9,
+    "matches": 10971
+   },
+   "Nurse Harrow": {
+    "win": 53.1,
+    "vs_expected": 0.9,
+    "matches": 6831
+   },
+   "McGinnis": {
+    "win": 53.0,
+    "vs_expected": 0.8,
+    "matches": 8767
+   },
+   "Paige": {
+    "win": 58.4,
+    "vs_expected": 0.8,
+    "matches": 8674
+   },
+   "Vyper": {
+    "win": 49.5,
+    "vs_expected": 0.7,
+    "matches": 14488
+   },
+   "Deadman Danny": {
+    "win": 53.1,
+    "vs_expected": 0.7,
+    "matches": 17743
+   },
+   "Kelvin": {
+    "win": 50.9,
+    "vs_expected": 0.6,
+    "matches": 3323
+   },
+   "Holliday": {
+    "win": 48.6,
+    "vs_expected": 0.6,
+    "matches": 25579
+   },
+   "Baba": {
+    "win": 55.1,
+    "vs_expected": 0.6,
+    "matches": 5220
+   },
+   "Dynamo": {
+    "win": 54.2,
+    "vs_expected": 0.5,
+    "matches": 10037
+   },
+   "Pocket": {
+    "win": 46.1,
+    "vs_expected": 0.5,
+    "matches": 17569
+   },
+   "Victor": {
+    "win": 54.5,
+    "vs_expected": 0.5,
+    "matches": 21047
+   },
+   "Haze": {
+    "win": 56.1,
+    "vs_expected": 0.4,
+    "matches": 42095
+   },
+   "Sinclair": {
+    "win": 47.5,
+    "vs_expected": 0.4,
+    "matches": 10733
+   },
+   "Silver": {
+    "win": 49.0,
+    "vs_expected": 0.4,
+    "matches": 29680
+   },
+   "Solomon": {
+    "win": 50.0,
+    "vs_expected": 0.4,
+    "matches": 6526
+   },
+   "Lash": {
+    "win": 53.7,
+    "vs_expected": 0.3,
+    "matches": 37902
+   },
+   "Shiv": {
+    "win": 48.2,
+    "vs_expected": 0.2,
+    "matches": 40369
+   },
+   "Warden": {
+    "win": 53.0,
+    "vs_expected": 0.2,
+    "matches": 21651
+   },
+   "Mirage": {
+    "win": 45.9,
+    "vs_expected": 0.2,
+    "matches": 8294
+   },
+   "Venator": {
+    "win": 46.7,
+    "vs_expected": 0.2,
+    "matches": 41530
+   },
+   "Billy": {
+    "win": 50.2,
+    "vs_expected": 0.2,
+    "matches": 31678
+   },
+   "Rat King": {
+    "win": 57.3,
+    "vs_expected": 0.2,
+    "matches": 34680
+   },
+   "Vindicta": {
+    "win": 50.3,
+    "vs_expected": 0.1,
+    "matches": 27910
+   },
+   "Drifter": {
+    "win": 53.1,
+    "vs_expected": 0.1,
+    "matches": 39908
+   },
+   "Celeste": {
+    "win": 49.8,
+    "vs_expected": 0.0,
+    "matches": 30287
+   },
+   "Lady Geist": {
+    "win": 53.7,
+    "vs_expected": -0.1,
+    "matches": 20032
+   },
+   "Apollo": {
+    "win": 50.6,
+    "vs_expected": -0.1,
+    "matches": 23353
+   },
+   "Abrams": {
+    "win": 52.4,
+    "vs_expected": -0.3,
+    "matches": 29965
+   },
+   "Mina": {
+    "win": 45.3,
+    "vs_expected": -0.3,
+    "matches": 31779
+   },
+   "Paradox": {
+    "win": 47.3,
+    "vs_expected": -0.4,
+    "matches": 28611
+   },
+   "Mo & Krill": {
+    "win": 49.3,
+    "vs_expected": -0.4,
+    "matches": 13701
+   },
+   "Seven": {
+    "win": 57.1,
+    "vs_expected": -0.5,
+    "matches": 32270
+   },
+   "Grey Talon": {
+    "win": 48.4,
+    "vs_expected": -0.6,
+    "matches": 17363
+   },
+   "Wraith": {
+    "win": 47.0,
+    "vs_expected": -0.7,
+    "matches": 18466
+   },
+   "Viscous": {
+    "win": 46.9,
+    "vs_expected": -0.7,
+    "matches": 5929
+   },
+   "Bebop": {
+    "win": 48.5,
+    "vs_expected": -0.8,
+    "matches": 46189
+   },
+   "Calico": {
+    "win": 49.7,
+    "vs_expected": -1.0,
+    "matches": 21921
+   },
+   "Yamato": {
+    "win": 47.4,
+    "vs_expected": -1.4,
+    "matches": 24987
+   },
+   "The Doorman": {
+    "win": 45.0,
+    "vs_expected": -1.8,
+    "matches": 9480
+   }
+  },
+  "Kelvin": {
+   "Pocket": {
+    "win": 45.1,
+    "vs_expected": 1.4,
+    "matches": 7396
+   },
+   "Dynamo": {
+    "win": 53.0,
+    "vs_expected": 1.2,
+    "matches": 3732
+   },
+   "Silver": {
+    "win": 47.8,
+    "vs_expected": 1.1,
+    "matches": 13257
+   },
+   "Violet": {
+    "win": 49.3,
+    "vs_expected": 0.9,
+    "matches": 8258
+   },
+   "Baba": {
+    "win": 53.5,
+    "vs_expected": 0.9,
+    "matches": 2701
+   },
+   "Vyper": {
+    "win": 47.7,
+    "vs_expected": 0.8,
+    "matches": 8257
+   },
+   "Venator": {
+    "win": 45.3,
+    "vs_expected": 0.7,
+    "matches": 21167
+   },
+   "Graves": {
+    "win": 56.8,
+    "vs_expected": 0.7,
+    "matches": 20028
+   },
+   "Nurse Harrow": {
+    "win": 51.0,
+    "vs_expected": 0.7,
+    "matches": 2747
+   },
+   "Ivy": {
+    "win": 50.9,
+    "vs_expected": 0.6,
+    "matches": 3323
+   },
+   "Apollo": {
+    "win": 49.3,
+    "vs_expected": 0.5,
+    "matches": 11285
+   },
+   "Infernus": {
+    "win": 48.9,
+    "vs_expected": 0.4,
+    "matches": 15413
+   },
+   "Viscous": {
+    "win": 46.1,
+    "vs_expected": 0.4,
+    "matches": 2261
+   },
+   "Haze": {
+    "win": 54.1,
+    "vs_expected": 0.3,
+    "matches": 25006
+   },
+   "Billy": {
+    "win": 48.4,
+    "vs_expected": 0.3,
+    "matches": 12932
+   },
+   "Deadman Danny": {
+    "win": 50.8,
+    "vs_expected": 0.3,
+    "matches": 9056
+   },
+   "Celeste": {
+    "win": 48.2,
+    "vs_expected": 0.3,
+    "matches": 14817
+   },
+   "Lady Geist": {
+    "win": 52.1,
+    "vs_expected": 0.2,
+    "matches": 12520
+   },
+   "Calico": {
+    "win": 49.0,
+    "vs_expected": 0.2,
+    "matches": 10798
+   },
+   "Rem": {
+    "win": 46.2,
+    "vs_expected": 0.2,
+    "matches": 4604
+   },
+   "Abrams": {
+    "win": 50.9,
+    "vs_expected": 0.1,
+    "matches": 13167
+   },
+   "Bebop": {
+    "win": 47.4,
+    "vs_expected": -0.0,
+    "matches": 20650
+   },
+   "Yamato": {
+    "win": 46.9,
+    "vs_expected": 0.0,
+    "matches": 11423
+   },
+   "Shiv": {
+    "win": 46.0,
+    "vs_expected": -0.1,
+    "matches": 17653
+   },
+   "Warden": {
+    "win": 50.8,
+    "vs_expected": -0.1,
+    "matches": 10474
+   },
+   "Mina": {
+    "win": 43.6,
+    "vs_expected": -0.1,
+    "matches": 20593
+   },
+   "McGinnis": {
+    "win": 50.1,
+    "vs_expected": -0.2,
+    "matches": 4418
+   },
+   "Drifter": {
+    "win": 50.9,
+    "vs_expected": -0.2,
+    "matches": 22889
+   },
+   "Wraith": {
+    "win": 45.4,
+    "vs_expected": -0.4,
+    "matches": 11439
+   },
+   "Paradox": {
+    "win": 45.4,
+    "vs_expected": -0.4,
+    "matches": 12929
+   },
+   "Rat King": {
+    "win": 54.8,
+    "vs_expected": -0.4,
+    "matches": 13104
+   },
+   "Mo & Krill": {
+    "win": 47.3,
+    "vs_expected": -0.5,
+    "matches": 4664
+   },
+   "Sinclair": {
+    "win": 44.7,
+    "vs_expected": -0.5,
+    "matches": 4873
+   },
+   "Holliday": {
+    "win": 45.5,
+    "vs_expected": -0.6,
+    "matches": 11089
+   },
+   "Mirage": {
+    "win": 43.2,
+    "vs_expected": -0.6,
+    "matches": 5008
+   },
+   "Solomon": {
+    "win": 47.1,
+    "vs_expected": -0.6,
+    "matches": 3084
+   },
+   "Victor": {
+    "win": 51.4,
+    "vs_expected": -0.7,
+    "matches": 10629
+   },
+   "Seven": {
+    "win": 54.8,
+    "vs_expected": -0.9,
+    "matches": 20515
+   },
+   "Vindicta": {
+    "win": 47.4,
+    "vs_expected": -0.9,
+    "matches": 14827
+   },
+   "Lash": {
+    "win": 50.5,
+    "vs_expected": -1.0,
+    "matches": 19110
+   },
+   "Paige": {
+    "win": 54.7,
+    "vs_expected": -1.0,
+    "matches": 3942
+   },
+   "Grey Talon": {
+    "win": 46.0,
+    "vs_expected": -1.1,
+    "matches": 10297
+   },
+   "The Doorman": {
+    "win": 43.4,
+    "vs_expected": -1.5,
+    "matches": 3921
+   }
+  },
+  "Lady Geist": {
+   "Haze": {
+    "win": 59.2,
+    "vs_expected": 1.9,
+    "matches": 44676
+   },
+   "Drifter": {
+    "win": 56.0,
+    "vs_expected": 1.4,
+    "matches": 38356
+   },
+   "Calico": {
+    "win": 53.6,
+    "vs_expected": 1.3,
+    "matches": 19506
+   },
+   "Vindicta": {
+    "win": 53.0,
+    "vs_expected": 1.2,
+    "matches": 28095
+   },
+   "Abrams": {
+    "win": 55.4,
+    "vs_expected": 1.1,
+    "matches": 39067
+   },
+   "Silver": {
+    "win": 51.2,
+    "vs_expected": 1.0,
+    "matches": 32575
+   },
+   "Billy": {
+    "win": 52.5,
+    "vs_expected": 0.9,
+    "matches": 39419
+   },
+   "Grey Talon": {
+    "win": 51.3,
+    "vs_expected": 0.7,
+    "matches": 22469
+   },
+   "Vyper": {
+    "win": 51.1,
+    "vs_expected": 0.7,
+    "matches": 14906
+   },
+   "Deadman Danny": {
+    "win": 54.6,
+    "vs_expected": 0.6,
+    "matches": 17742
+   },
+   "Wraith": {
+    "win": 49.8,
+    "vs_expected": 0.5,
+    "matches": 21132
+   },
+   "Viscous": {
+    "win": 49.7,
+    "vs_expected": 0.5,
+    "matches": 17084
+   },
+   "Venator": {
+    "win": 48.6,
+    "vs_expected": 0.5,
+    "matches": 36298
+   },
+   "The Doorman": {
+    "win": 48.9,
+    "vs_expected": 0.5,
+    "matches": 31950
+   },
+   "Rem": {
+    "win": 50.0,
+    "vs_expected": 0.5,
+    "matches": 43238
+   },
+   "Rat King": {
+    "win": 59.1,
+    "vs_expected": 0.4,
+    "matches": 27143
+   },
+   "Holliday": {
+    "win": 49.9,
+    "vs_expected": 0.3,
+    "matches": 33674
+   },
+   "Kelvin": {
+    "win": 52.1,
+    "vs_expected": 0.2,
+    "matches": 12520
+   },
+   "Mirage": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 11411
+   },
+   "Mo & Krill": {
+    "win": 51.4,
+    "vs_expected": 0.1,
+    "matches": 23401
+   },
+   "Sinclair": {
+    "win": 48.8,
+    "vs_expected": 0.1,
+    "matches": 18790
+   },
+   "Bebop": {
+    "win": 50.9,
+    "vs_expected": -0.0,
+    "matches": 59412
+   },
+   "Apollo": {
+    "win": 52.3,
+    "vs_expected": 0.0,
+    "matches": 29677
+   },
+   "Dynamo": {
+    "win": 55.2,
+    "vs_expected": -0.1,
+    "matches": 28012
+   },
+   "Ivy": {
+    "win": 53.7,
+    "vs_expected": -0.1,
+    "matches": 20032
+   },
+   "Victor": {
+    "win": 55.5,
+    "vs_expected": -0.1,
+    "matches": 18970
+   },
+   "Violet": {
+    "win": 51.8,
+    "vs_expected": -0.1,
+    "matches": 22103
+   },
+   "Shiv": {
+    "win": 49.4,
+    "vs_expected": -0.2,
+    "matches": 33572
+   },
+   "Graves": {
+    "win": 59.4,
+    "vs_expected": -0.2,
+    "matches": 58012
+   },
+   "Warden": {
+    "win": 54.1,
+    "vs_expected": -0.3,
+    "matches": 23555
+   },
+   "Paradox": {
+    "win": 48.9,
+    "vs_expected": -0.4,
+    "matches": 44972
+   },
+   "Yamato": {
+    "win": 50.0,
+    "vs_expected": -0.4,
+    "matches": 24663
+   },
+   "Infernus": {
+    "win": 51.4,
+    "vs_expected": -0.6,
+    "matches": 38816
+   },
+   "Seven": {
+    "win": 58.6,
+    "vs_expected": -0.6,
+    "matches": 39380
+   },
+   "Mina": {
+    "win": 46.5,
+    "vs_expected": -0.7,
+    "matches": 39752
+   },
+   "Nurse Harrow": {
+    "win": 53.1,
+    "vs_expected": -0.7,
+    "matches": 24631
+   },
+   "McGinnis": {
+    "win": 53.0,
+    "vs_expected": -0.8,
+    "matches": 16808
+   },
+   "Baba": {
+    "win": 55.3,
+    "vs_expected": -0.8,
+    "matches": 8632
+   },
+   "Pocket": {
+    "win": 46.3,
+    "vs_expected": -0.9,
+    "matches": 20730
+   },
+   "Lash": {
+    "win": 54.0,
+    "vs_expected": -1.0,
+    "matches": 53069
+   },
+   "Paige": {
+    "win": 58.1,
+    "vs_expected": -1.1,
+    "matches": 43490
+   },
+   "Celeste": {
+    "win": 50.3,
+    "vs_expected": -1.1,
+    "matches": 36557
+   },
+   "Solomon": {
+    "win": 49.6,
+    "vs_expected": -1.6,
+    "matches": 15291
+   }
+  },
+  "Lash": {
+   "Abrams": {
+    "win": 54.9,
+    "vs_expected": 1.0,
+    "matches": 45360
+   },
+   "Graves": {
+    "win": 60.1,
+    "vs_expected": 0.9,
+    "matches": 53906
+   },
+   "Haze": {
+    "win": 57.6,
+    "vs_expected": 0.7,
+    "matches": 69124
+   },
+   "Seven": {
+    "win": 59.4,
+    "vs_expected": 0.6,
+    "matches": 64306
+   },
+   "Victor": {
+    "win": 55.8,
+    "vs_expected": 0.6,
+    "matches": 52901
+   },
+   "Mo & Krill": {
+    "win": 51.4,
+    "vs_expected": 0.5,
+    "matches": 14093
+   },
+   "Viscous": {
+    "win": 49.3,
+    "vs_expected": 0.5,
+    "matches": 28495
+   },
+   "Mirage": {
+    "win": 47.4,
+    "vs_expected": 0.5,
+    "matches": 25487
+   },
+   "Vyper": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 28288
+   },
+   "Billy": {
+    "win": 51.6,
+    "vs_expected": 0.4,
+    "matches": 47589
+   },
+   "Calico": {
+    "win": 52.2,
+    "vs_expected": 0.3,
+    "matches": 34698
+   },
+   "Ivy": {
+    "win": 53.7,
+    "vs_expected": 0.3,
+    "matches": 37902
+   },
+   "Drifter": {
+    "win": 54.5,
+    "vs_expected": 0.3,
+    "matches": 93420
+   },
+   "Warden": {
+    "win": 54.2,
+    "vs_expected": 0.2,
+    "matches": 40206
+   },
+   "Venator": {
+    "win": 47.9,
+    "vs_expected": 0.2,
+    "matches": 64788
+   },
+   "Apollo": {
+    "win": 52.1,
+    "vs_expected": 0.2,
+    "matches": 33339
+   },
+   "Nurse Harrow": {
+    "win": 53.6,
+    "vs_expected": 0.2,
+    "matches": 36859
+   },
+   "Shiv": {
+    "win": 49.3,
+    "vs_expected": 0.1,
+    "matches": 99222
+   },
+   "Sinclair": {
+    "win": 48.4,
+    "vs_expected": 0.1,
+    "matches": 18486
+   },
+   "Violet": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 30790
+   },
+   "Baba": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 12502
+   },
+   "Wraith": {
+    "win": 48.9,
+    "vs_expected": -0.0,
+    "matches": 36672
+   },
+   "Paige": {
+    "win": 58.8,
+    "vs_expected": 0.0,
+    "matches": 48612
+   },
+   "Solomon": {
+    "win": 50.8,
+    "vs_expected": -0.0,
+    "matches": 19804
+   },
+   "Infernus": {
+    "win": 51.5,
+    "vs_expected": -0.1,
+    "matches": 66027
+   },
+   "Vindicta": {
+    "win": 51.2,
+    "vs_expected": -0.2,
+    "matches": 51550
+   },
+   "McGinnis": {
+    "win": 53.2,
+    "vs_expected": -0.2,
+    "matches": 31906
+   },
+   "Holliday": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 20343
+   },
+   "Mina": {
+    "win": 46.6,
+    "vs_expected": -0.2,
+    "matches": 48033
+   },
+   "Paradox": {
+    "win": 48.6,
+    "vs_expected": -0.3,
+    "matches": 31626
+   },
+   "Dynamo": {
+    "win": 54.6,
+    "vs_expected": -0.3,
+    "matches": 68045
+   },
+   "Yamato": {
+    "win": 49.7,
+    "vs_expected": -0.3,
+    "matches": 39866
+   },
+   "Silver": {
+    "win": 49.5,
+    "vs_expected": -0.3,
+    "matches": 54582
+   },
+   "Celeste": {
+    "win": 50.7,
+    "vs_expected": -0.3,
+    "matches": 46844
+   },
+   "Bebop": {
+    "win": 50.1,
+    "vs_expected": -0.4,
+    "matches": 61902
+   },
+   "Grey Talon": {
+    "win": 49.7,
+    "vs_expected": -0.5,
+    "matches": 29580
+   },
+   "Rem": {
+    "win": 48.6,
+    "vs_expected": -0.5,
+    "matches": 57244
+   },
+   "Rat King": {
+    "win": 57.8,
+    "vs_expected": -0.5,
+    "matches": 64038
+   },
+   "The Doorman": {
+    "win": 47.4,
+    "vs_expected": -0.6,
+    "matches": 29685
+   },
+   "Lady Geist": {
+    "win": 54.0,
+    "vs_expected": -1.0,
+    "matches": 53069
+   },
+   "Kelvin": {
+    "win": 50.5,
+    "vs_expected": -1.0,
+    "matches": 19110
+   },
+   "Pocket": {
+    "win": 45.8,
+    "vs_expected": -1.0,
+    "matches": 32118
+   },
+   "Deadman Danny": {
+    "win": 52.6,
+    "vs_expected": -1.0,
+    "matches": 28282
+   }
+  },
+  "McGinnis": {
+   "The Doorman": {
+    "win": 49.6,
+    "vs_expected": 2.8,
+    "matches": 15299
+   },
+   "Dynamo": {
+    "win": 56.0,
+    "vs_expected": 2.3,
+    "matches": 10876
+   },
+   "Mo & Krill": {
+    "win": 52.0,
+    "vs_expected": 2.3,
+    "matches": 12048
+   },
+   "Solomon": {
+    "win": 51.6,
+    "vs_expected": 2.0,
+    "matches": 9310
+   },
+   "Graves": {
+    "win": 59.9,
+    "vs_expected": 1.9,
+    "matches": 2582
+   },
+   "Pocket": {
+    "win": 47.3,
+    "vs_expected": 1.7,
+    "matches": 13955
+   },
+   "Viscous": {
+    "win": 49.2,
+    "vs_expected": 1.6,
+    "matches": 6848
+   },
+   "Sinclair": {
+    "win": 48.7,
+    "vs_expected": 1.6,
+    "matches": 10583
+   },
+   "Violet": {
+    "win": 51.8,
+    "vs_expected": 1.5,
+    "matches": 13442
+   },
+   "Calico": {
+    "win": 52.1,
+    "vs_expected": 1.4,
+    "matches": 16159
+   },
+   "Deadman Danny": {
+    "win": 53.7,
+    "vs_expected": 1.3,
+    "matches": 13913
+   },
+   "Baba": {
+    "win": 55.8,
+    "vs_expected": 1.3,
+    "matches": 5161
+   },
+   "Paige": {
+    "win": 58.8,
+    "vs_expected": 1.2,
+    "matches": 12486
+   },
+   "Holliday": {
+    "win": 48.8,
+    "vs_expected": 0.8,
+    "matches": 19064
+   },
+   "Ivy": {
+    "win": 53.0,
+    "vs_expected": 0.8,
+    "matches": 8767
+   },
+   "Billy": {
+    "win": 50.8,
+    "vs_expected": 0.8,
+    "matches": 29143
+   },
+   "Mina": {
+    "win": 46.2,
+    "vs_expected": 0.6,
+    "matches": 33975
+   },
+   "Infernus": {
+    "win": 50.9,
+    "vs_expected": 0.5,
+    "matches": 25511
+   },
+   "Abrams": {
+    "win": 53.2,
+    "vs_expected": 0.5,
+    "matches": 24665
+   },
+   "Rem": {
+    "win": 48.4,
+    "vs_expected": 0.5,
+    "matches": 15606
+   },
+   "Paradox": {
+    "win": 48.1,
+    "vs_expected": 0.4,
+    "matches": 24111
+   },
+   "Yamato": {
+    "win": 49.2,
+    "vs_expected": 0.4,
+    "matches": 18833
+   },
+   "Mirage": {
+    "win": 46.1,
+    "vs_expected": 0.4,
+    "matches": 8105
+   },
+   "Bebop": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 39719
+   },
+   "Apollo": {
+    "win": 50.9,
+    "vs_expected": 0.2,
+    "matches": 17434
+   },
+   "Nurse Harrow": {
+    "win": 52.4,
+    "vs_expected": 0.2,
+    "matches": 8959
+   },
+   "Haze": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 34538
+   },
+   "Venator": {
+    "win": 46.6,
+    "vs_expected": 0.1,
+    "matches": 33790
+   },
+   "Victor": {
+    "win": 54.1,
+    "vs_expected": 0.1,
+    "matches": 15878
+   },
+   "Rat King": {
+    "win": 57.2,
+    "vs_expected": 0.1,
+    "matches": 22446
+   },
+   "Wraith": {
+    "win": 47.7,
+    "vs_expected": -0.0,
+    "matches": 14119
+   },
+   "Drifter": {
+    "win": 53.0,
+    "vs_expected": 0.0,
+    "matches": 34989
+   },
+   "Kelvin": {
+    "win": 50.1,
+    "vs_expected": -0.2,
+    "matches": 4418
+   },
+   "Lash": {
+    "win": 53.2,
+    "vs_expected": -0.2,
+    "matches": 31906
+   },
+   "Vyper": {
+    "win": 48.5,
+    "vs_expected": -0.3,
+    "matches": 10191
+   },
+   "Silver": {
+    "win": 48.3,
+    "vs_expected": -0.3,
+    "matches": 20159
+   },
+   "Celeste": {
+    "win": 49.5,
+    "vs_expected": -0.3,
+    "matches": 25260
+   },
+   "Seven": {
+    "win": 57.2,
+    "vs_expected": -0.4,
+    "matches": 29245
+   },
+   "Vindicta": {
+    "win": 49.8,
+    "vs_expected": -0.4,
+    "matches": 22856
+   },
+   "Warden": {
+    "win": 52.4,
+    "vs_expected": -0.4,
+    "matches": 16320
+   },
+   "Grey Talon": {
+    "win": 48.5,
+    "vs_expected": -0.5,
+    "matches": 13725
+   },
+   "Shiv": {
+    "win": 47.3,
+    "vs_expected": -0.7,
+    "matches": 26288
+   },
+   "Lady Geist": {
+    "win": 53.0,
+    "vs_expected": -0.8,
+    "matches": 16808
+   }
+  },
+  "Mina": {
+   "Graves": {
+    "win": 52.3,
+    "vs_expected": 0.9,
+    "matches": 50221
+   },
+   "McGinnis": {
+    "win": 46.2,
+    "vs_expected": 0.6,
+    "matches": 33975
+   },
+   "Baba": {
+    "win": 48.5,
+    "vs_expected": 0.6,
+    "matches": 9936
+   },
+   "Abrams": {
+    "win": 46.5,
+    "vs_expected": 0.4,
+    "matches": 59936
+   },
+   "Holliday": {
+    "win": 41.8,
+    "vs_expected": 0.4,
+    "matches": 25945
+   },
+   "Pocket": {
+    "win": 39.4,
+    "vs_expected": 0.4,
+    "matches": 25370
+   },
+   "Sinclair": {
+    "win": 40.9,
+    "vs_expected": 0.4,
+    "matches": 22349
+   },
+   "Warden": {
+    "win": 46.5,
+    "vs_expected": 0.3,
+    "matches": 32348
+   },
+   "The Doorman": {
+    "win": 40.5,
+    "vs_expected": 0.3,
+    "matches": 38639
+   },
+   "Billy": {
+    "win": 43.7,
+    "vs_expected": 0.3,
+    "matches": 70290
+   },
+   "Mo & Krill": {
+    "win": 43.3,
+    "vs_expected": 0.2,
+    "matches": 36958
+   },
+   "Infernus": {
+    "win": 43.9,
+    "vs_expected": 0.1,
+    "matches": 48268
+   },
+   "Paradox": {
+    "win": 41.2,
+    "vs_expected": 0.1,
+    "matches": 33760
+   },
+   "Bebop": {
+    "win": 42.8,
+    "vs_expected": 0.1,
+    "matches": 66023
+   },
+   "Paige": {
+    "win": 51.1,
+    "vs_expected": 0.1,
+    "matches": 58746
+   },
+   "Silver": {
+    "win": 42.1,
+    "vs_expected": 0.1,
+    "matches": 53247
+   },
+   "Viscous": {
+    "win": 41.0,
+    "vs_expected": -0.0,
+    "matches": 33430
+   },
+   "Rat King": {
+    "win": 50.5,
+    "vs_expected": -0.0,
+    "matches": 75555
+   },
+   "Kelvin": {
+    "win": 43.6,
+    "vs_expected": -0.1,
+    "matches": 20593
+   },
+   "Haze": {
+    "win": 49.0,
+    "vs_expected": -0.1,
+    "matches": 50096
+   },
+   "Mirage": {
+    "win": 39.0,
+    "vs_expected": -0.1,
+    "matches": 15164
+   },
+   "Vyper": {
+    "win": 42.1,
+    "vs_expected": -0.1,
+    "matches": 18894
+   },
+   "Seven": {
+    "win": 50.8,
+    "vs_expected": -0.2,
+    "matches": 42833
+   },
+   "Calico": {
+    "win": 43.9,
+    "vs_expected": -0.2,
+    "matches": 27904
+   },
+   "Lash": {
+    "win": 46.6,
+    "vs_expected": -0.2,
+    "matches": 48033
+   },
+   "Apollo": {
+    "win": 43.9,
+    "vs_expected": -0.2,
+    "matches": 35234
+   },
+   "Ivy": {
+    "win": 45.3,
+    "vs_expected": -0.3,
+    "matches": 31779
+   },
+   "Dynamo": {
+    "win": 46.7,
+    "vs_expected": -0.4,
+    "matches": 57247
+   },
+   "Shiv": {
+    "win": 41.0,
+    "vs_expected": -0.4,
+    "matches": 75236
+   },
+   "Drifter": {
+    "win": 46.0,
+    "vs_expected": -0.4,
+    "matches": 63197
+   },
+   "Solomon": {
+    "win": 42.6,
+    "vs_expected": -0.4,
+    "matches": 18813
+   },
+   "Violet": {
+    "win": 43.3,
+    "vs_expected": -0.4,
+    "matches": 21054
+   },
+   "Grey Talon": {
+    "win": 41.8,
+    "vs_expected": -0.6,
+    "matches": 23601
+   },
+   "Victor": {
+    "win": 46.8,
+    "vs_expected": -0.6,
+    "matches": 50681
+   },
+   "Celeste": {
+    "win": 42.6,
+    "vs_expected": -0.6,
+    "matches": 40294
+   },
+   "Nurse Harrow": {
+    "win": 45.0,
+    "vs_expected": -0.6,
+    "matches": 35819
+   },
+   "Lady Geist": {
+    "win": 46.5,
+    "vs_expected": -0.7,
+    "matches": 39752
+   },
+   "Deadman Danny": {
+    "win": 45.1,
+    "vs_expected": -0.7,
+    "matches": 17840
+   },
+   "Rem": {
+    "win": 40.6,
+    "vs_expected": -0.7,
+    "matches": 61232
+   },
+   "Venator": {
+    "win": 39.1,
+    "vs_expected": -0.8,
+    "matches": 56210
+   },
+   "Wraith": {
+    "win": 40.1,
+    "vs_expected": -1.0,
+    "matches": 24208
+   },
+   "Yamato": {
+    "win": 41.2,
+    "vs_expected": -1.0,
+    "matches": 34008
+   },
+   "Vindicta": {
+    "win": 42.5,
+    "vs_expected": -1.1,
+    "matches": 44593
+   }
+  },
+  "Mirage": {
+   "Dynamo": {
+    "win": 49.0,
+    "vs_expected": 1.8,
+    "matches": 10352
+   },
+   "Paige": {
+    "win": 52.2,
+    "vs_expected": 1.1,
+    "matches": 15639
+   },
+   "Celeste": {
+    "win": 44.4,
+    "vs_expected": 1.1,
+    "matches": 19143
+   },
+   "Solomon": {
+    "win": 44.1,
+    "vs_expected": 1.0,
+    "matches": 6903
+   },
+   "Abrams": {
+    "win": 47.0,
+    "vs_expected": 0.8,
+    "matches": 20245
+   },
+   "The Doorman": {
+    "win": 41.1,
+    "vs_expected": 0.8,
+    "matches": 14796
+   },
+   "Billy": {
+    "win": 44.3,
+    "vs_expected": 0.8,
+    "matches": 20035
+   },
+   "Rat King": {
+    "win": 51.4,
+    "vs_expected": 0.8,
+    "matches": 24871
+   },
+   "Vyper": {
+    "win": 43.0,
+    "vs_expected": 0.7,
+    "matches": 7545
+   },
+   "Seven": {
+    "win": 51.7,
+    "vs_expected": 0.6,
+    "matches": 17123
+   },
+   "Rem": {
+    "win": 42.0,
+    "vs_expected": 0.6,
+    "matches": 22215
+   },
+   "Nurse Harrow": {
+    "win": 46.3,
+    "vs_expected": 0.6,
+    "matches": 14239
+   },
+   "Yamato": {
+    "win": 42.8,
+    "vs_expected": 0.5,
+    "matches": 14672
+   },
+   "Lash": {
+    "win": 47.4,
+    "vs_expected": 0.5,
+    "matches": 25487
+   },
+   "Viscous": {
+    "win": 41.6,
+    "vs_expected": 0.5,
+    "matches": 9597
+   },
+   "McGinnis": {
+    "win": 46.1,
+    "vs_expected": 0.4,
+    "matches": 8105
+   },
+   "Graves": {
+    "win": 51.9,
+    "vs_expected": 0.4,
+    "matches": 25493
+   },
+   "Victor": {
+    "win": 47.8,
+    "vs_expected": 0.3,
+    "matches": 11814
+   },
+   "Lady Geist": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 11411
+   },
+   "Ivy": {
+    "win": 45.9,
+    "vs_expected": 0.2,
+    "matches": 8294
+   },
+   "Apollo": {
+    "win": 44.4,
+    "vs_expected": 0.2,
+    "matches": 16456
+   },
+   "Wraith": {
+    "win": 41.3,
+    "vs_expected": 0.1,
+    "matches": 9082
+   },
+   "Pocket": {
+    "win": 39.2,
+    "vs_expected": 0.1,
+    "matches": 10595
+   },
+   "Paradox": {
+    "win": 41.2,
+    "vs_expected": 0.0,
+    "matches": 20241
+   },
+   "Drifter": {
+    "win": 46.5,
+    "vs_expected": 0.0,
+    "matches": 27412
+   },
+   "Mina": {
+    "win": 39.0,
+    "vs_expected": -0.1,
+    "matches": 15164
+   },
+   "Deadman Danny": {
+    "win": 45.8,
+    "vs_expected": -0.1,
+    "matches": 11105
+   },
+   "Violet": {
+    "win": 43.7,
+    "vs_expected": -0.1,
+    "matches": 7884
+   },
+   "Haze": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 20002
+   },
+   "Venator": {
+    "win": 39.8,
+    "vs_expected": -0.2,
+    "matches": 22402
+   },
+   "Holliday": {
+    "win": 41.2,
+    "vs_expected": -0.3,
+    "matches": 19143
+   },
+   "Warden": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 11539
+   },
+   "Calico": {
+    "win": 43.8,
+    "vs_expected": -0.4,
+    "matches": 15094
+   },
+   "Bebop": {
+    "win": 42.3,
+    "vs_expected": -0.5,
+    "matches": 34218
+   },
+   "Mo & Krill": {
+    "win": 42.7,
+    "vs_expected": -0.5,
+    "matches": 11011
+   },
+   "Kelvin": {
+    "win": 43.2,
+    "vs_expected": -0.6,
+    "matches": 5008
+   },
+   "Silver": {
+    "win": 41.3,
+    "vs_expected": -0.8,
+    "matches": 18716
+   },
+   "Vindicta": {
+    "win": 42.8,
+    "vs_expected": -0.9,
+    "matches": 16887
+   },
+   "Grey Talon": {
+    "win": 41.6,
+    "vs_expected": -0.9,
+    "matches": 12978
+   },
+   "Baba": {
+    "win": 46.9,
+    "vs_expected": -1.1,
+    "matches": 3039
+   },
+   "Infernus": {
+    "win": 42.7,
+    "vs_expected": -1.2,
+    "matches": 15996
+   },
+   "Shiv": {
+    "win": 40.2,
+    "vs_expected": -1.3,
+    "matches": 25287
+   },
+   "Sinclair": {
+    "win": 39.3,
+    "vs_expected": -1.3,
+    "matches": 8256
+   }
+  },
+  "Mo & Krill": {
+   "McGinnis": {
+    "win": 52.0,
+    "vs_expected": 2.3,
+    "matches": 12048
+   },
+   "Baba": {
+    "win": 53.5,
+    "vs_expected": 1.5,
+    "matches": 4793
+   },
+   "Vindicta": {
+    "win": 48.8,
+    "vs_expected": 1.1,
+    "matches": 32163
+   },
+   "Celeste": {
+    "win": 48.0,
+    "vs_expected": 0.7,
+    "matches": 17870
+   },
+   "Seven": {
+    "win": 55.7,
+    "vs_expected": 0.6,
+    "matches": 33378
+   },
+   "Graves": {
+    "win": 56.1,
+    "vs_expected": 0.6,
+    "matches": 21579
+   },
+   "Rat King": {
+    "win": 55.2,
+    "vs_expected": 0.6,
+    "matches": 16196
+   },
+   "Solomon": {
+    "win": 47.7,
+    "vs_expected": 0.6,
+    "matches": 9274
+   },
+   "Lash": {
+    "win": 51.4,
+    "vs_expected": 0.5,
+    "matches": 14093
+   },
+   "Viscous": {
+    "win": 45.6,
+    "vs_expected": 0.5,
+    "matches": 8499
+   },
+   "Paige": {
+    "win": 55.5,
+    "vs_expected": 0.4,
+    "matches": 14955
+   },
+   "Nurse Harrow": {
+    "win": 50.0,
+    "vs_expected": 0.3,
+    "matches": 18514
+   },
+   "Pocket": {
+    "win": 43.3,
+    "vs_expected": 0.2,
+    "matches": 17099
+   },
+   "Mina": {
+    "win": 43.3,
+    "vs_expected": 0.2,
+    "matches": 36958
+   },
+   "Violet": {
+    "win": 48.0,
+    "vs_expected": 0.2,
+    "matches": 19481
+   },
+   "Infernus": {
+    "win": 48.0,
+    "vs_expected": 0.1,
+    "matches": 26521
+   },
+   "Lady Geist": {
+    "win": 51.4,
+    "vs_expected": 0.1,
+    "matches": 23401
+   },
+   "Wraith": {
+    "win": 45.3,
+    "vs_expected": 0.1,
+    "matches": 20893
+   },
+   "Calico": {
+    "win": 48.3,
+    "vs_expected": 0.1,
+    "matches": 14564
+   },
+   "Grey Talon": {
+    "win": 46.6,
+    "vs_expected": 0.1,
+    "matches": 17019
+   },
+   "Shiv": {
+    "win": 45.5,
+    "vs_expected": 0.0,
+    "matches": 27040
+   },
+   "The Doorman": {
+    "win": 44.3,
+    "vs_expected": 0.0,
+    "matches": 8864
+   },
+   "Sinclair": {
+    "win": 44.5,
+    "vs_expected": -0.1,
+    "matches": 6372
+   },
+   "Deadman Danny": {
+    "win": 49.8,
+    "vs_expected": -0.1,
+    "matches": 18408
+   },
+   "Drifter": {
+    "win": 50.3,
+    "vs_expected": -0.2,
+    "matches": 45199
+   },
+   "Victor": {
+    "win": 51.3,
+    "vs_expected": -0.2,
+    "matches": 14388
+   },
+   "Bebop": {
+    "win": 46.5,
+    "vs_expected": -0.3,
+    "matches": 15162
+   },
+   "Yamato": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 16882
+   },
+   "Vyper": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 16181
+   },
+   "Ivy": {
+    "win": 49.3,
+    "vs_expected": -0.4,
+    "matches": 13701
+   },
+   "Kelvin": {
+    "win": 47.3,
+    "vs_expected": -0.5,
+    "matches": 4664
+   },
+   "Haze": {
+    "win": 52.7,
+    "vs_expected": -0.5,
+    "matches": 45743
+   },
+   "Mirage": {
+    "win": 42.7,
+    "vs_expected": -0.5,
+    "matches": 11011
+   },
+   "Venator": {
+    "win": 43.5,
+    "vs_expected": -0.5,
+    "matches": 26826
+   },
+   "Rem": {
+    "win": 44.9,
+    "vs_expected": -0.5,
+    "matches": 25091
+   },
+   "Paradox": {
+    "win": 44.5,
+    "vs_expected": -0.7,
+    "matches": 10642
+   },
+   "Dynamo": {
+    "win": 50.5,
+    "vs_expected": -0.7,
+    "matches": 9524
+   },
+   "Holliday": {
+    "win": 44.8,
+    "vs_expected": -0.7,
+    "matches": 7887
+   },
+   "Silver": {
+    "win": 45.4,
+    "vs_expected": -0.7,
+    "matches": 16477
+   },
+   "Warden": {
+    "win": 49.5,
+    "vs_expected": -0.8,
+    "matches": 13857
+   },
+   "Billy": {
+    "win": 46.3,
+    "vs_expected": -1.2,
+    "matches": 7469
+   },
+   "Apollo": {
+    "win": 47.0,
+    "vs_expected": -1.2,
+    "matches": 10529
+   },
+   "Abrams": {
+    "win": 48.3,
+    "vs_expected": -1.9,
+    "matches": 7379
+   }
+  },
+  "Nurse Harrow": {
+   "Vyper": {
+    "win": 50.1,
+    "vs_expected": 1.3,
+    "matches": 16884
+   },
+   "Dynamo": {
+    "win": 54.9,
+    "vs_expected": 1.2,
+    "matches": 9989
+   },
+   "Shiv": {
+    "win": 49.2,
+    "vs_expected": 1.2,
+    "matches": 45925
+   },
+   "Wraith": {
+    "win": 48.8,
+    "vs_expected": 1.1,
+    "matches": 23096
+   },
+   "Ivy": {
+    "win": 53.1,
+    "vs_expected": 0.9,
+    "matches": 6831
+   },
+   "Silver": {
+    "win": 49.5,
+    "vs_expected": 0.9,
+    "matches": 37936
+   },
+   "Baba": {
+    "win": 55.4,
+    "vs_expected": 0.9,
+    "matches": 8562
+   },
+   "Kelvin": {
+    "win": 51.0,
+    "vs_expected": 0.7,
+    "matches": 2747
+   },
+   "Viscous": {
+    "win": 48.3,
+    "vs_expected": 0.7,
+    "matches": 4117
+   },
+   "Infernus": {
+    "win": 51.0,
+    "vs_expected": 0.6,
+    "matches": 33897
+   },
+   "Mirage": {
+    "win": 46.3,
+    "vs_expected": 0.6,
+    "matches": 14239
+   },
+   "Sinclair": {
+    "win": 47.6,
+    "vs_expected": 0.5,
+    "matches": 7728
+   },
+   "Billy": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 58048
+   },
+   "Mo & Krill": {
+    "win": 50.0,
+    "vs_expected": 0.3,
+    "matches": 18514
+   },
+   "Warden": {
+    "win": 53.1,
+    "vs_expected": 0.3,
+    "matches": 31652
+   },
+   "McGinnis": {
+    "win": 52.4,
+    "vs_expected": 0.2,
+    "matches": 8959
+   },
+   "Bebop": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 38557
+   },
+   "Lash": {
+    "win": 53.6,
+    "vs_expected": 0.2,
+    "matches": 36859
+   },
+   "Venator": {
+    "win": 46.7,
+    "vs_expected": 0.2,
+    "matches": 57892
+   },
+   "Violet": {
+    "win": 50.4,
+    "vs_expected": 0.1,
+    "matches": 18340
+   },
+   "Rem": {
+    "win": 47.9,
+    "vs_expected": -0.0,
+    "matches": 5907
+   },
+   "Haze": {
+    "win": 55.6,
+    "vs_expected": -0.1,
+    "matches": 48153
+   },
+   "Drifter": {
+    "win": 52.9,
+    "vs_expected": -0.1,
+    "matches": 39051
+   },
+   "Celeste": {
+    "win": 49.7,
+    "vs_expected": -0.1,
+    "matches": 33147
+   },
+   "Seven": {
+    "win": 57.4,
+    "vs_expected": -0.2,
+    "matches": 43045
+   },
+   "Rat King": {
+    "win": 56.9,
+    "vs_expected": -0.2,
+    "matches": 34921
+   },
+   "Abrams": {
+    "win": 52.4,
+    "vs_expected": -0.3,
+    "matches": 46117
+   },
+   "Paradox": {
+    "win": 47.4,
+    "vs_expected": -0.3,
+    "matches": 20499
+   },
+   "Victor": {
+    "win": 53.7,
+    "vs_expected": -0.3,
+    "matches": 42695
+   },
+   "Pocket": {
+    "win": 45.2,
+    "vs_expected": -0.4,
+    "matches": 15366
+   },
+   "Calico": {
+    "win": 50.2,
+    "vs_expected": -0.5,
+    "matches": 14294
+   },
+   "Yamato": {
+    "win": 48.3,
+    "vs_expected": -0.5,
+    "matches": 22960
+   },
+   "Graves": {
+    "win": 57.5,
+    "vs_expected": -0.5,
+    "matches": 37887
+   },
+   "Apollo": {
+    "win": 50.2,
+    "vs_expected": -0.5,
+    "matches": 24044
+   },
+   "Mina": {
+    "win": 45.0,
+    "vs_expected": -0.6,
+    "matches": 35819
+   },
+   "Lady Geist": {
+    "win": 53.1,
+    "vs_expected": -0.7,
+    "matches": 24631
+   },
+   "Vindicta": {
+    "win": 49.4,
+    "vs_expected": -0.8,
+    "matches": 18811
+   },
+   "Grey Talon": {
+    "win": 48.1,
+    "vs_expected": -0.9,
+    "matches": 11305
+   },
+   "Deadman Danny": {
+    "win": 51.5,
+    "vs_expected": -0.9,
+    "matches": 15261
+   },
+   "Holliday": {
+    "win": 46.8,
+    "vs_expected": -1.2,
+    "matches": 13743
+   },
+   "Solomon": {
+    "win": 48.0,
+    "vs_expected": -1.6,
+    "matches": 6097
+   },
+   "The Doorman": {
+    "win": 45.0,
+    "vs_expected": -1.8,
+    "matches": 7592
+   },
+   "Paige": {
+    "win": 55.6,
+    "vs_expected": -2.0,
+    "matches": 6381
+   }
+  },
+  "Paige": {
+   "Silver": {
+    "win": 55.7,
+    "vs_expected": 1.7,
+    "matches": 52781
+   },
+   "Billy": {
+    "win": 56.9,
+    "vs_expected": 1.5,
+    "matches": 59062
+   },
+   "McGinnis": {
+    "win": 58.8,
+    "vs_expected": 1.2,
+    "matches": 12486
+   },
+   "Mirage": {
+    "win": 52.2,
+    "vs_expected": 1.1,
+    "matches": 15639
+   },
+   "Viscous": {
+    "win": 53.9,
+    "vs_expected": 0.9,
+    "matches": 6065
+   },
+   "Ivy": {
+    "win": 58.4,
+    "vs_expected": 0.8,
+    "matches": 8674
+   },
+   "Apollo": {
+    "win": 56.9,
+    "vs_expected": 0.8,
+    "matches": 39894
+   },
+   "Vyper": {
+    "win": 54.9,
+    "vs_expected": 0.7,
+    "matches": 24062
+   },
+   "Drifter": {
+    "win": 59.0,
+    "vs_expected": 0.6,
+    "matches": 77798
+   },
+   "Baba": {
+    "win": 60.5,
+    "vs_expected": 0.6,
+    "matches": 10218
+   },
+   "Dynamo": {
+    "win": 59.6,
+    "vs_expected": 0.5,
+    "matches": 10721
+   },
+   "Haze": {
+    "win": 61.6,
+    "vs_expected": 0.5,
+    "matches": 70371
+   },
+   "Sinclair": {
+    "win": 53.0,
+    "vs_expected": 0.5,
+    "matches": 8526
+   },
+   "Wraith": {
+    "win": 53.5,
+    "vs_expected": 0.4,
+    "matches": 30774
+   },
+   "Mo & Krill": {
+    "win": 55.5,
+    "vs_expected": 0.4,
+    "matches": 14955
+   },
+   "Venator": {
+    "win": 52.3,
+    "vs_expected": 0.4,
+    "matches": 76613
+   },
+   "Infernus": {
+    "win": 56.1,
+    "vs_expected": 0.3,
+    "matches": 42955
+   },
+   "Warden": {
+    "win": 58.4,
+    "vs_expected": 0.2,
+    "matches": 41913
+   },
+   "Graves": {
+    "win": 63.6,
+    "vs_expected": 0.2,
+    "matches": 58520
+   },
+   "Abrams": {
+    "win": 58.2,
+    "vs_expected": 0.1,
+    "matches": 51498
+   },
+   "Calico": {
+    "win": 56.2,
+    "vs_expected": 0.1,
+    "matches": 31894
+   },
+   "Shiv": {
+    "win": 53.5,
+    "vs_expected": 0.1,
+    "matches": 77203
+   },
+   "Mina": {
+    "win": 51.1,
+    "vs_expected": 0.1,
+    "matches": 58746
+   },
+   "Rem": {
+    "win": 53.4,
+    "vs_expected": 0.1,
+    "matches": 10485
+   },
+   "Violet": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 24702
+   },
+   "Lash": {
+    "win": 58.8,
+    "vs_expected": 0.0,
+    "matches": 48612
+   },
+   "Victor": {
+    "win": 59.4,
+    "vs_expected": -0.0,
+    "matches": 48548
+   },
+   "Deadman Danny": {
+    "win": 57.8,
+    "vs_expected": -0.0,
+    "matches": 26464
+   },
+   "Yamato": {
+    "win": 54.1,
+    "vs_expected": -0.1,
+    "matches": 50026
+   },
+   "Grey Talon": {
+    "win": 54.0,
+    "vs_expected": -0.4,
+    "matches": 22709
+   },
+   "Celeste": {
+    "win": 54.7,
+    "vs_expected": -0.5,
+    "matches": 54793
+   },
+   "Seven": {
+    "win": 62.4,
+    "vs_expected": -0.6,
+    "matches": 51826
+   },
+   "Vindicta": {
+    "win": 55.0,
+    "vs_expected": -0.6,
+    "matches": 40621
+   },
+   "Bebop": {
+    "win": 53.8,
+    "vs_expected": -0.9,
+    "matches": 54426
+   },
+   "Kelvin": {
+    "win": 54.7,
+    "vs_expected": -1.0,
+    "matches": 3942
+   },
+   "Lady Geist": {
+    "win": 58.1,
+    "vs_expected": -1.1,
+    "matches": 43490
+   },
+   "Holliday": {
+    "win": 52.3,
+    "vs_expected": -1.1,
+    "matches": 24830
+   },
+   "Pocket": {
+    "win": 49.9,
+    "vs_expected": -1.1,
+    "matches": 27562
+   },
+   "The Doorman": {
+    "win": 50.8,
+    "vs_expected": -1.4,
+    "matches": 9018
+   },
+   "Paradox": {
+    "win": 51.6,
+    "vs_expected": -1.5,
+    "matches": 31123
+   },
+   "Rat King": {
+    "win": 61.0,
+    "vs_expected": -1.5,
+    "matches": 66985
+   },
+   "Nurse Harrow": {
+    "win": 55.6,
+    "vs_expected": -2.0,
+    "matches": 6381
+   },
+   "Solomon": {
+    "win": 52.3,
+    "vs_expected": -2.7,
+    "matches": 7580
+   }
+  },
+  "Paradox": {
+   "Abrams": {
+    "win": 48.9,
+    "vs_expected": 0.7,
+    "matches": 31975
+   },
+   "Calico": {
+    "win": 46.9,
+    "vs_expected": 0.7,
+    "matches": 23075
+   },
+   "Victor": {
+    "win": 50.2,
+    "vs_expected": 0.7,
+    "matches": 41830
+   },
+   "McGinnis": {
+    "win": 48.1,
+    "vs_expected": 0.4,
+    "matches": 24111
+   },
+   "Drifter": {
+    "win": 48.8,
+    "vs_expected": 0.3,
+    "matches": 67681
+   },
+   "Shiv": {
+    "win": 43.7,
+    "vs_expected": 0.2,
+    "matches": 62102
+   },
+   "Yamato": {
+    "win": 44.5,
+    "vs_expected": 0.2,
+    "matches": 28753
+   },
+   "Vyper": {
+    "win": 44.5,
+    "vs_expected": 0.2,
+    "matches": 22579
+   },
+   "Haze": {
+    "win": 51.3,
+    "vs_expected": 0.1,
+    "matches": 46895
+   },
+   "Mina": {
+    "win": 41.2,
+    "vs_expected": 0.1,
+    "matches": 33760
+   },
+   "Silver": {
+    "win": 44.2,
+    "vs_expected": 0.1,
+    "matches": 40922
+   },
+   "Wraith": {
+    "win": 43.2,
+    "vs_expected": -0.0,
+    "matches": 31463
+   },
+   "Mirage": {
+    "win": 41.2,
+    "vs_expected": 0.0,
+    "matches": 20241
+   },
+   "Venator": {
+    "win": 41.9,
+    "vs_expected": -0.1,
+    "matches": 49506
+   },
+   "Billy": {
+    "win": 45.4,
+    "vs_expected": -0.1,
+    "matches": 38752
+   },
+   "Viscous": {
+    "win": 42.9,
+    "vs_expected": -0.2,
+    "matches": 18902
+   },
+   "Lash": {
+    "win": 48.6,
+    "vs_expected": -0.3,
+    "matches": 31626
+   },
+   "Graves": {
+    "win": 53.2,
+    "vs_expected": -0.3,
+    "matches": 41667
+   },
+   "Rem": {
+    "win": 43.1,
+    "vs_expected": -0.3,
+    "matches": 32036
+   },
+   "Rat King": {
+    "win": 52.3,
+    "vs_expected": -0.3,
+    "matches": 47160
+   },
+   "Solomon": {
+    "win": 44.8,
+    "vs_expected": -0.3,
+    "matches": 13509
+   },
+   "Nurse Harrow": {
+    "win": 47.4,
+    "vs_expected": -0.3,
+    "matches": 20499
+   },
+   "Vindicta": {
+    "win": 45.3,
+    "vs_expected": -0.4,
+    "matches": 31308
+   },
+   "Lady Geist": {
+    "win": 48.9,
+    "vs_expected": -0.4,
+    "matches": 44972
+   },
+   "Kelvin": {
+    "win": 45.4,
+    "vs_expected": -0.4,
+    "matches": 12929
+   },
+   "Ivy": {
+    "win": 47.3,
+    "vs_expected": -0.4,
+    "matches": 28611
+   },
+   "Baba": {
+    "win": 49.6,
+    "vs_expected": -0.4,
+    "matches": 9929
+   },
+   "Seven": {
+    "win": 52.6,
+    "vs_expected": -0.5,
+    "matches": 50482
+   },
+   "Dynamo": {
+    "win": 48.7,
+    "vs_expected": -0.5,
+    "matches": 45761
+   },
+   "Bebop": {
+    "win": 44.3,
+    "vs_expected": -0.5,
+    "matches": 41812
+   },
+   "Warden": {
+    "win": 47.8,
+    "vs_expected": -0.5,
+    "matches": 27577
+   },
+   "Infernus": {
+    "win": 45.3,
+    "vs_expected": -0.6,
+    "matches": 48872
+   },
+   "The Doorman": {
+    "win": 41.7,
+    "vs_expected": -0.6,
+    "matches": 17165
+   },
+   "Apollo": {
+    "win": 45.6,
+    "vs_expected": -0.6,
+    "matches": 24908
+   },
+   "Mo & Krill": {
+    "win": 44.5,
+    "vs_expected": -0.7,
+    "matches": 10642
+   },
+   "Deadman Danny": {
+    "win": 47.2,
+    "vs_expected": -0.7,
+    "matches": 17968
+   },
+   "Celeste": {
+    "win": 44.6,
+    "vs_expected": -0.7,
+    "matches": 34911
+   },
+   "Holliday": {
+    "win": 42.4,
+    "vs_expected": -1.1,
+    "matches": 13123
+   },
+   "Violet": {
+    "win": 44.7,
+    "vs_expected": -1.1,
+    "matches": 21519
+   },
+   "Paige": {
+    "win": 51.6,
+    "vs_expected": -1.5,
+    "matches": 31123
+   },
+   "Pocket": {
+    "win": 39.5,
+    "vs_expected": -1.6,
+    "matches": 21590
+   },
+   "Grey Talon": {
+    "win": 42.8,
+    "vs_expected": -1.7,
+    "matches": 19563
+   },
+   "Sinclair": {
+    "win": 40.6,
+    "vs_expected": -2.0,
+    "matches": 11261
+   }
+  },
+  "Pocket": {
+   "McGinnis": {
+    "win": 47.3,
+    "vs_expected": 1.7,
+    "matches": 13955
+   },
+   "Kelvin": {
+    "win": 45.1,
+    "vs_expected": 1.4,
+    "matches": 7396
+   },
+   "Vyper": {
+    "win": 43.3,
+    "vs_expected": 1.1,
+    "matches": 13121
+   },
+   "Abrams": {
+    "win": 47.1,
+    "vs_expected": 1.0,
+    "matches": 30274
+   },
+   "Solomon": {
+    "win": 44.0,
+    "vs_expected": 1.0,
+    "matches": 10373
+   },
+   "Wraith": {
+    "win": 42.0,
+    "vs_expected": 0.9,
+    "matches": 17292
+   },
+   "Viscous": {
+    "win": 41.8,
+    "vs_expected": 0.8,
+    "matches": 12609
+   },
+   "Billy": {
+    "win": 44.2,
+    "vs_expected": 0.8,
+    "matches": 34776
+   },
+   "Rem": {
+    "win": 41.9,
+    "vs_expected": 0.6,
+    "matches": 25752
+   },
+   "Ivy": {
+    "win": 46.1,
+    "vs_expected": 0.5,
+    "matches": 17569
+   },
+   "Yamato": {
+    "win": 42.6,
+    "vs_expected": 0.4,
+    "matches": 16539
+   },
+   "Mina": {
+    "win": 39.4,
+    "vs_expected": 0.4,
+    "matches": 25370
+   },
+   "Victor": {
+    "win": 47.7,
+    "vs_expected": 0.3,
+    "matches": 23585
+   },
+   "The Doorman": {
+    "win": 40.5,
+    "vs_expected": 0.3,
+    "matches": 17765
+   },
+   "Seven": {
+    "win": 51.2,
+    "vs_expected": 0.2,
+    "matches": 31058
+   },
+   "Haze": {
+    "win": 49.3,
+    "vs_expected": 0.2,
+    "matches": 31838
+   },
+   "Mo & Krill": {
+    "win": 43.3,
+    "vs_expected": 0.2,
+    "matches": 17099
+   },
+   "Shiv": {
+    "win": 41.5,
+    "vs_expected": 0.1,
+    "matches": 42370
+   },
+   "Warden": {
+    "win": 46.3,
+    "vs_expected": 0.1,
+    "matches": 18293
+   },
+   "Mirage": {
+    "win": 39.2,
+    "vs_expected": 0.1,
+    "matches": 10595
+   },
+   "Calico": {
+    "win": 44.1,
+    "vs_expected": 0.0,
+    "matches": 16221
+   },
+   "Holliday": {
+    "win": 41.3,
+    "vs_expected": -0.1,
+    "matches": 14366
+   },
+   "Bebop": {
+    "win": 42.4,
+    "vs_expected": -0.3,
+    "matches": 36063
+   },
+   "Dynamo": {
+    "win": 46.7,
+    "vs_expected": -0.4,
+    "matches": 33437
+   },
+   "Drifter": {
+    "win": 46.0,
+    "vs_expected": -0.4,
+    "matches": 37622
+   },
+   "Venator": {
+    "win": 39.5,
+    "vs_expected": -0.4,
+    "matches": 37324
+   },
+   "Nurse Harrow": {
+    "win": 45.2,
+    "vs_expected": -0.4,
+    "matches": 15366
+   },
+   "Sinclair": {
+    "win": 40.0,
+    "vs_expected": -0.5,
+    "matches": 10742
+   },
+   "Graves": {
+    "win": 50.9,
+    "vs_expected": -0.5,
+    "matches": 35339
+   },
+   "Apollo": {
+    "win": 43.6,
+    "vs_expected": -0.5,
+    "matches": 22676
+   },
+   "Celeste": {
+    "win": 42.7,
+    "vs_expected": -0.5,
+    "matches": 28669
+   },
+   "Vindicta": {
+    "win": 43.0,
+    "vs_expected": -0.6,
+    "matches": 17943
+   },
+   "Silver": {
+    "win": 41.4,
+    "vs_expected": -0.6,
+    "matches": 31457
+   },
+   "Rat King": {
+    "win": 49.9,
+    "vs_expected": -0.6,
+    "matches": 31782
+   },
+   "Lady Geist": {
+    "win": 46.3,
+    "vs_expected": -0.9,
+    "matches": 20730
+   },
+   "Infernus": {
+    "win": 42.8,
+    "vs_expected": -1.0,
+    "matches": 24942
+   },
+   "Lash": {
+    "win": 45.8,
+    "vs_expected": -1.0,
+    "matches": 32118
+   },
+   "Paige": {
+    "win": 49.9,
+    "vs_expected": -1.1,
+    "matches": 27562
+   },
+   "Baba": {
+    "win": 46.8,
+    "vs_expected": -1.1,
+    "matches": 5879
+   },
+   "Deadman Danny": {
+    "win": 44.4,
+    "vs_expected": -1.4,
+    "matches": 12826
+   },
+   "Violet": {
+    "win": 42.2,
+    "vs_expected": -1.5,
+    "matches": 13661
+   },
+   "Paradox": {
+    "win": 39.5,
+    "vs_expected": -1.6,
+    "matches": 21590
+   },
+   "Grey Talon": {
+    "win": 40.7,
+    "vs_expected": -1.7,
+    "matches": 12241
+   }
+  },
+  "Rat King": {
+   "Drifter": {
+    "win": 59.4,
+    "vs_expected": 1.5,
+    "matches": 56198
+   },
+   "Victor": {
+    "win": 60.1,
+    "vs_expected": 1.2,
+    "matches": 26941
+   },
+   "Abrams": {
+    "win": 58.7,
+    "vs_expected": 1.1,
+    "matches": 33360
+   },
+   "Apollo": {
+    "win": 56.6,
+    "vs_expected": 1.0,
+    "matches": 32573
+   },
+   "Shiv": {
+    "win": 53.8,
+    "vs_expected": 0.9,
+    "matches": 35199
+   },
+   "Deadman Danny": {
+    "win": 58.2,
+    "vs_expected": 0.9,
+    "matches": 35104
+   },
+   "Yamato": {
+    "win": 54.5,
+    "vs_expected": 0.8,
+    "matches": 24623
+   },
+   "Mirage": {
+    "win": 51.4,
+    "vs_expected": 0.8,
+    "matches": 24871
+   },
+   "Silver": {
+    "win": 54.3,
+    "vs_expected": 0.8,
+    "matches": 44198
+   },
+   "Warden": {
+    "win": 58.4,
+    "vs_expected": 0.7,
+    "matches": 33983
+   },
+   "Mo & Krill": {
+    "win": 55.2,
+    "vs_expected": 0.6,
+    "matches": 16196
+   },
+   "Billy": {
+    "win": 55.5,
+    "vs_expected": 0.6,
+    "matches": 46082
+   },
+   "Calico": {
+    "win": 56.1,
+    "vs_expected": 0.5,
+    "matches": 20439
+   },
+   "Lady Geist": {
+    "win": 59.1,
+    "vs_expected": 0.4,
+    "matches": 27143
+   },
+   "Sinclair": {
+    "win": 52.4,
+    "vs_expected": 0.4,
+    "matches": 24524
+   },
+   "Rem": {
+    "win": 53.2,
+    "vs_expected": 0.4,
+    "matches": 60683
+   },
+   "Viscous": {
+    "win": 52.8,
+    "vs_expected": 0.3,
+    "matches": 17395
+   },
+   "Ivy": {
+    "win": 57.3,
+    "vs_expected": 0.2,
+    "matches": 34680
+   },
+   "Wraith": {
+    "win": 52.7,
+    "vs_expected": 0.1,
+    "matches": 41385
+   },
+   "McGinnis": {
+    "win": 57.2,
+    "vs_expected": 0.1,
+    "matches": 22446
+   },
+   "Dynamo": {
+    "win": 58.7,
+    "vs_expected": 0.1,
+    "matches": 48933
+   },
+   "Graves": {
+    "win": 63.0,
+    "vs_expected": 0.1,
+    "matches": 82990
+   },
+   "Grey Talon": {
+    "win": 53.9,
+    "vs_expected": 0.0,
+    "matches": 27189
+   },
+   "Mina": {
+    "win": 50.5,
+    "vs_expected": -0.0,
+    "matches": 75555
+   },
+   "Violet": {
+    "win": 55.2,
+    "vs_expected": 0.0,
+    "matches": 43587
+   },
+   "Baba": {
+    "win": 59.4,
+    "vs_expected": 0.0,
+    "matches": 13802
+   },
+   "Venator": {
+    "win": 51.3,
+    "vs_expected": -0.1,
+    "matches": 75341
+   },
+   "The Doorman": {
+    "win": 51.6,
+    "vs_expected": -0.1,
+    "matches": 40076
+   },
+   "Infernus": {
+    "win": 55.1,
+    "vs_expected": -0.2,
+    "matches": 61248
+   },
+   "Nurse Harrow": {
+    "win": 56.9,
+    "vs_expected": -0.2,
+    "matches": 34921
+   },
+   "Vindicta": {
+    "win": 54.8,
+    "vs_expected": -0.3,
+    "matches": 42112
+   },
+   "Paradox": {
+    "win": 52.3,
+    "vs_expected": -0.3,
+    "matches": 47160
+   },
+   "Solomon": {
+    "win": 54.2,
+    "vs_expected": -0.3,
+    "matches": 27830
+   },
+   "Kelvin": {
+    "win": 54.8,
+    "vs_expected": -0.4,
+    "matches": 13104
+   },
+   "Celeste": {
+    "win": 54.3,
+    "vs_expected": -0.4,
+    "matches": 52860
+   },
+   "Haze": {
+    "win": 60.1,
+    "vs_expected": -0.5,
+    "matches": 94144
+   },
+   "Bebop": {
+    "win": 53.7,
+    "vs_expected": -0.5,
+    "matches": 61463
+   },
+   "Lash": {
+    "win": 57.8,
+    "vs_expected": -0.5,
+    "matches": 64038
+   },
+   "Pocket": {
+    "win": 49.9,
+    "vs_expected": -0.6,
+    "matches": 31782
+   },
+   "Vyper": {
+    "win": 53.1,
+    "vs_expected": -0.6,
+    "matches": 26956
+   },
+   "Holliday": {
+    "win": 52.0,
+    "vs_expected": -0.9,
+    "matches": 31219
+   },
+   "Seven": {
+    "win": 61.2,
+    "vs_expected": -1.3,
+    "matches": 81726
+   },
+   "Paige": {
+    "win": 61.0,
+    "vs_expected": -1.5,
+    "matches": 66985
+   }
+  },
+  "Rem": {
+   "Viscous": {
+    "win": 45.0,
+    "vs_expected": 1.7,
+    "matches": 6647
+   },
+   "Ivy": {
+    "win": 48.8,
+    "vs_expected": 0.9,
+    "matches": 10971
+   },
+   "Baba": {
+    "win": 50.9,
+    "vs_expected": 0.7,
+    "matches": 12680
+   },
+   "Pocket": {
+    "win": 41.9,
+    "vs_expected": 0.6,
+    "matches": 25752
+   },
+   "Mirage": {
+    "win": 42.0,
+    "vs_expected": 0.6,
+    "matches": 22215
+   },
+   "Lady Geist": {
+    "win": 50.0,
+    "vs_expected": 0.5,
+    "matches": 43238
+   },
+   "McGinnis": {
+    "win": 48.4,
+    "vs_expected": 0.5,
+    "matches": 15606
+   },
+   "Infernus": {
+    "win": 46.5,
+    "vs_expected": 0.4,
+    "matches": 55639
+   },
+   "Rat King": {
+    "win": 53.2,
+    "vs_expected": 0.4,
+    "matches": 60683
+   },
+   "Violet": {
+    "win": 46.4,
+    "vs_expected": 0.4,
+    "matches": 28907
+   },
+   "Seven": {
+    "win": 53.6,
+    "vs_expected": 0.3,
+    "matches": 68646
+   },
+   "Wraith": {
+    "win": 43.6,
+    "vs_expected": 0.2,
+    "matches": 37806
+   },
+   "Kelvin": {
+    "win": 46.2,
+    "vs_expected": 0.2,
+    "matches": 4604
+   },
+   "Haze": {
+    "win": 51.6,
+    "vs_expected": 0.2,
+    "matches": 80310
+   },
+   "Shiv": {
+    "win": 43.9,
+    "vs_expected": 0.2,
+    "matches": 75313
+   },
+   "Dynamo": {
+    "win": 49.5,
+    "vs_expected": 0.1,
+    "matches": 15908
+   },
+   "Victor": {
+    "win": 49.8,
+    "vs_expected": 0.1,
+    "matches": 59152
+   },
+   "Paige": {
+    "win": 53.4,
+    "vs_expected": 0.1,
+    "matches": 10485
+   },
+   "Graves": {
+    "win": 53.8,
+    "vs_expected": 0.1,
+    "matches": 65577
+   },
+   "Solomon": {
+    "win": 45.4,
+    "vs_expected": 0.1,
+    "matches": 10409
+   },
+   "Venator": {
+    "win": 42.2,
+    "vs_expected": -0.0,
+    "matches": 91597
+   },
+   "Billy": {
+    "win": 45.7,
+    "vs_expected": -0.0,
+    "matches": 83000
+   },
+   "Silver": {
+    "win": 44.3,
+    "vs_expected": -0.0,
+    "matches": 58521
+   },
+   "Nurse Harrow": {
+    "win": 47.9,
+    "vs_expected": -0.0,
+    "matches": 5907
+   },
+   "Abrams": {
+    "win": 48.3,
+    "vs_expected": -0.1,
+    "matches": 64347
+   },
+   "Warden": {
+    "win": 48.4,
+    "vs_expected": -0.1,
+    "matches": 44853
+   },
+   "Sinclair": {
+    "win": 42.7,
+    "vs_expected": -0.1,
+    "matches": 12917
+   },
+   "Paradox": {
+    "win": 43.1,
+    "vs_expected": -0.3,
+    "matches": 32036
+   },
+   "Vyper": {
+    "win": 44.2,
+    "vs_expected": -0.3,
+    "matches": 27472
+   },
+   "Apollo": {
+    "win": 46.1,
+    "vs_expected": -0.3,
+    "matches": 42139
+   },
+   "Deadman Danny": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 26570
+   },
+   "Mo & Krill": {
+    "win": 44.9,
+    "vs_expected": -0.5,
+    "matches": 25091
+   },
+   "Lash": {
+    "win": 48.6,
+    "vs_expected": -0.5,
+    "matches": 57244
+   },
+   "Celeste": {
+    "win": 45.0,
+    "vs_expected": -0.5,
+    "matches": 58090
+   },
+   "Bebop": {
+    "win": 44.4,
+    "vs_expected": -0.6,
+    "matches": 60791
+   },
+   "Grey Talon": {
+    "win": 44.1,
+    "vs_expected": -0.6,
+    "matches": 20786
+   },
+   "Drifter": {
+    "win": 48.1,
+    "vs_expected": -0.6,
+    "matches": 73041
+   },
+   "Mina": {
+    "win": 40.6,
+    "vs_expected": -0.7,
+    "matches": 61232
+   },
+   "Vindicta": {
+    "win": 45.1,
+    "vs_expected": -0.8,
+    "matches": 34198
+   },
+   "Holliday": {
+    "win": 42.9,
+    "vs_expected": -0.8,
+    "matches": 23017
+   },
+   "Yamato": {
+    "win": 43.6,
+    "vs_expected": -0.9,
+    "matches": 41387
+   },
+   "The Doorman": {
+    "win": 41.3,
+    "vs_expected": -1.2,
+    "matches": 12734
+   },
+   "Calico": {
+    "win": 45.0,
+    "vs_expected": -1.4,
+    "matches": 26323
+   }
+  },
+  "Seven": {
+   "Drifter": {
+    "win": 60.0,
+    "vs_expected": 1.6,
+    "matches": 84082
+   },
+   "Haze": {
+    "win": 62.5,
+    "vs_expected": 1.4,
+    "matches": 42640
+   },
+   "Silver": {
+    "win": 55.3,
+    "vs_expected": 1.3,
+    "matches": 56298
+   },
+   "Warden": {
+    "win": 59.4,
+    "vs_expected": 1.2,
+    "matches": 30443
+   },
+   "Venator": {
+    "win": 53.1,
+    "vs_expected": 1.2,
+    "matches": 43551
+   },
+   "Billy": {
+    "win": 56.6,
+    "vs_expected": 1.2,
+    "matches": 60973
+   },
+   "The Doorman": {
+    "win": 53.3,
+    "vs_expected": 1.1,
+    "matches": 34702
+   },
+   "Vyper": {
+    "win": 55.2,
+    "vs_expected": 1.0,
+    "matches": 20538
+   },
+   "Dynamo": {
+    "win": 60.0,
+    "vs_expected": 0.9,
+    "matches": 45187
+   },
+   "Mo & Krill": {
+    "win": 55.7,
+    "vs_expected": 0.6,
+    "matches": 33378
+   },
+   "Lash": {
+    "win": 59.4,
+    "vs_expected": 0.6,
+    "matches": 64306
+   },
+   "Mirage": {
+    "win": 51.7,
+    "vs_expected": 0.6,
+    "matches": 17123
+   },
+   "Victor": {
+    "win": 60.0,
+    "vs_expected": 0.6,
+    "matches": 39115
+   },
+   "Deadman Danny": {
+    "win": 58.4,
+    "vs_expected": 0.6,
+    "matches": 25988
+   },
+   "Yamato": {
+    "win": 54.7,
+    "vs_expected": 0.5,
+    "matches": 51256
+   },
+   "Calico": {
+    "win": 56.5,
+    "vs_expected": 0.4,
+    "matches": 42356
+   },
+   "Viscous": {
+    "win": 53.4,
+    "vs_expected": 0.4,
+    "matches": 33808
+   },
+   "Rem": {
+    "win": 53.6,
+    "vs_expected": 0.3,
+    "matches": 68646
+   },
+   "Pocket": {
+    "win": 51.2,
+    "vs_expected": 0.2,
+    "matches": 31058
+   },
+   "Holliday": {
+    "win": 53.5,
+    "vs_expected": 0.1,
+    "matches": 34786
+   },
+   "Abrams": {
+    "win": 58.1,
+    "vs_expected": 0.0,
+    "matches": 69637
+   },
+   "Shiv": {
+    "win": 53.4,
+    "vs_expected": -0.0,
+    "matches": 106021
+   },
+   "Violet": {
+    "win": 55.7,
+    "vs_expected": -0.0,
+    "matches": 26229
+   },
+   "Wraith": {
+    "win": 53.0,
+    "vs_expected": -0.1,
+    "matches": 23114
+   },
+   "Graves": {
+    "win": 63.3,
+    "vs_expected": -0.1,
+    "matches": 74062
+   },
+   "Solomon": {
+    "win": 54.9,
+    "vs_expected": -0.1,
+    "matches": 18342
+   },
+   "Bebop": {
+    "win": 54.5,
+    "vs_expected": -0.2,
+    "matches": 84623
+   },
+   "Mina": {
+    "win": 50.8,
+    "vs_expected": -0.2,
+    "matches": 42833
+   },
+   "Nurse Harrow": {
+    "win": 57.4,
+    "vs_expected": -0.2,
+    "matches": 43045
+   },
+   "Infernus": {
+    "win": 55.5,
+    "vs_expected": -0.3,
+    "matches": 55332
+   },
+   "McGinnis": {
+    "win": 57.2,
+    "vs_expected": -0.4,
+    "matches": 29245
+   },
+   "Sinclair": {
+    "win": 52.1,
+    "vs_expected": -0.4,
+    "matches": 21836
+   },
+   "Vindicta": {
+    "win": 55.1,
+    "vs_expected": -0.5,
+    "matches": 41033
+   },
+   "Paradox": {
+    "win": 52.6,
+    "vs_expected": -0.5,
+    "matches": 50482
+   },
+   "Grey Talon": {
+    "win": 53.9,
+    "vs_expected": -0.5,
+    "matches": 30609
+   },
+   "Ivy": {
+    "win": 57.1,
+    "vs_expected": -0.5,
+    "matches": 32270
+   },
+   "Apollo": {
+    "win": 55.6,
+    "vs_expected": -0.5,
+    "matches": 46438
+   },
+   "Lady Geist": {
+    "win": 58.6,
+    "vs_expected": -0.6,
+    "matches": 39380
+   },
+   "Paige": {
+    "win": 62.4,
+    "vs_expected": -0.6,
+    "matches": 51826
+   },
+   "Baba": {
+    "win": 59.3,
+    "vs_expected": -0.6,
+    "matches": 12383
+   },
+   "Kelvin": {
+    "win": 54.8,
+    "vs_expected": -0.9,
+    "matches": 20515
+   },
+   "Celeste": {
+    "win": 54.3,
+    "vs_expected": -0.9,
+    "matches": 54064
+   },
+   "Rat King": {
+    "win": 61.2,
+    "vs_expected": -1.3,
+    "matches": 81726
+   }
+  },
+  "Shiv": {
+   "Dynamo": {
+    "win": 50.7,
+    "vs_expected": 1.2,
+    "matches": 50024
+   },
+   "Nurse Harrow": {
+    "win": 49.2,
+    "vs_expected": 1.2,
+    "matches": 45925
+   },
+   "Rat King": {
+    "win": 53.8,
+    "vs_expected": 0.9,
+    "matches": 35199
+   },
+   "Calico": {
+    "win": 47.2,
+    "vs_expected": 0.7,
+    "matches": 34864
+   },
+   "Celeste": {
+    "win": 46.2,
+    "vs_expected": 0.6,
+    "matches": 58522
+   },
+   "Viscous": {
+    "win": 43.9,
+    "vs_expected": 0.5,
+    "matches": 28705
+   },
+   "Yamato": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 35031
+   },
+   "Vyper": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 38587
+   },
+   "Apollo": {
+    "win": 46.9,
+    "vs_expected": 0.4,
+    "matches": 45055
+   },
+   "Wraith": {
+    "win": 43.8,
+    "vs_expected": 0.3,
+    "matches": 55837
+   },
+   "Abrams": {
+    "win": 48.7,
+    "vs_expected": 0.2,
+    "matches": 52612
+   },
+   "Paradox": {
+    "win": 43.7,
+    "vs_expected": 0.2,
+    "matches": 62102
+   },
+   "Ivy": {
+    "win": 48.2,
+    "vs_expected": 0.2,
+    "matches": 40369
+   },
+   "Rem": {
+    "win": 43.9,
+    "vs_expected": 0.2,
+    "matches": 75313
+   },
+   "Holliday": {
+    "win": 43.9,
+    "vs_expected": 0.1,
+    "matches": 56329
+   },
+   "Bebop": {
+    "win": 45.2,
+    "vs_expected": 0.1,
+    "matches": 94922
+   },
+   "Lash": {
+    "win": 49.3,
+    "vs_expected": 0.1,
+    "matches": 99222
+   },
+   "Pocket": {
+    "win": 41.5,
+    "vs_expected": 0.1,
+    "matches": 42370
+   },
+   "Paige": {
+    "win": 53.5,
+    "vs_expected": 0.1,
+    "matches": 77203
+   },
+   "Seven": {
+    "win": 53.4,
+    "vs_expected": -0.0,
+    "matches": 106021
+   },
+   "Vindicta": {
+    "win": 46.0,
+    "vs_expected": 0.0,
+    "matches": 68993
+   },
+   "Mo & Krill": {
+    "win": 45.5,
+    "vs_expected": 0.0,
+    "matches": 27040
+   },
+   "Billy": {
+    "win": 45.8,
+    "vs_expected": -0.0,
+    "matches": 62882
+   },
+   "Deadman Danny": {
+    "win": 48.2,
+    "vs_expected": -0.0,
+    "matches": 38385
+   },
+   "Solomon": {
+    "win": 45.4,
+    "vs_expected": -0.0,
+    "matches": 30404
+   },
+   "Kelvin": {
+    "win": 46.0,
+    "vs_expected": -0.1,
+    "matches": 17653
+   },
+   "Drifter": {
+    "win": 48.7,
+    "vs_expected": -0.1,
+    "matches": 73247
+   },
+   "Victor": {
+    "win": 49.7,
+    "vs_expected": -0.1,
+    "matches": 35630
+   },
+   "The Doorman": {
+    "win": 42.5,
+    "vs_expected": -0.1,
+    "matches": 58777
+   },
+   "Lady Geist": {
+    "win": 49.4,
+    "vs_expected": -0.2,
+    "matches": 33572
+   },
+   "Grey Talon": {
+    "win": 44.6,
+    "vs_expected": -0.2,
+    "matches": 41492
+   },
+   "Graves": {
+    "win": 53.5,
+    "vs_expected": -0.3,
+    "matches": 88056
+   },
+   "Haze": {
+    "win": 51.1,
+    "vs_expected": -0.4,
+    "matches": 124834
+   },
+   "Mina": {
+    "win": 41.0,
+    "vs_expected": -0.4,
+    "matches": 75236
+   },
+   "Violet": {
+    "win": 45.7,
+    "vs_expected": -0.4,
+    "matches": 43071
+   },
+   "McGinnis": {
+    "win": 47.3,
+    "vs_expected": -0.7,
+    "matches": 26288
+   },
+   "Warden": {
+    "win": 47.9,
+    "vs_expected": -0.7,
+    "matches": 48366
+   },
+   "Sinclair": {
+    "win": 42.2,
+    "vs_expected": -0.7,
+    "matches": 32635
+   },
+   "Silver": {
+    "win": 43.7,
+    "vs_expected": -0.7,
+    "matches": 56034
+   },
+   "Baba": {
+    "win": 49.5,
+    "vs_expected": -0.8,
+    "matches": 12256
+   },
+   "Venator": {
+    "win": 41.4,
+    "vs_expected": -0.9,
+    "matches": 97087
+   },
+   "Infernus": {
+    "win": 44.9,
+    "vs_expected": -1.3,
+    "matches": 66621
+   },
+   "Mirage": {
+    "win": 40.2,
+    "vs_expected": -1.3,
+    "matches": 25287
+   }
+  },
+  "Silver": {
+   "Paige": {
+    "win": 55.7,
+    "vs_expected": 1.7,
+    "matches": 52781
+   },
+   "Seven": {
+    "win": 55.3,
+    "vs_expected": 1.3,
+    "matches": 56298
+   },
+   "Kelvin": {
+    "win": 47.8,
+    "vs_expected": 1.1,
+    "matches": 13257
+   },
+   "Lady Geist": {
+    "win": 51.2,
+    "vs_expected": 1.0,
+    "matches": 32575
+   },
+   "Victor": {
+    "win": 51.4,
+    "vs_expected": 1.0,
+    "matches": 30226
+   },
+   "Nurse Harrow": {
+    "win": 49.5,
+    "vs_expected": 0.9,
+    "matches": 37936
+   },
+   "Rat King": {
+    "win": 54.3,
+    "vs_expected": 0.8,
+    "matches": 44198
+   },
+   "Celeste": {
+    "win": 46.9,
+    "vs_expected": 0.7,
+    "matches": 52513
+   },
+   "Grey Talon": {
+    "win": 46.0,
+    "vs_expected": 0.6,
+    "matches": 26595
+   },
+   "Sinclair": {
+    "win": 44.1,
+    "vs_expected": 0.6,
+    "matches": 21679
+   },
+   "Ivy": {
+    "win": 49.0,
+    "vs_expected": 0.4,
+    "matches": 29680
+   },
+   "Apollo": {
+    "win": 47.4,
+    "vs_expected": 0.3,
+    "matches": 38647
+   },
+   "Dynamo": {
+    "win": 50.3,
+    "vs_expected": 0.2,
+    "matches": 41976
+   },
+   "Holliday": {
+    "win": 44.6,
+    "vs_expected": 0.2,
+    "matches": 30514
+   },
+   "Vindicta": {
+    "win": 46.7,
+    "vs_expected": 0.1,
+    "matches": 40142
+   },
+   "Paradox": {
+    "win": 44.2,
+    "vs_expected": 0.1,
+    "matches": 40922
+   },
+   "Mina": {
+    "win": 42.1,
+    "vs_expected": 0.1,
+    "matches": 53247
+   },
+   "The Doorman": {
+    "win": 43.2,
+    "vs_expected": 0.0,
+    "matches": 32078
+   },
+   "Rem": {
+    "win": 44.3,
+    "vs_expected": -0.0,
+    "matches": 58521
+   },
+   "Solomon": {
+    "win": 46.0,
+    "vs_expected": 0.0,
+    "matches": 20160
+   },
+   "Deadman Danny": {
+    "win": 48.7,
+    "vs_expected": -0.1,
+    "matches": 29173
+   },
+   "Haze": {
+    "win": 51.9,
+    "vs_expected": -0.2,
+    "matches": 59448
+   },
+   "Bebop": {
+    "win": 45.5,
+    "vs_expected": -0.2,
+    "matches": 60684
+   },
+   "Warden": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 31262
+   },
+   "McGinnis": {
+    "win": 48.3,
+    "vs_expected": -0.3,
+    "matches": 20159
+   },
+   "Lash": {
+    "win": 49.5,
+    "vs_expected": -0.3,
+    "matches": 54582
+   },
+   "Venator": {
+    "win": 42.5,
+    "vs_expected": -0.4,
+    "matches": 57450
+   },
+   "Infernus": {
+    "win": 46.3,
+    "vs_expected": -0.5,
+    "matches": 47301
+   },
+   "Wraith": {
+    "win": 43.6,
+    "vs_expected": -0.5,
+    "matches": 30507
+   },
+   "Graves": {
+    "win": 53.9,
+    "vs_expected": -0.5,
+    "matches": 69001
+   },
+   "Baba": {
+    "win": 50.4,
+    "vs_expected": -0.5,
+    "matches": 11286
+   },
+   "Yamato": {
+    "win": 44.6,
+    "vs_expected": -0.6,
+    "matches": 34680
+   },
+   "Pocket": {
+    "win": 41.4,
+    "vs_expected": -0.6,
+    "matches": 31457
+   },
+   "Vyper": {
+    "win": 44.6,
+    "vs_expected": -0.6,
+    "matches": 23250
+   },
+   "Calico": {
+    "win": 46.4,
+    "vs_expected": -0.7,
+    "matches": 26249
+   },
+   "Mo & Krill": {
+    "win": 45.4,
+    "vs_expected": -0.7,
+    "matches": 16477
+   },
+   "Shiv": {
+    "win": 43.7,
+    "vs_expected": -0.7,
+    "matches": 56034
+   },
+   "Viscous": {
+    "win": 43.2,
+    "vs_expected": -0.8,
+    "matches": 20174
+   },
+   "Mirage": {
+    "win": 41.3,
+    "vs_expected": -0.8,
+    "matches": 18716
+   },
+   "Violet": {
+    "win": 45.8,
+    "vs_expected": -0.9,
+    "matches": 31336
+   },
+   "Abrams": {
+    "win": 48.0,
+    "vs_expected": -1.1,
+    "matches": 38645
+   },
+   "Drifter": {
+    "win": 48.1,
+    "vs_expected": -1.3,
+    "matches": 63835
+   },
+   "Billy": {
+    "win": 45.1,
+    "vs_expected": -1.3,
+    "matches": 43933
+   }
+  },
+  "Sinclair": {
+   "McGinnis": {
+    "win": 48.7,
+    "vs_expected": 1.6,
+    "matches": 10583
+   },
+   "Viscous": {
+    "win": 43.6,
+    "vs_expected": 1.1,
+    "matches": 6894
+   },
+   "Venator": {
+    "win": 42.5,
+    "vs_expected": 1.1,
+    "matches": 31302
+   },
+   "Graves": {
+    "win": 53.8,
+    "vs_expected": 0.9,
+    "matches": 17640
+   },
+   "Solomon": {
+    "win": 45.3,
+    "vs_expected": 0.8,
+    "matches": 7878
+   },
+   "Silver": {
+    "win": 44.1,
+    "vs_expected": 0.6,
+    "matches": 21679
+   },
+   "Abrams": {
+    "win": 48.1,
+    "vs_expected": 0.5,
+    "matches": 20014
+   },
+   "Drifter": {
+    "win": 48.4,
+    "vs_expected": 0.5,
+    "matches": 31620
+   },
+   "Paige": {
+    "win": 53.0,
+    "vs_expected": 0.5,
+    "matches": 8526
+   },
+   "Billy": {
+    "win": 45.4,
+    "vs_expected": 0.5,
+    "matches": 24245
+   },
+   "Nurse Harrow": {
+    "win": 47.6,
+    "vs_expected": 0.5,
+    "matches": 7728
+   },
+   "Ivy": {
+    "win": 47.5,
+    "vs_expected": 0.4,
+    "matches": 10733
+   },
+   "Warden": {
+    "win": 48.1,
+    "vs_expected": 0.4,
+    "matches": 17794
+   },
+   "Mina": {
+    "win": 40.9,
+    "vs_expected": 0.4,
+    "matches": 22349
+   },
+   "The Doorman": {
+    "win": 42.1,
+    "vs_expected": 0.4,
+    "matches": 9837
+   },
+   "Rat King": {
+    "win": 52.4,
+    "vs_expected": 0.4,
+    "matches": 24524
+   },
+   "Dynamo": {
+    "win": 48.8,
+    "vs_expected": 0.2,
+    "matches": 12633
+   },
+   "Haze": {
+    "win": 50.8,
+    "vs_expected": 0.2,
+    "matches": 26752
+   },
+   "Baba": {
+    "win": 49.6,
+    "vs_expected": 0.2,
+    "matches": 5221
+   },
+   "Lady Geist": {
+    "win": 48.8,
+    "vs_expected": 0.1,
+    "matches": 18790
+   },
+   "Lash": {
+    "win": 48.4,
+    "vs_expected": 0.1,
+    "matches": 18486
+   },
+   "Apollo": {
+    "win": 45.7,
+    "vs_expected": 0.1,
+    "matches": 13728
+   },
+   "Mo & Krill": {
+    "win": 44.5,
+    "vs_expected": -0.1,
+    "matches": 6372
+   },
+   "Rem": {
+    "win": 42.7,
+    "vs_expected": -0.1,
+    "matches": 12917
+   },
+   "Deadman Danny": {
+    "win": 47.0,
+    "vs_expected": -0.3,
+    "matches": 10469
+   },
+   "Celeste": {
+    "win": 44.4,
+    "vs_expected": -0.3,
+    "matches": 20116
+   },
+   "Seven": {
+    "win": 52.1,
+    "vs_expected": -0.4,
+    "matches": 21836
+   },
+   "Vindicta": {
+    "win": 44.7,
+    "vs_expected": -0.4,
+    "matches": 15660
+   },
+   "Holliday": {
+    "win": 42.5,
+    "vs_expected": -0.4,
+    "matches": 6989
+   },
+   "Yamato": {
+    "win": 43.3,
+    "vs_expected": -0.4,
+    "matches": 17059
+   },
+   "Victor": {
+    "win": 48.5,
+    "vs_expected": -0.4,
+    "matches": 26293
+   },
+   "Wraith": {
+    "win": 42.1,
+    "vs_expected": -0.5,
+    "matches": 11531
+   },
+   "Kelvin": {
+    "win": 44.7,
+    "vs_expected": -0.5,
+    "matches": 4873
+   },
+   "Pocket": {
+    "win": 40.0,
+    "vs_expected": -0.5,
+    "matches": 10742
+   },
+   "Violet": {
+    "win": 44.7,
+    "vs_expected": -0.5,
+    "matches": 11280
+   },
+   "Calico": {
+    "win": 45.0,
+    "vs_expected": -0.6,
+    "matches": 10695
+   },
+   "Shiv": {
+    "win": 42.2,
+    "vs_expected": -0.7,
+    "matches": 32635
+   },
+   "Infernus": {
+    "win": 44.3,
+    "vs_expected": -1.0,
+    "matches": 20939
+   },
+   "Vyper": {
+    "win": 42.7,
+    "vs_expected": -1.0,
+    "matches": 11646
+   },
+   "Bebop": {
+    "win": 43.0,
+    "vs_expected": -1.2,
+    "matches": 18755
+   },
+   "Mirage": {
+    "win": 39.3,
+    "vs_expected": -1.3,
+    "matches": 8256
+   },
+   "Grey Talon": {
+    "win": 42.0,
+    "vs_expected": -1.9,
+    "matches": 8245
+   },
+   "Paradox": {
+    "win": 40.6,
+    "vs_expected": -2.0,
+    "matches": 11261
+   }
+  },
+  "Solomon": {
+   "McGinnis": {
+    "win": 51.6,
+    "vs_expected": 2.0,
+    "matches": 9310
+   },
+   "Violet": {
+    "win": 49.5,
+    "vs_expected": 1.8,
+    "matches": 10460
+   },
+   "Haze": {
+    "win": 54.3,
+    "vs_expected": 1.2,
+    "matches": 20397
+   },
+   "Infernus": {
+    "win": 48.8,
+    "vs_expected": 1.0,
+    "matches": 17645
+   },
+   "Pocket": {
+    "win": 44.0,
+    "vs_expected": 1.0,
+    "matches": 10373
+   },
+   "Mirage": {
+    "win": 44.1,
+    "vs_expected": 1.0,
+    "matches": 6903
+   },
+   "Sinclair": {
+    "win": 45.3,
+    "vs_expected": 0.8,
+    "matches": 7878
+   },
+   "The Doorman": {
+    "win": 45.0,
+    "vs_expected": 0.8,
+    "matches": 9005
+   },
+   "Graves": {
+    "win": 56.2,
+    "vs_expected": 0.8,
+    "matches": 21238
+   },
+   "Baba": {
+    "win": 52.6,
+    "vs_expected": 0.7,
+    "matches": 4614
+   },
+   "Mo & Krill": {
+    "win": 47.7,
+    "vs_expected": 0.6,
+    "matches": 9274
+   },
+   "Abrams": {
+    "win": 50.5,
+    "vs_expected": 0.4,
+    "matches": 21699
+   },
+   "Ivy": {
+    "win": 50.0,
+    "vs_expected": 0.4,
+    "matches": 6526
+   },
+   "Vindicta": {
+    "win": 47.9,
+    "vs_expected": 0.3,
+    "matches": 14800
+   },
+   "Drifter": {
+    "win": 50.7,
+    "vs_expected": 0.3,
+    "matches": 26694
+   },
+   "Victor": {
+    "win": 51.7,
+    "vs_expected": 0.3,
+    "matches": 18126
+   },
+   "Billy": {
+    "win": 47.7,
+    "vs_expected": 0.3,
+    "matches": 25220
+   },
+   "Apollo": {
+    "win": 48.4,
+    "vs_expected": 0.3,
+    "matches": 16090
+   },
+   "Dynamo": {
+    "win": 51.2,
+    "vs_expected": 0.1,
+    "matches": 9175
+   },
+   "Warden": {
+    "win": 50.3,
+    "vs_expected": 0.1,
+    "matches": 13286
+   },
+   "Rem": {
+    "win": 45.4,
+    "vs_expected": 0.1,
+    "matches": 10409
+   },
+   "Shiv": {
+    "win": 45.4,
+    "vs_expected": -0.0,
+    "matches": 30404
+   },
+   "Yamato": {
+    "win": 46.2,
+    "vs_expected": 0.0,
+    "matches": 16864
+   },
+   "Lash": {
+    "win": 50.8,
+    "vs_expected": -0.0,
+    "matches": 19804
+   },
+   "Deadman Danny": {
+    "win": 49.8,
+    "vs_expected": 0.0,
+    "matches": 10197
+   },
+   "Silver": {
+    "win": 46.0,
+    "vs_expected": 0.0,
+    "matches": 20160
+   },
+   "Seven": {
+    "win": 54.9,
+    "vs_expected": -0.1,
+    "matches": 18342
+   },
+   "Wraith": {
+    "win": 45.0,
+    "vs_expected": -0.1,
+    "matches": 10255
+   },
+   "Paradox": {
+    "win": 44.8,
+    "vs_expected": -0.3,
+    "matches": 13509
+   },
+   "Venator": {
+    "win": 43.6,
+    "vs_expected": -0.3,
+    "matches": 27300
+   },
+   "Celeste": {
+    "win": 46.9,
+    "vs_expected": -0.3,
+    "matches": 19562
+   },
+   "Rat King": {
+    "win": 54.2,
+    "vs_expected": -0.3,
+    "matches": 27830
+   },
+   "Viscous": {
+    "win": 44.6,
+    "vs_expected": -0.4,
+    "matches": 5029
+   },
+   "Mina": {
+    "win": 42.6,
+    "vs_expected": -0.4,
+    "matches": 18813
+   },
+   "Kelvin": {
+    "win": 47.1,
+    "vs_expected": -0.6,
+    "matches": 3084
+   },
+   "Calico": {
+    "win": 47.5,
+    "vs_expected": -0.6,
+    "matches": 12945
+   },
+   "Vyper": {
+    "win": 45.6,
+    "vs_expected": -0.6,
+    "matches": 8614
+   },
+   "Bebop": {
+    "win": 46.0,
+    "vs_expected": -0.7,
+    "matches": 26565
+   },
+   "Holliday": {
+    "win": 44.6,
+    "vs_expected": -0.8,
+    "matches": 10343
+   },
+   "Grey Talon": {
+    "win": 45.3,
+    "vs_expected": -1.1,
+    "matches": 9039
+   },
+   "Lady Geist": {
+    "win": 49.6,
+    "vs_expected": -1.6,
+    "matches": 15291
+   },
+   "Nurse Harrow": {
+    "win": 48.0,
+    "vs_expected": -1.6,
+    "matches": 6097
+   },
+   "Paige": {
+    "win": 52.3,
+    "vs_expected": -2.7,
+    "matches": 7580
+   }
+  },
+  "The Doorman": {
+   "McGinnis": {
+    "win": 49.6,
+    "vs_expected": 2.8,
+    "matches": 15299
+   },
+   "Baba": {
+    "win": 51.0,
+    "vs_expected": 1.9,
+    "matches": 7903
+   },
+   "Graves": {
+    "win": 53.9,
+    "vs_expected": 1.3,
+    "matches": 31022
+   },
+   "Seven": {
+    "win": 53.3,
+    "vs_expected": 1.1,
+    "matches": 34702
+   },
+   "Victor": {
+    "win": 49.6,
+    "vs_expected": 1.0,
+    "matches": 34344
+   },
+   "Mirage": {
+    "win": 41.1,
+    "vs_expected": 0.8,
+    "matches": 14796
+   },
+   "Solomon": {
+    "win": 45.0,
+    "vs_expected": 0.8,
+    "matches": 9005
+   },
+   "Lady Geist": {
+    "win": 48.9,
+    "vs_expected": 0.5,
+    "matches": 31950
+   },
+   "Infernus": {
+    "win": 45.4,
+    "vs_expected": 0.4,
+    "matches": 35128
+   },
+   "Haze": {
+    "win": 50.7,
+    "vs_expected": 0.4,
+    "matches": 38771
+   },
+   "Sinclair": {
+    "win": 42.1,
+    "vs_expected": 0.4,
+    "matches": 9837
+   },
+   "Pocket": {
+    "win": 40.5,
+    "vs_expected": 0.3,
+    "matches": 17765
+   },
+   "Mina": {
+    "win": 40.5,
+    "vs_expected": 0.3,
+    "matches": 38639
+   },
+   "Venator": {
+    "win": 41.4,
+    "vs_expected": 0.3,
+    "matches": 44194
+   },
+   "Deadman Danny": {
+    "win": 47.3,
+    "vs_expected": 0.3,
+    "matches": 16607
+   },
+   "Abrams": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 31173
+   },
+   "Vyper": {
+    "win": 43.6,
+    "vs_expected": 0.2,
+    "matches": 16693
+   },
+   "Vindicta": {
+    "win": 44.9,
+    "vs_expected": 0.1,
+    "matches": 26632
+   },
+   "Wraith": {
+    "win": 42.3,
+    "vs_expected": 0.0,
+    "matches": 19521
+   },
+   "Mo & Krill": {
+    "win": 44.3,
+    "vs_expected": 0.0,
+    "matches": 8864
+   },
+   "Silver": {
+    "win": 43.2,
+    "vs_expected": 0.0,
+    "matches": 32078
+   },
+   "Celeste": {
+    "win": 44.4,
+    "vs_expected": 0.0,
+    "matches": 30379
+   },
+   "Violet": {
+    "win": 44.9,
+    "vs_expected": -0.0,
+    "matches": 17831
+   },
+   "Shiv": {
+    "win": 42.5,
+    "vs_expected": -0.1,
+    "matches": 58777
+   },
+   "Rat King": {
+    "win": 51.6,
+    "vs_expected": -0.1,
+    "matches": 40076
+   },
+   "Yamato": {
+    "win": 43.2,
+    "vs_expected": -0.2,
+    "matches": 29752
+   },
+   "Billy": {
+    "win": 44.3,
+    "vs_expected": -0.3,
+    "matches": 34125
+   },
+   "Grey Talon": {
+    "win": 43.2,
+    "vs_expected": -0.4,
+    "matches": 15292
+   },
+   "Apollo": {
+    "win": 44.9,
+    "vs_expected": -0.4,
+    "matches": 22967
+   },
+   "Warden": {
+    "win": 46.9,
+    "vs_expected": -0.5,
+    "matches": 24662
+   },
+   "Paradox": {
+    "win": 41.7,
+    "vs_expected": -0.6,
+    "matches": 17165
+   },
+   "Lash": {
+    "win": 47.4,
+    "vs_expected": -0.6,
+    "matches": 29685
+   },
+   "Drifter": {
+    "win": 46.9,
+    "vs_expected": -0.7,
+    "matches": 53900
+   },
+   "Bebop": {
+    "win": 43.0,
+    "vs_expected": -0.9,
+    "matches": 35272
+   },
+   "Rem": {
+    "win": 41.3,
+    "vs_expected": -1.2,
+    "matches": 12734
+   },
+   "Calico": {
+    "win": 44.0,
+    "vs_expected": -1.3,
+    "matches": 20907
+   },
+   "Holliday": {
+    "win": 41.2,
+    "vs_expected": -1.4,
+    "matches": 12324
+   },
+   "Paige": {
+    "win": 50.8,
+    "vs_expected": -1.4,
+    "matches": 9018
+   },
+   "Kelvin": {
+    "win": 43.4,
+    "vs_expected": -1.5,
+    "matches": 3921
+   },
+   "Viscous": {
+    "win": 40.7,
+    "vs_expected": -1.5,
+    "matches": 6394
+   },
+   "Dynamo": {
+    "win": 46.5,
+    "vs_expected": -1.8,
+    "matches": 11879
+   },
+   "Ivy": {
+    "win": 45.0,
+    "vs_expected": -1.8,
+    "matches": 9480
+   },
+   "Nurse Harrow": {
+    "win": 45.0,
+    "vs_expected": -1.8,
+    "matches": 7592
+   }
+  },
+  "Venator": {
+   "Seven": {
+    "win": 53.1,
+    "vs_expected": 1.2,
+    "matches": 43551
+   },
+   "Sinclair": {
+    "win": 42.5,
+    "vs_expected": 1.1,
+    "matches": 31302
+   },
+   "Vindicta": {
+    "win": 45.3,
+    "vs_expected": 0.8,
+    "matches": 47303
+   },
+   "Kelvin": {
+    "win": 45.3,
+    "vs_expected": 0.7,
+    "matches": 21167
+   },
+   "Baba": {
+    "win": 49.4,
+    "vs_expected": 0.6,
+    "matches": 15300
+   },
+   "Lady Geist": {
+    "win": 48.6,
+    "vs_expected": 0.5,
+    "matches": 36298
+   },
+   "Paige": {
+    "win": 52.3,
+    "vs_expected": 0.4,
+    "matches": 76613
+   },
+   "Violet": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 35923
+   },
+   "Infernus": {
+    "win": 45.0,
+    "vs_expected": 0.3,
+    "matches": 64176
+   },
+   "The Doorman": {
+    "win": 41.4,
+    "vs_expected": 0.3,
+    "matches": 44194
+   },
+   "Haze": {
+    "win": 50.2,
+    "vs_expected": 0.2,
+    "matches": 48670
+   },
+   "Ivy": {
+    "win": 46.7,
+    "vs_expected": 0.2,
+    "matches": 41530
+   },
+   "Lash": {
+    "win": 47.9,
+    "vs_expected": 0.2,
+    "matches": 64788
+   },
+   "Drifter": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 83464
+   },
+   "Graves": {
+    "win": 52.5,
+    "vs_expected": 0.2,
+    "matches": 76464
+   },
+   "Nurse Harrow": {
+    "win": 46.7,
+    "vs_expected": 0.2,
+    "matches": 57892
+   },
+   "McGinnis": {
+    "win": 46.6,
+    "vs_expected": 0.1,
+    "matches": 33790
+   },
+   "Victor": {
+    "win": 48.4,
+    "vs_expected": 0.1,
+    "matches": 37334
+   },
+   "Warden": {
+    "win": 47.1,
+    "vs_expected": -0.0,
+    "matches": 29487
+   },
+   "Rem": {
+    "win": 42.2,
+    "vs_expected": -0.0,
+    "matches": 91597
+   },
+   "Wraith": {
+    "win": 41.9,
+    "vs_expected": -0.1,
+    "matches": 24173
+   },
+   "Paradox": {
+    "win": 41.9,
+    "vs_expected": -0.1,
+    "matches": 49506
+   },
+   "Dynamo": {
+    "win": 47.9,
+    "vs_expected": -0.1,
+    "matches": 59918
+   },
+   "Viscous": {
+    "win": 41.8,
+    "vs_expected": -0.1,
+    "matches": 34979
+   },
+   "Apollo": {
+    "win": 44.9,
+    "vs_expected": -0.1,
+    "matches": 49223
+   },
+   "Rat King": {
+    "win": 51.3,
+    "vs_expected": -0.1,
+    "matches": 75341
+   },
+   "Mirage": {
+    "win": 39.8,
+    "vs_expected": -0.2,
+    "matches": 22402
+   },
+   "Grey Talon": {
+    "win": 43.0,
+    "vs_expected": -0.3,
+    "matches": 34526
+   },
+   "Yamato": {
+    "win": 42.8,
+    "vs_expected": -0.3,
+    "matches": 47163
+   },
+   "Solomon": {
+    "win": 43.6,
+    "vs_expected": -0.3,
+    "matches": 27300
+   },
+   "Holliday": {
+    "win": 41.9,
+    "vs_expected": -0.4,
+    "matches": 38306
+   },
+   "Bebop": {
+    "win": 43.2,
+    "vs_expected": -0.4,
+    "matches": 88174
+   },
+   "Pocket": {
+    "win": 39.5,
+    "vs_expected": -0.4,
+    "matches": 37324
+   },
+   "Vyper": {
+    "win": 42.7,
+    "vs_expected": -0.4,
+    "matches": 19982
+   },
+   "Deadman Danny": {
+    "win": 46.3,
+    "vs_expected": -0.4,
+    "matches": 33435
+   },
+   "Silver": {
+    "win": 42.5,
+    "vs_expected": -0.4,
+    "matches": 57450
+   },
+   "Mo & Krill": {
+    "win": 43.5,
+    "vs_expected": -0.5,
+    "matches": 26826
+   },
+   "Billy": {
+    "win": 43.7,
+    "vs_expected": -0.6,
+    "matches": 54697
+   },
+   "Celeste": {
+    "win": 43.5,
+    "vs_expected": -0.6,
+    "matches": 64162
+   },
+   "Calico": {
+    "win": 44.3,
+    "vs_expected": -0.7,
+    "matches": 41050
+   },
+   "Abrams": {
+    "win": 46.2,
+    "vs_expected": -0.8,
+    "matches": 67053
+   },
+   "Mina": {
+    "win": 39.1,
+    "vs_expected": -0.8,
+    "matches": 56210
+   },
+   "Shiv": {
+    "win": 41.4,
+    "vs_expected": -0.9,
+    "matches": 97087
+   }
+  },
+  "Victor": {
+   "Vindicta": {
+    "win": 53.6,
+    "vs_expected": 1.6,
+    "matches": 37524
+   },
+   "Grey Talon": {
+    "win": 52.1,
+    "vs_expected": 1.3,
+    "matches": 28594
+   },
+   "Drifter": {
+    "win": 56.0,
+    "vs_expected": 1.2,
+    "matches": 46167
+   },
+   "Rat King": {
+    "win": 60.1,
+    "vs_expected": 1.2,
+    "matches": 26941
+   },
+   "The Doorman": {
+    "win": 49.6,
+    "vs_expected": 1.0,
+    "matches": 34344
+   },
+   "Silver": {
+    "win": 51.4,
+    "vs_expected": 1.0,
+    "matches": 30226
+   },
+   "Paradox": {
+    "win": 50.2,
+    "vs_expected": 0.7,
+    "matches": 41830
+   },
+   "Dynamo": {
+    "win": 56.2,
+    "vs_expected": 0.7,
+    "matches": 22737
+   },
+   "Deadman Danny": {
+    "win": 54.9,
+    "vs_expected": 0.7,
+    "matches": 26541
+   },
+   "Seven": {
+    "win": 60.0,
+    "vs_expected": 0.6,
+    "matches": 39115
+   },
+   "Lash": {
+    "win": 55.8,
+    "vs_expected": 0.6,
+    "matches": 52901
+   },
+   "Ivy": {
+    "win": 54.5,
+    "vs_expected": 0.5,
+    "matches": 21047
+   },
+   "Vyper": {
+    "win": 51.1,
+    "vs_expected": 0.5,
+    "matches": 14498
+   },
+   "Bebop": {
+    "win": 51.5,
+    "vs_expected": 0.4,
+    "matches": 59147
+   },
+   "Viscous": {
+    "win": 49.8,
+    "vs_expected": 0.4,
+    "matches": 18630
+   },
+   "Haze": {
+    "win": 57.8,
+    "vs_expected": 0.3,
+    "matches": 47957
+   },
+   "Holliday": {
+    "win": 50.1,
+    "vs_expected": 0.3,
+    "matches": 40299
+   },
+   "Warden": {
+    "win": 54.9,
+    "vs_expected": 0.3,
+    "matches": 17773
+   },
+   "Pocket": {
+    "win": 47.7,
+    "vs_expected": 0.3,
+    "matches": 23585
+   },
+   "Mirage": {
+    "win": 47.8,
+    "vs_expected": 0.3,
+    "matches": 11814
+   },
+   "Solomon": {
+    "win": 51.7,
+    "vs_expected": 0.3,
+    "matches": 18126
+   },
+   "Violet": {
+    "win": 52.3,
+    "vs_expected": 0.2,
+    "matches": 26599
+   },
+   "Abrams": {
+    "win": 54.6,
+    "vs_expected": 0.1,
+    "matches": 28959
+   },
+   "McGinnis": {
+    "win": 54.1,
+    "vs_expected": 0.1,
+    "matches": 15878
+   },
+   "Venator": {
+    "win": 48.4,
+    "vs_expected": 0.1,
+    "matches": 37334
+   },
+   "Billy": {
+    "win": 51.9,
+    "vs_expected": 0.1,
+    "matches": 27565
+   },
+   "Rem": {
+    "win": 49.8,
+    "vs_expected": 0.1,
+    "matches": 59152
+   },
+   "Wraith": {
+    "win": 49.5,
+    "vs_expected": 0.0,
+    "matches": 21361
+   },
+   "Calico": {
+    "win": 52.5,
+    "vs_expected": 0.0,
+    "matches": 25715
+   },
+   "Paige": {
+    "win": 59.4,
+    "vs_expected": -0.0,
+    "matches": 48548
+   },
+   "Lady Geist": {
+    "win": 55.5,
+    "vs_expected": -0.1,
+    "matches": 18970
+   },
+   "Shiv": {
+    "win": 49.7,
+    "vs_expected": -0.1,
+    "matches": 35630
+   },
+   "Mo & Krill": {
+    "win": 51.3,
+    "vs_expected": -0.2,
+    "matches": 14388
+   },
+   "Yamato": {
+    "win": 50.4,
+    "vs_expected": -0.2,
+    "matches": 25512
+   },
+   "Graves": {
+    "win": 59.6,
+    "vs_expected": -0.2,
+    "matches": 61091
+   },
+   "Nurse Harrow": {
+    "win": 53.7,
+    "vs_expected": -0.3,
+    "matches": 42695
+   },
+   "Baba": {
+    "win": 56.0,
+    "vs_expected": -0.3,
+    "matches": 7711
+   },
+   "Sinclair": {
+    "win": 48.5,
+    "vs_expected": -0.4,
+    "matches": 26293
+   },
+   "Infernus": {
+    "win": 51.7,
+    "vs_expected": -0.5,
+    "matches": 37500
+   },
+   "Apollo": {
+    "win": 52.0,
+    "vs_expected": -0.5,
+    "matches": 30203
+   },
+   "Mina": {
+    "win": 46.8,
+    "vs_expected": -0.6,
+    "matches": 50681
+   },
+   "Kelvin": {
+    "win": 51.4,
+    "vs_expected": -0.7,
+    "matches": 10629
+   },
+   "Celeste": {
+    "win": 50.5,
+    "vs_expected": -1.1,
+    "matches": 40957
+   }
+  },
+  "Vindicta": {
+   "Victor": {
+    "win": 53.6,
+    "vs_expected": 1.6,
+    "matches": 37524
+   },
+   "Billy": {
+    "win": 49.3,
+    "vs_expected": 1.3,
+    "matches": 66812
+   },
+   "Lady Geist": {
+    "win": 53.0,
+    "vs_expected": 1.2,
+    "matches": 28095
+   },
+   "Mo & Krill": {
+    "win": 48.8,
+    "vs_expected": 1.1,
+    "matches": 32163
+   },
+   "Drifter": {
+    "win": 51.9,
+    "vs_expected": 0.9,
+    "matches": 51124
+   },
+   "Venator": {
+    "win": 45.3,
+    "vs_expected": 0.8,
+    "matches": 47303
+   },
+   "Calico": {
+    "win": 49.4,
+    "vs_expected": 0.7,
+    "matches": 21491
+   },
+   "Haze": {
+    "win": 54.2,
+    "vs_expected": 0.5,
+    "matches": 44525
+   },
+   "Warden": {
+    "win": 51.3,
+    "vs_expected": 0.5,
+    "matches": 25210
+   },
+   "Yamato": {
+    "win": 47.3,
+    "vs_expected": 0.5,
+    "matches": 27757
+   },
+   "Solomon": {
+    "win": 47.9,
+    "vs_expected": 0.3,
+    "matches": 14800
+   },
+   "Holliday": {
+    "win": 46.1,
+    "vs_expected": 0.1,
+    "matches": 21438
+   },
+   "Ivy": {
+    "win": 50.3,
+    "vs_expected": 0.1,
+    "matches": 27910
+   },
+   "Viscous": {
+    "win": 45.7,
+    "vs_expected": 0.1,
+    "matches": 19585
+   },
+   "The Doorman": {
+    "win": 44.9,
+    "vs_expected": 0.1,
+    "matches": 26632
+   },
+   "Graves": {
+    "win": 56.1,
+    "vs_expected": 0.1,
+    "matches": 46709
+   },
+   "Silver": {
+    "win": 46.7,
+    "vs_expected": 0.1,
+    "matches": 40142
+   },
+   "Shiv": {
+    "win": 46.0,
+    "vs_expected": 0.0,
+    "matches": 68993
+   },
+   "Apollo": {
+    "win": 48.7,
+    "vs_expected": -0.0,
+    "matches": 33298
+   },
+   "Abrams": {
+    "win": 50.6,
+    "vs_expected": -0.1,
+    "matches": 63561
+   },
+   "Wraith": {
+    "win": 45.6,
+    "vs_expected": -0.1,
+    "matches": 22873
+   },
+   "Dynamo": {
+    "win": 51.6,
+    "vs_expected": -0.1,
+    "matches": 52616
+   },
+   "Bebop": {
+    "win": 47.2,
+    "vs_expected": -0.1,
+    "matches": 63113
+   },
+   "Celeste": {
+    "win": 47.7,
+    "vs_expected": -0.1,
+    "matches": 43389
+   },
+   "Lash": {
+    "win": 51.2,
+    "vs_expected": -0.2,
+    "matches": 51550
+   },
+   "Rat King": {
+    "win": 54.8,
+    "vs_expected": -0.3,
+    "matches": 42112
+   },
+   "McGinnis": {
+    "win": 49.8,
+    "vs_expected": -0.4,
+    "matches": 22856
+   },
+   "Paradox": {
+    "win": 45.3,
+    "vs_expected": -0.4,
+    "matches": 31308
+   },
+   "Vyper": {
+    "win": 46.4,
+    "vs_expected": -0.4,
+    "matches": 16191
+   },
+   "Sinclair": {
+    "win": 44.7,
+    "vs_expected": -0.4,
+    "matches": 15660
+   },
+   "Seven": {
+    "win": 55.1,
+    "vs_expected": -0.5,
+    "matches": 41033
+   },
+   "Pocket": {
+    "win": 43.0,
+    "vs_expected": -0.6,
+    "matches": 17943
+   },
+   "Paige": {
+    "win": 55.0,
+    "vs_expected": -0.6,
+    "matches": 40621
+   },
+   "Infernus": {
+    "win": 47.7,
+    "vs_expected": -0.7,
+    "matches": 44563
+   },
+   "Rem": {
+    "win": 45.1,
+    "vs_expected": -0.8,
+    "matches": 34198
+   },
+   "Nurse Harrow": {
+    "win": 49.4,
+    "vs_expected": -0.8,
+    "matches": 18811
+   },
+   "Kelvin": {
+    "win": 47.4,
+    "vs_expected": -0.9,
+    "matches": 14827
+   },
+   "Mirage": {
+    "win": 42.8,
+    "vs_expected": -0.9,
+    "matches": 16887
+   },
+   "Mina": {
+    "win": 42.5,
+    "vs_expected": -1.1,
+    "matches": 44593
+   },
+   "Violet": {
+    "win": 47.2,
+    "vs_expected": -1.1,
+    "matches": 21947
+   },
+   "Deadman Danny": {
+    "win": 48.8,
+    "vs_expected": -1.6,
+    "matches": 18365
+   },
+   "Baba": {
+    "win": 50.8,
+    "vs_expected": -1.7,
+    "matches": 10099
+   },
+   "Grey Talon": {
+    "win": 45.2,
+    "vs_expected": -1.8,
+    "matches": 21305
+   }
+  },
+  "Violet": {
+   "Solomon": {
+    "win": 49.5,
+    "vs_expected": 1.8,
+    "matches": 10460
+   },
+   "McGinnis": {
+    "win": 51.8,
+    "vs_expected": 1.5,
+    "matches": 13442
+   },
+   "Baba": {
+    "win": 53.9,
+    "vs_expected": 1.3,
+    "matches": 5622
+   },
+   "Ivy": {
+    "win": 51.4,
+    "vs_expected": 1.1,
+    "matches": 14795
+   },
+   "Kelvin": {
+    "win": 49.3,
+    "vs_expected": 0.9,
+    "matches": 8258
+   },
+   "Dynamo": {
+    "win": 52.6,
+    "vs_expected": 0.8,
+    "matches": 23909
+   },
+   "Graves": {
+    "win": 56.9,
+    "vs_expected": 0.8,
+    "matches": 31498
+   },
+   "Viscous": {
+    "win": 46.3,
+    "vs_expected": 0.6,
+    "matches": 13522
+   },
+   "Venator": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 35923
+   },
+   "Rem": {
+    "win": 46.4,
+    "vs_expected": 0.4,
+    "matches": 28907
+   },
+   "Infernus": {
+    "win": 48.8,
+    "vs_expected": 0.3,
+    "matches": 23038
+   },
+   "Mo & Krill": {
+    "win": 48.0,
+    "vs_expected": 0.2,
+    "matches": 19481
+   },
+   "Victor": {
+    "win": 52.3,
+    "vs_expected": 0.2,
+    "matches": 26599
+   },
+   "Abrams": {
+    "win": 50.9,
+    "vs_expected": 0.1,
+    "matches": 34428
+   },
+   "Lash": {
+    "win": 51.6,
+    "vs_expected": 0.1,
+    "matches": 30790
+   },
+   "Paige": {
+    "win": 55.8,
+    "vs_expected": 0.1,
+    "matches": 24702
+   },
+   "Apollo": {
+    "win": 48.9,
+    "vs_expected": 0.1,
+    "matches": 24160
+   },
+   "Nurse Harrow": {
+    "win": 50.4,
+    "vs_expected": 0.1,
+    "matches": 18340
+   },
+   "Seven": {
+    "win": 55.7,
+    "vs_expected": -0.0,
+    "matches": 26229
+   },
+   "Holliday": {
+    "win": 46.1,
+    "vs_expected": 0.0,
+    "matches": 17869
+   },
+   "Bebop": {
+    "win": 47.4,
+    "vs_expected": 0.0,
+    "matches": 41366
+   },
+   "Warden": {
+    "win": 50.9,
+    "vs_expected": -0.0,
+    "matches": 19704
+   },
+   "Vyper": {
+    "win": 46.9,
+    "vs_expected": 0.0,
+    "matches": 12010
+   },
+   "The Doorman": {
+    "win": 44.9,
+    "vs_expected": -0.0,
+    "matches": 17831
+   },
+   "Rat King": {
+    "win": 55.2,
+    "vs_expected": 0.0,
+    "matches": 43587
+   },
+   "Lady Geist": {
+    "win": 51.8,
+    "vs_expected": -0.1,
+    "matches": 22103
+   },
+   "Haze": {
+    "win": 53.7,
+    "vs_expected": -0.1,
+    "matches": 31644
+   },
+   "Mirage": {
+    "win": 43.7,
+    "vs_expected": -0.1,
+    "matches": 7884
+   },
+   "Yamato": {
+    "win": 46.7,
+    "vs_expected": -0.2,
+    "matches": 21920
+   },
+   "Billy": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 39033
+   },
+   "Calico": {
+    "win": 48.4,
+    "vs_expected": -0.4,
+    "matches": 18030
+   },
+   "Shiv": {
+    "win": 45.7,
+    "vs_expected": -0.4,
+    "matches": 43071
+   },
+   "Mina": {
+    "win": 43.3,
+    "vs_expected": -0.4,
+    "matches": 21054
+   },
+   "Celeste": {
+    "win": 47.5,
+    "vs_expected": -0.4,
+    "matches": 28494
+   },
+   "Sinclair": {
+    "win": 44.7,
+    "vs_expected": -0.5,
+    "matches": 11280
+   },
+   "Wraith": {
+    "win": 45.2,
+    "vs_expected": -0.6,
+    "matches": 14721
+   },
+   "Drifter": {
+    "win": 50.3,
+    "vs_expected": -0.8,
+    "matches": 38436
+   },
+   "Silver": {
+    "win": 45.8,
+    "vs_expected": -0.9,
+    "matches": 31336
+   },
+   "Vindicta": {
+    "win": 47.2,
+    "vs_expected": -1.1,
+    "matches": 21947
+   },
+   "Paradox": {
+    "win": 44.7,
+    "vs_expected": -1.1,
+    "matches": 21519
+   },
+   "Grey Talon": {
+    "win": 45.8,
+    "vs_expected": -1.3,
+    "matches": 13807
+   },
+   "Deadman Danny": {
+    "win": 49.1,
+    "vs_expected": -1.4,
+    "matches": 13647
+   },
+   "Pocket": {
+    "win": 42.2,
+    "vs_expected": -1.5,
+    "matches": 13661
+   }
+  },
+  "Viscous": {
+   "Rem": {
+    "win": 45.0,
+    "vs_expected": 1.7,
+    "matches": 6647
+   },
+   "McGinnis": {
+    "win": 49.2,
+    "vs_expected": 1.6,
+    "matches": 6848
+   },
+   "Sinclair": {
+    "win": 43.6,
+    "vs_expected": 1.1,
+    "matches": 6894
+   },
+   "Graves": {
+    "win": 54.4,
+    "vs_expected": 1.0,
+    "matches": 28708
+   },
+   "Grey Talon": {
+    "win": 45.3,
+    "vs_expected": 0.9,
+    "matches": 12271
+   },
+   "Paige": {
+    "win": 53.9,
+    "vs_expected": 0.9,
+    "matches": 6065
+   },
+   "Pocket": {
+    "win": 41.8,
+    "vs_expected": 0.8,
+    "matches": 12609
+   },
+   "Apollo": {
+    "win": 46.8,
+    "vs_expected": 0.7,
+    "matches": 16409
+   },
+   "Nurse Harrow": {
+    "win": 48.3,
+    "vs_expected": 0.7,
+    "matches": 4117
+   },
+   "Celeste": {
+    "win": 45.8,
+    "vs_expected": 0.6,
+    "matches": 24379
+   },
+   "Violet": {
+    "win": 46.3,
+    "vs_expected": 0.6,
+    "matches": 13522
+   },
+   "Lady Geist": {
+    "win": 49.7,
+    "vs_expected": 0.5,
+    "matches": 17084
+   },
+   "Mo & Krill": {
+    "win": 45.6,
+    "vs_expected": 0.5,
+    "matches": 8499
+   },
+   "Shiv": {
+    "win": 43.9,
+    "vs_expected": 0.5,
+    "matches": 28705
+   },
+   "Lash": {
+    "win": 49.3,
+    "vs_expected": 0.5,
+    "matches": 28495
+   },
+   "Mirage": {
+    "win": 41.6,
+    "vs_expected": 0.5,
+    "matches": 9597
+   },
+   "Seven": {
+    "win": 53.4,
+    "vs_expected": 0.4,
+    "matches": 33808
+   },
+   "Dynamo": {
+    "win": 49.5,
+    "vs_expected": 0.4,
+    "matches": 6700
+   },
+   "Kelvin": {
+    "win": 46.1,
+    "vs_expected": 0.4,
+    "matches": 2261
+   },
+   "Victor": {
+    "win": 49.8,
+    "vs_expected": 0.4,
+    "matches": 18630
+   },
+   "Rat King": {
+    "win": 52.8,
+    "vs_expected": 0.3,
+    "matches": 17395
+   },
+   "Vindicta": {
+    "win": 45.7,
+    "vs_expected": 0.1,
+    "matches": 19585
+   },
+   "Mina": {
+    "win": 41.0,
+    "vs_expected": -0.0,
+    "matches": 33430
+   },
+   "Vyper": {
+    "win": 44.1,
+    "vs_expected": -0.1,
+    "matches": 12852
+   },
+   "Drifter": {
+    "win": 48.3,
+    "vs_expected": -0.1,
+    "matches": 32842
+   },
+   "Venator": {
+    "win": 41.8,
+    "vs_expected": -0.1,
+    "matches": 34979
+   },
+   "Infernus": {
+    "win": 45.6,
+    "vs_expected": -0.2,
+    "matches": 23924
+   },
+   "Paradox": {
+    "win": 42.9,
+    "vs_expected": -0.2,
+    "matches": 18902
+   },
+   "Billy": {
+    "win": 45.2,
+    "vs_expected": -0.2,
+    "matches": 25926
+   },
+   "Abrams": {
+    "win": 47.8,
+    "vs_expected": -0.3,
+    "matches": 22625
+   },
+   "Haze": {
+    "win": 50.8,
+    "vs_expected": -0.3,
+    "matches": 37512
+   },
+   "Wraith": {
+    "win": 42.7,
+    "vs_expected": -0.4,
+    "matches": 18339
+   },
+   "Calico": {
+    "win": 45.7,
+    "vs_expected": -0.4,
+    "matches": 13967
+   },
+   "Warden": {
+    "win": 47.8,
+    "vs_expected": -0.4,
+    "matches": 16532
+   },
+   "Solomon": {
+    "win": 44.6,
+    "vs_expected": -0.4,
+    "matches": 5029
+   },
+   "Baba": {
+    "win": 49.4,
+    "vs_expected": -0.5,
+    "matches": 4628
+   },
+   "Deadman Danny": {
+    "win": 47.2,
+    "vs_expected": -0.6,
+    "matches": 13347
+   },
+   "Ivy": {
+    "win": 46.9,
+    "vs_expected": -0.7,
+    "matches": 5929
+   },
+   "Yamato": {
+    "win": 43.4,
+    "vs_expected": -0.8,
+    "matches": 17633
+   },
+   "Silver": {
+    "win": 43.2,
+    "vs_expected": -0.8,
+    "matches": 20174
+   },
+   "Bebop": {
+    "win": 43.8,
+    "vs_expected": -0.9,
+    "matches": 30024
+   },
+   "The Doorman": {
+    "win": 40.7,
+    "vs_expected": -1.5,
+    "matches": 6394
+   },
+   "Holliday": {
+    "win": 41.6,
+    "vs_expected": -1.8,
+    "matches": 13435
+   }
+  },
+  "Vyper": {
+   "Nurse Harrow": {
+    "win": 50.1,
+    "vs_expected": 1.3,
+    "matches": 16884
+   },
+   "Pocket": {
+    "win": 43.3,
+    "vs_expected": 1.1,
+    "matches": 13121
+   },
+   "Seven": {
+    "win": 55.2,
+    "vs_expected": 1.0,
+    "matches": 20538
+   },
+   "Bebop": {
+    "win": 46.9,
+    "vs_expected": 1.0,
+    "matches": 36804
+   },
+   "Kelvin": {
+    "win": 47.7,
+    "vs_expected": 0.8,
+    "matches": 8257
+   },
+   "Lady Geist": {
+    "win": 51.1,
+    "vs_expected": 0.7,
+    "matches": 14906
+   },
+   "Ivy": {
+    "win": 49.5,
+    "vs_expected": 0.7,
+    "matches": 14488
+   },
+   "Mirage": {
+    "win": 43.0,
+    "vs_expected": 0.7,
+    "matches": 7545
+   },
+   "Paige": {
+    "win": 54.9,
+    "vs_expected": 0.7,
+    "matches": 24062
+   },
+   "Grey Talon": {
+    "win": 46.1,
+    "vs_expected": 0.5,
+    "matches": 12103
+   },
+   "Victor": {
+    "win": 51.1,
+    "vs_expected": 0.5,
+    "matches": 14498
+   },
+   "Shiv": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 38587
+   },
+   "Lash": {
+    "win": 50.4,
+    "vs_expected": 0.4,
+    "matches": 28288
+   },
+   "Abrams": {
+    "win": 49.5,
+    "vs_expected": 0.2,
+    "matches": 30565
+   },
+   "Paradox": {
+    "win": 44.5,
+    "vs_expected": 0.2,
+    "matches": 22579
+   },
+   "Dynamo": {
+    "win": 50.5,
+    "vs_expected": 0.2,
+    "matches": 18669
+   },
+   "The Doorman": {
+    "win": 43.6,
+    "vs_expected": 0.2,
+    "matches": 16693
+   },
+   "Billy": {
+    "win": 46.8,
+    "vs_expected": 0.2,
+    "matches": 27839
+   },
+   "Infernus": {
+    "win": 47.0,
+    "vs_expected": -0.0,
+    "matches": 22656
+   },
+   "Violet": {
+    "win": 46.9,
+    "vs_expected": 0.0,
+    "matches": 12010
+   },
+   "Viscous": {
+    "win": 44.1,
+    "vs_expected": -0.1,
+    "matches": 12852
+   },
+   "Mina": {
+    "win": 42.1,
+    "vs_expected": -0.1,
+    "matches": 18894
+   },
+   "Celeste": {
+    "win": 46.3,
+    "vs_expected": -0.1,
+    "matches": 22359
+   },
+   "Baba": {
+    "win": 51.0,
+    "vs_expected": -0.1,
+    "matches": 5260
+   },
+   "McGinnis": {
+    "win": 48.5,
+    "vs_expected": -0.3,
+    "matches": 10191
+   },
+   "Calico": {
+    "win": 47.0,
+    "vs_expected": -0.3,
+    "matches": 15786
+   },
+   "Mo & Krill": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 16181
+   },
+   "Warden": {
+    "win": 49.1,
+    "vs_expected": -0.3,
+    "matches": 13514
+   },
+   "Rem": {
+    "win": 44.2,
+    "vs_expected": -0.3,
+    "matches": 27472
+   },
+   "Vindicta": {
+    "win": 46.4,
+    "vs_expected": -0.4,
+    "matches": 16191
+   },
+   "Haze": {
+    "win": 51.9,
+    "vs_expected": -0.4,
+    "matches": 18804
+   },
+   "Drifter": {
+    "win": 49.2,
+    "vs_expected": -0.4,
+    "matches": 26177
+   },
+   "Venator": {
+    "win": 42.7,
+    "vs_expected": -0.4,
+    "matches": 19982
+   },
+   "Deadman Danny": {
+    "win": 48.6,
+    "vs_expected": -0.4,
+    "matches": 11368
+   },
+   "Holliday": {
+    "win": 44.1,
+    "vs_expected": -0.5,
+    "matches": 18214
+   },
+   "Apollo": {
+    "win": 46.7,
+    "vs_expected": -0.6,
+    "matches": 18023
+   },
+   "Silver": {
+    "win": 44.6,
+    "vs_expected": -0.6,
+    "matches": 23250
+   },
+   "Rat King": {
+    "win": 53.1,
+    "vs_expected": -0.6,
+    "matches": 26956
+   },
+   "Solomon": {
+    "win": 45.6,
+    "vs_expected": -0.6,
+    "matches": 8614
+   },
+   "Graves": {
+    "win": 53.9,
+    "vs_expected": -0.7,
+    "matches": 30762
+   },
+   "Wraith": {
+    "win": 43.5,
+    "vs_expected": -0.8,
+    "matches": 9964
+   },
+   "Yamato": {
+    "win": 44.5,
+    "vs_expected": -0.9,
+    "matches": 17749
+   },
+   "Sinclair": {
+    "win": 42.7,
+    "vs_expected": -1.0,
+    "matches": 11646
+   }
+  },
+  "Warden": {
+   "Seven": {
+    "win": 59.4,
+    "vs_expected": 1.2,
+    "matches": 30443
+   },
+   "Drifter": {
+    "win": 54.4,
+    "vs_expected": 0.8,
+    "matches": 48437
+   },
+   "Rat King": {
+    "win": 58.4,
+    "vs_expected": 0.7,
+    "matches": 33983
+   },
+   "Vindicta": {
+    "win": 51.3,
+    "vs_expected": 0.5,
+    "matches": 25210
+   },
+   "Abrams": {
+    "win": 53.7,
+    "vs_expected": 0.4,
+    "matches": 28909
+   },
+   "Sinclair": {
+    "win": 48.1,
+    "vs_expected": 0.4,
+    "matches": 17794
+   },
+   "Infernus": {
+    "win": 51.3,
+    "vs_expected": 0.3,
+    "matches": 33228
+   },
+   "Haze": {
+    "win": 56.6,
+    "vs_expected": 0.3,
+    "matches": 32182
+   },
+   "Bebop": {
+    "win": 50.2,
+    "vs_expected": 0.3,
+    "matches": 47241
+   },
+   "Calico": {
+    "win": 51.6,
+    "vs_expected": 0.3,
+    "matches": 25333
+   },
+   "Grey Talon": {
+    "win": 49.9,
+    "vs_expected": 0.3,
+    "matches": 23270
+   },
+   "Yamato": {
+    "win": 49.7,
+    "vs_expected": 0.3,
+    "matches": 24805
+   },
+   "Mina": {
+    "win": 46.5,
+    "vs_expected": 0.3,
+    "matches": 32348
+   },
+   "Victor": {
+    "win": 54.9,
+    "vs_expected": 0.3,
+    "matches": 17773
+   },
+   "Nurse Harrow": {
+    "win": 53.1,
+    "vs_expected": 0.3,
+    "matches": 31652
+   },
+   "Ivy": {
+    "win": 53.0,
+    "vs_expected": 0.2,
+    "matches": 21651
+   },
+   "Lash": {
+    "win": 54.2,
+    "vs_expected": 0.2,
+    "matches": 40206
+   },
+   "Paige": {
+    "win": 58.4,
+    "vs_expected": 0.2,
+    "matches": 41913
+   },
+   "Pocket": {
+    "win": 46.3,
+    "vs_expected": 0.1,
+    "matches": 18293
+   },
+   "Solomon": {
+    "win": 50.3,
+    "vs_expected": 0.1,
+    "matches": 13286
+   },
+   "Dynamo": {
+    "win": 54.3,
+    "vs_expected": -0.0,
+    "matches": 27098
+   },
+   "Venator": {
+    "win": 47.1,
+    "vs_expected": -0.0,
+    "matches": 29487
+   },
+   "Apollo": {
+    "win": 51.3,
+    "vs_expected": 0.0,
+    "matches": 28115
+   },
+   "Deadman Danny": {
+    "win": 53.0,
+    "vs_expected": 0.0,
+    "matches": 20268
+   },
+   "Violet": {
+    "win": 50.9,
+    "vs_expected": -0.0,
+    "matches": 19704
+   },
+   "Kelvin": {
+    "win": 50.8,
+    "vs_expected": -0.1,
+    "matches": 10474
+   },
+   "Rem": {
+    "win": 48.4,
+    "vs_expected": -0.1,
+    "matches": 44853
+   },
+   "Billy": {
+    "win": 50.4,
+    "vs_expected": -0.2,
+    "matches": 23354
+   },
+   "Silver": {
+    "win": 49.0,
+    "vs_expected": -0.2,
+    "matches": 31262
+   },
+   "Lady Geist": {
+    "win": 54.1,
+    "vs_expected": -0.3,
+    "matches": 23555
+   },
+   "Mirage": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 11539
+   },
+   "Vyper": {
+    "win": 49.1,
+    "vs_expected": -0.3,
+    "matches": 13514
+   },
+   "McGinnis": {
+    "win": 52.4,
+    "vs_expected": -0.4,
+    "matches": 16320
+   },
+   "Holliday": {
+    "win": 48.2,
+    "vs_expected": -0.4,
+    "matches": 25201
+   },
+   "Viscous": {
+    "win": 47.8,
+    "vs_expected": -0.4,
+    "matches": 16532
+   },
+   "Paradox": {
+    "win": 47.8,
+    "vs_expected": -0.5,
+    "matches": 27577
+   },
+   "The Doorman": {
+    "win": 46.9,
+    "vs_expected": -0.5,
+    "matches": 24662
+   },
+   "Celeste": {
+    "win": 49.9,
+    "vs_expected": -0.5,
+    "matches": 32557
+   },
+   "Shiv": {
+    "win": 47.9,
+    "vs_expected": -0.7,
+    "matches": 48366
+   },
+   "Wraith": {
+    "win": 47.5,
+    "vs_expected": -0.8,
+    "matches": 16948
+   },
+   "Mo & Krill": {
+    "win": 49.5,
+    "vs_expected": -0.8,
+    "matches": 13857
+   },
+   "Graves": {
+    "win": 57.5,
+    "vs_expected": -1.1,
+    "matches": 47828
+   },
+   "Baba": {
+    "win": 53.9,
+    "vs_expected": -1.2,
+    "matches": 7228
+   }
+  },
+  "Wraith": {
+   "Nurse Harrow": {
+    "win": 48.8,
+    "vs_expected": 1.1,
+    "matches": 23096
+   },
+   "Dynamo": {
+    "win": 50.1,
+    "vs_expected": 0.9,
+    "matches": 26200
+   },
+   "Pocket": {
+    "win": 42.0,
+    "vs_expected": 0.9,
+    "matches": 17292
+   },
+   "Lady Geist": {
+    "win": 49.8,
+    "vs_expected": 0.5,
+    "matches": 21132
+   },
+   "Billy": {
+    "win": 46.0,
+    "vs_expected": 0.5,
+    "matches": 35621
+   },
+   "Holliday": {
+    "win": 43.9,
+    "vs_expected": 0.4,
+    "matches": 21554
+   },
+   "Paige": {
+    "win": 53.5,
+    "vs_expected": 0.4,
+    "matches": 30774
+   },
+   "Calico": {
+    "win": 46.5,
+    "vs_expected": 0.3,
+    "matches": 22501
+   },
+   "Shiv": {
+    "win": 43.8,
+    "vs_expected": 0.3,
+    "matches": 55837
+   },
+   "Rem": {
+    "win": 43.6,
+    "vs_expected": 0.2,
+    "matches": 37806
+   },
+   "Bebop": {
+    "win": 44.9,
+    "vs_expected": 0.1,
+    "matches": 47898
+   },
+   "Mo & Krill": {
+    "win": 45.3,
+    "vs_expected": 0.1,
+    "matches": 20893
+   },
+   "Mirage": {
+    "win": 41.3,
+    "vs_expected": 0.1,
+    "matches": 9082
+   },
+   "Rat King": {
+    "win": 52.7,
+    "vs_expected": 0.1,
+    "matches": 41385
+   },
+   "McGinnis": {
+    "win": 47.7,
+    "vs_expected": -0.0,
+    "matches": 14119
+   },
+   "Paradox": {
+    "win": 43.2,
+    "vs_expected": -0.0,
+    "matches": 31463
+   },
+   "Lash": {
+    "win": 48.9,
+    "vs_expected": -0.0,
+    "matches": 36672
+   },
+   "Drifter": {
+    "win": 48.5,
+    "vs_expected": -0.0,
+    "matches": 39675
+   },
+   "Victor": {
+    "win": 49.5,
+    "vs_expected": 0.0,
+    "matches": 21361
+   },
+   "The Doorman": {
+    "win": 42.3,
+    "vs_expected": 0.0,
+    "matches": 19521
+   },
+   "Seven": {
+    "win": 53.0,
+    "vs_expected": -0.1,
+    "matches": 23114
+   },
+   "Vindicta": {
+    "win": 45.6,
+    "vs_expected": -0.1,
+    "matches": 22873
+   },
+   "Grey Talon": {
+    "win": 44.4,
+    "vs_expected": -0.1,
+    "matches": 17016
+   },
+   "Venator": {
+    "win": 41.9,
+    "vs_expected": -0.1,
+    "matches": 24173
+   },
+   "Deadman Danny": {
+    "win": 47.8,
+    "vs_expected": -0.1,
+    "matches": 13386
+   },
+   "Solomon": {
+    "win": 45.0,
+    "vs_expected": -0.1,
+    "matches": 10255
+   },
+   "Abrams": {
+    "win": 48.0,
+    "vs_expected": -0.2,
+    "matches": 40334
+   },
+   "Yamato": {
+    "win": 44.1,
+    "vs_expected": -0.2,
+    "matches": 27454
+   },
+   "Celeste": {
+    "win": 45.1,
+    "vs_expected": -0.2,
+    "matches": 29972
+   },
+   "Haze": {
+    "win": 50.9,
+    "vs_expected": -0.3,
+    "matches": 23588
+   },
+   "Apollo": {
+    "win": 45.9,
+    "vs_expected": -0.3,
+    "matches": 25255
+   },
+   "Kelvin": {
+    "win": 45.4,
+    "vs_expected": -0.4,
+    "matches": 11439
+   },
+   "Viscous": {
+    "win": 42.7,
+    "vs_expected": -0.4,
+    "matches": 18339
+   },
+   "Infernus": {
+    "win": 45.4,
+    "vs_expected": -0.5,
+    "matches": 31159
+   },
+   "Sinclair": {
+    "win": 42.1,
+    "vs_expected": -0.5,
+    "matches": 11531
+   },
+   "Silver": {
+    "win": 43.6,
+    "vs_expected": -0.5,
+    "matches": 30507
+   },
+   "Violet": {
+    "win": 45.2,
+    "vs_expected": -0.6,
+    "matches": 14721
+   },
+   "Ivy": {
+    "win": 47.0,
+    "vs_expected": -0.7,
+    "matches": 18466
+   },
+   "Graves": {
+    "win": 52.8,
+    "vs_expected": -0.7,
+    "matches": 40795
+   },
+   "Warden": {
+    "win": 47.5,
+    "vs_expected": -0.8,
+    "matches": 16948
+   },
+   "Vyper": {
+    "win": 43.5,
+    "vs_expected": -0.8,
+    "matches": 9964
+   },
+   "Mina": {
+    "win": 40.1,
+    "vs_expected": -1.0,
+    "matches": 24208
+   },
+   "Baba": {
+    "win": 48.8,
+    "vs_expected": -1.2,
+    "matches": 6766
+   }
+  },
+  "Yamato": {
+   "Baba": {
+    "win": 52.1,
+    "vs_expected": 1.0,
+    "matches": 8711
+   },
+   "Rat King": {
+    "win": 54.5,
+    "vs_expected": 0.8,
+    "matches": 24623
+   },
+   "Seven": {
+    "win": 54.7,
+    "vs_expected": 0.5,
+    "matches": 51256
+   },
+   "Vindicta": {
+    "win": 47.3,
+    "vs_expected": 0.5,
+    "matches": 27757
+   },
+   "Mirage": {
+    "win": 42.8,
+    "vs_expected": 0.5,
+    "matches": 14672
+   },
+   "McGinnis": {
+    "win": 49.2,
+    "vs_expected": 0.4,
+    "matches": 18833
+   },
+   "Shiv": {
+    "win": 45.0,
+    "vs_expected": 0.4,
+    "matches": 35031
+   },
+   "Pocket": {
+    "win": 42.6,
+    "vs_expected": 0.4,
+    "matches": 16539
+   },
+   "Abrams": {
+    "win": 49.6,
+    "vs_expected": 0.3,
+    "matches": 31283
+   },
+   "Grey Talon": {
+    "win": 45.9,
+    "vs_expected": 0.3,
+    "matches": 16635
+   },
+   "Warden": {
+    "win": 49.7,
+    "vs_expected": 0.3,
+    "matches": 24805
+   },
+   "Infernus": {
+    "win": 47.2,
+    "vs_expected": 0.2,
+    "matches": 40528
+   },
+   "Paradox": {
+    "win": 44.5,
+    "vs_expected": 0.2,
+    "matches": 28753
+   },
+   "Haze": {
+    "win": 52.5,
+    "vs_expected": 0.2,
+    "matches": 56197
+   },
+   "Bebop": {
+    "win": 46.1,
+    "vs_expected": 0.2,
+    "matches": 42564
+   },
+   "Calico": {
+    "win": 47.5,
+    "vs_expected": 0.2,
+    "matches": 15721
+   },
+   "Holliday": {
+    "win": 44.7,
+    "vs_expected": 0.1,
+    "matches": 19422
+   },
+   "Kelvin": {
+    "win": 46.9,
+    "vs_expected": 0.0,
+    "matches": 11423
+   },
+   "Celeste": {
+    "win": 46.4,
+    "vs_expected": -0.0,
+    "matches": 30420
+   },
+   "Solomon": {
+    "win": 46.2,
+    "vs_expected": 0.0,
+    "matches": 16864
+   },
+   "Paige": {
+    "win": 54.1,
+    "vs_expected": -0.1,
+    "matches": 50026
+   },
+   "Wraith": {
+    "win": 44.1,
+    "vs_expected": -0.2,
+    "matches": 27454
+   },
+   "Drifter": {
+    "win": 49.4,
+    "vs_expected": -0.2,
+    "matches": 38722
+   },
+   "Victor": {
+    "win": 50.4,
+    "vs_expected": -0.2,
+    "matches": 25512
+   },
+   "The Doorman": {
+    "win": 43.2,
+    "vs_expected": -0.2,
+    "matches": 29752
+   },
+   "Graves": {
+    "win": 54.4,
+    "vs_expected": -0.2,
+    "matches": 47167
+   },
+   "Violet": {
+    "win": 46.7,
+    "vs_expected": -0.2,
+    "matches": 21920
+   },
+   "Mo & Krill": {
+    "win": 46.0,
+    "vs_expected": -0.3,
+    "matches": 16882
+   },
+   "Lash": {
+    "win": 49.7,
+    "vs_expected": -0.3,
+    "matches": 39866
+   },
+   "Venator": {
+    "win": 42.8,
+    "vs_expected": -0.3,
+    "matches": 47163
+   },
+   "Lady Geist": {
+    "win": 50.0,
+    "vs_expected": -0.4,
+    "matches": 24663
+   },
+   "Sinclair": {
+    "win": 43.3,
+    "vs_expected": -0.4,
+    "matches": 17059
+   },
+   "Deadman Danny": {
+    "win": 48.6,
+    "vs_expected": -0.4,
+    "matches": 16602
+   },
+   "Nurse Harrow": {
+    "win": 48.3,
+    "vs_expected": -0.5,
+    "matches": 22960
+   },
+   "Dynamo": {
+    "win": 49.7,
+    "vs_expected": -0.6,
+    "matches": 42512
+   },
+   "Silver": {
+    "win": 44.6,
+    "vs_expected": -0.6,
+    "matches": 34680
+   },
+   "Apollo": {
+    "win": 46.6,
+    "vs_expected": -0.7,
+    "matches": 24981
+   },
+   "Viscous": {
+    "win": 43.4,
+    "vs_expected": -0.8,
+    "matches": 17633
+   },
+   "Vyper": {
+    "win": 44.5,
+    "vs_expected": -0.9,
+    "matches": 17749
+   },
+   "Billy": {
+    "win": 45.7,
+    "vs_expected": -0.9,
+    "matches": 39480
+   },
+   "Rem": {
+    "win": 43.6,
+    "vs_expected": -0.9,
+    "matches": 41387
+   },
+   "Mina": {
+    "win": 41.2,
+    "vs_expected": -1.0,
+    "matches": 34008
+   },
+   "Ivy": {
+    "win": 47.4,
+    "vs_expected": -1.4,
+    "matches": 24987
+   }
+  }
+ }
+}

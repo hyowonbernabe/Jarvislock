@@ -1,0 +1,546 @@
+[
+ {
+  "name": "ReyNetic Bomb Build 130k DMG Build (NA TOP 10)",
+  "id": 398608,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 113848,
+  "win": 53.2,
+  "groups": [
+   {
+    "title": "Early L->R ( Focus on Gun DMG early then shift to bomb)",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Mystic Burst",
+     "Extra Spirit",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Suppressor",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb"
+    }
+   },
+   {
+    "title": "Lane Phase",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Rebuttal",
+     "Healing Rite",
+     "Extra Stamina"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game  (Rush Tankbuster and Cooldown then Mystic Reverb)",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Mystic Reverb",
+     "Spirit Resilience"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Essence Bomb",
+     "Mystic Reverb": "Essence Bomb"
+    }
+   },
+   {
+    "title": "Spirit Counters",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Debuff Reducer",
+     "Spellbreaker",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game (If Your losing the game and need Anti heal get Spirit Burn / If You're Winning (hopefully) focus on Pure Damage with Esclating Exposure)",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Improved Spirit",
+     "Mystic Vulnerability",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Infuser",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situationals / Defensive",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Unstoppable",
+     "Divine Barrier",
+     "Metal Skin",
+     "Plated Armor",
+     "Stamina Mastery",
+     "Indomitable",
+     "Warp Stone",
+     "Trophy Collector",
+     "Healing Booster",
+     "Rapid Recharge",
+     "Disarming Hex",
+     "Cursed Relic",
+     "Knockdown",
+     "Cheat Death",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Late Game / Luxury",
+    "optional": false,
+    "items": [
+     "Juggernaut",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Essence Bomb"
+    }
+   }
+  ]
+ },
+ {
+  "name": "nuke2",
+  "id": 980736,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 110376,
+  "win": 55.9,
+  "groups": [
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Compress Cooldown",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb",
+     "Compress Cooldown": "Essence Bomb"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Warp Stone",
+     "Greater Expansion",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Mystic Slow",
+     "Lightning Scroll",
+     "Slowing Hex",
+     "Cheat Death",
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Vortex Web",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 4",
+    "optional": false,
+    "items": [
+     "Alchemical Fire",
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Infuser",
+     "Suppressor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttvcrayon_fps x lightbringer nuclear bomb geist",
+  "id": 972411,
+  "updated": "2026-11-17",
+  "outdated": true,
+  "matches": 88929,
+  "win": 55.4,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Mystic Vulnerability",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Compress Cooldown",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb",
+     "Compress Cooldown": "Essence Bomb"
+    }
+   },
+   {
+    "title": "instead of healbane",
+    "optional": false,
+    "items": [
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Warp Stone",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Refresher",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Infuser"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Essence Bomb"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Cheat Death",
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Vortex Web",
+     "Superior Duration",
+     "Slowing Hex",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Suppressor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "MEGA BOMB CARRY - deadlocked.gg",
+  "id": 722321,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 88241,
+  "win": 54.3,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Enchanter's Emblem",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb",
+     "Compress Cooldown": "Essence Bomb"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Suppressor",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Healbane",
+     "Mystic Vulnerability",
+     "Tankbuster",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Stamina Mastery",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Essence Bomb"
+    }
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Cheat Death",
+     "Leech",
+     "Infuser",
+     "Spellbreaker",
+     "Plated Armor",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Lomein Geist  [by Lockbuilds]",
+  "id": 756742,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 53632,
+  "win": 55.1,
+  "groups": [
+   {
+    "title": "Laning Phase.",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Spirit Lifesteal",
+     "Enchanter's Emblem",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb"
+    }
+   },
+   {
+    "title": "Laning Phase.",
+    "optional": true,
+    "items": [
+     "Extra Spirit",
+     "Kinetic Dash",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CORE",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Tankbuster",
+     "Mystic Reverb",
+     "Warp Stone",
+     "Greater Expansion",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Essence Bomb",
+     "Mystic Reverb": "Essence Bomb"
+    }
+   },
+   {
+    "title": "Mid Game. Read Description",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Final Form.",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Refresher",
+     "Cheat Death",
+     "Leech",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Optionals",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Magic Carpet",
+     "Juggernaut",
+     "Plated Armor",
+     "Healing Tempo",
+     "Spellbreaker",
+     "Witchmail",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Essence Bomb"
+    }
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 749269,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 50401,
+  "win": 55.1,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Arcane Surge",
+     "Mystic Vulnerability",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Essence Bomb"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Cultist Sacrifice",
+     "Spirit Shredder",
+     "Tankbuster",
+     "Mystic Reverb",
+     "Warp Stone",
+     "Greater Expansion",
+     "Spirit Rend",
+     "Cheat Death",
+     "Escalating Exposure",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Plated Armor",
+     "Spellbreaker",
+     "Unstoppable",
+     "Indomitable",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

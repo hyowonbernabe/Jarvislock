@@ -1,0 +1,1625 @@
+[
+ {
+  "name": "Parzelion's Wraith Build",
+  "id": 245057,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 126355,
+  "win": 48.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Battle Vest",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Headhunter",
+     "Recharging Rush",
+     "Dispel Magic",
+     "Surge of Power",
+     "Swift Striker",
+     "Tesla Bullets"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "If Need",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-Late",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Spirit Shredder",
+     "Bullet Resist Shredder",
+     "Boundless Spirit",
+     "Spirit Lifesteal",
+     "Cheat Death",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Spirit Rend"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Mid Game heal cut",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "GOOD DEFENSIVE/OFFENSIVE",
+    "optional": true,
+    "items": [
+     "Ricochet",
+     "Spirit Resilience",
+     "Crippling Headshot",
+     "Unstoppable",
+     "Spellslinger",
+     "Silencer",
+     "Inhibitor",
+     "Slowing Hex",
+     "Counterspell",
+     "Ethereal Shift",
+     "Escalating Resilience",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": true,
+    "items": [
+     "Colossus",
+     "Cursed Relic",
+     "Veil Walker",
+     "Titanic Magazine",
+     "Siphon Bullets",
+     "Enduring Speed",
+     "Lucky Shot",
+     "Metal Skin",
+     "Frenzy",
+     "Plated Armor",
+     "Transcendent Cooldown",
+     "Leech",
+     "Bullet Lifesteal",
+     "Cultist Sacrifice",
+     "Spellbreaker",
+     "Escalating Exposure",
+     "Healing Booster",
+     "Radiant Regeneration",
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ACTUAL TESLA SHRED [Lockbuilds.com]",
+  "id": 753240,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 80595,
+  "win": 47.8,
+  "groups": [
+   {
+    "title": "Laning Phase.",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Battle Vest",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Tesla Bullets",
+     "Split Shot",
+     "Swift Striker",
+     "Enduring Speed",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Heals and util for Early Game",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Spirit Shielding",
+     "Suppressor",
+     "Recharging Rush",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game Core",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Spirit Shredder",
+     "Mercurial Magnum",
+     "Ricochet",
+     "Spirit Lifesteal",
+     "Toxic Bullets",
+     "Spiritual Overflow"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Mid Optional",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Cheat Death",
+     "Boundless Spirit",
+     "Silencer",
+     "Spirit Rend",
+     "Spellslinger",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Optional",
+    "optional": true,
+    "items": [
+     "Escalating Exposure",
+     "Cursed Relic",
+     "Indomitable",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More Optionals",
+    "optional": true,
+    "items": [
+     "Rapid Rounds",
+     "Tankbuster",
+     "Silence Wave",
+     "Burst Fire",
+     "Titanic Magazine",
+     "Weakening Headshot",
+     "Knockdown",
+     "Lightning Scroll",
+     "Magic Carpet",
+     "Ethereal Shift",
+     "Witchmail",
+     "Inhibitor",
+     "Plated Armor",
+     "Spellbreaker",
+     "Crippling Headshot",
+     "Weapon Shielding",
+     "Cultist Sacrifice",
+     "Extended Magazine",
+     "Siphon Bullets",
+     "Extra Regen",
+     "Bullet Resist Shredder",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Project Mind"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Wraith's Wrath",
+  "id": 245681,
+  "updated": "2026-12-02",
+  "outdated": false,
+  "matches": 70714,
+  "win": 48.1,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds",
+     "Rapid Rounds",
+     "Quicksilver Reload",
+     "Extra Health",
+     "Tesla Bullets",
+     "Swift Striker",
+     "Fortitude",
+     "Enduring Speed"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Burst Fire",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Toxic Bullets",
+     "Spirit Resilience",
+     "Capacitor"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Anti Gun",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. Best Late Items",
+    "optional": false,
+    "items": [
+     "Cheat Death",
+     "Spirit Rend",
+     "Silencer",
+     "Inhibitor",
+     "Crippling Headshot",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1600 Greens",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Indomitable",
+     "Healing Tempo",
+     "Siphon Bullets",
+     "Divine Barrier",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Armor Piercer",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 341736,
+  "updated": "2026-12-06",
+  "outdated": false,
+  "matches": 58853,
+  "win": 48.3,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Grit",
+     "Tesla Bullets",
+     "Split Shot",
+     "Spirit Shredder",
+     "Swift Striker",
+     "Spirit Shielding",
+     "Dispel Magic",
+     "Mystic Vulnerability",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Fleetfoot",
+     "Ricochet",
+     "Boundless Spirit",
+     "Toxic Bullets",
+     "Cheat Death",
+     "Spirit Rend",
+     "Capacitor",
+     "Escalating Exposure",
+     "Mercurial Magnum",
+     "Inhibitor",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Silencer",
+     "Crippling Headshot",
+     "Blood Tribute",
+     "Escalating Resilience",
+     "Healing Tempo",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Indomitable",
+     "Siphon Bullets",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Strenngth",
+  "id": 560339,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 49773,
+  "win": 47.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Healing Rite",
+     "Quicksilver Reload",
+     "Extra Health",
+     "Rapid Rounds",
+     "Tesla Bullets",
+     "Split Shot",
+     "Extra Spirit",
+     "Surge of Power",
+     "Sprint Boots",
+     "Enduring Speed"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Burst Fire",
+     "Mercurial Magnum",
+     "Spirit Shredder",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Spirit Rend"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "End",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Armor Piercer",
+     "Spellslinger",
+     "Silencer",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Indomitable",
+     "Plated Armor",
+     "Counterspell",
+     "Spellbreaker",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Renon's Rank #1 Wraith (Twitch.tv/Renon)",
+  "id": 271880,
+  "updated": "2026-10-25",
+  "outdated": true,
+  "matches": 38874,
+  "win": 45.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Extra Health",
+     "Tesla Bullets",
+     "Rapid Rounds",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "Sustain",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Golden Goose Egg",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Swift Striker",
+     "Dispel Magic",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Utility Options",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Suppressor",
+     "Improved Spirit",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Spirit Shredder",
+     "Slowing Hex",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Key Options",
+    "optional": true,
+    "items": [
+     "Colossus",
+     "Unstoppable",
+     "Spirit Rend",
+     "Crippling Headshot",
+     "Armor Piercer",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Spirit",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Counterspell",
+     "Silencer",
+     "Indomitable",
+     "Spellbreaker",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Gun",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Plated Armor",
+     "Escalating Resilience",
+     "Juggernaut",
+     "Bullet Resilience",
+     "Return Fire",
+     "Weapon Shielding",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Heal",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Wraith - Hybrid Build [55% WR] [tracklock.gg]",
+  "id": 317826,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 38564,
+  "win": 45.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Battle Vest",
+     "Rapid Rounds",
+     "Extra Spirit",
+     "Tesla Bullets"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Swift Striker",
+     "Dispel Magic",
+     "Ricochet",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Boundless Spirit",
+     "Spiritual Overflow",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Spirit Shielding",
+     "Spirit Resilience",
+     "Unstoppable",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Bullet Resist Shredder",
+     "Improved Spirit",
+     "Spirit Lifesteal",
+     "Spirit Shredder",
+     "Split Shot",
+     "Recharging Rush"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Spirit Rend",
+     "Burst Fire",
+     "Headhunter",
+     "Silencer",
+     "Capacitor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Metro Hypercarry Wraith Is Back! (twitch.tv/metro)",
+  "id": 228655,
+  "updated": "2026-12-17",
+  "outdated": false,
+  "matches": 29125,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "Laning",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Health",
+     "Extra Regen",
+     "Quicksilver Reload",
+     "Rapid Rounds",
+     "Tesla Bullets",
+     "Swift Striker",
+     "Extra Spirit"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "Midgame",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Enchanter's Emblem",
+     "Battle Vest",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Fleetfoot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Compress Cooldown": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Lategame",
+    "optional": false,
+    "items": [
+     "Cheat Death",
+     "Spiritual Overflow",
+     "Ricochet",
+     "Spirit Rend",
+     "Boundless Spirit",
+     "Siphon Bullets",
+     "Escalating Exposure",
+     "Unstoppable",
+     "Transcendent Cooldown",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Leech",
+     "Inhibitor",
+     "Plated Armor",
+     "Spellbreaker",
+     "Silencer",
+     "Crippling Headshot",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "EXODIA WRAITH [L-R ANNOTATED] 11/30",
+  "id": 303261,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 27482,
+  "win": 48.5,
+  "groups": [
+   {
+    "title": "Every green you will ever need",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Enduring Speed",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Counterspell",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Indomitable",
+     "Spellbreaker",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "L-R EARLY NO CHANGE",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Battle Vest",
+     "Rapid Rounds",
+     "Tesla Bullets",
+     "Split Shot",
+     "Extra Spirit",
+     "Surge of Power",
+     "Dispel Magic",
+     "Swift Striker",
+     "Ricochet"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Late + slot fill + tempo buy",
+    "optional": false,
+    "items": [
+     "Mercurial Magnum",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Spirit Shredder",
+     "Cheat Death",
+     "Unstoppable",
+     "Silencer",
+     "Inhibitor",
+     "Boundless Spirit",
+     "Spirit Rend",
+     "Capacitor"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "anti heal meta",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "You should build a full hand then cycle",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Thank you for using my build, seriously. You don't have to check out my twitch, just using this build makes me really happy, I spend a lot of time working on this build to make it L->R and as accessible as possible",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ignore",
+    "optional": true,
+    "items": [
+     "Infuser",
+     "Sprint Boots",
+     "Sprint Boots",
+     "Grit",
+     "Grit",
+     "Opening Rounds",
+     "Plated Armor",
+     "Opening Rounds",
+     "Crippling Headshot",
+     "Cultist Sacrifice",
+     "Recharging Rush",
+     "Healing Booster",
+     "Swift Striker",
+     "Burst Fire",
+     "Headshot Booster",
+     "Armor Piercer",
+     "Headhunter",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "secret cats",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Hybrid tesla shred - twitch.tv/risindarkknight",
+  "id": 236409,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 23984,
+  "win": 46.7,
+  "groups": [
+   {
+    "title": "L-R",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Battle Vest",
+     "Swift Striker",
+     "Tesla Bullets",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Extra Health",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy 1 or 2 of these as needed",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Mercurial Magnum",
+     "Toxic Bullets",
+     "Ricochet",
+     "Capacitor",
+     "Boundless Spirit",
+     "Silencer"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Spiritual Overflow",
+     "Leech",
+     "Inhibitor",
+     "Vampiric Burst",
+     "Siphon Bullets",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Indomitable",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Brain needed",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Intensifying Magazine",
+     "Slowing Hex",
+     "Stamina Mastery",
+     "Escalating Resilience",
+     "Plated Armor",
+     "Lucky Shot",
+     "Crippling Headshot",
+     "Cheat Death",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "b3 | NEW META BUILD THE W'RAITH (t.tv/qtarsis)",
+  "id": 368955,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 23001,
+  "win": 45.4,
+  "groups": [
+   {
+    "title": "1-Tier | Early Game",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Extra Health",
+     "Swift Striker",
+     "Recharging Rush",
+     "Surge of Power",
+     "Tesla Bullets",
+     "Capacitor",
+     "Dispel Magic"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Shield",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2-Tier | End Game",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Spirit Lifesteal",
+     "Leech",
+     "Siphon Bullets",
+     "Spellbreaker",
+     "Spiritual Overflow",
+     "Unstoppable",
+     "Blood Tribute"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "<3",
+    "optional": false,
+    "items": [
+     "Shadow Weave",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "i'need late game",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Spellslinger",
+     "Silencer",
+     "Inhibitor",
+     "Cheat Death",
+     "Cursed Relic",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Burst Fire",
+     "Colossus",
+     "Frenzy",
+     "Armor Piercer",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Plated Armor",
+     "Ethereal Shift",
+     "Divine Barrier",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Лудомандка для самых маленьких (с объяснениями)",
+  "id": 798978,
+  "updated": "2026-09-07",
+  "outdated": true,
+  "matches": 13016,
+  "win": 42.5,
+  "groups": [
+   {
+    "title": "Лайнинг",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Swift Striker",
+     "Extra Spirit",
+     "Quicksilver Reload"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "Фарм",
+    "optional": false,
+    "items": [
+     "Cultist Sacrifice",
+     "Extra Health",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Шилды",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Пошла разыгровка / Мид гейм",
+    "optional": false,
+    "items": [
+     "Intensifying Magazine",
+     "Recharging Rush",
+     "Spirit Lifesteal",
+     "Healing Booster",
+     "Mercurial Magnum",
+     "Tesla Bullets",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Зеленка мид гейм",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Разъеб лейт",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Spellslinger",
+     "Leech",
+     "Healing Tempo",
+     "Capacitor",
+     "Silencer",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Зеленка лейт",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Cheat Death",
+     "Plated Armor",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Возможно можно",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Blood Tribute",
+     "Burst Fire",
+     "Inhibitor",
+     "Juggernaut",
+     "Unstoppable",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Ethereal Shift",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "2bStron9er ~ [PRO] ~Best Carry Wraith ~ [ENG]/[RU]",
+  "id": 771801,
+  "updated": "2026-11-20",
+  "outdated": true,
+  "matches": 12543,
+  "win": 46.1,
+  "groups": [
+   {
+    "title": "L - R",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Regen",
+     "Quicksilver Reload",
+     "Tesla Bullets",
+     "Swift Striker",
+     "Battle Vest",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Pick 1 of 2",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Split Shot",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Cheat Death",
+     "Ricochet"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "+HP if empty slots",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Reactive Barrier",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Siphon Bullets",
+     "Transcendent Cooldown",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Категория 6",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Inhibitor",
+     "Indomitable",
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Spellslinger",
+     "Blood Tribute",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "RU | Gun Wraith | 74% WR | Full guide | statlock",
+  "id": 804993,
+  "updated": "2026-11-14",
+  "outdated": true,
+  "matches": 11783,
+  "win": 43.6,
+  "groups": [
+   {
+    "title": "Лайнинг",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Swift Striker",
+     "Intensifying Magazine"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick"
+    }
+   },
+   {
+    "title": "если тяжело",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Restorative Shot",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "руина",
+    "optional": true,
+    "items": [
+     "Extended Magazine",
+     "Extra Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Healing Booster",
+     "Ricochet",
+     "Split Shot",
+     "Mercurial Magnum",
+     "Spiritual Overflow"
+    ],
+    "imbue": {
+     "Surge of Power": "Card Trick",
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Если фокусят и много контроля",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Reactive Barrier",
+     "Fortitude",
+     "Spellbreaker",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Лейт гейм",
+    "optional": false,
+    "items": [
+     "Healing Tempo",
+     "Silencer",
+     "Siphon Bullets",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "О рикошете",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ситуативно",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Inhibitor",
+     "Toxic Bullets",
+     "Unstoppable",
+     "Infuser",
+     "Vampiric Burst",
+     "Cheat Death",
+     "Diviner's Kevlar",
+     "Bullet Resist Shredder",
+     "Blood Tribute",
+     "Spellslinger",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "на лайне в приоритете крипы, и уже потом вражина. Ган у нас очень сильный, не стесняемся навязывать свою игру",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "О шмотках",
+    "optional": true,
+    "items": [
+     "Tankbuster",
+     "Rapid Recharge",
+     "Weakening Headshot",
+     "Fury Trance",
+     "Superior Duration",
+     "Stamina Mastery",
+     "Juggernaut",
+     "Cultist Sacrifice",
+     "Capacitor",
+     "Burst Fire",
+     "Shadow Weave",
+     "Veil Walker",
+     "Glass Cannon",
+     "Titanic Magazine",
+     "Fleetfoot",
+     "Recharging Rush",
+     "Lucky Shot",
+     "Leech",
+     "Escalating Resilience",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Weighted Shots",
+     "Ethereal Shift",
+     "Spirit Burn",
+     "Return Fire",
+     "Focus Lens",
+     "Bullet Lifesteal",
+     "Slowing Hex",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Escalating Exposure",
+     "Kinetic Dash",
+     "Arcane Surge",
+     "Active Reload",
+     "Stalker",
+     "Opening Rounds",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DNLP",
+  "id": 1017764,
+  "updated": "2026-11-25",
+  "outdated": true,
+  "matches": 11643,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "Ранний этап",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Ricochet",
+     "Dispel Magic",
+     "Surge of Power",
+     "Swift Striker"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Card Trick",
+     "Surge of Power": "Card Trick"
+    }
+   },
+   {
+    "title": "Середина матча",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Split Shot",
+     "Silencer",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Boundless Spirit",
+     "Cheat Death"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Card Trick"
+    }
+   },
+   {
+    "title": "Поздний этап",
+    "optional": false,
+    "items": [
+     "Spellslinger",
+     "Bullet Lifesteal",
+     "Leech",
+     "Escalating Exposure",
+     "Spellbreaker",
+     "Frenzy"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,674 @@
+[
+ {
+  "name": "ttvcrayon_fps BLEEDING HEART",
+  "id": 521196,
+  "updated": "2026-12-16",
+  "outdated": false,
+  "matches": 248994,
+  "win": 47.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds",
+     "Extra Charge",
+     "Mystic Burst",
+     "Cold Front",
+     "Mystic Vulnerability",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Decay",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Arctic Blast",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Torment Pulse",
+     "Ethereal Shift",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Slice and Dice"
+    }
+   },
+   {
+    "title": "greens",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Counterspell",
+     "Spirit Resilience",
+     "Battle Vest",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Enduring Speed",
+     "Juggernaut",
+     "Transcendent Cooldown",
+     "Escalating Exposure",
+     "Mystic Reverb",
+     "Infuser",
+     "Leech",
+     "Scourge",
+     "Boundless Spirit",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": true,
+    "items": [
+     "Colossus",
+     "Cheat Death",
+     "Spirit Burn",
+     "Unstoppable",
+     "Phantom Strike",
+     "Crippling Headshot",
+     "Divine Barrier",
+     "Metal Skin",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "replace healing booster wit dis",
+    "optional": true,
+    "items": [
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Dew",
+  "id": 369681,
+  "updated": "2026-12-01",
+  "outdated": false,
+  "matches": 231437,
+  "win": 47.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Cold Front",
+     "Battle Vest",
+     "Healbane",
+     "Decay",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Situational",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Melee Charge",
+     "Rusted Barrel",
+     "Suppressor",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early-Mid",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Express Shot",
+     "Arctic Blast",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Berserker",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Situational",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Warp Stone",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Juggernaut",
+     "Ethereal Shift",
+     "Frenzy",
+     "Vampiric Burst",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Situational",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Colossus",
+     "Phantom Strike",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Situational",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Weighted Shots",
+     "Point Blank",
+     "Armor Piercer",
+     "Spellslinger",
+     "Enchanter's Emblem",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Rapid Recharge",
+     "Torment Pulse",
+     "Spirit Burn",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "FIRST I STICK EM THEN I FINISH EM (marky v4)",
+  "id": 196212,
+  "updated": "2026-11-22",
+  "outdated": true,
+  "matches": 229972,
+  "win": 48.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extra Charge",
+     "Enchanter's Emblem",
+     "Mystic Vulnerability",
+     "Decay",
+     "Healbane",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early-Mid Optionals",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Suppressor",
+     "Battle Vest",
+     "Spirit Shielding",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Torment Pulse",
+     "Dispel Magic",
+     "Counterspell",
+     "Escalating Exposure",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Ethereal Shift"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Serrated Knives"
+    }
+   },
+   {
+    "title": "Mid-Late Optionals",
+    "optional": true,
+    "items": [
+     "Radiant Regeneration",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Transcendent Cooldown",
+     "Witchmail",
+     "Mystic Reverb",
+     "Spellbreaker",
+     "Scourge",
+     "Unstoppable",
+     "Greater Expansion",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Slice and Dice"
+    }
+   },
+   {
+    "title": "Great Options",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Late / Luxury Optionals",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Infuser",
+     "Leech",
+     "Boundless Spirit",
+     "Juggernaut",
+     "Spirit Burn",
+     "Crippling Headshot",
+     "Colossus",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun (ew)",
+    "optional": true,
+    "items": [
+     "Express Shot",
+     "Berserker",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational Preferences",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Debuff Reducer",
+     "Healing Booster",
+     "Slowing Hex",
+     "Trophy Collector",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Restorative Locket",
+     "Spirit Sap",
+     "Cold Front",
+     "Warp Stone",
+     "Fortitude",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "PREDATOR HUNTER (STAND STRONG SPIRIT SOLDIER)",
+  "id": 377503,
+  "updated": "2026-12-18",
+  "outdated": false,
+  "matches": 153424,
+  "win": 49.2,
+  "groups": [
+   {
+    "title": "buy if you can hit it",
+    "optional": true,
+    "items": [
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Mystic Burst",
+     "Cold Front",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Extra Charge",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "shields if no lifesteal",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "mid rough L - R",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Torment Pulse",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Ethereal Shift",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Metal Skin",
+     "Bullet Resilience",
+     "Warp Stone",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "late options",
+    "optional": false,
+    "items": [
+     "Juggernaut",
+     "Plated Armor",
+     "Transcendent Cooldown",
+     "Spellbreaker",
+     "Scourge",
+     "Witchmail",
+     "Phantom Strike",
+     "Unstoppable",
+     "Arctic Blast",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "other spirit options",
+    "optional": true,
+    "items": [
+     "Spirit Strike",
+     "Slowing Hex",
+     "Spirit Sap",
+     "Suppressor",
+     "Decay",
+     "Radiant Regeneration",
+     "Spirit Snatch",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Rebuttal",
+     "Extra Health",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late healing",
+    "optional": false,
+    "items": [
+     "Infuser",
+     "Leech",
+     "Mystic Reverb"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "arkii",
+  "id": 871530,
+  "updated": "2026-12-10",
+  "outdated": false,
+  "matches": 135072,
+  "win": 47.7,
+  "groups": [
+   {
+    "title": "CHOOSE ONE",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Game L->R",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Spirit Strike",
+     "Mystic Regeneration",
+     "Decay",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Radiant Regeneration",
+     "Mystic Vulnerability",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Dispel Magic",
+     "Superior Cooldown",
+     "Juggernaut",
+     "Spellbreaker",
+     "Transcendent Cooldown",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Slice and Dice"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Witchmail",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Items",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Melee Charge",
+     "Spirit Shredder",
+     "Point Blank",
+     "Express Shot",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Counter Buys",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Monster Rounds",
+     "Restorative Locket",
+     "Suppressor",
+     "Slowing Hex",
+     "Cold Front"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situationally good greens",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Divine Barrier",
+     "Phantom Strike",
+     "Indomitable",
+     "Infuser",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "instead of spirit strike",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Mystic Burst"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Lomein One Shot Shiv [Lockbuilds.com]",
+  "id": 818720,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 63348,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Close Quarters",
+     "Cold Front",
+     "Enchanter's Emblem",
+     "Decay",
+     "High-Velocity Rounds",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Restorative Locket",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Express Shot",
+     "Arctic Blast",
+     "Berserker",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Lucky Shot",
+     "Ethereal Shift",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Counterspell",
+     "Spirit Shielding",
+     "Enduring Speed",
+     "Heroic Aura",
+     "Warp Stone",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Witchmail",
+     "Vampiric Burst",
+     "Juggernaut",
+     "Frenzy",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Titanic Magazine",
+     "Spellbreaker",
+     "Inhibitor",
+     "Cheat Death",
+     "Indomitable"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

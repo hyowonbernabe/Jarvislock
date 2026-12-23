@@ -1,0 +1,1695 @@
+{
+ "hero": "Seven",
+ "window": [
+  "2026-12-01",
+  "2026-12-21"
+ ],
+ "main_build_id": 267109,
+ "note": "main_build = matches played with that exact build selected. surge_first = Seven players who upgrade Power Surge before anything else. lift = win rate points an item does better or worse in this group than for all players of the hero, compared with other items bought at about the same time. It is only the difference: add it to the item's own value in stats/items. Items nearly everyone in the group buys drift to the group's average, so lift says little about core items and more about optional ones. noise = about two standard errors. Only clear = true is evidence.",
+ "groups": {
+  "main_build": [
+   {
+    "item": "Silencer",
+    "lift": 3.6,
+    "noise": 5.6,
+    "clear": false,
+    "win": 62.7,
+    "uses": 303
+   },
+   {
+    "item": "Mystic Slow",
+    "lift": 2.7,
+    "noise": 2.6,
+    "clear": false,
+    "win": 63.8,
+    "uses": 1330
+   },
+   {
+    "item": "Fleetfoot",
+    "lift": 2.6,
+    "noise": 1.2,
+    "clear": true,
+    "win": 60.6,
+    "uses": 6529
+   },
+   {
+    "item": "Surge of Power",
+    "lift": 2.0,
+    "noise": 0.9,
+    "clear": true,
+    "win": 58.3,
+    "uses": 13013
+   },
+   {
+    "item": "Mystic Expansion",
+    "lift": 1.9,
+    "noise": 1.0,
+    "clear": true,
+    "win": 61.5,
+    "uses": 10217
+   },
+   {
+    "item": "Debuff Reducer",
+    "lift": 1.8,
+    "noise": 1.1,
+    "clear": false,
+    "win": 61.5,
+    "uses": 7383
+   },
+   {
+    "item": "Enduring Speed",
+    "lift": 1.5,
+    "noise": 1.0,
+    "clear": false,
+    "win": 58.8,
+    "uses": 10583
+   },
+   {
+    "item": "Unstoppable",
+    "lift": 1.5,
+    "noise": 0.9,
+    "clear": false,
+    "win": 62.8,
+    "uses": 11507
+   },
+   {
+    "item": "Greater Expansion",
+    "lift": 1.3,
+    "noise": 0.8,
+    "clear": false,
+    "win": 61.8,
+    "uses": 14522
+   },
+   {
+    "item": "Lightning Scroll",
+    "lift": 0.8,
+    "noise": 1.9,
+    "clear": false,
+    "win": 65.3,
+    "uses": 2571
+   },
+   {
+    "item": "Extra Regen",
+    "lift": 0.8,
+    "noise": 0.7,
+    "clear": false,
+    "win": 58.4,
+    "uses": 22681
+   },
+   {
+    "item": "Counterspell",
+    "lift": 0.7,
+    "noise": 3.8,
+    "clear": false,
+    "win": 54.1,
+    "uses": 686
+   },
+   {
+    "item": "Extra Spirit",
+    "lift": 0.5,
+    "noise": 0.8,
+    "clear": false,
+    "win": 59.3,
+    "uses": 14222
+   },
+   {
+    "item": "Infuser",
+    "lift": 0.5,
+    "noise": 0.9,
+    "clear": false,
+    "win": 62.4,
+    "uses": 10617
+   },
+   {
+    "item": "Spiritual Overflow",
+    "lift": 0.5,
+    "noise": 1.0,
+    "clear": false,
+    "win": 61.8,
+    "uses": 9364
+   },
+   {
+    "item": "Grit",
+    "lift": 0.4,
+    "noise": 2.1,
+    "clear": false,
+    "win": 60.0,
+    "uses": 2249
+   },
+   {
+    "item": "Sprint Boots",
+    "lift": 0.4,
+    "noise": 1.0,
+    "clear": false,
+    "win": 58.6,
+    "uses": 10401
+   },
+   {
+    "item": "Spirit Lifesteal",
+    "lift": 0.3,
+    "noise": 0.7,
+    "clear": false,
+    "win": 59.7,
+    "uses": 21573
+   },
+   {
+    "item": "Spirit Burn",
+    "lift": 0.1,
+    "noise": 1.1,
+    "clear": false,
+    "win": 65.2,
+    "uses": 7199
+   },
+   {
+    "item": "Spirit Shredder",
+    "lift": 0.1,
+    "noise": 1.2,
+    "clear": false,
+    "win": 59.5,
+    "uses": 6316
+   },
+   {
+    "item": "Transcendent Cooldown",
+    "lift": -0.0,
+    "noise": 2.3,
+    "clear": false,
+    "win": 61.2,
+    "uses": 1741
+   },
+   {
+    "item": "Juggernaut",
+    "lift": -0.0,
+    "noise": 2.2,
+    "clear": false,
+    "win": 60.2,
+    "uses": 1949
+   },
+   {
+    "item": "Improved Spirit",
+    "lift": -0.1,
+    "noise": 0.8,
+    "clear": false,
+    "win": 59.2,
+    "uses": 13386
+   },
+   {
+    "item": "Boundless Spirit",
+    "lift": -0.1,
+    "noise": 0.9,
+    "clear": false,
+    "win": 61.8,
+    "uses": 12658
+   },
+   {
+    "item": "Healbane",
+    "lift": -0.1,
+    "noise": 0.7,
+    "clear": false,
+    "win": 59.0,
+    "uses": 20263
+   },
+   {
+    "item": "High-Velocity Rounds",
+    "lift": -0.1,
+    "noise": 1.0,
+    "clear": false,
+    "win": 59.1,
+    "uses": 9497
+   },
+   {
+    "item": "Ballistic Enchantment",
+    "lift": -0.1,
+    "noise": 5.0,
+    "clear": false,
+    "win": 58.2,
+    "uses": 388
+   },
+   {
+    "item": "Extra Stamina",
+    "lift": -0.1,
+    "noise": 1.1,
+    "clear": false,
+    "win": 59.0,
+    "uses": 7848
+   },
+   {
+    "item": "Leech",
+    "lift": -0.2,
+    "noise": 2.2,
+    "clear": false,
+    "win": 60.5,
+    "uses": 1909
+   },
+   {
+    "item": "Mystic Vulnerability",
+    "lift": -0.2,
+    "noise": 0.7,
+    "clear": false,
+    "win": 58.9,
+    "uses": 19985
+   },
+   {
+    "item": "Mercurial Magnum",
+    "lift": -0.2,
+    "noise": 5.1,
+    "clear": false,
+    "win": 62.3,
+    "uses": 355
+   },
+   {
+    "item": "Cultist Sacrifice",
+    "lift": -0.3,
+    "noise": 0.9,
+    "clear": false,
+    "win": 58.3,
+    "uses": 11852
+   },
+   {
+    "item": "Monster Rounds",
+    "lift": -0.3,
+    "noise": 0.8,
+    "clear": false,
+    "win": 58.1,
+    "uses": 13548
+   },
+   {
+    "item": "Extra Charge",
+    "lift": -0.3,
+    "noise": 2.3,
+    "clear": false,
+    "win": 59.0,
+    "uses": 1850
+   },
+   {
+    "item": "Trophy Collector",
+    "lift": -0.4,
+    "noise": 5.5,
+    "clear": false,
+    "win": 60.5,
+    "uses": 319
+   },
+   {
+    "item": "Arcane Surge",
+    "lift": -0.5,
+    "noise": 0.9,
+    "clear": false,
+    "win": 58.1,
+    "uses": 13216
+   },
+   {
+    "item": "Battle Vest",
+    "lift": -0.5,
+    "noise": 0.9,
+    "clear": false,
+    "win": 58.2,
+    "uses": 11382
+   },
+   {
+    "item": "Duration Extender",
+    "lift": -0.5,
+    "noise": 0.7,
+    "clear": false,
+    "win": 59.2,
+    "uses": 19795
+   },
+   {
+    "item": "Siphon Bullets",
+    "lift": -0.6,
+    "noise": 4.6,
+    "clear": false,
+    "win": 56.6,
+    "uses": 468
+   },
+   {
+    "item": "Suppressor",
+    "lift": -0.6,
+    "noise": 1.8,
+    "clear": false,
+    "win": 57.3,
+    "uses": 3144
+   },
+   {
+    "item": "Superior Duration",
+    "lift": -0.6,
+    "noise": 0.7,
+    "clear": false,
+    "win": 59.8,
+    "uses": 21796
+   },
+   {
+    "item": "Enchanter's Emblem",
+    "lift": -0.6,
+    "noise": 0.7,
+    "clear": false,
+    "win": 59.0,
+    "uses": 20916
+   },
+   {
+    "item": "Spellbreaker",
+    "lift": -0.7,
+    "noise": 2.8,
+    "clear": false,
+    "win": 59.7,
+    "uses": 1245
+   },
+   {
+    "item": "Bullet Lifesteal",
+    "lift": -0.8,
+    "noise": 4.8,
+    "clear": false,
+    "win": 60.8,
+    "uses": 413
+   },
+   {
+    "item": "Opening Rounds",
+    "lift": -0.8,
+    "noise": 0.8,
+    "clear": false,
+    "win": 58.4,
+    "uses": 15711
+   },
+   {
+    "item": "Escalating Exposure",
+    "lift": -0.8,
+    "noise": 0.6,
+    "clear": false,
+    "win": 59.7,
+    "uses": 23688
+   },
+   {
+    "item": "Plated Armor",
+    "lift": -0.8,
+    "noise": 2.7,
+    "clear": false,
+    "win": 53.9,
+    "uses": 1396
+   },
+   {
+    "item": "Toxic Bullets",
+    "lift": -0.8,
+    "noise": 0.9,
+    "clear": false,
+    "win": 58.2,
+    "uses": 11714
+   },
+   {
+    "item": "Dispel Magic",
+    "lift": -1.3,
+    "noise": 2.6,
+    "clear": false,
+    "win": 53.1,
+    "uses": 1481
+   },
+   {
+    "item": "Rebuttal",
+    "lift": -1.3,
+    "noise": 2.8,
+    "clear": false,
+    "win": 54.3,
+    "uses": 1230
+   },
+   {
+    "item": "Indomitable",
+    "lift": -1.4,
+    "noise": 1.9,
+    "clear": false,
+    "win": 61.9,
+    "uses": 2539
+   },
+   {
+    "item": "Superior Cooldown",
+    "lift": -1.5,
+    "noise": 2.1,
+    "clear": false,
+    "win": 58.3,
+    "uses": 2131
+   },
+   {
+    "item": "Compress Cooldown",
+    "lift": -1.7,
+    "noise": 2.3,
+    "clear": false,
+    "win": 57.8,
+    "uses": 1893
+   },
+   {
+    "item": "Refresher",
+    "lift": -1.7,
+    "noise": 1.6,
+    "clear": false,
+    "win": 59.5,
+    "uses": 3664
+   },
+   {
+    "item": "Rapid Recharge",
+    "lift": -1.7,
+    "noise": 1.8,
+    "clear": false,
+    "win": 57.8,
+    "uses": 3100
+   },
+   {
+    "item": "Spirit Rend",
+    "lift": -1.7,
+    "noise": 1.8,
+    "clear": false,
+    "win": 56.9,
+    "uses": 2951
+   },
+   {
+    "item": "Quicksilver Reload",
+    "lift": -2.1,
+    "noise": 5.6,
+    "clear": false,
+    "win": 56.6,
+    "uses": 311
+   },
+   {
+    "item": "Bullet Resilience",
+    "lift": -2.1,
+    "noise": 3.8,
+    "clear": false,
+    "win": 48.6,
+    "uses": 694
+   },
+   {
+    "item": "Spirit Shielding",
+    "lift": -2.2,
+    "noise": 2.1,
+    "clear": false,
+    "win": 55.4,
+    "uses": 2153
+   },
+   {
+    "item": "Reactive Barrier",
+    "lift": -2.5,
+    "noise": 2.1,
+    "clear": false,
+    "win": 57.3,
+    "uses": 2239
+   },
+   {
+    "item": "Extended Magazine",
+    "lift": -2.7,
+    "noise": 3.0,
+    "clear": false,
+    "win": 55.1,
+    "uses": 1109
+   },
+   {
+    "item": "Spirit Resilience",
+    "lift": -3.2,
+    "noise": 1.6,
+    "clear": true,
+    "win": 54.1,
+    "uses": 4062
+   },
+   {
+    "item": "Intensifying Magazine",
+    "lift": -3.4,
+    "noise": 5.0,
+    "clear": false,
+    "win": 52.7,
+    "uses": 393
+   },
+   {
+    "item": "Metal Skin",
+    "lift": -3.7,
+    "noise": 3.0,
+    "clear": false,
+    "win": 41.3,
+    "uses": 1095
+   },
+   {
+    "item": "Extra Health",
+    "lift": -3.7,
+    "noise": 5.3,
+    "clear": false,
+    "win": 54.2,
+    "uses": 358
+   },
+   {
+    "item": "Restorative Shot",
+    "lift": -4.0,
+    "noise": 4.5,
+    "clear": false,
+    "win": 53.4,
+    "uses": 481
+   },
+   {
+    "item": "Weapon Shielding",
+    "lift": -4.1,
+    "noise": 3.4,
+    "clear": false,
+    "win": 49.8,
+    "uses": 860
+   },
+   {
+    "item": "Titanic Magazine",
+    "lift": -4.3,
+    "noise": 2.7,
+    "clear": false,
+    "win": 53.4,
+    "uses": 1341
+   }
+  ],
+  "surge_first": [
+   {
+    "item": "Heroic Aura",
+    "lift": 7.6,
+    "noise": 4.8,
+    "clear": false,
+    "win": 64.3,
+    "uses": 403
+   },
+   {
+    "item": "Fury Trance",
+    "lift": 4.7,
+    "noise": 4.9,
+    "clear": false,
+    "win": 49.5,
+    "uses": 418
+   },
+   {
+    "item": "Hollow Point",
+    "lift": 3.6,
+    "noise": 4.0,
+    "clear": false,
+    "win": 56.8,
+    "uses": 609
+   },
+   {
+    "item": "Weighted Shots",
+    "lift": 3.2,
+    "noise": 2.4,
+    "clear": false,
+    "win": 55.0,
+    "uses": 1781
+   },
+   {
+    "item": "Glass Cannon",
+    "lift": 3.1,
+    "noise": 3.0,
+    "clear": false,
+    "win": 57.6,
+    "uses": 1105
+   },
+   {
+    "item": "Echo Shard",
+    "lift": 2.8,
+    "noise": 2.5,
+    "clear": false,
+    "win": 59.8,
+    "uses": 1558
+   },
+   {
+    "item": "Torment Pulse",
+    "lift": 2.5,
+    "noise": 4.0,
+    "clear": false,
+    "win": 57.1,
+    "uses": 608
+   },
+   {
+    "item": "Kinetic Dash",
+    "lift": 2.5,
+    "noise": 2.5,
+    "clear": false,
+    "win": 55.4,
+    "uses": 1547
+   },
+   {
+    "item": "Split Shot",
+    "lift": 2.2,
+    "noise": 3.9,
+    "clear": false,
+    "win": 48.6,
+    "uses": 666
+   },
+   {
+    "item": "Close Quarters",
+    "lift": 2.0,
+    "noise": 2.2,
+    "clear": false,
+    "win": 53.0,
+    "uses": 2130
+   },
+   {
+    "item": "Restorative Locket",
+    "lift": 1.9,
+    "noise": 5.7,
+    "clear": false,
+    "win": 53.1,
+    "uses": 311
+   },
+   {
+    "item": "Lucky Shot",
+    "lift": 1.7,
+    "noise": 3.0,
+    "clear": false,
+    "win": 58.5,
+    "uses": 1081
+   },
+   {
+    "item": "Warp Stone",
+    "lift": 1.7,
+    "noise": 0.9,
+    "clear": false,
+    "win": 56.9,
+    "uses": 13194
+   },
+   {
+    "item": "Active Reload",
+    "lift": 1.5,
+    "noise": 2.0,
+    "clear": false,
+    "win": 52.3,
+    "uses": 2515
+   },
+   {
+    "item": "Slowing Bullets",
+    "lift": 1.5,
+    "noise": 2.3,
+    "clear": false,
+    "win": 53.2,
+    "uses": 1902
+   },
+   {
+    "item": "Weakening Headshot",
+    "lift": 1.5,
+    "noise": 1.5,
+    "clear": false,
+    "win": 58.6,
+    "uses": 4538
+   },
+   {
+    "item": "Fortitude",
+    "lift": 1.5,
+    "noise": 0.7,
+    "clear": true,
+    "win": 58.5,
+    "uses": 22441
+   },
+   {
+    "item": "Headshot Booster",
+    "lift": 1.3,
+    "noise": 1.3,
+    "clear": false,
+    "win": 52.1,
+    "uses": 6242
+   },
+   {
+    "item": "Capacitor",
+    "lift": 1.2,
+    "noise": 0.8,
+    "clear": false,
+    "win": 58.3,
+    "uses": 15429
+   },
+   {
+    "item": "Headhunter",
+    "lift": 1.0,
+    "noise": 1.5,
+    "clear": false,
+    "win": 52.8,
+    "uses": 4380
+   },
+   {
+    "item": "Quicksilver Reload",
+    "lift": 0.9,
+    "noise": 0.4,
+    "clear": false,
+    "win": 58.4,
+    "uses": 53883
+   },
+   {
+    "item": "Weapon Shielding",
+    "lift": 0.9,
+    "noise": 0.6,
+    "clear": false,
+    "win": 53.4,
+    "uses": 31024
+   },
+   {
+    "item": "Tesla Bullets",
+    "lift": 0.9,
+    "noise": 0.8,
+    "clear": false,
+    "win": 55.1,
+    "uses": 17218
+   },
+   {
+    "item": "Intensifying Magazine",
+    "lift": 0.9,
+    "noise": 0.3,
+    "clear": false,
+    "win": 55.5,
+    "uses": 137943
+   },
+   {
+    "item": "Escalating Resilience",
+    "lift": 0.9,
+    "noise": 1.4,
+    "clear": false,
+    "win": 53.5,
+    "uses": 5044
+   },
+   {
+    "item": "Ballistic Enchantment",
+    "lift": 0.9,
+    "noise": 0.4,
+    "clear": false,
+    "win": 58.0,
+    "uses": 65021
+   },
+   {
+    "item": "Lightning Scroll",
+    "lift": 0.8,
+    "noise": 0.3,
+    "clear": false,
+    "win": 64.3,
+    "uses": 137761
+   },
+   {
+    "item": "Rapid Rounds",
+    "lift": 0.8,
+    "noise": 0.9,
+    "clear": false,
+    "win": 54.4,
+    "uses": 11169
+   },
+   {
+    "item": "Spirit Sap",
+    "lift": 0.8,
+    "noise": 2.4,
+    "clear": false,
+    "win": 49.3,
+    "uses": 1671
+   },
+   {
+    "item": "Point Blank",
+    "lift": 0.8,
+    "noise": 4.3,
+    "clear": false,
+    "win": 51.7,
+    "uses": 543
+   },
+   {
+    "item": "Mercurial Magnum",
+    "lift": 0.8,
+    "noise": 0.4,
+    "clear": false,
+    "win": 62.3,
+    "uses": 67386
+   },
+   {
+    "item": "Transcendent Cooldown",
+    "lift": 0.7,
+    "noise": 0.2,
+    "clear": false,
+    "win": 60.9,
+    "uses": 205571
+   },
+   {
+    "item": "Mystic Slow",
+    "lift": 0.7,
+    "noise": 0.3,
+    "clear": false,
+    "win": 60.5,
+    "uses": 107192
+   },
+   {
+    "item": "Healing Tempo",
+    "lift": 0.7,
+    "noise": 4.0,
+    "clear": false,
+    "win": 58.6,
+    "uses": 594
+   },
+   {
+    "item": "Shadow Weave",
+    "lift": 0.7,
+    "noise": 5.1,
+    "clear": false,
+    "win": 50.3,
+    "uses": 386
+   },
+   {
+    "item": "Sharpshooter",
+    "lift": 0.7,
+    "noise": 2.3,
+    "clear": false,
+    "win": 50.2,
+    "uses": 1824
+   },
+   {
+    "item": "Healing Booster",
+    "lift": 0.7,
+    "noise": 1.8,
+    "clear": false,
+    "win": 55.3,
+    "uses": 3158
+   },
+   {
+    "item": "Rebuttal",
+    "lift": 0.7,
+    "noise": 1.0,
+    "clear": false,
+    "win": 54.9,
+    "uses": 9961
+   },
+   {
+    "item": "Silence Wave",
+    "lift": 0.6,
+    "noise": 3.7,
+    "clear": false,
+    "win": 46.0,
+    "uses": 743
+   },
+   {
+    "item": "Swift Striker",
+    "lift": 0.6,
+    "noise": 1.0,
+    "clear": false,
+    "win": 54.7,
+    "uses": 9477
+   },
+   {
+    "item": "Spirit Shielding",
+    "lift": 0.5,
+    "noise": 0.3,
+    "clear": false,
+    "win": 56.7,
+    "uses": 135970
+   },
+   {
+    "item": "Mystic Expansion",
+    "lift": 0.5,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.7,
+    "uses": 398793
+   },
+   {
+    "item": "Recharging Rush",
+    "lift": 0.5,
+    "noise": 0.4,
+    "clear": false,
+    "win": 57.7,
+    "uses": 54742
+   },
+   {
+    "item": "Spirit Resilience",
+    "lift": 0.5,
+    "noise": 0.2,
+    "clear": false,
+    "win": 56.8,
+    "uses": 204810
+   },
+   {
+    "item": "Ethereal Shift",
+    "lift": 0.5,
+    "noise": 2.7,
+    "clear": false,
+    "win": 58.8,
+    "uses": 1314
+   },
+   {
+    "item": "Spirit Shredder",
+    "lift": 0.4,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.4,
+    "uses": 245136
+   },
+   {
+    "item": "Siphon Bullets",
+    "lift": 0.4,
+    "noise": 2.0,
+    "clear": false,
+    "win": 56.6,
+    "uses": 2483
+   },
+   {
+    "item": "Melee Lifesteal",
+    "lift": 0.4,
+    "noise": 5.2,
+    "clear": false,
+    "win": 49.1,
+    "uses": 373
+   },
+   {
+    "item": "Mystic Reverb",
+    "lift": 0.4,
+    "noise": 1.4,
+    "clear": false,
+    "win": 61.5,
+    "uses": 5048
+   },
+   {
+    "item": "Compress Cooldown",
+    "lift": 0.3,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.5,
+    "uses": 222841
+   },
+   {
+    "item": "Healing Rite",
+    "lift": 0.3,
+    "noise": 0.7,
+    "clear": false,
+    "win": 54.5,
+    "uses": 19043
+   },
+   {
+    "item": "Duration Extender",
+    "lift": 0.3,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.7,
+    "uses": 423305
+   },
+   {
+    "item": "Bullet Resist Shredder",
+    "lift": 0.3,
+    "noise": 0.3,
+    "clear": false,
+    "win": 60.4,
+    "uses": 139954
+   },
+   {
+    "item": "Extra Health",
+    "lift": 0.3,
+    "noise": 0.6,
+    "clear": false,
+    "win": 56.8,
+    "uses": 25640
+   },
+   {
+    "item": "Spirit Rend",
+    "lift": 0.3,
+    "noise": 0.2,
+    "clear": false,
+    "win": 57.7,
+    "uses": 200789
+   },
+   {
+    "item": "Stamina Mastery",
+    "lift": 0.2,
+    "noise": 1.1,
+    "clear": false,
+    "win": 56.6,
+    "uses": 8273
+   },
+   {
+    "item": "Express Shot",
+    "lift": 0.2,
+    "noise": 3.4,
+    "clear": false,
+    "win": 49.2,
+    "uses": 862
+   },
+   {
+    "item": "Monster Rounds",
+    "lift": 0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.0,
+    "uses": 873377
+   },
+   {
+    "item": "Greater Expansion",
+    "lift": 0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 59.5,
+    "uses": 478668
+   },
+   {
+    "item": "Focus Lens",
+    "lift": 0.2,
+    "noise": 4.1,
+    "clear": false,
+    "win": 53.7,
+    "uses": 579
+   },
+   {
+    "item": "Superior Duration",
+    "lift": 0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 59.3,
+    "uses": 621596
+   },
+   {
+    "item": "Diviner's Kevlar",
+    "lift": 0.2,
+    "noise": 0.6,
+    "clear": false,
+    "win": 64.8,
+    "uses": 26390
+   },
+   {
+    "item": "Superior Cooldown",
+    "lift": 0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.9,
+    "uses": 280393
+   },
+   {
+    "item": "Cheat Death",
+    "lift": 0.2,
+    "noise": 1.2,
+    "clear": false,
+    "win": 59.1,
+    "uses": 7122
+   },
+   {
+    "item": "Toxic Bullets",
+    "lift": 0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.0,
+    "uses": 428990
+   },
+   {
+    "item": "Restorative Shot",
+    "lift": 0.2,
+    "noise": 0.4,
+    "clear": false,
+    "win": 56.1,
+    "uses": 52471
+   },
+   {
+    "item": "Improved Spirit",
+    "lift": 0.1,
+    "noise": 0.1,
+    "clear": false,
+    "win": 58.0,
+    "uses": 454317
+   },
+   {
+    "item": "Leech",
+    "lift": 0.1,
+    "noise": 0.3,
+    "clear": false,
+    "win": 59.8,
+    "uses": 129452
+   },
+   {
+    "item": "Counterspell",
+    "lift": 0.1,
+    "noise": 0.7,
+    "clear": false,
+    "win": 52.3,
+    "uses": 19580
+   },
+   {
+    "item": "Mystic Regeneration",
+    "lift": 0.1,
+    "noise": 0.8,
+    "clear": false,
+    "win": 57.0,
+    "uses": 16800
+   },
+   {
+    "item": "Ricochet",
+    "lift": 0.1,
+    "noise": 1.6,
+    "clear": false,
+    "win": 53.8,
+    "uses": 4109
+   },
+   {
+    "item": "Boundless Spirit",
+    "lift": 0.1,
+    "noise": 0.1,
+    "clear": false,
+    "win": 60.9,
+    "uses": 440545
+   },
+   {
+    "item": "Rusted Barrel",
+    "lift": 0.1,
+    "noise": 1.3,
+    "clear": false,
+    "win": 46.6,
+    "uses": 5706
+   },
+   {
+    "item": "Arcane Surge",
+    "lift": 0.0,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.3,
+    "uses": 561097
+   },
+   {
+    "item": "Extended Magazine",
+    "lift": -0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 56.3,
+    "uses": 187919
+   },
+   {
+    "item": "Reactive Barrier",
+    "lift": 0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.5,
+    "uses": 187192
+   },
+   {
+    "item": "Infuser",
+    "lift": -0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 60.8,
+    "uses": 301984
+   },
+   {
+    "item": "Enduring Speed",
+    "lift": 0.0,
+    "noise": 0.3,
+    "clear": false,
+    "win": 56.1,
+    "uses": 127368
+   },
+   {
+    "item": "Healbane",
+    "lift": -0.0,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.7,
+    "uses": 589670
+   },
+   {
+    "item": "Burst Fire",
+    "lift": 0.0,
+    "noise": 1.7,
+    "clear": false,
+    "win": 51.7,
+    "uses": 3434
+   },
+   {
+    "item": "Extra Regen",
+    "lift": -0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 56.0,
+    "uses": 279485
+   },
+   {
+    "item": "Sprint Boots",
+    "lift": -0.0,
+    "noise": 0.3,
+    "clear": false,
+    "win": 56.8,
+    "uses": 96457
+   },
+   {
+    "item": "Extra Charge",
+    "lift": -0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 57.8,
+    "uses": 360605
+   },
+   {
+    "item": "Extra Stamina",
+    "lift": 0.0,
+    "noise": 0.2,
+    "clear": false,
+    "win": 57.7,
+    "uses": 334196
+   },
+   {
+    "item": "Cultist Sacrifice",
+    "lift": -0.1,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.2,
+    "uses": 741732
+   },
+   {
+    "item": "Rapid Recharge",
+    "lift": -0.1,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.1,
+    "uses": 310866
+   },
+   {
+    "item": "Vampiric Burst",
+    "lift": -0.1,
+    "noise": 3.7,
+    "clear": false,
+    "win": 51.4,
+    "uses": 712
+   },
+   {
+    "item": "Surge of Power",
+    "lift": -0.1,
+    "noise": 0.2,
+    "clear": false,
+    "win": 54.9,
+    "uses": 171168
+   },
+   {
+    "item": "Metal Skin",
+    "lift": -0.1,
+    "noise": 0.5,
+    "clear": false,
+    "win": 43.8,
+    "uses": 35808
+   },
+   {
+    "item": "Titanic Magazine",
+    "lift": -0.1,
+    "noise": 0.2,
+    "clear": false,
+    "win": 56.1,
+    "uses": 234912
+   },
+   {
+    "item": "Spirit Lifesteal",
+    "lift": -0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.9,
+    "uses": 804193
+   },
+   {
+    "item": "Indomitable",
+    "lift": -0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 62.1,
+    "uses": 232217
+   },
+   {
+    "item": "Battle Vest",
+    "lift": -0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 57.0,
+    "uses": 311714
+   },
+   {
+    "item": "Grit",
+    "lift": -0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 57.9,
+    "uses": 255151
+   },
+   {
+    "item": "Spellbreaker",
+    "lift": -0.2,
+    "noise": 0.5,
+    "clear": false,
+    "win": 59.3,
+    "uses": 42486
+   },
+   {
+    "item": "Mystic Vulnerability",
+    "lift": -0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.6,
+    "uses": 843986
+   },
+   {
+    "item": "Spiritual Overflow",
+    "lift": -0.2,
+    "noise": 0.2,
+    "clear": false,
+    "win": 60.1,
+    "uses": 243892
+   },
+   {
+    "item": "Healing Nova",
+    "lift": -0.2,
+    "noise": 5.4,
+    "clear": false,
+    "win": 51.9,
+    "uses": 347
+   },
+   {
+    "item": "Trophy Collector",
+    "lift": -0.2,
+    "noise": 0.5,
+    "clear": false,
+    "win": 59.2,
+    "uses": 34224
+   },
+   {
+    "item": "Dispel Magic",
+    "lift": -0.2,
+    "noise": 0.5,
+    "clear": false,
+    "win": 53.0,
+    "uses": 43662
+   },
+   {
+    "item": "Crippling Headshot",
+    "lift": -0.2,
+    "noise": 1.0,
+    "clear": false,
+    "win": 59.9,
+    "uses": 10404
+   },
+   {
+    "item": "Enchanter's Emblem",
+    "lift": -0.2,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.9,
+    "uses": 468100
+   },
+   {
+    "item": "Extra Spirit",
+    "lift": -0.3,
+    "noise": 0.1,
+    "clear": false,
+    "win": 57.1,
+    "uses": 509018
+   },
+   {
+    "item": "Debuff Reducer",
+    "lift": -0.3,
+    "noise": 0.2,
+    "clear": false,
+    "win": 58.3,
+    "uses": 191541
+   },
+   {
+    "item": "Silencer",
+    "lift": -0.3,
+    "noise": 2.0,
+    "clear": false,
+    "win": 57.8,
+    "uses": 2357
+   },
+   {
+    "item": "Radiant Regeneration",
+    "lift": -0.3,
+    "noise": 1.0,
+    "clear": false,
+    "win": 56.2,
+    "uses": 9753
+   },
+   {
+    "item": "Unstoppable",
+    "lift": -0.3,
+    "noise": 0.2,
+    "clear": false,
+    "win": 59.9,
+    "uses": 307983
+   },
+   {
+    "item": "Bullet Lifesteal",
+    "lift": -0.4,
+    "noise": 0.5,
+    "clear": false,
+    "win": 60.0,
+    "uses": 41905
+   },
+   {
+    "item": "Veil Walker",
+    "lift": -0.4,
+    "noise": 5.1,
+    "clear": false,
+    "win": 51.8,
+    "uses": 382
+   },
+   {
+    "item": "Vortex Web",
+    "lift": -0.4,
+    "noise": 3.2,
+    "clear": false,
+    "win": 54.3,
+    "uses": 990
+   },
+   {
+    "item": "Bullet Resilience",
+    "lift": -0.4,
+    "noise": 0.5,
+    "clear": false,
+    "win": 49.1,
+    "uses": 41380
+   },
+   {
+    "item": "Suppressor",
+    "lift": -0.5,
+    "noise": 0.2,
+    "clear": false,
+    "win": 56.0,
+    "uses": 220377
+   },
+   {
+    "item": "Escalating Exposure",
+    "lift": -0.5,
+    "noise": 0.1,
+    "clear": false,
+    "win": 58.8,
+    "uses": 836831
+   },
+   {
+    "item": "Spirit Burn",
+    "lift": -0.6,
+    "noise": 0.2,
+    "clear": false,
+    "win": 63.6,
+    "uses": 256002
+   },
+   {
+    "item": "Refresher",
+    "lift": -0.6,
+    "noise": 0.2,
+    "clear": false,
+    "win": 59.6,
+    "uses": 159674
+   },
+   {
+    "item": "Juggernaut",
+    "lift": -0.6,
+    "noise": 0.7,
+    "clear": false,
+    "win": 58.6,
+    "uses": 20196
+   },
+   {
+    "item": "Golden Goose Egg",
+    "lift": -0.6,
+    "noise": 0.9,
+    "clear": false,
+    "win": 54.1,
+    "uses": 11202
+   },
+   {
+    "item": "Return Fire",
+    "lift": -0.6,
+    "noise": 3.0,
+    "clear": false,
+    "win": 43.4,
+    "uses": 1104
+   },
+   {
+    "item": "Witchmail",
+    "lift": -0.7,
+    "noise": 1.2,
+    "clear": false,
+    "win": 60.0,
+    "uses": 6307
+   },
+   {
+    "item": "Fleetfoot",
+    "lift": -0.7,
+    "noise": 0.3,
+    "clear": false,
+    "win": 56.1,
+    "uses": 94744
+   },
+   {
+    "item": "Plated Armor",
+    "lift": -0.7,
+    "noise": 0.5,
+    "clear": false,
+    "win": 53.0,
+    "uses": 47610
+   },
+   {
+    "item": "Spirit Strike",
+    "lift": -0.8,
+    "noise": 5.2,
+    "clear": false,
+    "win": 49.2,
+    "uses": 376
+   },
+   {
+    "item": "Divine Barrier",
+    "lift": -0.8,
+    "noise": 3.8,
+    "clear": false,
+    "win": 59.4,
+    "uses": 652
+   },
+   {
+    "item": "High-Velocity Rounds",
+    "lift": -0.8,
+    "noise": 0.4,
+    "clear": false,
+    "win": 56.9,
+    "uses": 52244
+   },
+   {
+    "item": "Opening Rounds",
+    "lift": -1.0,
+    "noise": 0.4,
+    "clear": false,
+    "win": 56.7,
+    "uses": 66826
+   },
+   {
+    "item": "Spellslinger",
+    "lift": -1.0,
+    "noise": 2.7,
+    "clear": false,
+    "win": 58.1,
+    "uses": 1376
+   },
+   {
+    "item": "Armor Piercer",
+    "lift": -1.2,
+    "noise": 3.2,
+    "clear": false,
+    "win": 49.2,
+    "uses": 963
+   },
+   {
+    "item": "Long Range",
+    "lift": -1.2,
+    "noise": 2.7,
+    "clear": false,
+    "win": 49.8,
+    "uses": 1366
+   },
+   {
+    "item": "Guardian Ward",
+    "lift": -1.3,
+    "noise": 3.9,
+    "clear": false,
+    "win": 53.5,
+    "uses": 662
+   },
+   {
+    "item": "Disarming Hex",
+    "lift": -1.3,
+    "noise": 1.3,
+    "clear": false,
+    "win": 38.6,
+    "uses": 5380
+   },
+   {
+    "item": "Tankbuster",
+    "lift": -1.3,
+    "noise": 1.3,
+    "clear": false,
+    "win": 53.3,
+    "uses": 6359
+   },
+   {
+    "item": "Mystic Burst",
+    "lift": -1.4,
+    "noise": 1.3,
+    "clear": false,
+    "win": 53.1,
+    "uses": 5474
+   },
+   {
+    "item": "Inhibitor",
+    "lift": -1.4,
+    "noise": 2.1,
+    "clear": false,
+    "win": 52.0,
+    "uses": 2319
+   },
+   {
+    "item": "Slowing Hex",
+    "lift": -1.5,
+    "noise": 1.0,
+    "clear": false,
+    "win": 48.8,
+    "uses": 10943
+   },
+   {
+    "item": "Knockdown",
+    "lift": -1.7,
+    "noise": 1.1,
+    "clear": false,
+    "win": 46.8,
+    "uses": 7679
+   },
+   {
+    "item": "Cursed Relic",
+    "lift": -1.7,
+    "noise": 2.2,
+    "clear": false,
+    "win": 43.5,
+    "uses": 1946
+   },
+   {
+    "item": "Melee Charge",
+    "lift": -2.0,
+    "noise": 5.3,
+    "clear": false,
+    "win": 48.9,
+    "uses": 360
+   },
+   {
+    "item": "Mystic Shot",
+    "lift": -2.1,
+    "noise": 1.8,
+    "clear": false,
+    "win": 50.7,
+    "uses": 3069
+   },
+   {
+    "item": "Majestic Leap",
+    "lift": -2.2,
+    "noise": 3.1,
+    "clear": false,
+    "win": 55.2,
+    "uses": 1009
+   },
+   {
+    "item": "Decay",
+    "lift": -3.5,
+    "noise": 4.4,
+    "clear": false,
+    "win": 40.8,
+    "uses": 498
+   },
+   {
+    "item": "Colossus",
+    "lift": -3.6,
+    "noise": 4.8,
+    "clear": false,
+    "win": 50.0,
+    "uses": 426
+   },
+   {
+    "item": "Magic Carpet",
+    "lift": -3.6,
+    "noise": 2.1,
+    "clear": false,
+    "win": 55.9,
+    "uses": 2250
+   }
+  ]
+ }
+}

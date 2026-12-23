@@ -1,0 +1,1868 @@
+{
+ "hero": "Venator",
+ "window": [
+  "2026-12-01",
+  "2026-12-21"
+ ],
+ "wpa_window": [
+  "2026-12-08",
+  "2026-12-21"
+ ],
+ "matches": 2086248,
+ "items": [
+  {
+   "item": "Heroic Aura",
+   "wpa": 1.99,
+   "wpa_range": [
+    -0.77,
+    4.76
+   ],
+   "grade": "unclear",
+   "win": 47.3,
+   "uses": 2819,
+   "avg_buy_min": 26.0
+  },
+  {
+   "item": "Silencer",
+   "wpa": 1.53,
+   "wpa_range": [
+    1.14,
+    1.93
+   ],
+   "grade": "clearly_better",
+   "win": 53.0,
+   "uses": 624503,
+   "avg_buy_min": 31.3
+  },
+  {
+   "item": "Hunter's Aura",
+   "wpa": 1.28,
+   "wpa_range": [
+    0.57,
+    1.99
+   ],
+   "grade": "clearly_better",
+   "win": 47.9,
+   "uses": 61173,
+   "avg_buy_min": 21.9
+  },
+  {
+   "item": "Spirit Resilience",
+   "wpa": 1.24,
+   "wpa_range": [
+    0.86,
+    1.62
+   ],
+   "grade": "clearly_better",
+   "win": 46.8,
+   "uses": 981864,
+   "avg_buy_min": 24.5
+  },
+  {
+   "item": "Fortitude",
+   "wpa": 1.2,
+   "wpa_range": [
+    0.83,
+    1.57
+   ],
+   "grade": "clearly_better",
+   "win": 46.4,
+   "uses": 1215327,
+   "avg_buy_min": 15.8
+  },
+  {
+   "item": "Restorative Shot",
+   "wpa": 1.15,
+   "wpa_range": [
+    0.78,
+    1.52
+   ],
+   "grade": "clearly_better",
+   "win": 45.6,
+   "uses": 1697061,
+   "avg_buy_min": 2.2
+  },
+  {
+   "item": "Spirit Shielding",
+   "wpa": 1.13,
+   "wpa_range": [
+    0.53,
+    1.72
+   ],
+   "grade": "clearly_better",
+   "win": 43.3,
+   "uses": 102896,
+   "avg_buy_min": 18.0
+  },
+  {
+   "item": "Spirit Sap",
+   "wpa": 1.12,
+   "wpa_range": [
+    -2.83,
+    5.06
+   ],
+   "grade": "unclear",
+   "win": 43.3,
+   "uses": 1449,
+   "avg_buy_min": 25.1
+  },
+  {
+   "item": "Frenzy",
+   "wpa": 1.05,
+   "wpa_range": [
+    0.44,
+    1.65
+   ],
+   "grade": "clearly_better",
+   "win": 54.5,
+   "uses": 100589,
+   "avg_buy_min": 36.4
+  },
+  {
+   "item": "Spellbreaker",
+   "wpa": 0.96,
+   "wpa_range": [
+    0.47,
+    1.45
+   ],
+   "grade": "clearly_better",
+   "win": 50.3,
+   "uses": 173538,
+   "avg_buy_min": 34.6
+  },
+  {
+   "item": "Hollow Point",
+   "wpa": 0.96,
+   "wpa_range": [
+    0.58,
+    1.34
+   ],
+   "grade": "clearly_better",
+   "win": 47.0,
+   "uses": 919919,
+   "avg_buy_min": 20.3
+  },
+  {
+   "item": "Battle Vest",
+   "wpa": 0.95,
+   "wpa_range": [
+    0.58,
+    1.31
+   ],
+   "grade": "clearly_better",
+   "win": 45.8,
+   "uses": 1543878,
+   "avg_buy_min": 9.4
+  },
+  {
+   "item": "Divine Barrier",
+   "wpa": 0.86,
+   "wpa_range": [
+    -2.38,
+    4.09
+   ],
+   "grade": "unclear",
+   "win": 51.1,
+   "uses": 2262,
+   "avg_buy_min": 37.3
+  },
+  {
+   "item": "Juggernaut",
+   "wpa": 0.83,
+   "wpa_range": [
+    0.4,
+    1.27
+   ],
+   "grade": "clearly_better",
+   "win": 49.4,
+   "uses": 357582,
+   "avg_buy_min": 33.3
+  },
+  {
+   "item": "Point Blank",
+   "wpa": 0.72,
+   "wpa_range": [
+    0.32,
+    1.12
+   ],
+   "grade": "better",
+   "win": 45.9,
+   "uses": 604798,
+   "avg_buy_min": 21.7
+  },
+  {
+   "item": "Berserker",
+   "wpa": 0.7,
+   "wpa_range": [
+    0.31,
+    1.1
+   ],
+   "grade": "better",
+   "win": 47.3,
+   "uses": 691083,
+   "avg_buy_min": 23.2
+  },
+  {
+   "item": "Extra Health",
+   "wpa": 0.69,
+   "wpa_range": [
+    0.31,
+    1.06
+   ],
+   "grade": "better",
+   "win": 46.2,
+   "uses": 1017111,
+   "avg_buy_min": 8.9
+  },
+  {
+   "item": "Dispel Magic",
+   "wpa": 0.69,
+   "wpa_range": [
+    0.2,
+    1.18
+   ],
+   "grade": "better",
+   "win": 43.9,
+   "uses": 174548,
+   "avg_buy_min": 25.8
+  },
+  {
+   "item": "Titanic Magazine",
+   "wpa": 0.67,
+   "wpa_range": [
+    0.29,
+    1.05
+   ],
+   "grade": "better",
+   "win": 46.1,
+   "uses": 1023099,
+   "avg_buy_min": 11.9
+  },
+  {
+   "item": "Torment Pulse",
+   "wpa": 0.6,
+   "wpa_range": [
+    -2.63,
+    3.82
+   ],
+   "grade": "unclear",
+   "win": 43.4,
+   "uses": 2329,
+   "avg_buy_min": 26.3
+  },
+  {
+   "item": "Extended Magazine",
+   "wpa": 0.55,
+   "wpa_range": [
+    0.17,
+    0.93
+   ],
+   "grade": "better",
+   "win": 45.9,
+   "uses": 959765,
+   "avg_buy_min": 8.3
+  },
+  {
+   "item": "Glass Cannon",
+   "wpa": 0.54,
+   "wpa_range": [
+    0.06,
+    1.03
+   ],
+   "grade": "better",
+   "win": 53.0,
+   "uses": 199503,
+   "avg_buy_min": 29.5
+  },
+  {
+   "item": "Siphon Bullets",
+   "wpa": 0.49,
+   "wpa_range": [
+    0.08,
+    0.89
+   ],
+   "grade": "better",
+   "win": 52.7,
+   "uses": 560243,
+   "avg_buy_min": 32.0
+  },
+  {
+   "item": "Enduring Speed",
+   "wpa": 0.48,
+   "wpa_range": [
+    0.11,
+    0.86
+   ],
+   "grade": "better",
+   "win": 46.6,
+   "uses": 1216576,
+   "avg_buy_min": 15.4
+  },
+  {
+   "item": "Cheat Death",
+   "wpa": 0.48,
+   "wpa_range": [
+    -1.2,
+    2.16
+   ],
+   "grade": "unclear",
+   "win": 50.2,
+   "uses": 8365,
+   "avg_buy_min": 42.5
+  },
+  {
+   "item": "Crippling Headshot",
+   "wpa": 0.38,
+   "wpa_range": [
+    -0.05,
+    0.81
+   ],
+   "grade": "unclear",
+   "win": 49.8,
+   "uses": 368971,
+   "avg_buy_min": 32.6
+  },
+  {
+   "item": "Escalating Resilience",
+   "wpa": 0.34,
+   "wpa_range": [
+    -0.11,
+    0.78
+   ],
+   "grade": "unclear",
+   "win": 45.4,
+   "uses": 330546,
+   "avg_buy_min": 23.4
+  },
+  {
+   "item": "Fleetfoot",
+   "wpa": 0.3,
+   "wpa_range": [
+    -0.08,
+    0.68
+   ],
+   "grade": "unclear",
+   "win": 46.4,
+   "uses": 975649,
+   "avg_buy_min": 17.2
+  },
+  {
+   "item": "Opening Rounds",
+   "wpa": 0.29,
+   "wpa_range": [
+    -0.16,
+    0.74
+   ],
+   "grade": "unclear",
+   "win": 44.6,
+   "uses": 345669,
+   "avg_buy_min": 10.4
+  },
+  {
+   "item": "Indomitable",
+   "wpa": 0.28,
+   "wpa_range": [
+    -0.33,
+    0.9
+   ],
+   "grade": "unclear",
+   "win": 49.7,
+   "uses": 90604,
+   "avg_buy_min": 35.4
+  },
+  {
+   "item": "Close Quarters",
+   "wpa": 0.13,
+   "wpa_range": [
+    -0.24,
+    0.5
+   ],
+   "grade": "unclear",
+   "win": 45.6,
+   "uses": 1383115,
+   "avg_buy_min": 4.8
+  },
+  {
+   "item": "Swift Striker",
+   "wpa": 0.13,
+   "wpa_range": [
+    -0.25,
+    0.5
+   ],
+   "grade": "unclear",
+   "win": 46.0,
+   "uses": 1092002,
+   "avg_buy_min": 13.4
+  },
+  {
+   "item": "Focus Lens",
+   "wpa": 0.11,
+   "wpa_range": [
+    -3.18,
+    3.39
+   ],
+   "grade": "unclear",
+   "win": 47.9,
+   "uses": 1846,
+   "avg_buy_min": 34.2
+  },
+  {
+   "item": "Vampiric Burst",
+   "wpa": 0.07,
+   "wpa_range": [
+    -0.32,
+    0.45
+   ],
+   "grade": "unclear",
+   "win": 49.5,
+   "uses": 826923,
+   "avg_buy_min": 29.6
+  },
+  {
+   "item": "Healing Nova",
+   "wpa": 0.05,
+   "wpa_range": [
+    -3.72,
+    3.81
+   ],
+   "grade": "unclear",
+   "win": 43.1,
+   "uses": 1730,
+   "avg_buy_min": 25.8
+  },
+  {
+   "item": "Mercurial Magnum",
+   "wpa": 0.04,
+   "wpa_range": [
+    -1.27,
+    1.35
+   ],
+   "grade": "unclear",
+   "win": 49.0,
+   "uses": 13381,
+   "avg_buy_min": 32.3
+  },
+  {
+   "item": "Sprint Boots",
+   "wpa": 0.03,
+   "wpa_range": [
+    -0.37,
+    0.44
+   ],
+   "grade": "unclear",
+   "win": 46.5,
+   "uses": 693660,
+   "avg_buy_min": 12.8
+  },
+  {
+   "item": "Bullet Lifesteal",
+   "wpa": 0.02,
+   "wpa_range": [
+    -0.36,
+    0.4
+   ],
+   "grade": "unclear",
+   "win": 46.1,
+   "uses": 1111748,
+   "avg_buy_min": 16.7
+  },
+  {
+   "item": "Grit",
+   "wpa": -0.02,
+   "wpa_range": [
+    -0.74,
+    0.69
+   ],
+   "grade": "unclear",
+   "win": 45.5,
+   "uses": 74823,
+   "avg_buy_min": 15.5
+  },
+  {
+   "item": "Armor Piercer",
+   "wpa": -0.05,
+   "wpa_range": [
+    -0.55,
+    0.45
+   ],
+   "grade": "unclear",
+   "win": 51.7,
+   "uses": 170128,
+   "avg_buy_min": 35.9
+  },
+  {
+   "item": "Reactive Barrier",
+   "wpa": -0.05,
+   "wpa_range": [
+    -0.66,
+    0.57
+   ],
+   "grade": "unclear",
+   "win": 43.8,
+   "uses": 95934,
+   "avg_buy_min": 22.9
+  },
+  {
+   "item": "Shadow Weave",
+   "wpa": -0.11,
+   "wpa_range": [
+    -0.84,
+    0.62
+   ],
+   "grade": "unclear",
+   "win": 47.3,
+   "uses": 56874,
+   "avg_buy_min": 19.2
+  },
+  {
+   "item": "Intensifying Magazine",
+   "wpa": -0.15,
+   "wpa_range": [
+    -0.6,
+    0.31
+   ],
+   "grade": "unclear",
+   "win": 44.6,
+   "uses": 281851,
+   "avg_buy_min": 10.9
+  },
+  {
+   "item": "Rapid Rounds",
+   "wpa": -0.16,
+   "wpa_range": [
+    -0.56,
+    0.24
+   ],
+   "grade": "unclear",
+   "win": 45.9,
+   "uses": 714088,
+   "avg_buy_min": 10.3
+  },
+  {
+   "item": "Burst Fire",
+   "wpa": -0.16,
+   "wpa_range": [
+    -0.73,
+    0.4
+   ],
+   "grade": "unclear",
+   "win": 45.6,
+   "uses": 120808,
+   "avg_buy_min": 24.3
+  },
+  {
+   "item": "Long Range",
+   "wpa": -0.2,
+   "wpa_range": [
+    -1.3,
+    0.89
+   ],
+   "grade": "unclear",
+   "win": 44.1,
+   "uses": 23619,
+   "avg_buy_min": 14.0
+  },
+  {
+   "item": "Debuff Reducer",
+   "wpa": -0.21,
+   "wpa_range": [
+    -0.69,
+    0.27
+   ],
+   "grade": "unclear",
+   "win": 46.6,
+   "uses": 214886,
+   "avg_buy_min": 25.6
+  },
+  {
+   "item": "Colossus",
+   "wpa": -0.21,
+   "wpa_range": [
+    -1.21,
+    0.8
+   ],
+   "grade": "unclear",
+   "win": 52.3,
+   "uses": 24248,
+   "avg_buy_min": 36.9
+  },
+  {
+   "item": "Ricochet",
+   "wpa": -0.27,
+   "wpa_range": [
+    -0.69,
+    0.15
+   ],
+   "grade": "unclear",
+   "win": 50.2,
+   "uses": 443642,
+   "avg_buy_min": 29.9
+  },
+  {
+   "item": "Sharpshooter",
+   "wpa": -0.28,
+   "wpa_range": [
+    -1.15,
+    0.59
+   ],
+   "grade": "unclear",
+   "win": 43.8,
+   "uses": 39496,
+   "avg_buy_min": 20.5
+  },
+  {
+   "item": "Greater Expansion",
+   "wpa": -0.34,
+   "wpa_range": [
+    -1.12,
+    0.44
+   ],
+   "grade": "unclear",
+   "win": 46.3,
+   "uses": 35555,
+   "avg_buy_min": 25.2
+  },
+  {
+   "item": "Headhunter",
+   "wpa": -0.39,
+   "wpa_range": [
+    -1.54,
+    0.76
+   ],
+   "grade": "unclear",
+   "win": 44.4,
+   "uses": 18003,
+   "avg_buy_min": 21.3
+  },
+  {
+   "item": "High-Velocity Rounds",
+   "wpa": -0.4,
+   "wpa_range": [
+    -0.87,
+    0.08
+   ],
+   "grade": "unclear",
+   "win": 45.5,
+   "uses": 268183,
+   "avg_buy_min": 12.0
+  },
+  {
+   "item": "Witchmail",
+   "wpa": -0.44,
+   "wpa_range": [
+    -1.69,
+    0.81
+   ],
+   "grade": "unclear",
+   "win": 50.2,
+   "uses": 14824,
+   "avg_buy_min": 37.8
+  },
+  {
+   "item": "Lucky Shot",
+   "wpa": -0.45,
+   "wpa_range": [
+    -0.89,
+    -0.02
+   ],
+   "grade": "worse",
+   "win": 53.0,
+   "uses": 341375,
+   "avg_buy_min": 32.1
+  },
+  {
+   "item": "Spirit Rend",
+   "wpa": -0.48,
+   "wpa_range": [
+    -3.16,
+    2.21
+   ],
+   "grade": "unclear",
+   "win": 41.0,
+   "uses": 3644,
+   "avg_buy_min": 26.7
+  },
+  {
+   "item": "Weighted Shots",
+   "wpa": -0.51,
+   "wpa_range": [
+    -0.9,
+    -0.12
+   ],
+   "grade": "worse",
+   "win": 45.7,
+   "uses": 733797,
+   "avg_buy_min": 20.6
+  },
+  {
+   "item": "Enchanter's Emblem",
+   "wpa": -0.54,
+   "wpa_range": [
+    -1.66,
+    0.58
+   ],
+   "grade": "unclear",
+   "win": 42.7,
+   "uses": 16475,
+   "avg_buy_min": 15.3
+  },
+  {
+   "item": "Stalker",
+   "wpa": -0.6,
+   "wpa_range": [
+    -1.6,
+    0.39
+   ],
+   "grade": "unclear",
+   "win": 45.5,
+   "uses": 24127,
+   "avg_buy_min": 13.1
+  },
+  {
+   "item": "Trophy Collector",
+   "wpa": -0.6,
+   "wpa_range": [
+    -1.56,
+    0.36
+   ],
+   "grade": "unclear",
+   "win": 45.3,
+   "uses": 28479,
+   "avg_buy_min": 11.0
+  },
+  {
+   "item": "Monster Rounds",
+   "wpa": -0.63,
+   "wpa_range": [
+    -1.01,
+    -0.26
+   ],
+   "grade": "worse",
+   "win": 45.0,
+   "uses": 1123879,
+   "avg_buy_min": 5.3
+  },
+  {
+   "item": "Fury Trance",
+   "wpa": -0.64,
+   "wpa_range": [
+    -1.59,
+    0.32
+   ],
+   "grade": "unclear",
+   "win": 40.6,
+   "uses": 30450,
+   "avg_buy_min": 23.9
+  },
+  {
+   "item": "Inhibitor",
+   "wpa": -0.64,
+   "wpa_range": [
+    -1.12,
+    -0.17
+   ],
+   "grade": "worse",
+   "win": 50.5,
+   "uses": 225354,
+   "avg_buy_min": 35.3
+  },
+  {
+   "item": "Bullet Resilience",
+   "wpa": -0.64,
+   "wpa_range": [
+    -1.35,
+    0.08
+   ],
+   "grade": "unclear",
+   "win": 39.5,
+   "uses": 58821,
+   "avg_buy_min": 28.4
+  },
+  {
+   "item": "Cultist Sacrifice",
+   "wpa": -0.69,
+   "wpa_range": [
+    -1.07,
+    -0.32
+   ],
+   "grade": "worse",
+   "win": 45.2,
+   "uses": 962234,
+   "avg_buy_min": 11.0
+  },
+  {
+   "item": "Spirit Burn",
+   "wpa": -0.71,
+   "wpa_range": [
+    -4.42,
+    2.99
+   ],
+   "grade": "unclear",
+   "win": 44.0,
+   "uses": 1527,
+   "avg_buy_min": 35.9
+  },
+  {
+   "item": "Lifestrike",
+   "wpa": -0.72,
+   "wpa_range": [
+    -1.29,
+    -0.15
+   ],
+   "grade": "worse",
+   "win": 45.2,
+   "uses": 112725,
+   "avg_buy_min": 19.1
+  },
+  {
+   "item": "Slowing Hex",
+   "wpa": -0.72,
+   "wpa_range": [
+    -1.59,
+    0.15
+   ],
+   "grade": "unclear",
+   "win": 40.2,
+   "uses": 33800,
+   "avg_buy_min": 20.3
+  },
+  {
+   "item": "Weakening Headshot",
+   "wpa": -0.78,
+   "wpa_range": [
+    -1.16,
+    -0.39
+   ],
+   "grade": "clearly_worse",
+   "win": 45.7,
+   "uses": 740364,
+   "avg_buy_min": 13.8
+  },
+  {
+   "item": "Slowing Bullets",
+   "wpa": -0.8,
+   "wpa_range": [
+    -1.22,
+    -0.38
+   ],
+   "grade": "clearly_worse",
+   "win": 45.5,
+   "uses": 475959,
+   "avg_buy_min": 17.1
+  },
+  {
+   "item": "Spirit Snatch",
+   "wpa": -0.82,
+   "wpa_range": [
+    -1.9,
+    0.27
+   ],
+   "grade": "unclear",
+   "win": 45.7,
+   "uses": 22501,
+   "avg_buy_min": 23.8
+  },
+  {
+   "item": "Healing Tempo",
+   "wpa": -0.84,
+   "wpa_range": [
+    -1.94,
+    0.26
+   ],
+   "grade": "unclear",
+   "win": 55.0,
+   "uses": 18448,
+   "avg_buy_min": 36.6
+  },
+  {
+   "item": "Alchemical Fire",
+   "wpa": -0.84,
+   "wpa_range": [
+    -2.48,
+    0.8
+   ],
+   "grade": "unclear",
+   "win": 40.3,
+   "uses": 4190,
+   "avg_buy_min": 26.0
+  },
+  {
+   "item": "Extra Charge",
+   "wpa": -0.85,
+   "wpa_range": [
+    -1.29,
+    -0.42
+   ],
+   "grade": "clearly_worse",
+   "win": 46.3,
+   "uses": 412529,
+   "avg_buy_min": 19.8
+  },
+  {
+   "item": "Magic Carpet",
+   "wpa": -0.87,
+   "wpa_range": [
+    -2.76,
+    1.02
+   ],
+   "grade": "unclear",
+   "win": 43.3,
+   "uses": 5116,
+   "avg_buy_min": 30.7
+  },
+  {
+   "item": "Rebuttal",
+   "wpa": -0.87,
+   "wpa_range": [
+    -1.59,
+    -0.15
+   ],
+   "grade": "worse",
+   "win": 42.8,
+   "uses": 61151,
+   "avg_buy_min": 11.3
+  },
+  {
+   "item": "Stamina Mastery",
+   "wpa": -0.88,
+   "wpa_range": [
+    -1.76,
+    -0.01
+   ],
+   "grade": "worse",
+   "win": 44.1,
+   "uses": 36523,
+   "avg_buy_min": 25.2
+  },
+  {
+   "item": "Rapid Recharge",
+   "wpa": -0.91,
+   "wpa_range": [
+    -1.31,
+    -0.51
+   ],
+   "grade": "clearly_worse",
+   "win": 46.6,
+   "uses": 594742,
+   "avg_buy_min": 25.4
+  },
+  {
+   "item": "Ethereal Shift",
+   "wpa": -0.99,
+   "wpa_range": [
+    -2.72,
+    0.75
+   ],
+   "grade": "unclear",
+   "win": 53.1,
+   "uses": 7357,
+   "avg_buy_min": 38.0
+  },
+  {
+   "item": "Bullet Resist Shredder",
+   "wpa": -1.07,
+   "wpa_range": [
+    -3.09,
+    0.95
+   ],
+   "grade": "unclear",
+   "win": 42.7,
+   "uses": 5878,
+   "avg_buy_min": 19.9
+  },
+  {
+   "item": "Weapon Shielding",
+   "wpa": -1.08,
+   "wpa_range": [
+    -2.63,
+    0.46
+   ],
+   "grade": "unclear",
+   "win": 38.7,
+   "uses": 10095,
+   "avg_buy_min": 20.5
+  },
+  {
+   "item": "Blood Tribute",
+   "wpa": -1.09,
+   "wpa_range": [
+    -2.24,
+    0.05
+   ],
+   "grade": "unclear",
+   "win": 45.6,
+   "uses": 18743,
+   "avg_buy_min": 26.3
+  },
+  {
+   "item": "Split Shot",
+   "wpa": -1.13,
+   "wpa_range": [
+    -2.07,
+    -0.19
+   ],
+   "grade": "worse",
+   "win": 42.5,
+   "uses": 30631,
+   "avg_buy_min": 24.6
+  },
+  {
+   "item": "Crushing Fists",
+   "wpa": -1.16,
+   "wpa_range": [
+    -1.71,
+    -0.62
+   ],
+   "grade": "clearly_worse",
+   "win": 49.5,
+   "uses": 124648,
+   "avg_buy_min": 28.3
+  },
+  {
+   "item": "Ballistic Enchantment",
+   "wpa": -1.19,
+   "wpa_range": [
+    -1.61,
+    -0.77
+   ],
+   "grade": "clearly_worse",
+   "win": 46.0,
+   "uses": 401740,
+   "avg_buy_min": 24.9
+  },
+  {
+   "item": "Extra Regen",
+   "wpa": -1.2,
+   "wpa_range": [
+    -1.73,
+    -0.68
+   ],
+   "grade": "clearly_worse",
+   "win": 43.9,
+   "uses": 169407,
+   "avg_buy_min": 5.6
+  },
+  {
+   "item": "Leech",
+   "wpa": -1.21,
+   "wpa_range": [
+    -1.91,
+    -0.51
+   ],
+   "grade": "clearly_worse",
+   "win": 47.7,
+   "uses": 63541,
+   "avg_buy_min": 31.6
+  },
+  {
+   "item": "Superior Duration",
+   "wpa": -1.33,
+   "wpa_range": [
+    -2.25,
+    -0.4
+   ],
+   "grade": "clearly_worse",
+   "win": 45.3,
+   "uses": 25612,
+   "avg_buy_min": 26.1
+  },
+  {
+   "item": "Unstoppable",
+   "wpa": -1.38,
+   "wpa_range": [
+    -2.07,
+    -0.7
+   ],
+   "grade": "clearly_worse",
+   "win": 50.0,
+   "uses": 67298,
+   "avg_buy_min": 35.6
+  },
+  {
+   "item": "Active Reload",
+   "wpa": -1.4,
+   "wpa_range": [
+    -2.06,
+    -0.73
+   ],
+   "grade": "clearly_worse",
+   "win": 42.2,
+   "uses": 83495,
+   "avg_buy_min": 14.9
+  },
+  {
+   "item": "Melee Charge",
+   "wpa": -1.41,
+   "wpa_range": [
+    -1.83,
+    -0.98
+   ],
+   "grade": "clearly_worse",
+   "win": 44.9,
+   "uses": 345615,
+   "avg_buy_min": 12.0
+  },
+  {
+   "item": "Veil Walker",
+   "wpa": -1.43,
+   "wpa_range": [
+    -3.91,
+    1.04
+   ],
+   "grade": "unclear",
+   "win": 46.5,
+   "uses": 3778,
+   "avg_buy_min": 21.6
+  },
+  {
+   "item": "Toxic Bullets",
+   "wpa": -1.43,
+   "wpa_range": [
+    -2.02,
+    -0.85
+   ],
+   "grade": "clearly_worse",
+   "win": 41.1,
+   "uses": 109222,
+   "avg_buy_min": 24.5
+  },
+  {
+   "item": "Recharging Rush",
+   "wpa": -1.47,
+   "wpa_range": [
+    -1.9,
+    -1.05
+   ],
+   "grade": "clearly_worse",
+   "win": 45.0,
+   "uses": 379191,
+   "avg_buy_min": 21.6
+  },
+  {
+   "item": "Melee Lifesteal",
+   "wpa": -1.49,
+   "wpa_range": [
+    -2.0,
+    -0.98
+   ],
+   "grade": "clearly_worse",
+   "win": 43.5,
+   "uses": 175354,
+   "avg_buy_min": 7.8
+  },
+  {
+   "item": "Mystic Expansion",
+   "wpa": -1.51,
+   "wpa_range": [
+    -2.0,
+    -1.03
+   ],
+   "grade": "clearly_worse",
+   "win": 46.4,
+   "uses": 187473,
+   "avg_buy_min": 18.9
+  },
+  {
+   "item": "Decay",
+   "wpa": -1.58,
+   "wpa_range": [
+    -5.26,
+    2.11
+   ],
+   "grade": "unclear",
+   "win": 32.7,
+   "uses": 1644,
+   "avg_buy_min": 29.3
+  },
+  {
+   "item": "Superior Cooldown",
+   "wpa": -1.61,
+   "wpa_range": [
+    -2.37,
+    -0.86
+   ],
+   "grade": "clearly_worse",
+   "win": 45.0,
+   "uses": 40778,
+   "avg_buy_min": 26.3
+  },
+  {
+   "item": "Quicksilver Reload",
+   "wpa": -1.65,
+   "wpa_range": [
+    -2.69,
+    -0.62
+   ],
+   "grade": "clearly_worse",
+   "win": 43.9,
+   "uses": 23039,
+   "avg_buy_min": 19.1
+  },
+  {
+   "item": "Kinetic Dash",
+   "wpa": -1.65,
+   "wpa_range": [
+    -2.54,
+    -0.76
+   ],
+   "grade": "clearly_worse",
+   "win": 43.2,
+   "uses": 35382,
+   "avg_buy_min": 13.8
+  },
+  {
+   "item": "Healbane",
+   "wpa": -1.68,
+   "wpa_range": [
+    -2.69,
+    -0.67
+   ],
+   "grade": "clearly_worse",
+   "win": 35.5,
+   "uses": 25312,
+   "avg_buy_min": 22.6
+  },
+  {
+   "item": "Knockdown",
+   "wpa": -1.69,
+   "wpa_range": [
+    -2.52,
+    -0.86
+   ],
+   "grade": "clearly_worse",
+   "win": 37.6,
+   "uses": 39282,
+   "avg_buy_min": 27.1
+  },
+  {
+   "item": "Spiritual Overflow",
+   "wpa": -1.74,
+   "wpa_range": [
+    -3.65,
+    0.17
+   ],
+   "grade": "unclear",
+   "win": 50.0,
+   "uses": 6672,
+   "avg_buy_min": 37.1
+  },
+  {
+   "item": "Cold Front",
+   "wpa": -1.76,
+   "wpa_range": [
+    -6.18,
+    2.65
+   ],
+   "grade": "unclear",
+   "win": 44.6,
+   "uses": 1223,
+   "avg_buy_min": 21.0
+  },
+  {
+   "item": "Diviner's Kevlar",
+   "wpa": -1.78,
+   "wpa_range": [
+    -5.91,
+    2.35
+   ],
+   "grade": "unclear",
+   "win": 50.9,
+   "uses": 1231,
+   "avg_buy_min": 37.5
+  },
+  {
+   "item": "Plated Armor",
+   "wpa": -1.8,
+   "wpa_range": [
+    -2.35,
+    -1.26
+   ],
+   "grade": "clearly_worse",
+   "win": 44.8,
+   "uses": 117681,
+   "avg_buy_min": 34.6
+  },
+  {
+   "item": "Spellslinger",
+   "wpa": -1.86,
+   "wpa_range": [
+    -2.29,
+    -1.43
+   ],
+   "grade": "clearly_worse",
+   "win": 50.5,
+   "uses": 310581,
+   "avg_buy_min": 29.5
+  },
+  {
+   "item": "Spirit Strike",
+   "wpa": -1.88,
+   "wpa_range": [
+    -3.04,
+    -0.72
+   ],
+   "grade": "clearly_worse",
+   "win": 44.2,
+   "uses": 19554,
+   "avg_buy_min": 14.1
+  },
+  {
+   "item": "Express Shot",
+   "wpa": -1.91,
+   "wpa_range": [
+    -3.34,
+    -0.49
+   ],
+   "grade": "clearly_worse",
+   "win": 42.3,
+   "uses": 12631,
+   "avg_buy_min": 24.4
+  },
+  {
+   "item": "Headshot Booster",
+   "wpa": -1.94,
+   "wpa_range": [
+    -2.9,
+    -0.97
+   ],
+   "grade": "clearly_worse",
+   "win": 42.8,
+   "uses": 28379,
+   "avg_buy_min": 8.3
+  },
+  {
+   "item": "Vortex Web",
+   "wpa": -1.95,
+   "wpa_range": [
+    -5.56,
+    1.66
+   ],
+   "grade": "unclear",
+   "win": 43.1,
+   "uses": 1408,
+   "avg_buy_min": 37.0
+  },
+  {
+   "item": "Phantom Strike",
+   "wpa": -2.0,
+   "wpa_range": [
+    -3.23,
+    -0.77
+   ],
+   "grade": "clearly_worse",
+   "win": 51.0,
+   "uses": 16150,
+   "avg_buy_min": 31.6
+  },
+  {
+   "item": "Compress Cooldown",
+   "wpa": -2.01,
+   "wpa_range": [
+    -2.87,
+    -1.15
+   ],
+   "grade": "clearly_worse",
+   "win": 44.5,
+   "uses": 35171,
+   "avg_buy_min": 21.0
+  },
+  {
+   "item": "Counterspell",
+   "wpa": -2.01,
+   "wpa_range": [
+    -2.55,
+    -1.46
+   ],
+   "grade": "clearly_worse",
+   "win": 42.9,
+   "uses": 128492,
+   "avg_buy_min": 25.9
+  },
+  {
+   "item": "Arctic Blast",
+   "wpa": -2.01,
+   "wpa_range": [
+    -7.41,
+    3.38
+   ],
+   "grade": "unclear",
+   "win": 50.4,
+   "uses": 732,
+   "avg_buy_min": 30.9
+  },
+  {
+   "item": "Capacitor",
+   "wpa": -2.02,
+   "wpa_range": [
+    -3.47,
+    -0.56
+   ],
+   "grade": "clearly_worse",
+   "win": 45.0,
+   "uses": 10739,
+   "avg_buy_min": 33.0
+  },
+  {
+   "item": "Restorative Locket",
+   "wpa": -2.06,
+   "wpa_range": [
+    -4.22,
+    0.1
+   ],
+   "grade": "unclear",
+   "win": 42.0,
+   "uses": 5251,
+   "avg_buy_min": 18.8
+  },
+  {
+   "item": "Suppressor",
+   "wpa": -2.11,
+   "wpa_range": [
+    -7.36,
+    3.14
+   ],
+   "grade": "unclear",
+   "win": 38.2,
+   "uses": 867,
+   "avg_buy_min": 23.2
+  },
+  {
+   "item": "Rescue Beam",
+   "wpa": -2.12,
+   "wpa_range": [
+    -6.48,
+    2.25
+   ],
+   "grade": "unclear",
+   "win": 36.8,
+   "uses": 1226,
+   "avg_buy_min": 24.8
+  },
+  {
+   "item": "Duration Extender",
+   "wpa": -2.15,
+   "wpa_range": [
+    -3.18,
+    -1.11
+   ],
+   "grade": "clearly_worse",
+   "win": 43.9,
+   "uses": 22113,
+   "avg_buy_min": 20.2
+  },
+  {
+   "item": "Tesla Bullets",
+   "wpa": -2.16,
+   "wpa_range": [
+    -3.29,
+    -1.04
+   ],
+   "grade": "clearly_worse",
+   "win": 42.3,
+   "uses": 19637,
+   "avg_buy_min": 22.2
+  },
+  {
+   "item": "Healing Rite",
+   "wpa": -2.18,
+   "wpa_range": [
+    -3.3,
+    -1.06
+   ],
+   "grade": "clearly_worse",
+   "win": 42.5,
+   "uses": 21118,
+   "avg_buy_min": 7.8
+  },
+  {
+   "item": "Spirit Shredder",
+   "wpa": -2.19,
+   "wpa_range": [
+    -4.92,
+    0.53
+   ],
+   "grade": "unclear",
+   "win": 39.4,
+   "uses": 3643,
+   "avg_buy_min": 20.0
+  },
+  {
+   "item": "Spirit Lifesteal",
+   "wpa": -2.21,
+   "wpa_range": [
+    -3.53,
+    -0.89
+   ],
+   "grade": "clearly_worse",
+   "win": 45.2,
+   "uses": 14946,
+   "avg_buy_min": 25.8
+  },
+  {
+   "item": "Silence Wave",
+   "wpa": -2.22,
+   "wpa_range": [
+    -5.36,
+    0.92
+   ],
+   "grade": "unclear",
+   "win": 34.5,
+   "uses": 2275,
+   "avg_buy_min": 30.2
+  },
+  {
+   "item": "Lightning Scroll",
+   "wpa": -2.26,
+   "wpa_range": [
+    -4.5,
+    -0.02
+   ],
+   "grade": "worse",
+   "win": 51.5,
+   "uses": 4627,
+   "avg_buy_min": 32.0
+  },
+  {
+   "item": "Majestic Leap",
+   "wpa": -2.34,
+   "wpa_range": [
+    -3.75,
+    -0.93
+   ],
+   "grade": "clearly_worse",
+   "win": 47.2,
+   "uses": 12777,
+   "avg_buy_min": 20.7
+  },
+  {
+   "item": "Warp Stone",
+   "wpa": -2.39,
+   "wpa_range": [
+    -2.82,
+    -1.96
+   ],
+   "grade": "clearly_worse",
+   "win": 44.8,
+   "uses": 286535,
+   "avg_buy_min": 18.1
+  },
+  {
+   "item": "Extra Stamina",
+   "wpa": -2.44,
+   "wpa_range": [
+    -3.07,
+    -1.82
+   ],
+   "grade": "clearly_worse",
+   "win": 41.9,
+   "uses": 100598,
+   "avg_buy_min": 10.8
+  },
+  {
+   "item": "Transcendent Cooldown",
+   "wpa": -2.51,
+   "wpa_range": [
+    -3.57,
+    -1.44
+   ],
+   "grade": "clearly_worse",
+   "win": 46.9,
+   "uses": 19689,
+   "avg_buy_min": 33.6
+  },
+  {
+   "item": "Mystic Shot",
+   "wpa": -2.71,
+   "wpa_range": [
+    -6.14,
+    0.71
+   ],
+   "grade": "unclear",
+   "win": 38.2,
+   "uses": 2092,
+   "avg_buy_min": 18.5
+  },
+  {
+   "item": "Return Fire",
+   "wpa": -2.74,
+   "wpa_range": [
+    -4.71,
+    -0.77
+   ],
+   "grade": "clearly_worse",
+   "win": 36.9,
+   "uses": 6104,
+   "avg_buy_min": 21.7
+  },
+  {
+   "item": "Cursed Relic",
+   "wpa": -2.88,
+   "wpa_range": [
+    -4.41,
+    -1.35
+   ],
+   "grade": "clearly_worse",
+   "win": 39.8,
+   "uses": 9710,
+   "avg_buy_min": 37.5
+  },
+  {
+   "item": "Refresher",
+   "wpa": -2.99,
+   "wpa_range": [
+    -5.62,
+    -0.37
+   ],
+   "grade": "clearly_worse",
+   "win": 48.5,
+   "uses": 3098,
+   "avg_buy_min": 37.5
+  },
+  {
+   "item": "Boundless Spirit",
+   "wpa": -3.01,
+   "wpa_range": [
+    -5.24,
+    -0.78
+   ],
+   "grade": "clearly_worse",
+   "win": 43.8,
+   "uses": 4425,
+   "avg_buy_min": 32.7
+  },
+  {
+   "item": "Metal Skin",
+   "wpa": -3.09,
+   "wpa_range": [
+    -3.79,
+    -2.39
+   ],
+   "grade": "clearly_worse",
+   "win": 33.9,
+   "uses": 63904,
+   "avg_buy_min": 29.1
+  },
+  {
+   "item": "Guardian Ward",
+   "wpa": -3.14,
+   "wpa_range": [
+    -6.36,
+    0.08
+   ],
+   "grade": "unclear",
+   "win": 41.8,
+   "uses": 2495,
+   "avg_buy_min": 22.7
+  },
+  {
+   "item": "Disarming Hex",
+   "wpa": -3.23,
+   "wpa_range": [
+    -4.38,
+    -2.08
+   ],
+   "grade": "clearly_worse",
+   "win": 32.0,
+   "uses": 16773,
+   "avg_buy_min": 27.6
+  },
+  {
+   "item": "Surge of Power",
+   "wpa": -3.4,
+   "wpa_range": [
+    -5.78,
+    -1.01
+   ],
+   "grade": "clearly_worse",
+   "win": 42.3,
+   "uses": 3962,
+   "avg_buy_min": 25.8
+  },
+  {
+   "item": "Healing Booster",
+   "wpa": -3.48,
+   "wpa_range": [
+    -4.84,
+    -2.13
+   ],
+   "grade": "clearly_worse",
+   "win": 48.1,
+   "uses": 14064,
+   "avg_buy_min": 26.0
+  },
+  {
+   "item": "Echo Shard",
+   "wpa": -3.52,
+   "wpa_range": [
+    -4.63,
+    -2.41
+   ],
+   "grade": "clearly_worse",
+   "win": 50.2,
+   "uses": 20541,
+   "avg_buy_min": 28.0
+  },
+  {
+   "item": "Radiant Regeneration",
+   "wpa": -3.53,
+   "wpa_range": [
+    -5.95,
+    -1.11
+   ],
+   "grade": "clearly_worse",
+   "win": 41.0,
+   "uses": 4212,
+   "avg_buy_min": 21.9
+  },
+  {
+   "item": "Mystic Slow",
+   "wpa": -3.77,
+   "wpa_range": [
+    -6.55,
+    -0.99
+   ],
+   "grade": "clearly_worse",
+   "win": 44.4,
+   "uses": 3206,
+   "avg_buy_min": 24.9
+  },
+  {
+   "item": "Mystic Vulnerability",
+   "wpa": -3.93,
+   "wpa_range": [
+    -7.89,
+    0.02
+   ],
+   "grade": "unclear",
+   "win": 38.8,
+   "uses": 1568,
+   "avg_buy_min": 24.0
+  },
+  {
+   "item": "Improved Spirit",
+   "wpa": -3.95,
+   "wpa_range": [
+    -5.61,
+    -2.28
+   ],
+   "grade": "clearly_worse",
+   "win": 40.0,
+   "uses": 8426,
+   "avg_buy_min": 19.3
+  },
+  {
+   "item": "Arcane Surge",
+   "wpa": -4.14,
+   "wpa_range": [
+    -7.77,
+    -0.51
+   ],
+   "grade": "clearly_worse",
+   "win": 39.5,
+   "uses": 1831,
+   "avg_buy_min": 19.8
+  },
+  {
+   "item": "Escalating Exposure",
+   "wpa": -4.26,
+   "wpa_range": [
+    -9.03,
+    0.51
+   ],
+   "grade": "unclear",
+   "win": 43.6,
+   "uses": 984,
+   "avg_buy_min": 35.6
+  },
+  {
+   "item": "Golden Goose Egg",
+   "wpa": -4.37,
+   "wpa_range": [
+    -5.92,
+    -2.82
+   ],
+   "grade": "clearly_worse",
+   "win": 39.1,
+   "uses": 10994,
+   "avg_buy_min": 6.9
+  },
+  {
+   "item": "Rusted Barrel",
+   "wpa": -4.81,
+   "wpa_range": [
+    -6.08,
+    -3.54
+   ],
+   "grade": "clearly_worse",
+   "win": 35.4,
+   "uses": 13334,
+   "avg_buy_min": 15.3
+  },
+  {
+   "item": "Extra Spirit",
+   "wpa": -4.84,
+   "wpa_range": [
+    -6.53,
+    -3.14
+   ],
+   "grade": "clearly_worse",
+   "win": 40.4,
+   "uses": 8765,
+   "avg_buy_min": 14.8
+  },
+  {
+   "item": "Tankbuster",
+   "wpa": -4.92,
+   "wpa_range": [
+    -7.39,
+    -2.45
+   ],
+   "grade": "clearly_worse",
+   "win": 38.6,
+   "uses": 3727,
+   "avg_buy_min": 25.5
+  },
+  {
+   "item": "Mystic Regeneration",
+   "wpa": -5.06,
+   "wpa_range": [
+    -7.37,
+    -2.75
+   ],
+   "grade": "clearly_worse",
+   "win": 39.5,
+   "uses": 4809,
+   "avg_buy_min": 12.7
+  },
+  {
+   "item": "Mystic Burst",
+   "wpa": -5.97,
+   "wpa_range": [
+    -8.51,
+    -3.44
+   ],
+   "grade": "clearly_worse",
+   "win": 37.7,
+   "uses": 3746,
+   "avg_buy_min": 13.6
+  },
+  {
+   "item": "Mystic Reverb",
+   "wpa": -6.52,
+   "wpa_range": [
+    -10.4,
+    -2.65
+   ],
+   "grade": "clearly_worse",
+   "win": 46.5,
+   "uses": 1524,
+   "avg_buy_min": 34.4
+  },
+  {
+   "item": "Scourge",
+   "win": 50.1,
+   "uses": 401,
+   "avg_buy_min": 39.2
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+[
+ {
+  "name": "Parzelion's Venator Build",
+  "id": 449519,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 142624,
+  "win": 47.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds",
+     "Extra Health",
+     "Cultist Sacrifice",
+     "Battle Vest",
+     "Extended Magazine",
+     "Fortitude",
+     "Swift Striker",
+     "Enduring Speed",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid/Late Game",
+    "optional": false,
+    "items": [
+     "Fleetfoot",
+     "Weighted Shots",
+     "Spirit Resilience",
+     "Berserker",
+     "Silencer",
+     "Siphon Bullets",
+     "Vampiric Burst",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "COUNTERSPELL WHEN NEED",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Max Nade Healcut",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Hollow Point",
+     "Ricochet",
+     "Frenzy",
+     "Glass Cannon",
+     "Unstoppable",
+     "Spellbreaker",
+     "Plated Armor",
+     "Crippling Headshot",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ftFades Chudator (SOLVED VENATOR)",
+  "id": 471671,
+  "updated": "2026-12-05",
+  "outdated": false,
+  "matches": 141111,
+  "win": 45.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Battle Vest",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Warp Stone",
+     "Weakening Headshot",
+     "Melee Charge",
+     "Spirit Resilience",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Early (RARE BUYS)",
+    "optional": true,
+    "items": [
+     "Bullet Lifesteal",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid (NOT L-R)",
+    "optional": false,
+    "items": [
+     "Swift Striker",
+     "Spellslinger",
+     "Recharging Rush",
+     "Lucky Shot",
+     "Siphon Bullets",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional greens",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Majestic Leap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late dmg options",
+    "optional": false,
+    "items": [
+     "Armor Piercer",
+     "Silencer",
+     "Inhibitor",
+     "Ricochet",
+     "Crippling Headshot",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ABUSE DEBUFF RESIST",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Weighted Shots",
+     "Frenzy",
+     "Spellbreaker",
+     "Blood Tribute",
+     "Berserker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late options but more situational",
+    "optional": true,
+    "items": [
+     "Healing Tempo",
+     "Split Shot",
+     "Hunter's Aura",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   },
+   {
+    "title": "Late Defensive",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Plated Armor",
+     "Unstoppable",
+     "Indomitable",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Graveyard (DO NOT BUY)",
+    "optional": true,
+    "items": [
+     "Glass Cannon"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "TOP 1 PRIEST NA - SHMUCK",
+  "id": 448301,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 138143,
+  "win": 45.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Intensifying Magazine",
+     "Enduring Speed",
+     "Fleetfoot",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Lane Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit",
+     "Extended Magazine",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Hollow Point",
+     "Rapid Recharge",
+     "Ballistic Enchantment",
+     "Ricochet",
+     "Siphon Bullets",
+     "Vampiric Burst",
+     "Silencer",
+     "Escalating Resilience"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Counterspell",
+     "Bullet Resilience",
+     "Spellbreaker",
+     "Plated Armor",
+     "Unstoppable",
+     "Juggernaut",
+     "Reactive Barrier",
+     "Indomitable",
+     "Spirit Shielding",
+     "Dispel Magic",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Glass Cannon",
+     "Burst Fire",
+     "Frenzy",
+     "Crippling Headshot",
+     "Recharging Rush",
+     "Lucky Shot",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing Branch",
+    "optional": true,
+    "items": [
+     "Restorative Locket",
+     "Bullet Lifesteal",
+     "Leech",
+     "Extra Charge",
+     "Superior Cooldown",
+     "Opening Rounds",
+     "Split Shot",
+     "Slowing Bullets",
+     "Weakening Headshot",
+     "Weighted Shots",
+     "Berserker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 905815,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 114105,
+  "win": 46.0,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Close Quarters",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Weakening Headshot",
+     "Fortitude",
+     "Fleetfoot",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Slowing Bullets",
+     "Weighted Shots",
+     "Debuff Reducer",
+     "Mystic Expansion",
+     "Ballistic Enchantment",
+     "Rapid Recharge",
+     "Silencer",
+     "Spellbreaker",
+     "Armor Piercer"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Gutshot",
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "L-R prio impact",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Siphon Bullets",
+     "Healing Tempo",
+     "Crippling Headshot",
+     "Lucky Shot",
+     "Ricochet",
+     "Frenzy",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "upgrade reducer / surv",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Ethereal Shift",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Possibly Solved Venator Dopamine Maxxing",
+  "id": 478715,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 110247,
+  "win": 46.2,
+  "groups": [
+   {
+    "title": "Early Game L-R",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Battle Vest",
+     "Extra Health",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Melee Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-Late",
+    "optional": false,
+    "items": [
+     "Fleetfoot",
+     "Berserker",
+     "Weighted Shots",
+     "Spellslinger",
+     "Rapid Recharge",
+     "Spirit Resilience",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Cultist Route",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Inhibitor",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Colossus",
+     "Ethereal Shift",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Alternatives",
+    "optional": true,
+    "items": [
+     "Recharging Rush",
+     "Hollow Point",
+     "Point Blank",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   },
+   {
+    "title": "Defensives / Counter Buys",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin",
+     "Warp Stone",
+     "Juggernaut",
+     "Indomitable",
+     "Unstoppable",
+     "Spellbreaker",
+     "Plated Armor",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Venator - Gun Build [51% WR] [tracklock.gg]",
+  "id": 449466,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 95749,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Battle Vest",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Fleetfoot",
+     "Weighted Shots",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Berserker",
+     "Rapid Recharge",
+     "Silencer",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Counterspell",
+     "Spellbreaker",
+     "Juggernaut",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extended Magazine",
+     "Weakening Headshot",
+     "Swift Striker",
+     "Melee Charge",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Hollow Point",
+     "Ballistic Enchantment",
+     "Vampiric Burst"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Consecrating Grenade"
+    }
+   }
+  ]
+ }
+]

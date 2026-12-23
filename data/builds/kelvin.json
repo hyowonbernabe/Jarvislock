@@ -1,0 +1,654 @@
+[
+ {
+  "name": "KELVIN BEAM AND DOME [62% WR] [deadlocklabs.gg]",
+  "id": 923538,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 33703,
+  "win": 47.7,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Regen",
+     "Extra Spirit",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Mystic Burst",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Arctic Beam"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Healing Booster",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Duration Extender",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Ice Path",
+     "Duration Extender": "Arctic Beam"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability",
+     "Rapid Recharge",
+     "Enduring Speed",
+     "Improved Spirit",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Healing Tempo",
+     "Mystic Reverb",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Frost Grenade"
+    }
+   },
+   {
+    "title": "Stay alive",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Spellbreaker",
+     "Indomitable",
+     "Juggernaut",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "THE CARRY MACHINE - deadlocked.gg",
+  "id": 722326,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 29817,
+  "win": 51.4,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Trophy Collector",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Arctic Beam"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Healing Booster",
+     "Mystic Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Torment Pulse",
+     "Healbane",
+     "Mystic Vulnerability",
+     "Spirit Lifesteal",
+     "Duration Extender",
+     "Rapid Recharge",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Arctic Beam"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Tankbuster",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Healing Tempo",
+     "Leech",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Plated Armor",
+     "Scourge"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Cirno's Medi-Beam",
+  "id": 241631,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 26831,
+  "win": 49.9,
+  "groups": [
+   {
+    "title": "Stage 1: Starting out",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Rusted Barrel",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Torment Pulse",
+     "Enduring Speed",
+     "Suppressor",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other good items to buy early game",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Arcane Surge",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stage 3: The Journey",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Improved Spirit",
+     "Superior Duration",
+     "Escalating Exposure",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Ice Path"
+    }
+   },
+   {
+    "title": "Mid-Game's Vegetable",
+    "optional": true,
+    "items": [
+     "Healing Booster",
+     "Rescue Beam",
+     "Healing Nova",
+     "Warp Stone",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Debuffs and Utilities",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Mystic Vulnerability",
+     "Mystic Slow",
+     "Alchemical Fire",
+     "Heroic Aura",
+     "Knockdown",
+     "Disarming Hex",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stage 6A: The Evil",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Scourge",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Frost Grenade"
+    }
+   },
+   {
+    "title": "Stage 6B: The Saint",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Refresher",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Toughener Vegetables",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Spellbreaker",
+     "Witchmail",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Vegetable",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Metal Skin",
+     "Juggernaut",
+     "Infuser",
+     "Diviner's Kevlar",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 10",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Cirno's Healnade",
+  "id": 229306,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 25850,
+  "win": 51.1,
+  "groups": [
+   {
+    "title": "Stage 1: Starting out",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Burst",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Heroic Aura",
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other good items to buy early game",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Rusted Barrel",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stage 3: The Journey",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Compress Cooldown",
+     "Mystic Reverb",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Greater Expansion",
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Frost Grenade",
+     "Mystic Reverb": "Frost Grenade"
+    }
+   },
+   {
+    "title": "Mid-Game's Vegetable",
+    "optional": true,
+    "items": [
+     "Healing Booster",
+     "Rescue Beam",
+     "Healing Nova",
+     "Warp Stone",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Debuffs and Utilities",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Mystic Slow",
+     "Mystic Vulnerability",
+     "Slowing Hex",
+     "Disarming Hex",
+     "Knockdown",
+     "Alchemical Fire",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stage 6A: The Evil",
+    "optional": false,
+    "items": [
+     "Arctic Blast",
+     "Escalating Exposure",
+     "Spirit Burn",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stage 6B: The Saint",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Refresher",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Toughener Vegetables",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Spellbreaker",
+     "Indomitable",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Vegetables",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Enduring Speed",
+     "Juggernaut",
+     "Phantom Strike",
+     "Diviner's Kevlar",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "kelvin tyy edit",
+  "id": 986185,
+  "updated": "2026-11-13",
+  "outdated": true,
+  "matches": 23564,
+  "win": 54.2,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Battle Vest",
+     "Extra Spirit",
+     "Enchanter's Emblem",
+     "Torment Pulse",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Rapid Recharge",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Mystic Vulnerability",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Arctic Beam"
+    }
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Superior Duration",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Duration Extender": "Arctic Beam",
+     "Compress Cooldown": "Ice Path"
+    }
+   },
+   {
+    "title": "3",
+    "optional": false,
+    "items": [
+     "Reactive Barrier",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Juggernaut",
+     "Scourge",
+     "Spellbreaker",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Suppressor",
+     "Tankbuster",
+     "Refresher",
+     "Divine Barrier",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Kelvin (twitch.tv/piggyxdd)",
+  "id": 649877,
+  "updated": "2026-11-20",
+  "outdated": true,
+  "matches": 21607,
+  "win": 48.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Extra Spirit",
+     "Enchanter's Emblem",
+     "Slowing Hex",
+     "Extra Charge",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Misc",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Arcane Surge",
+     "Healing Rite",
+     "Sprint Boots",
+     "Monster Rounds",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Healing Booster",
+     "Healbane",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Frost Grenade",
+     "Mystic Expansion": "Arctic Beam"
+    }
+   },
+   {
+    "title": "Actives :)",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Heroic Aura",
+     "Knockdown",
+     "Silence Wave",
+     "Decay",
+     "Disarming Hex",
+     "Scourge",
+     "Refresher",
+     "Cursed Relic",
+     "Rescue Beam",
+     "Healing Nova",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Rebuttal",
+     "Guardian Ward",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Purple",
+    "optional": true,
+    "items": [
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Tankbuster",
+     "Duration Extender",
+     "Superior Duration",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Suppressor",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Duration Extender": "Frozen Shelter"
+    }
+   },
+   {
+    "title": "Green",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Debuff Reducer",
+     "Counterspell",
+     "Spirit Resilience",
+     "Warp Stone",
+     "Dispel Magic",
+     "Juggernaut",
+     "Spellbreaker",
+     "Plated Armor",
+     "Healing Tempo",
+     "Unstoppable",
+     "Infuser"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

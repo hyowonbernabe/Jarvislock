@@ -1,0 +1,617 @@
+[
+ {
+  "name": "Incoming! | Yeski Spirit Nuke! (ANNOTATED)",
+  "id": 884866,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 93086,
+  "win": 54.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Grit",
+     "Opening Rounds",
+     "Intensifying Magazine",
+     "Long Range",
+     "Enchanter's Emblem",
+     "Improved Spirit",
+     "Greater Expansion",
+     "Reactive Barrier",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Need",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Sharpshooter",
+     "Superior Cooldown",
+     "Dispel Magic",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core Needs",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Counterspell",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Luxury/Late Counters",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Diviner's Kevlar",
+     "Plated Armor",
+     "Unstoppable",
+     "Ethereal Shift",
+     "Spellbreaker",
+     "Divine Barrier"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Alt or extra spirit",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Bullet Resist Shredder",
+     "Slowing Hex",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Alt or extra gun",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Express Shot",
+     "Cultist Sacrifice",
+     "Toxic Bullets",
+     "Shadow Weave",
+     "Lucky Shot",
+     "Silencer",
+     "Inhibitor",
+     "Leech",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HOW TO DANNY",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "CHANGES",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DEADMAN DIVE BOMBER [54% WR] [deadlocklabs.gg]",
+  "id": 923525,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 59579,
+  "win": 51.0,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Extra Spirit",
+     "Grit",
+     "Mystic Burst",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Extra Health",
+     "Opening Rounds",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Mystic Vulnerability",
+     "Spirit Resilience",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Diviner's Kevlar",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Spiritual Overflow"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Counterspell",
+     "Spellbreaker",
+     "Unstoppable",
+     "Debuff Reducer",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Divebomb Their A..! [Lockbuilds.com]",
+  "id": 882708,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 51021,
+  "win": 54.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Grit",
+     "Mystic Burst",
+     "Enchanter's Emblem",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Reactive Barrier",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Healbane",
+     "Extra Regen",
+     "Express Shot",
+     "Long Range",
+     "Extra Stamina",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Dispel Magic",
+     "Counterspell",
+     "Superior Cooldown",
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Jettison Fuel"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spirit Shielding",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Stamina Mastery",
+     "Fortitude",
+     "Sharpshooter"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Escalating Exposure",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Plated Armor",
+     "Spellbreaker",
+     "Arctic Blast",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Hold My Beer ( Deadman Danny Hybrid )",
+  "id": 883236,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 48280,
+  "win": 53.6,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Healbane",
+     "Tankbuster",
+     "Sharpshooter"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Extra Health",
+     "Express Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Greater Expansion",
+     "Reactive Barrier",
+     "Toxic Bullets",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Spirit Resilience",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3200 Greens",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Fortitude",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Spiritual Overflow",
+     "Diviner's Kevlar",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1600 Greens",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Cheat Death",
+     "Inhibitor",
+     "Divine Barrier",
+     "Phantom Strike",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Escalating Exposure",
+     "Arctic Blast",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Split Shot",
+     "Long Range",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DEADMAN DANNY [ LIGHTBRINGER ]",
+  "id": 895206,
+  "updated": "2026-11-07",
+  "outdated": true,
+  "matches": 38683,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "High-Velocity Rounds",
+     "Mystic Burst",
+     "Grit",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Reactive Barrier",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Strix Salvo",
+     "Compress Cooldown": "Strix Salvo"
+    }
+   },
+   {
+    "title": "burgerbox",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Stamina Mastery",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Split Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Spirit Burn",
+     "Phantom Strike",
+     "Indomitable",
+     "Express Shot",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "defensive/utility",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Warp Stone",
+     "Metal Skin",
+     "Counterspell",
+     "Divine Barrier",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Lavabolt The Prelude To North Ixian Nightmares",
+  "id": 900368,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 36654,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Grit",
+     "Mystic Burst",
+     "Slowing Hex",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Reactive Barrier",
+     "Opening Rounds",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Other than slow hex",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game trust me you need both cspell and dspell to live",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Chimera Mk1"
+    }
+   },
+   {
+    "title": "Optional greens",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Stamina Mastery",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game not L>R pick what works best",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Silencer",
+     "Spiritual Overflow",
+     "Indomitable",
+     "Transcendent Cooldown",
+     "Plated Armor",
+     "Leech",
+     "Spellbreaker",
+     "Unstoppable",
+     "Diviner's Kevlar",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Buys",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Cheat Death",
+     "Arctic Blast",
+     "Siphon Bullets",
+     "Spellslinger",
+     "Sharpshooter",
+     "Mystic Shot",
+     "Bullet Resist Shredder",
+     "Healbane",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

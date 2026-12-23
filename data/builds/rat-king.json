@@ -1,0 +1,581 @@
+[
+ {
+  "name": "SN|P3R : Rat-a-Tat ( Rat King Gun )",
+  "id": 836523,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 138190,
+  "win": 58.0,
+  "groups": [
+   {
+    "title": "1. Early Game",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "High-Velocity Rounds",
+     "Extra Health",
+     "Opening Rounds",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Battle Vest",
+     "Fortitude",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Ballistic Enchantment",
+     "Berserker",
+     "Juggernaut",
+     "Spirit Resilience",
+     "Superior Cooldown",
+     "Siphon Bullets",
+     "Spellslinger",
+     "Plated Armor"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "Gun Choices",
+    "optional": true,
+    "items": [
+     "Escalating Resilience",
+     "Heroic Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game Items",
+    "optional": false,
+    "items": [
+     "Vampiric Burst",
+     "Transcendent Cooldown",
+     "Witchmail",
+     "Inhibitor",
+     "Unstoppable",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Indomitable",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Barriers",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Metal Skin",
+     "Return Fire",
+     "Dispel Magic",
+     "Counterspell",
+     "Fury Trance"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Frenzy",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "The Rat Bomber (RuinKnightSir)",
+  "id": 871551,
+  "updated": "2026-11-12",
+  "outdated": true,
+  "matches": 119876,
+  "win": 59.5,
+  "groups": [
+   {
+    "title": "CORE Investments",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Long Range",
+     "Battle Vest",
+     "Mystic Expansion",
+     "Sharpshooter",
+     "Extra Health",
+     "Opening Rounds",
+     "Fortitude",
+     "Compress Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Scrap Grenade",
+     "Compress Cooldown": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "Just in Case",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healbane",
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid CORE",
+    "optional": false,
+    "items": [
+     "Ballistic Enchantment",
+     "Echo Shard",
+     "Hollow Point",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Scrap Grenade",
+     "Echo Shard": "Scrap Grenade",
+     "Mystic Reverb": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "TESTING/SWAPS",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Weighted Shots",
+     "Intensifying Magazine",
+     "Bullet Resist Shredder",
+     "Berserker",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late CORE",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "FED",
+    "optional": true,
+    "items": [
+     "Glass Cannon",
+     "Vortex Web",
+     "Witchmail",
+     "Plated Armor",
+     "Spellslinger",
+     "Colossus",
+     "Indomitable",
+     "Juggernaut",
+     "Frenzy",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 841603,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 100899,
+  "win": 55.7,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Close Quarters",
+     "Extra Health",
+     "Opening Rounds",
+     "Extended Magazine",
+     "Swift Striker",
+     "Enduring Speed",
+     "Fortitude",
+     "Fleetfoot",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Blood Tribute",
+     "Debuff Reducer",
+     "Berserker",
+     "Juggernaut",
+     "Superior Cooldown",
+     "Siphon Bullets",
+     "Transcendent Cooldown",
+     "Spellbreaker",
+     "Witchmail",
+     "Frenzy"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Silencer",
+     "Armor Piercer",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Inhibitor",
+     "Plated Armor",
+     "Colossus",
+     "Counterspell",
+     "Dispel Magic",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "NA #1 RAT KING - Shmuck",
+  "id": 834900,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 98624,
+  "win": 56.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Health",
+     "Cultist Sacrifice",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Fortitude",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Ballistic Enchantment",
+     "Superior Cooldown",
+     "Berserker",
+     "Spirit Resilience",
+     "Colossus",
+     "Plated Armor",
+     "Siphon Bullets",
+     "Witchmail"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "MUST BUY ONE",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Warp Stone",
+     "Metal Skin",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "COUNTERS",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Bullet Resilience",
+     "Reactive Barrier",
+     "Indomitable",
+     "Spellbreaker",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Frenzy",
+     "Superior Duration",
+     "Greater Expansion",
+     "Unstoppable",
+     "Echo Shard",
+     "Silencer",
+     "Vampiric Burst",
+     "Inhibitor",
+     "Armor Piercer",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Echo Shard": "Scrap Grenade"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Infinite Sustain BOMB Rat",
+  "id": 928081,
+  "updated": "2026-11-05",
+  "outdated": true,
+  "matches": 83690,
+  "win": 57.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Mystic Regeneration",
+     "Mystic Expansion",
+     "Monster Rounds",
+     "Extra Health",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "Lane Help",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Melee Lifesteal",
+     "Rebuttal",
+     "Healbane",
+     "Compress Cooldown",
+     "Mystic Slow"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "Unkilla-rat",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Spirit Resilience",
+     "Suppressor",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BEEG BOMBA",
+    "optional": false,
+    "items": [
+     "Ballistic Enchantment",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Berserker"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "The Sauce",
+    "optional": true,
+    "items": [
+     "Echo Shard",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Echo Shard": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "Become a Problem",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Witchmail",
+     "Juggernaut",
+     "Colossus",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "carpet and friends :3",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Spellbreaker",
+     "Return Fire",
+     "Bullet Resilience",
+     "Counterspell"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "RAT KING DEFINITIVE BUILD - deadlocked.gg",
+  "id": 838059,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 73287,
+  "win": 56.4,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Monster Rounds",
+     "Extra Health",
+     "Opening Rounds",
+     "Cultist Sacrifice",
+     "Sprint Boots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Battle Vest",
+     "Extra Regen",
+     "Healbane",
+     "Grit",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Fortitude",
+     "Fleetfoot",
+     "Ballistic Enchantment",
+     "Berserker",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Scrap Grenade"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Debuff Reducer",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Return Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Spellslinger",
+     "Witchmail",
+     "Juggernaut",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Frenzy",
+     "Colossus",
+     "Plated Armor",
+     "Inhibitor",
+     "Vampiric Burst",
+     "Spellbreaker",
+     "Unstoppable",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

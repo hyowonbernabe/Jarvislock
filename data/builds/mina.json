@@ -1,0 +1,690 @@
+[
+ {
+  "name": "cosmetical",
+  "id": 752534,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 187936,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Improved Spirit",
+     "Quicksilver Reload",
+     "Mystic Expansion",
+     "Extra Stamina",
+     "Stamina Mastery",
+     "Spirit Shredder"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Rake",
+     "Mystic Expansion": "Rake"
+    }
+   },
+   {
+    "title": "if u want it",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Shielding",
+     "Toxic Bullets",
+     "Spirit Sap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Spirit Rend",
+     "Spirit Burn",
+     "Boundless Spirit",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Ethereal Shift",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Sanguine Retreat"
+    }
+   },
+   {
+    "title": "options",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Spiritual Overflow",
+     "Crippling Headshot",
+     "Metal Skin",
+     "Counterspell",
+     "Debuff Reducer",
+     "Extra Health",
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Cheat Death",
+     "Diviner's Kevlar",
+     "Indomitable",
+     "Spellbreaker",
+     "Siphon Bullets",
+     "Focus Lens",
+     "Rusted Barrel",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Eido Carry/Burst Mina",
+  "id": 514631,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 146275,
+  "win": 45.9,
+  "groups": [
+   {
+    "title": "Early/Mid Game",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Spirit",
+     "Quicksilver Reload",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Extra Stamina",
+     "Stamina Mastery",
+     "Dispel Magic",
+     "Mystic Shot"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Rake",
+     "Mystic Expansion": "Rake"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Cold Front",
+     "Spirit Sap",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-Late core",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Spirit Shredder",
+     "Boundless Spirit",
+     "Grit",
+     "Reactive Barrier",
+     "Spirit Burn",
+     "Spirit Rend",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Cheat Death"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Nox Nostra"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "whsLate late game",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Greater Expansion",
+     "Spellbreaker",
+     "Arctic Blast",
+     "Crippling Headshot",
+     "Diviner's Kevlar",
+     "Focus Lens",
+     "Siphon Bullets",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "MINA BITE AND BURN [55% WR] [deadlocklabs.gg]",
+  "id": 923608,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 110418,
+  "win": 43.7,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Extra Stamina"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Rake",
+     "Mystic Expansion": "Rake"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Extra Health",
+     "Spirit Sap",
+     "Reactive Barrier",
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Tankbuster",
+     "Spirit Shredder",
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Counterspell",
+     "Spirit Lifesteal",
+     "Swift Striker"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Sanguine Retreat"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Spiritual Overflow",
+     "Diviner's Kevlar",
+     "Cheat Death",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Rake"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Spellbreaker",
+     "Crippling Headshot",
+     "Arctic Blast",
+     "Focus Lens"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Kari's 1 v 11 Spirit Mina build",
+  "id": 240025,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 100156,
+  "win": 44.9,
+  "groups": [
+   {
+    "title": "Laning / early game",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Improved Spirit",
+     "Grit",
+     "Quicksilver Reload",
+     "Mystic Expansion",
+     "Extra Stamina"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Rake",
+     "Mystic Expansion": "Rake"
+    }
+   },
+   {
+    "title": "Some optionals",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Healbane",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Stamina Mastery",
+     "Spirit Shredder",
+     "Tankbuster",
+     "Spirit Rend",
+     "Spirit Burn",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "vitality",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Ethereal Shift",
+     "Diviner's Kevlar",
+     "Compress Cooldown",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Sanguine Retreat"
+    }
+   },
+   {
+    "title": "Extension",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Unstoppable",
+     "Cheat Death",
+     "Silencer",
+     "Crippling Headshot",
+     "Spiritual Overflow",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Surge of Power",
+     "Mercurial Magnum",
+     "Escalating Exposure",
+     "Swift Striker",
+     "Mystic Shot",
+     "Headhunter",
+     "Ricochet",
+     "Enchanter's Emblem",
+     "Counterspell",
+     "Indomitable",
+     "Siphon Bullets",
+     "Plated Armor",
+     "Inhibitor"
+    ],
+    "imbue": {
+     "Surge of Power": "Rake",
+     "Mercurial Magnum": "Rake"
+    }
+   },
+   {
+    "title": "OPTIONAL ACTIVES",
+    "optional": true,
+    "items": [
+     "Cold Front",
+     "Spirit Sap",
+     "Slowing Hex",
+     "Disarming Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Arctic Blast",
+     "Focus Lens",
+     "Cursed Relic",
+     "Metal Skin",
+     "Infuser",
+     "Phantom Strike",
+     "Colossus",
+     "Majestic Leap",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BELOW THIS CATEGORY IS JUST RANDOM STUFF FOR NOTES AND TESTING",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Lane testing for Buy and Sell later",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "Rapid Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing",
+    "optional": true,
+    "items": [
+     "Radiant Regeneration",
+     "Rusted Barrel",
+     "Lightning Scroll",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Refresher",
+     "Warp Stone",
+     "Decay",
+     "Kinetic Dash",
+     "Trophy Collector",
+     "Restorative Shot",
+     "Opening Rounds",
+     "Cultist Sacrifice",
+     "Rebuttal",
+     "Monster Rounds",
+     "Extra Regen",
+     "Veil Walker",
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "For street brawl enjoyers",
+    "optional": true,
+    "items": [
+     "Infinite Rounds",
+     "Eternal Gift",
+     "Omnicharge Signet",
+     "Cloak of Opportunity",
+     "Haunting Shot",
+     "Frostbite Charm",
+     "Mystic Conduit"
+    ],
+    "imbue": {
+     "Omnicharge Signet": "Rake",
+     "Frostbite Charm": "Love Bites"
+    }
+   }
+  ]
+ },
+ {
+  "name": "RANK 1 MINA TTV LORDNM",
+  "id": 608425,
+  "updated": "2026-09-30",
+  "outdated": true,
+  "matches": 98743,
+  "win": 45.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Extra Health",
+     "Grit",
+     "Dispel Magic",
+     "Extra Stamina"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Rake",
+     "Mystic Expansion": "Rake"
+    }
+   },
+   {
+    "title": "pick 1",
+    "optional": false,
+    "items": [
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Tankbuster",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Toxic Bullets",
+     "Boundless Spirit",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "rlly good",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Counterspell",
+     "Debuff Reducer",
+     "Restorative Locket",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Survival",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Indomitable",
+     "Cheat Death",
+     "Spellbreaker",
+     "Divine Barrier",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Damage",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Spiritual Overflow",
+     "Transcendent Cooldown",
+     "Crippling Headshot",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "stuff",
+    "optional": true,
+    "items": [
+     "Spirit Sap",
+     "Guardian Ward",
+     "Slowing Hex",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Sanguine Retreat",
+     "Mercurial Magnum": "Rake"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Nocturne Vixen",
+  "id": 283611,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 59808,
+  "win": 45.4,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Quicksilver Reload",
+     "Improved Spirit",
+     "Extra Stamina",
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Swift Striker"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Rake",
+     "Quicksilver Reload": "Rake"
+    }
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Stamina Mastery",
+     "Tankbuster",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Spirit Rend",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4800 Guns",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game Items",
+    "optional": false,
+    "items": [
+     "Cheat Death",
+     "Ethereal Shift",
+     "Indomitable",
+     "Diviner's Kevlar",
+     "Spiritual Overflow",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counterspell + Anti Spirit",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti Gun",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Divine Barrier",
+     "Infuser",
+     "Siphon Bullets",
+     "Guardian Ward",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Spirit",
+    "optional": true,
+    "items": [
+     "Focus Lens",
+     "Mercurial Magnum",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Rake"
+    }
+   },
+   {
+    "title": "1600 Spirit",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Spirit Sap"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

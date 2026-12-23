@@ -1,0 +1,537 @@
+[
+ {
+  "name": "peak spirit apollo",
+  "id": 945448,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 159768,
+  "win": 51.3,
+  "groups": [
+   {
+    "title": "Early Game L R",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Sprint Boots",
+     "Improved Spirit",
+     "Trophy Collector",
+     "Mystic Regeneration",
+     "Radiant Regeneration",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Compress Cooldown",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flawless Advance"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Torment Pulse",
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy when needed",
+    "optional": false,
+    "items": [
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game buy what is needed",
+    "optional": false,
+    "items": [
+     "Plated Armor",
+     "Witchmail",
+     "Bullet Resilience",
+     "Reactive Barrier",
+     "Indomitable",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Spellbreaker",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL (twitch ablkz)",
+  "id": 467779,
+  "updated": "2026-12-02",
+  "outdated": false,
+  "matches": 118267,
+  "win": 49.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Cold Front",
+     "Spirit Lifesteal",
+     "Healing Booster",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flawless Advance"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Arctic Blast",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Tankbuster",
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable",
+     "Escalating Exposure",
+     "Mystic Reverb",
+     "Cursed Relic",
+     "Witchmail"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "thanksgiving patch apollo",
+  "id": 1006444,
+  "updated": "2026-11-26",
+  "outdated": false,
+  "matches": 81705,
+  "win": 52.2,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Spirit",
+     "Cold Front",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flawless Advance"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Healing Booster",
+     "Monster Rounds",
+     "Extra Regen",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Torment Pulse",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Arctic Blast",
+     "Warp Stone",
+     "Greater Expansion",
+     "Compress Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Radiant Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3",
+    "optional": false,
+    "items": [
+     "Indomitable",
+     "Spirit Burn",
+     "Scourge",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Plated Armor",
+     "Juggernaut",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Counterspell"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Cac2510 Apollo",
+  "id": 730841,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 55909,
+  "win": 51.6,
+  "groups": [
+   {
+    "title": "Early Game/ Laning",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Cold Front",
+     "Mystic Burst",
+     "Spirit Lifesteal",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Arctic Blast",
+     "Boundless Spirit",
+     "Greater Expansion",
+     "Warp Stone"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flawless Advance"
+    }
+   },
+   {
+    "title": "alternative 4.8k spike for green",
+    "optional": false,
+    "items": [
+     "Restorative Locket",
+     "Counterspell",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "IF YOU WANT GUN SPIKE",
+    "optional": true,
+    "items": [
+     "Spirit Shredder",
+     "Blood Tribute"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Possible buys",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Ethereal Shift",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Torment Pulse",
+     "Witchmail",
+     "Escalating Exposure",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flawless Advance",
+     "Mystic Reverb": "Flawless Advance"
+    }
+   },
+   {
+    "title": "USEFUL Greens",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Unstoppable",
+     "Spellbreaker",
+     "Juggernaut",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : ϟ Devil May Care ϟ",
+  "id": 467560,
+  "updated": "2026-12-04",
+  "outdated": false,
+  "matches": 55654,
+  "win": 50.5,
+  "groups": [
+   {
+    "title": "1. Early Game",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Healing Booster",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flawless Advance",
+     "Compress Cooldown": "Flawless Advance"
+    }
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Dispel Magic",
+     "Torment Pulse",
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Greater Expansion",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armors",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Mystic Reverb",
+     "Unstoppable",
+     "Scourge",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Flawless Advance"
+    }
+   },
+   {
+    "title": "End Game : Defensive Items",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Juggernaut",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End : Utilities",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Surge of Power",
+     "Cold Front",
+     "Suppressor",
+     "Mystic Slow"
+    ],
+    "imbue": {
+     "Surge of Power": "Flawless Advance"
+    }
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Stamina Mastery",
+     "Counterspell",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Hunter's Aura",
+     "Close Quarters"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Apollo - Spirit Build [56% WR] [tracklock.gg]",
+  "id": 469013,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 46691,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Cold Front",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flawless Advance"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Reactive Barrier",
+     "Witchmail",
+     "Counterspell",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Mystic Regeneration",
+     "Healing Booster",
+     "Mystic Vulnerability",
+     "Trophy Collector",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Warp Stone",
+     "Radiant Regeneration",
+     "Arctic Blast",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

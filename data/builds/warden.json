@@ -1,0 +1,507 @@
+[
+ {
+  "name": "ttvcrayon_fps carry build",
+  "id": 783652,
+  "updated": "2026-12-11",
+  "outdated": false,
+  "matches": 156821,
+  "win": 53.8,
+  "groups": [
+   {
+    "title": "left to right see brs and swift striker when slot locked",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "High-Velocity Rounds",
+     "Battle Vest",
+     "Rapid Rounds",
+     "Titanic Magazine",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Extra Health",
+     "Fortitude",
+     "Fleetfoot",
+     "Bullet Resist Shredder",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask",
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "after toxic its preference probably buy greens to not die",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Toxic Bullets",
+     "Spiritual Overflow",
+     "Armor Piercer",
+     "Boundless Spirit",
+     "Juggernaut",
+     "Witchmail",
+     "Vampiric Burst",
+     "Silencer",
+     "Colossus",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Frenzy",
+     "Ricochet",
+     "Unstoppable",
+     "Counterspell",
+     "Dispel Magic",
+     "Grit",
+     "Spirit Shielding",
+     "Blood Tribute",
+     "Berserker",
+     "Opening Rounds"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 357243,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 90695,
+  "win": 51.4,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "High-Velocity Rounds",
+     "Quicksilver Reload",
+     "Kinetic Dash",
+     "Fleetfoot",
+     "Warp Stone",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "instead of IS/AS",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Opening Rounds",
+     "Healbane",
+     "Arcane Surge",
+     "Mercurial Magnum",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "can buy before/after magnum",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Silencer",
+     "Blood Tribute",
+     "Inhibitor",
+     "Juggernaut",
+     "Colossus",
+     "Plated Armor",
+     "Spellbreaker",
+     "Siphon Bullets",
+     "Witchmail",
+     "Unstoppable",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "geigster",
+  "id": 223080,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 77034,
+  "win": 54.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Extra Regen",
+     "Opening Rounds",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Bullet Resist Shredder",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Quicksilver Reload"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "Core Items",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Enduring Speed",
+     "Mercurial Magnum",
+     "Fleetfoot"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Slowing Bullets",
+     "Weighted Shots",
+     "Spirit Resilience",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "40k+ souls",
+    "optional": true,
+    "items": [
+     "Boundless Spirit",
+     "Siphon Bullets",
+     "Diviner's Kevlar",
+     "Plated Armor",
+     "Spellslinger",
+     "Silencer",
+     "Witchmail",
+     "Spellbreaker",
+     "Frenzy",
+     "Armor Piercer",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "WARDEN SPIRIT MAGNUM [60% WR] [deadlocklabs.gg]",
+  "id": 923632,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 60884,
+  "win": 51.0,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Quicksilver Reload",
+     "Sprint Boots"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Extra Health",
+     "Battle Vest",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Fleetfoot",
+     "Bullet Resist Shredder",
+     "Mercurial Magnum",
+     "Extra Spirit"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "Spirit core (L>R)",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Siphon Bullets",
+     "Silencer",
+     "Frenzy",
+     "Witchmail",
+     "Colossus",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Fix what kills you",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Berserker",
+     "Counterspell",
+     "Unstoppable",
+     "Plated Armor",
+     "Inhibitor",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Renon's Rank 1 Warden (Twitch.tv/Renon)",
+  "id": 706685,
+  "updated": "2026-09-04",
+  "outdated": true,
+  "matches": 54925,
+  "win": 54.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Quicksilver Reload",
+     "Extended Magazine",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Battle Vest",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "Lane Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Mercurial Magnum",
+     "Spirit Resilience",
+     "Fleetfoot",
+     "Enduring Speed",
+     "Spiritual Overflow"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "Main Options",
+    "optional": true,
+    "items": [
+     "Berserker",
+     "Silencer",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slot Options",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Veil Walker",
+     "Dispel Magic",
+     "Majestic Leap",
+     "Bullet Resilience",
+     "Counterspell",
+     "Blood Tribute",
+     "Weighted Shots",
+     "Bullet Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Options",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Frenzy",
+     "Crippling Headshot",
+     "Armor Piercer",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Spellbreaker",
+     "Vampiric Burst",
+     "Juggernaut",
+     "Plated Armor",
+     "Colossus",
+     "Unstoppable",
+     "Indomitable",
+     "Divine Barrier",
+     "Inhibitor",
+     "Witchmail",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Warden - Gun Build [57% WR] [tracklock.gg]",
+  "id": 317839,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 54546,
+  "win": 52.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Battle Vest",
+     "Opening Rounds",
+     "Rapid Rounds",
+     "Titanic Magazine",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Fleetfoot",
+     "Mercurial Magnum",
+     "Spirit Resilience",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Alchemical Flask"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Juggernaut",
+     "Boundless Spirit",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Plated Armor",
+     "Witchmail",
+     "Spellbreaker",
+     "Unstoppable",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Bullet Resist Shredder",
+     "Healbane",
+     "Spirit Lifesteal",
+     "Improved Spirit",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Berserker",
+     "Silencer",
+     "Siphon Bullets",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,603 @@
+[
+ {
+  "name": "Paystar Daggers Protest Build DAGGERS AMP REVERB!!",
+  "id": 988604,
+  "updated": "2026-12-18",
+  "outdated": false,
+  "matches": 156233,
+  "win": 49.8,
+  "groups": [
+   {
+    "title": "The lane",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Opening Rounds",
+     "Rapid Recharge",
+     "Spirit Shielding",
+     "Spirit Lifesteal",
+     "Healbane",
+     "Tankbuster",
+     "Warp Stone"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "BREAK IN CASE OF GOOD LANE",
+    "optional": true,
+    "items": [
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane counterbuys",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Battle Vest",
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Spirit Sap",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Midgame counterbuys",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Metal Skin",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Surprise!! Your daggers are now portable gateways to spirit damage hell!!",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Greater Expansion",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Refresher",
+     "Boundless Spirit",
+     "Witchmail",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "For when it's working, but they keep killing you for some reason",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Spiritual Overflow",
+     "Unstoppable",
+     "Plated Armor",
+     "Indomitable",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "How it works!",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Dew",
+  "id": 487722,
+  "updated": "2026-12-18",
+  "outdated": false,
+  "matches": 146597,
+  "win": 51.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Grit",
+     "Spirit Shielding",
+     "Healbane",
+     "Weapon Shielding",
+     "Torment Pulse"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "Early Optional",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Opening Rounds",
+     "Suppressor",
+     "Greater Expansion",
+     "Tankbuster",
+     "Witchmail",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Optionals",
+    "optional": true,
+    "items": [
+     "Superior Cooldown",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Scourge",
+     "Ethereal Shift",
+     "Spiritual Overflow",
+     "Refresher",
+     "Escalating Exposure",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Optionals",
+    "optional": true,
+    "items": [
+     "Boundless Spirit",
+     "Indomitable",
+     "Inhibitor",
+     "Unstoppable",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Options",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Kinetic Dash",
+     "Blood Tribute",
+     "Silencer",
+     "Frenzy",
+     "Armor Piercer",
+     "Stamina Mastery",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Juggernaut",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "pinnkpawz on TTV | spellslinger amp 12 / 20",
+  "id": 1006767,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 145631,
+  "win": 50.6,
+  "groups": [
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Grit",
+     "Opening Rounds",
+     "Healbane",
+     "Spirit Shielding",
+     "Weapon Shielding"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "-",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Mystic Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Torment Pulse",
+     "Counterspell",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Reactive Barrier",
+     "Spellslinger",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Leech",
+     "Indomitable",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "live more",
+    "optional": false,
+    "items": [
+     "Witchmail",
+     "Plated Armor",
+     "Cheat Death",
+     "Spellbreaker",
+     "Unstoppable",
+     "Divine Barrier",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "murdor more",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "when u need",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Guardian Ward",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Warp Stone",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "can",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Blood Tribute",
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "TOP 1 CELESTE NA - SHMUCK",
+  "id": 448516,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 89394,
+  "win": 48.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Opening Rounds",
+     "Restorative Locket",
+     "Healbane",
+     "Torment Pulse"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "4.8K Green",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Extras",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game/Core",
+    "optional": false,
+    "items": [
+     "Witchmail",
+     "Spiritual Overflow",
+     "Escalating Exposure",
+     "Greater Expansion",
+     "Stamina Mastery",
+     "Spellslinger",
+     "Boundless Spirit",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Resistences",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Reactive Barrier",
+     "Indomitable",
+     "Spellbreaker",
+     "Debuff Reducer",
+     "Unstoppable",
+     "Plated Armor",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Refresher",
+     "Transcendent Cooldown",
+     "Infuser",
+     "Mystic Slow",
+     "Lightning Scroll",
+     "Mercurial Magnum"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Cold Front",
+     "Arcane Surge",
+     "Kinetic Dash"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 814860,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 80649,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "High-Velocity Rounds",
+     "Spirit Shielding",
+     "Mystic Vulnerability",
+     "Compress Cooldown",
+     "Healbane",
+     "Weapon Shielding",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Mystic Reverb",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Warp Stone",
+     "Opening Rounds",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Spiritual Overflow",
+     "Blood Tribute",
+     "Witchmail",
+     "Divine Barrier",
+     "Indomitable",
+     "Inhibitor",
+     "Diviner's Kevlar",
+     "Unstoppable",
+     "Scourge",
+     "Arctic Blast",
+     "Infuser",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "vs too much gun",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Metal Skin",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Stamina Mastery",
+     "Counterspell",
+     "Reactive Barrier",
+     "Trophy Collector",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Celeste - Spirit Build [53% WR] [tracklock.gg]",
+  "id": 459214,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 79859,
+  "win": 48.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Grit",
+     "Spirit Shielding",
+     "Healbane",
+     "Weapon Shielding"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Opening Rounds",
+     "Torment Pulse",
+     "Greater Expansion",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Spellslinger",
+     "Escalating Exposure",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Counterspell",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Plated Armor",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability",
+     "Compress Cooldown",
+     "Suppressor",
+     "Cold Front"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Radiant Daggers"
+    }
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Warp Stone",
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Radiant Daggers"
+    }
+   }
+  ]
+ }
+]

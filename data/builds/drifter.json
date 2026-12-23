@@ -1,0 +1,726 @@
+[
+ {
+  "name": "DRIFTER- DPS GUN ( TWITCH: 1_salman11 )",
+  "id": 641585,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 223588,
+  "win": 53.6,
+  "groups": [
+   {
+    "title": "Lane (L-R)",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Stalker",
+     "Extra Health",
+     "Extra Stamina",
+     "Kinetic Dash",
+     "Rapid Rounds",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane optional",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Trophy Collector",
+     "Rebuttal",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid (L-R)",
+    "optional": false,
+    "items": [
+     "Slowing Bullets",
+     "Weighted Shots",
+     "Swift Striker",
+     "Bullet Lifesteal",
+     "Hunter's Aura",
+     "Point Blank",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid optional",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late (situations)",
+    "optional": false,
+    "items": [
+     "Lucky Shot",
+     "Glass Cannon",
+     "Silencer",
+     "Frenzy",
+     "Crippling Headshot",
+     "Vampiric Burst",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late optional",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "gun options",
+    "optional": true,
+    "items": [
+     "Siphon Bullets",
+     "Ricochet",
+     "Hollow Point",
+     "Shadow Weave",
+     "Blood Tribute",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "survival",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Disarming Hex",
+     "Unstoppable",
+     "Warp Stone",
+     "Fury Trance",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Enduring Speed",
+     "Healbane",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4.8k spirit spike",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Sensu Rank 1 Melee Spirit HYBRID Build",
+  "id": 690604,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 142233,
+  "win": 53.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Mystic Burst",
+     "Sprint Boots",
+     "Spirit Strike",
+     "Extra Health",
+     "Spirit Snatch",
+     "Bullet Resist Shredder",
+     "Melee Charge",
+     "Fleetfoot",
+     "Enduring Speed",
+     "Fortitude",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early optionals",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Rebuttal",
+     "Slowing Hex",
+     "Shadow Weave",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Replace Fort/Enduring LATE GAME",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Counterspell",
+     "Metal Skin",
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid to Late",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Warp Stone",
+     "Superior Duration",
+     "Spirit Burn",
+     "Superior Cooldown",
+     "Unstoppable",
+     "Crushing Fists",
+     "Ethereal Shift",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optionals",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Boundless Spirit",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Tinjus Gun Drifter",
+  "id": 1042625,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 137141,
+  "win": 52.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Battle Vest",
+     "Stalker",
+     "Kinetic Dash",
+     "Rapid Rounds",
+     "Trophy Collector",
+     "Bullet Resist Shredder",
+     "Fortitude",
+     "Surge of Power",
+     "Burst Fire",
+     "Point Blank"
+    ],
+    "imbue": {
+     "Surge of Power": "Rend"
+    }
+   },
+   {
+    "title": "Consider",
+    "optional": true,
+    "items": [
+     "Bullet Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game - One or two",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Vampiric Burst",
+     "Frenzy",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Options",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Superior Duration",
+     "Siphon Bullets",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Survival",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Spellbreaker",
+     "Plated Armor",
+     "Cheat Death",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter buys",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Slowing Hex",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More optional",
+    "optional": true,
+    "items": [
+     "Glass Cannon",
+     "Silencer",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Notes:",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes:",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes:",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Disarm/metalskin",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Gun",
+    "optional": false,
+    "items": [
+     "Quicksilver Reload",
+     "Mercurial Magnum",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Tinjus Melee Drifter",
+  "id": 848373,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 134276,
+  "win": 54.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Trophy Collector",
+     "Melee Charge",
+     "Headshot Booster",
+     "Spirit Strike",
+     "Fortitude",
+     "Bullet Resist Shredder",
+     "Spirit Snatch"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Rapid Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Consider",
+    "optional": true,
+    "items": [
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Point Blank",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Lifestrike",
+     "Duration Extender",
+     "Superior Duration",
+     "Silencer",
+     "Siphon Bullets",
+     "Enduring Speed",
+     "Shadow Weave"
+    ],
+    "imbue": {
+     "Duration Extender": "Eternal Night"
+    }
+   },
+   {
+    "title": "Greens",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Spellbreaker",
+     "Plated Armor",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Disarming Hex",
+     "Silence Wave",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit pivot",
+    "optional": true,
+    "items": [
+     "Tankbuster",
+     "Spirit Burn",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun pivot",
+    "optional": true,
+    "items": [
+     "Burst Fire",
+     "Vampiric Burst",
+     "Frenzy",
+     "Toxic Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "getting focused",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Notes:",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes:",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "If they group",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "adofan11",
+  "id": 746795,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 101050,
+  "win": 52.5,
+  "groups": [
+   {
+    "title": "l-r",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Spirit Strike",
+     "Bullet Resist Shredder",
+     "Spirit Snatch",
+     "Healbane",
+     "Battle Vest",
+     "Melee Charge",
+     "Veil Walker",
+     "Hunter's Aura",
+     "Counterspell",
+     "Tankbuster",
+     "Superior Duration",
+     "Spirit Burn",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Plated Armor",
+     "Juggernaut",
+     "Inhibitor",
+     "Silencer",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Cursed Relic",
+     "Burst Fire",
+     "Fleetfoot",
+     "Toxic Bullets",
+     "Disarming Hex",
+     "Spiritual Overflow",
+     "Focus Lens",
+     "Escalating Exposure",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Ethereal Shift",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Enchanter's Emblem",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Debuff Reducer",
+     "Indomitable",
+     "Unstoppable",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "LORE ACCURATE DRIFTER (GUN EDITION)",
+  "id": 672099,
+  "updated": "2026-12-17",
+  "outdated": false,
+  "matches": 98622,
+  "win": 52.0,
+  "groups": [
+   {
+    "title": "the beginning",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Stalker",
+     "Kinetic Dash",
+     "Trophy Collector",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "lane optionals",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Spirit Strike",
+     "Melee Lifesteal",
+     "Rebuttal",
+     "Battle Vest",
+     "Reactive Barrier",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "the middle",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Point Blank",
+     "Hunter's Aura",
+     "Hollow Point",
+     "Weighted Shots",
+     "Toxic Bullets",
+     "Blood Tribute",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "eat ur greens / utility",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Fleetfoot",
+     "Healbane",
+     "Spirit Resilience",
+     "Metal Skin",
+     "Counterspell",
+     "Dispel Magic",
+     "Warp Stone",
+     "Silence Wave",
+     "Superior Cooldown",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "the end",
+    "optional": false,
+    "items": [
+     "Lucky Shot",
+     "Frenzy",
+     "Silencer",
+     "Crippling Headshot",
+     "Vampiric Burst",
+     "Siphon Bullets",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "endgame greens",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Unstoppable",
+     "Indomitable",
+     "Juggernaut",
+     "Colossus",
+     "Cursed Relic",
+     "Ethereal Shift",
+     "Armor Piercer",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if u wanna hybrid spirit",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Surge of Power",
+     "Tankbuster",
+     "Spiritual Overflow",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Surge of Power": "Rend"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "experimental",
+    "optional": true,
+    "items": [
+     "Escalating Resilience",
+     "Escalating Exposure",
+     "Echo Shard",
+     "Lifestrike",
+     "Suppressor",
+     "Glass Cannon",
+     "Rescue Beam",
+     "Mystic Slow",
+     "Knockdown",
+     "Rusted Barrel",
+     "Mystic Shot",
+     "Spirit Burn",
+     "Opening Rounds",
+     "Slowing Bullets",
+     "Compress Cooldown",
+     "Mercurial Magnum",
+     "Disarming Hex",
+     "Greater Expansion",
+     "Restorative Shot"
+    ],
+    "imbue": {
+     "Echo Shard": "Stalker's Mark",
+     "Compress Cooldown": "Eternal Night",
+     "Mercurial Magnum": "Rend"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,603 @@
+[
+ {
+  "name": "Goober Paradox",
+  "id": 956593,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 184350,
+  "win": 48.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Long Range",
+     "Sharpshooter",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Fortitude Alternatives",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slowing Hex",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid/Late Core",
+    "optional": false,
+    "items": [
+     "Hollow Point",
+     "Express Shot",
+     "Tankbuster",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Mystic Reverb",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Optional Defensive",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Veil Walker",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Luxury/Optionals",
+    "optional": true,
+    "items": [
+     "Weakening Headshot",
+     "Crippling Headshot",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Siphon Bullets",
+     "Spellbreaker",
+     "Divine Barrier",
+     "Indomitable",
+     "Cheat Death",
+     "Vortex Web",
+     "Echo Shard"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Sniper Mommy [Fully annotated]",
+  "id": 697940,
+  "updated": "2026-11-04",
+  "outdated": true,
+  "matches": 155875,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Mystic Shot",
+     "Mystic Burst",
+     "Sharpshooter",
+     "Tankbuster",
+     "Battle Vest",
+     "Fortitude",
+     "Compress Cooldown",
+     "Express Shot",
+     "Hollow Point"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Mystic Reverb",
+     "Glass Cannon",
+     "Spirit Burn",
+     "Crippling Headshot",
+     "Lucky Shot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Carbine",
+     "Mercurial Magnum": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Components",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Extra Stamina",
+     "Sprint Boots",
+     "Long Range"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Survivability",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen",
+     "Rebuttal",
+     "Reactive Barrier",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Divine Barrier",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Last Purchases",
+    "optional": true,
+    "items": [
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Early/Mid game",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Late Game",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Notes - Miscellaneous",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "And Lastly",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Paradox - Hybrid Build [55% WR] [tracklock.gg]",
+  "id": 317828,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 75422,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Long Range",
+     "Sharpshooter"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Hollow Point",
+     "Mystic Burst",
+     "Express Shot",
+     "Tankbuster",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Superior Cooldown",
+     "Spirit Burn",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Extra Health",
+     "Counterspell",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Stamina",
+     "Headshot Booster",
+     "Sprint Boots",
+     "Healbane",
+     "Slowing Hex",
+     "Mystic Shot",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Duration Extender": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Superior Duration",
+     "Headhunter",
+     "Cursed Relic",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL TWITCH ABLKZ",
+  "id": 814924,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 56581,
+  "win": 45.9,
+  "groups": [
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Shot",
+     "Sprint Boots",
+     "Shadow Weave",
+     "Mystic Burst",
+     "Slowing Hex",
+     "Duration Extender",
+     "Superior Duration",
+     "Warp Stone"
+    ],
+    "imbue": {
+     "Duration Extender": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Echo Shard",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Vortex Web",
+     "Spirit Burn",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Echo Shard": "Pulse Grenade",
+     "Compress Cooldown": "Pulse Grenade",
+     "Mystic Expansion": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "if need scourge sell warpstone",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Crippling Headshot",
+     "Boundless Spirit",
+     "Spellbreaker",
+     "Diviner's Kevlar",
+     "Indomitable",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Tangerine Paradox",
+  "id": 925319,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 55196,
+  "win": 45.7,
+  "groups": [
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Headshot Booster",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Mystic Burst",
+     "Headhunter",
+     "Trophy Collector",
+     "Tankbuster",
+     "Extra Health",
+     "Fortitude",
+     "Compress Cooldown",
+     "Express Shot"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Hollow Point",
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Crippling Headshot",
+     "Glass Cannon",
+     "Lucky Shot",
+     "Superior Cooldown",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Carbine"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Knockdown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "you can get away with one max of those, keep slots for damage, you are not a bruiser",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Reactive Barrier",
+     "Stamina Mastery",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Indomitable",
+     "Spellbreaker",
+     "Diviner's Kevlar",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Terrordox By Joechuck (Yoshi's Intended Paradox)",
+  "id": 651526,
+  "updated": "2026-09-21",
+  "outdated": true,
+  "matches": 37179,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Close Quarters",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Duration Extender",
+     "Extra Spirit",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Duration Extender": "Pulse Grenade",
+     "Mystic Expansion": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "When you can get range and green invest",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Extra Health",
+     "Extra Regen",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Alchemical Fire",
+     "Improved Spirit",
+     "Spirit Lifesteal",
+     "Stamina Mastery",
+     "Echo Shard",
+     "Superior Duration",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Echo Shard": "Pulse Grenade",
+     "Compress Cooldown": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "Late Depends",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Slowing Hex",
+     "Vortex Web",
+     "Boundless Spirit",
+     "Infuser",
+     "Ethereal Shift",
+     "Mystic Reverb",
+     "Witchmail",
+     "Refresher",
+     "Healbane",
+     "Ballistic Enchantment",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Indomitable",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Diviner's Kevlar",
+     "Counterspell",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pulse Grenade",
+     "Ballistic Enchantment": "Pulse Grenade"
+    }
+   },
+   {
+    "title": "Test",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Decay",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Category 8",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Category 9",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "DONT BUY FOR THE TAGS",
+    "optional": true,
+    "items": [
+     "Disarming Hex",
+     "Extra Charge",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

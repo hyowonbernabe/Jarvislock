@@ -1,0 +1,573 @@
+[
+ {
+  "name": "SN|P3R : Molten Fury",
+  "id": 256053,
+  "updated": "2026-11-27",
+  "outdated": false,
+  "matches": 191959,
+  "win": 50.6,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Rapid Rounds",
+     "Improved Spirit",
+     "Swift Striker",
+     "Healbane",
+     "Titanic Magazine",
+     "Spirit Lifesteal",
+     "Duration Extender",
+     "Mystic Vulnerability",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn"
+    }
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Superior Duration",
+     "Spirit Shredder",
+     "Escalating Exposure",
+     "Ricochet",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Indomitable",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Key Items",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End Game : Attack",
+    "optional": true,
+    "items": [
+     "Spirit Burn",
+     "Inhibitor",
+     "Silencer",
+     "Crippling Headshot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Napalm"
+    }
+   },
+   {
+    "title": "End Game : Defense",
+    "optional": true,
+    "items": [
+     "Leech",
+     "Juggernaut",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Burst Fire",
+     "Escalating Resilience",
+     "Blood Tribute",
+     "Tesla Bullets",
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Counterspell",
+     "Fortitude",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Quicksilver Reload",
+     "Suppressor"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Napalm"
+    }
+   }
+  ]
+ },
+ {
+  "name": "INFERNUS REND AND BURN [54% WR] [deadlocklabs.gg]",
+  "id": 923536,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 104488,
+  "win": 47.4,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extended Magazine",
+     "Improved Spirit",
+     "Duration Extender",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Healbane",
+     "Extra Charge",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Spirit Shredder",
+     "Superior Duration",
+     "Escalating Exposure",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Titanic Magazine",
+     "Enduring Speed",
+     "Warp Stone",
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Silencer",
+     "Spirit Burn",
+     "Infuser",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Spellbreaker",
+     "Indomitable",
+     "Unstoppable",
+     "Spirit Resilience",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Renon's Eternus Infernus (Twitch.tv/renon)",
+  "id": 252284,
+  "updated": "2026-10-16",
+  "outdated": true,
+  "matches": 99482,
+  "win": 47.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Rapid Rounds",
+     "Extended Magazine",
+     "Extra Health",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Game Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Main Damage",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Duration Extender",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn"
+    }
+   },
+   {
+    "title": "Flex Options",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Dispel Magic",
+     "Warp Stone",
+     "Spirit Lifesteal",
+     "Mystic Vulnerability",
+     "Suppressor",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Utility Options",
+    "optional": true,
+    "items": [
+     "Ricochet",
+     "Escalating Exposure",
+     "Spirit Rend",
+     "Ethereal Shift",
+     "Unstoppable",
+     "Capacitor",
+     "Armor Piercer",
+     "Mercurial Magnum",
+     "Crippling Headshot",
+     "Cheat Death",
+     "Spirit Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Spirit",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Counterspell",
+     "Reactive Barrier",
+     "Silencer",
+     "Indomitable",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Gun",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Escalating Resilience",
+     "Plated Armor",
+     "Juggernaut",
+     "Bullet Resilience",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Heal",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Healbane"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BURN IT ALL DOWN",
+  "id": 234632,
+  "updated": "2026-09-13",
+  "outdated": true,
+  "matches": 89655,
+  "win": 46.8,
+  "groups": [
+   {
+    "title": "The whole build",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Duration Extender",
+     "Quicksilver Reload",
+     "Rapid Rounds",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Burst Fire",
+     "Mystic Vulnerability",
+     "Superior Duration",
+     "Spirit Burn",
+     "Spirit Lifesteal",
+     "Toxic Bullets",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Escalating Exposure",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Leech"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn",
+     "Quicksilver Reload": "Napalm",
+     "Mercurial Magnum": "Napalm"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Counterspell",
+     "Dispel Magic",
+     "Juggernaut",
+     "Witchmail",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Melee Furnus",
+    "optional": true,
+    "items": [
+     "Spirit Strike",
+     "Melee Charge",
+     "Lifestrike",
+     "Spirit Snatch",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "infernus",
+  "id": 796204,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 73298,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Enchanter's Emblem",
+     "Battle Vest",
+     "Spirit Lifesteal",
+     "Extra Spirit",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Improved Spirit",
+     "Swift Striker",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Toxic Bullets",
+     "Warp Stone",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Silencer",
+     "Inhibitor",
+     "Spiritual Overflow",
+     "Boundless Spirit",
+     "Leech",
+     "Armor Piercer",
+     "Mercurial Magnum",
+     "Arctic Blast",
+     "Scourge",
+     "Crippling Headshot",
+     "Spirit Rend"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Napalm"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Infernus - Spirit Build [51% WR] [tracklock.gg]",
+  "id": 317821,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 68479,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Rapid Rounds",
+     "Extended Magazine",
+     "Swift Striker",
+     "Spirit Lifesteal",
+     "Titanic Magazine",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Duration Extender": "Afterburn"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Toxic Bullets",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Escalating Exposure",
+     "Spiritual Overflow",
+     "Ricochet",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Spirit Shielding",
+     "Unstoppable",
+     "Juggernaut",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Restorative Shot",
+     "Grit",
+     "Healbane",
+     "Enduring Speed",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Warp Stone",
+     "Burst Fire",
+     "Spirit Rend",
+     "Leech"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

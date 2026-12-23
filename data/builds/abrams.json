@@ -1,0 +1,688 @@
+[
+ {
+  "name": "lystic",
+  "id": 748747,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 132581,
+  "win": 52.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Melee Lifesteal",
+     "Battle Vest",
+     "Melee Charge",
+     "Stalker",
+     "Hunter's Aura",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "for jugg maybe",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CORE",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Counterspell",
+     "Rebuttal",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core defensives (choose)",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Juggernaut",
+     "Debuff Reducer",
+     "Spellbreaker",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Luxury",
+    "optional": false,
+    "items": [
+     "Phantom Strike",
+     "Crushing Fists",
+     "Plated Armor",
+     "Unstoppable",
+     "Colossus",
+     "Berserker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Restorative Locket",
+     "Grit",
+     "Weighted Shots",
+     "Return Fire",
+     "Weapon Shielding",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Adam Punch Abrams",
+  "id": 783027,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 111271,
+  "win": 51.3,
+  "groups": [
+   {
+    "title": "L>R Early",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Melee Charge",
+     "Hunter's Aura",
+     "Battle Vest",
+     "Spirit Shielding",
+     "Spirit Snatch",
+     "Arcane Surge",
+     "Lifestrike",
+     "Phantom Strike",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "not L>R but kinda L>R Buy what u need",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Berserker",
+     "Spirit Resilience",
+     "Crushing Fists",
+     "Bullet Resilience",
+     "Plated Armor",
+     "Colossus",
+     "Spellbreaker",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 5",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Restorative Shot",
+     "Monster Rounds",
+     "Stalker",
+     "Enduring Speed",
+     "Restorative Locket",
+     "Healbane",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Slowing Hex",
+     "Suppressor",
+     "Greater Expansion",
+     "Point Blank",
+     "Weighted Shots",
+     "Scourge",
+     "Ethereal Shift",
+     "Unstoppable",
+     "Indomitable",
+     "Witchmail",
+     "Transcendent Cooldown",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "RAID BOSS ABRAMS [Lockbuilds.com]",
+  "id": 925812,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 102880,
+  "win": 51.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Close Quarters",
+     "Melee Lifesteal",
+     "Battle Vest",
+     "Melee Charge",
+     "Stalker",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Rebuttal",
+     "Spirit Shielding",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core.",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Warp Stone",
+     "Superior Duration",
+     "Torment Pulse",
+     "Phantom Strike",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Lifestrike",
+     "Dispel Magic",
+     "Counterspell",
+     "Spirit Snatch",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Radiant Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Berserker",
+     "Plated Armor",
+     "Unstoppable",
+     "Colossus",
+     "Juggernaut",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Witchmail"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/rumple32_ 1v11 Abrams",
+  "id": 697756,
+  "updated": "2026-12-06",
+  "outdated": false,
+  "matches": 102589,
+  "win": 51.9,
+  "groups": [
+   {
+    "title": "Core L-R",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Rusted Barrel",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Melee Charge",
+     "Stalker",
+     "Bullet Resist Shredder",
+     "Battle Vest",
+     "Warp Stone",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane options",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Prob need 1",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core Late",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Berserker",
+     "Phantom Strike",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Bis defensives late",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut",
+     "Colossus",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensive Options",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Debuff Reducer",
+     "Reactive Barrier",
+     "Weapon Shielding",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Return Fire",
+     "Metal Skin",
+     "Counterspell",
+     "Bullet Resilience",
+     "Witchmail",
+     "Divine Barrier",
+     "Silencer",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other options",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Point Blank",
+     "Weighted Shots",
+     "Spirit Snatch",
+     "Superior Cooldown",
+     "Disarming Hex",
+     "Greater Expansion",
+     "Transcendent Cooldown",
+     "Refresher",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ignore",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Duration Extender",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Seismic Impact",
+     "Duration Extender": "Shoulder Charge",
+     "Compress Cooldown": "Shoulder Charge"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Investigate Enemies for Sexual misconduct",
+  "id": 414186,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 101260,
+  "win": 51.7,
+  "groups": [
+   {
+    "title": "First buy!",
+    "optional": false,
+    "items": [
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Spirit Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CHOOSE ONE",
+    "optional": true,
+    "items": [
+     "Melee Lifesteal",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane 2 (continuation)",
+    "optional": false,
+    "items": [
+     "Stalker",
+     "Melee Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CHOOSE ONE",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Debuff Reducer",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4.8k BUY ONLY ONE!!",
+    "optional": true,
+    "items": [
+     "Lifestrike",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Bullet Resist Shredder",
+     "Spirit Snatch",
+     "Crushing Fists",
+     "Colossus",
+     "Point Blank"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spellbreaker",
+     "Scourge",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters (READING WARNING)",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Plated Armor",
+     "Counterspell",
+     "Metal Skin",
+     "Return Fire",
+     "Dispel Magic",
+     "Phantom Strike",
+     "Warp Stone",
+     "Slowing Hex",
+     "Knockdown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "KILL EVERYONE",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Shields",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armor",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armor",
+    "optional": true,
+    "items": [
+     "Arctic Blast",
+     "Magic Carpet",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BRS-SWAP",
+    "optional": true,
+    "items": [
+     "Arcane Surge",
+     "Cold Front"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spawn of Hell",
+    "optional": true,
+    "items": [
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Shoulder Charge"
+    }
+   },
+   {
+    "title": "TEST",
+    "optional": true,
+    "items": [
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Siphon Life"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Iphonz Gorilla Abrams (12/2/26)",
+  "id": 243805,
+  "updated": "2026-12-06",
+  "outdated": false,
+  "matches": 85126,
+  "win": 54.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Close Quarters",
+     "Stalker",
+     "Melee Charge",
+     "Melee Lifesteal",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Extra Health",
+     "Rebuttal",
+     "Reactive Barrier",
+     "Rusted Barrel",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core 1",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Hunter's Aura",
+     "Spirit Resilience",
+     "Superior Duration",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Catch",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core 2",
+    "optional": false,
+    "items": [
+     "Point Blank",
+     "Weighted Shots",
+     "Spellbreaker",
+     "Unstoppable",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early/Mid Greens",
+    "optional": true,
+    "items": [
+     "Healing Booster",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Restorative Locket",
+     "Fortitude",
+     "Bullet Resilience",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More Damage",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Berserker",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Greens",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Juggernaut",
+     "Plated Armor",
+     "Witchmail",
+     "Indomitable",
+     "Cheat Death",
+     "Colossus",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Util",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Silence Wave",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Niche Items",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Transcendent Cooldown",
+     "Refresher",
+     "Healing Tempo",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Imbues",
+    "optional": true,
+    "items": [
+     "Compress Cooldown",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Siphon Life",
+     "Duration Extender": "Shoulder Charge"
+    }
+   }
+  ]
+ }
+]

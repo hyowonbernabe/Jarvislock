@@ -1,0 +1,544 @@
+[
+ {
+  "name": "ttvcrayon_fps spirit mirage",
+  "id": 513534,
+  "updated": "2026-11-20",
+  "outdated": true,
+  "matches": 73001,
+  "win": 45.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Monster Rounds",
+     "Suppressor",
+     "Healbane",
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Mystic Shot"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "pick one for 4.8",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Titanic Magazine",
+     "Escalating Exposure",
+     "Ricochet",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "buy 1 or 2 of these to not die probably every game",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Debuff Reducer",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Spirit Rend",
+     "Spiritual Overflow",
+     "Crippling Headshot",
+     "Transcendent Cooldown",
+     "Siphon Bullets",
+     "Boundless Spirit",
+     "Leech",
+     "Mercurial Magnum",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "random game stuff",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Guardian Ward",
+     "Divine Barrier",
+     "Warp Stone",
+     "Spellbreaker",
+     "Witchmail",
+     "Cheat Death",
+     "Juggernaut",
+     "Plated Armor",
+     "Armor Piercer",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R: Djinn’s Devastation v2",
+  "id": 401649,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 52700,
+  "win": 45.2,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Mystic Regeneration",
+     "Compress Cooldown",
+     "Suppressor",
+     "Healbane",
+     "Mystic Vulnerability",
+     "Titanic Magazine",
+     "Dispel Magic",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "Early Guns",
+    "optional": true,
+    "items": [
+     "Headhunter",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Escalating Exposure",
+     "Spirit Shredder",
+     "Superior Cooldown",
+     "Inhibitor",
+     "Silencer",
+     "Boundless Spirit",
+     "Spirit Rend",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Fire Rate",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Kinetic Dash"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Siphon Bullets",
+     "Diviner's Kevlar",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End Game Greens",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End Game Spirit",
+    "optional": true,
+    "items": [
+     "Mercurial Magnum",
+     "Superior Duration",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Djinn's Mark",
+     "Surge of Power": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "Green : 3200",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Warp Stone",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Greens : 6400",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Indomitable",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green : 1600",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Reactive Barrier",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 492664,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 43136,
+  "win": 46.2,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Rusted Barrel",
+     "Compress Cooldown",
+     "Slowing Hex",
+     "Healbane",
+     "Dispel Magic",
+     "Extended Magazine",
+     "Titanic Magazine",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Ricochet",
+     "Spirit Rend",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Inhibitor",
+     "Crippling Headshot",
+     "Siphon Bullets",
+     "Silencer",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Indomitable",
+     "Counterspell",
+     "Warp Stone",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Spirit Shielding",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "GUN/CURSE Mirage [Lockbuilds.com]",
+  "id": 632506,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 34597,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "Laning Phase",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Quicksilver Reload",
+     "Suppressor",
+     "Healbane",
+     "Dispel Magic",
+     "Titanic Magazine",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Fire Scarabs"
+    }
+   },
+   {
+    "title": "Early Game Optional",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Ricochet",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Inhibitor",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Warp Stone",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game.",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Silencer",
+     "Cheat Death",
+     "Spiritual Overflow",
+     "Transcendent Cooldown",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Optionals",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Spirit Burn",
+     "Leech",
+     "Spirit Rend",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Fire Scarabs"
+    }
+   },
+   {
+    "title": "Mid and Late game Options. Buy what you need.",
+    "optional": true,
+    "items": [
+     "Extra Stamina",
+     "Kinetic Dash",
+     "Radiant Regeneration",
+     "Mystic Vulnerability",
+     "Debuff Reducer",
+     "Magic Carpet",
+     "Weapon Shielding",
+     "Vampiric Burst",
+     "Stamina Mastery",
+     "Trophy Collector",
+     "Metal Skin",
+     "Veil Walker",
+     "Spirit Shielding",
+     "Recharging Rush",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Dust Devil"
+    }
+   }
+  ]
+ },
+ {
+  "name": "mirage",
+  "id": 959463,
+  "updated": "2026-11-04",
+  "outdated": true,
+  "matches": 33129,
+  "win": 46.0,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Mystic Regeneration",
+     "Healbane",
+     "Suppressor",
+     "Mystic Vulnerability",
+     "Extra Spirit",
+     "Dispel Magic",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Toxic Bullets",
+     "Spirit Shredder",
+     "Escalating Exposure",
+     "Ricochet",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Inhibitor",
+     "Radiant Regeneration",
+     "Spiritual Overflow",
+     "Rebuttal",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "THE DJINN CARRY [NEW PATCH] - deadlocked.gg",
+  "id": 722340,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 25854,
+  "win": 45.0,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Mystic Regeneration",
+     "Healbane",
+     "Suppressor",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Djinn's Mark"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Rusted Barrel",
+     "Spirit Shredder",
+     "Extra Stamina",
+     "Grit",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Titanic Magazine",
+     "Recharging Rush",
+     "Dispel Magic",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Disarming Hex",
+     "Spirit Rend",
+     "Debuff Reducer",
+     "Counterspell",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Stamina Mastery",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Inhibitor",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Transcendent Cooldown",
+     "Siphon Bullets",
+     "Spiritual Overflow",
+     "Diviner's Kevlar",
+     "Boundless Spirit",
+     "Indomitable",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

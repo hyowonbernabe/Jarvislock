@@ -1,0 +1,559 @@
+[
+ {
+  "name": "Eido rank 1 violet",
+  "id": 902738,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 111883,
+  "win": 47.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Rusted Barrel",
+     "Grit",
+     "Extra Charge",
+     "Cold Front",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Mystic Shot",
+     "Spirit Shielding",
+     "Warp Stone",
+     "Heroic Aura",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Rapid Recharge",
+     "Spirit Resilience",
+     "Superior Cooldown",
+     "Scourge",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "active item choices",
+    "optional": true,
+    "items": [
+     "Spirit Sap",
+     "Disarming Hex",
+     "Slowing Hex",
+     "Dispel Magic",
+     "Alchemical Fire",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Focus Lens",
+     "Indomitable",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "per game ultra flex",
+    "optional": true,
+    "items": [
+     "Tankbuster",
+     "Decay",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Healbane",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "make sure to use your paint strokes to block bullet and abilities. That is the best part of this hero. Also u can learn how to double stroke boost with the paint by asking twitch.tv/eido",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "NA #1 ARTIST - SHMUCK",
+  "id": 880597,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 64753,
+  "win": 51.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Improved Spirit",
+     "Healbane",
+     "Spirit Shielding",
+     "Radiant Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane OPTIONAL",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "COUNTERS",
+    "optional": false,
+    "items": [
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin",
+     "Indomitable",
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Witchmail",
+     "Spellslinger",
+     "Transcendent Cooldown",
+     "Refresher",
+     "Tankbuster",
+     "Spirit Burn",
+     "Infuser"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "MAX SPIRIT & BURN VIOLET - deadlocked.gg",
+  "id": 898509,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 45700,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Restorative Shot",
+     "Grit",
+     "Mystic Shot",
+     "Improved Spirit",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Mystic Burst",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Cold Front",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Mystic Regeneration",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Healbane",
+     "Compress Cooldown",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Spirit Resilience"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Abstract Landscape"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Heroic Aura",
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Debuff Reducer",
+     "Radiant Regeneration",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Ethereal Shift",
+     "Arctic Blast",
+     "Spiritual Overflow",
+     "Spellbreaker",
+     "Plated Armor",
+     "Witchmail",
+     "Escalating Exposure",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Scribblenauts Gameplay!!!",
+  "id": 894210,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 43163,
+  "win": 51.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Regeneration",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Cold Front",
+     "Mystic Shot",
+     "Enchanter's Emblem",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Upgrades/optional",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Radiant Regeneration",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Torment Pulse",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1 every game",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "choose 1 for 4.8k",
+    "optional": false,
+    "items": [
+     "Heroic Aura",
+     "Alchemical Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Scourge",
+     "Tankbuster",
+     "Escalating Exposure",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late greens",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Indomitable",
+     "Plated Armor",
+     "Diviner's Kevlar",
+     "Spellbreaker",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1.6k green options",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Debuff Reducer",
+     "Restorative Locket",
+     "Healing Booster",
+     "Guardian Ward",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "counters",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Slowing Hex",
+     "Knockdown",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SunnyDriveViolet",
+  "id": 917816,
+  "updated": "2026-12-04",
+  "outdated": false,
+  "matches": 40752,
+  "win": 52.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Grit",
+     "Mystic Shot",
+     "Extra Charge",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Extra Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Reactive Barrier",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 6",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Improved Spirit",
+     "Heroic Aura",
+     "Boundless Spirit",
+     "Spirit Resilience",
+     "Tankbuster",
+     "Ethereal Shift",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "def items",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Dispel Magic",
+     "Warp Stone",
+     "Plated Armor",
+     "Diviner's Kevlar",
+     "Indomitable",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Disarming Hex",
+     "Decay",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": true,
+    "items": [
+     "Spirit Shredder",
+     "Swift Striker",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 897240,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 38148,
+  "win": 50.3,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Rusted Barrel",
+     "Extra Charge",
+     "Extra Spirit",
+     "Grit",
+     "Rapid Recharge",
+     "Spirit Shielding",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Mystic Shot",
+     "Heroic Aura",
+     "Boundless Spirit",
+     "Tankbuster",
+     "Duration Extender",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Diviner's Kevlar",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Abstract Landscape",
+     "Duration Extender": "Abstract Landscape"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Unstoppable",
+     "Indomitable",
+     "Healing Tempo",
+     "Divine Barrier",
+     "Cheat Death",
+     "Plated Armor",
+     "Ethereal Shift",
+     "Cursed Relic",
+     "Refresher",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "util",
+    "optional": true,
+    "items": [
+     "Decay",
+     "Knockdown",
+     "Disarming Hex",
+     "Slowing Hex",
+     "Spirit Sap",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Scourge"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "name": "Deathy's Melee Calico",
+  "id": 1021749,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 87341,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "Core Items",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Spirit Strike",
+     "Trophy Collector",
+     "Hunter's Aura",
+     "Cold Front",
+     "Spirit Snatch",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pick 1",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid/Late (core idea)",
+    "optional": false,
+    "items": [
+     "Arctic Blast",
+     "Scourge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Return to Shadows"
+    }
+   },
+   {
+    "title": "Optional Defense",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Dispel Magic",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Super Late Luxury Stuff",
+    "optional": true,
+    "items": [
+     "Spirit Burn",
+     "Cursed Relic",
+     "Focus Lens",
+     "Indomitable",
+     "Phantom Strike",
+     "Colossus",
+     "Cheat Death",
+     "Escalating Exposure",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HOW TO PLAY / BUILD IDEAS.",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Graveyard",
+    "optional": false,
+    "items": [
+     "Melee Charge",
+     "Fleetfoot",
+     "Crushing Fists",
+     "Enduring Speed",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "The big catling gun theory [ fully annotated ]",
+  "id": 791157,
+  "updated": "2026-09-14",
+  "outdated": true,
+  "matches": 74015,
+  "win": 50.4,
+  "groups": [
+   {
+    "title": "core",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Close Quarters",
+     "Sprint Boots",
+     "Extended Magazine",
+     "Swift Striker",
+     "Enduring Speed",
+     "Fleetfoot",
+     "Dispel Magic",
+     "Titanic Magazine",
+     "Hunter's Aura",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Extra Health",
+     "Healbane",
+     "Spirit Resilience",
+     "Fortitude",
+     "Monster Rounds",
+     "Shadow Weave",
+     "Weighted Shots",
+     "Hollow Point",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "full build",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Glass Cannon",
+     "Split Shot",
+     "Point Blank",
+     "Vampiric Burst",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Unstoppable",
+     "Silencer",
+     "Inhibitor",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL  (TWITCH ABLKZ)",
+  "id": 340342,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 73881,
+  "win": 51.8,
+  "groups": [
+   {
+    "title": "L>R",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Spirit Strike",
+     "Cold Front",
+     "Spirit Snatch"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Rebuttal",
+     "Heroic Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Lifestrike",
+     "Close Quarters",
+     "Melee Charge",
+     "Fleetfoot",
+     "Arctic Blast",
+     "Superior Cooldown",
+     "Crushing Fists",
+     "Weakening Headshot",
+     "Point Blank"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "debuf res",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Spellbreaker",
+     "Unstoppable",
+     "Mystic Expansion",
+     "Ethereal Shift",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Leaping Slash"
+    }
+   }
+  ]
+ },
+ {
+  "name": "I'm gonna burst",
+  "id": 680330,
+  "updated": "2026-12-18",
+  "outdated": false,
+  "matches": 62185,
+  "win": 48.7,
+  "groups": [
+   {
+    "title": "Laning",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Spirit Strike",
+     "Sprint Boots",
+     "Cold Front",
+     "Spirit Snatch",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Laning",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Enduring Speed",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Arctic Blast",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Mystic Vulnerability",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "When need",
+    "optional": false,
+    "items": [
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit",
+    "optional": true,
+    "items": [
+     "Torment Pulse",
+     "Slowing Hex",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Focus Lens",
+     "Transcendent Cooldown",
+     "Escalating Exposure",
+     "Crushing Fists"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Reactive Barrier",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Counterspell",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late defensive",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable",
+     "Juggernaut",
+     "Ethereal Shift",
+     "Spirit Burn",
+     "Divine Barrier",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Return to Shadows"
+    }
+   },
+   {
+    "title": "FARM SUPER BOXES AT 3 MINS",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Spirit Shredder",
+     "Melee Charge",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Natan's Calico",
+  "id": 257501,
+  "updated": "2026-12-07",
+  "outdated": false,
+  "matches": 44882,
+  "win": 51.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Spirit Strike",
+     "Cold Front",
+     "Lifestrike",
+     "Sprint Boots",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Rebuttal",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Melee Charge",
+     "Fleetfoot",
+     "Spirit Snatch",
+     "Arctic Blast",
+     "Hunter's Aura",
+     "Crushing Fists",
+     "Mystic Vulnerability",
+     "Boundless Spirit",
+     "Point Blank"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Metal Skin",
+     "Spirit Shielding",
+     "Healbane",
+     "Counterspell",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Superior Cooldown",
+     "Focus Lens",
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Phantom Strike",
+     "Witchmail",
+     "Spellbreaker",
+     "Diviner's Kevlar",
+     "Indomitable",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "I love cat[girl]s! Skelly's Spirit Assassin Build",
+  "id": 266497,
+  "updated": "2026-12-05",
+  "outdated": false,
+  "matches": 39296,
+  "win": 50.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Melee Lifesteal",
+     "Stalker",
+     "Spirit Strike",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Cold Front",
+     "Spirit Snatch"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Situationals",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Extra Regen",
+     "Grit",
+     "Rebuttal",
+     "Enduring Speed",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Core",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Dispel Magic",
+     "Torment Pulse",
+     "Arctic Blast",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-Late",
+    "optional": false,
+    "items": [
+     "Scourge",
+     "Superior Cooldown",
+     "Escalating Exposure",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Fortitude",
+     "Veil Walker",
+     "Enchanter's Emblem",
+     "Battle Vest",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Healbane",
+     "Debuff Reducer",
+     "Silence Wave",
+     "Suppressor",
+     "Slowing Hex",
+     "Point Blank",
+     "Mystic Shot",
+     "Spirit Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Usual Later Items",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Transcendent Cooldown",
+     "Ethereal Shift",
+     "Spirit Burn",
+     "Indomitable",
+     "Crushing Fists",
+     "Crippling Headshot",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational Late Items",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Spellbreaker",
+     "Juggernaut",
+     "Plated Armor",
+     "Witchmail",
+     "Siphon Bullets",
+     "Phantom Strike",
+     "Cheat Death",
+     "Stamina Mastery",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other Random Situationals and Items I am Testing!",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Mercurial Magnum",
+     "Cursed Relic",
+     "Tankbuster",
+     "Disarming Hex",
+     "Radiant Regeneration",
+     "Knockdown",
+     "Decay",
+     "Compress Cooldown",
+     "Mystic Slow",
+     "Spirit Sap",
+     "Mystic Burst",
+     "Return Fire",
+     "Restorative Locket",
+     "Weapon Shielding",
+     "Healing Rite",
+     "Extra Health",
+     "Focus Lens",
+     "Spiritual Overflow",
+     "Lucky Shot",
+     "Spirit Rend",
+     "Cultist Sacrifice",
+     "Shadow Weave",
+     "Melee Charge",
+     "Fleetfoot"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Gloom Bombs",
+     "Compress Cooldown": "Return to Shadows"
+    }
+   }
+  ]
+ }
+]

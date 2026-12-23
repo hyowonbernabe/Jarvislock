@@ -1,0 +1,646 @@
+[
+ {
+  "name": "Goober's Silver (fully annotated)",
+  "id": 1012223,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 182585,
+  "win": 47.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Stalker",
+     "Close Quarters",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Battle Vest",
+     "Mystic Expansion",
+     "Hunter's Aura"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Boot Kick"
+    }
+   },
+   {
+    "title": "BATTLE VEST ALTERNATIVES (READ ANNOTATIONS)",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Spirit Shielding",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core 3ks (L-R)",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Weapon Damage Core (L-R)",
+    "optional": false,
+    "items": [
+     "Berserker",
+     "Weighted Shots",
+     "Point Blank"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core 6ks (READ ANNOTATIONS)",
+    "optional": false,
+    "items": [
+     "Phantom Strike",
+     "Juggernaut",
+     "Plated Armor",
+     "Arctic Blast",
+     "Unstoppable",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional 3k Defensives (READ ANNOTATIONS)",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Luxury/Optionals (READ ANNOTATIONS)",
+    "optional": false,
+    "items": [
+     "Inhibitor",
+     "Silencer",
+     "Superior Duration",
+     "Tankbuster",
+     "Spellbreaker",
+     "Ethereal Shift",
+     "Scourge",
+     "Spirit Snatch"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slowing Hex",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "aga",
+    "optional": true,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Grrrr bark bark awoooo! :3",
+  "id": 799982,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 91685,
+  "win": 49.4,
+  "groups": [
+   {
+    "title": "awooooo >w< grrrr arowf arowf! >:3c",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green for lane",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Lane",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "grrrrrrrr BARK BARK BARK! x3",
+    "optional": false,
+    "items": [
+     "Lifestrike",
+     "Point Blank",
+     "Hunter's Aura",
+     "Warp Stone",
+     "Berserker",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "green",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Return Fire",
+     "Metal Skin",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "more slow",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Heal restrict if needed",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Toxic Bullets",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional counter items",
+    "optional": true,
+    "items": [
+     "Disarming Hex",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BROWF BROWF AWOOOOOO GRRRR BARK BARK >:3",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Superior Duration",
+     "Unstoppable",
+     "Juggernaut",
+     "Frenzy"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Later optionals as needed",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Silencer",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Later optionals as needed",
+    "optional": true,
+    "items": [
+     "Transcendent Cooldown",
+     "Scourge",
+     "Focus Lens",
+     "Phantom Strike",
+     "Indomitable",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Duration Extender": "Lycan Curse"
+    }
+   },
+   {
+    "title": "gug",
+    "optional": true,
+    "items": [
+     "Express Shot",
+     "Spellslinger",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "troph",
+    "optional": false,
+    "items": [
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Parzelion's Silver Build",
+  "id": 442356,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 75264,
+  "win": 47.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Battle Vest",
+     "Stalker",
+     "Enchanter's Emblem",
+     "Hunter's Aura",
+     "Warp Stone",
+     "Slowing Hex",
+     "Lifestrike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "IF WANT",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Weighted Shots",
+     "Berserker",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Unstoppable",
+     "Juggernaut",
+     "Plated Armor",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Frenzy",
+     "Colossus",
+     "Spellbreaker",
+     "Vampiric Burst",
+     "Phantom Strike",
+     "Express Shot",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "S TIER ITEMS",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Metal Skin",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "FULL TEST",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Bullet Lifesteal",
+     "Lucky Shot",
+     "Point Blank",
+     "Close Quarters",
+     "Duration Extender",
+     "Bullet Resist Shredder",
+     "Slowing Bullets",
+     "Tankbuster",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Duration Extender": "Lycan Curse"
+    }
+   }
+  ]
+ },
+ {
+  "name": "AUU! HUNT THEM DOWN - deadlocked.gg",
+  "id": 722354,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 72139,
+  "win": 47.9,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Close Quarters",
+     "Stalker",
+     "Battle Vest",
+     "Slowing Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Extra Regen",
+     "Rebuttal",
+     "Healbane",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Lifestrike",
+     "Point Blank",
+     "Weighted Shots",
+     "Debuff Reducer",
+     "Berserker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Slowing Hex",
+     "Reactive Barrier",
+     "Metal Skin",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Frenzy",
+     "Superior Duration",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Spellbreaker",
+     "Inhibitor",
+     "Plated Armor",
+     "Phantom Strike",
+     "Siphon Bullets",
+     "Juggernaut",
+     "Indomitable",
+     "Scourge"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttv/ShiroRz major patch silver (new)",
+  "id": 622924,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 66643,
+  "win": 48.6,
+  "groups": [
+   {
+    "title": "core early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Stalker",
+     "Close Quarters",
+     "Point Blank",
+     "Slowing Hex",
+     "Battle Vest",
+     "Lifestrike",
+     "Hunter's Aura"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "can buy",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Slowing Bullets",
+     "Weighted Shots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core mid",
+    "optional": false,
+    "items": [
+     "Berserker",
+     "Warp Stone",
+     "Spirit Resilience",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "read",
+    "optional": false,
+    "items": [
+     "Frenzy",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "more green",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Counterspell",
+     "Dispel Magic",
+     "Metal Skin",
+     "Return Fire",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "time to use brain",
+    "optional": false,
+    "items": [
+     "Phantom Strike",
+     "Plated Armor",
+     "Silencer",
+     "Diviner's Kevlar",
+     "Inhibitor",
+     "Scourge",
+     "Juggernaut",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if ur tryna get freaky",
+    "optional": true,
+    "items": [
+     "Blood Tribute",
+     "Fortitude",
+     "Veil Walker",
+     "Tankbuster",
+     "Suppressor",
+     "Bullet Resist Shredder",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "YUNG CALC rank 1 silver sauce",
+  "id": 823224,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 62841,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "Early Core",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Melee Lifesteal",
+     "Stalker",
+     "Battle Vest",
+     "Close Quarters",
+     "Swift Striker",
+     "Hunter's Aura",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Unstoppable",
+     "Weighted Shots",
+     "Berserker",
+     "Point Blank",
+     "Greater Expansion"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Util",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late options",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Transcendent Cooldown",
+     "Phantom Strike",
+     "Inhibitor",
+     "Plated Armor",
+     "Colossus",
+     "Diviner's Kevlar",
+     "Tankbuster",
+     "Frenzy",
+     "Spellbreaker",
+     "Enduring Speed",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "random 800s",
+    "optional": true,
+    "items": [
+     "Extra Health",
+     "Extra Stamina",
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1600 options",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Debuff Reducer",
+     "Bullet Resist Shredder",
+     "Slowing Hex",
+     "Healbane"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

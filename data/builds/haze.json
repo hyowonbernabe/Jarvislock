@@ -1,0 +1,1556 @@
+[
+ {
+  "name": "Parzelion's Haze Build",
+  "id": 211035,
+  "updated": "2026-12-18",
+  "outdated": false,
+  "matches": 273778,
+  "win": 55.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Rusted Barrel",
+     "Rapid Rounds",
+     "Active Reload",
+     "Battle Vest",
+     "Swift Striker",
+     "Extra Health",
+     "Weakening Headshot",
+     "Slowing Hex",
+     "Fortitude",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "You have Ascended",
+    "optional": false,
+    "items": [
+     "Enduring Speed",
+     "Burst Fire",
+     "Bullet Resist Shredder",
+     "Capacitor",
+     "Silencer",
+     "Ricochet",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "OP",
+    "optional": true,
+    "items": [
+     "Fury Trance",
+     "Metal Skin",
+     "Heroic Aura",
+     "Escalating Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HEALCUT/SHRED",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Inhibitor",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game L --> R in importance",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Unstoppable",
+     "Armor Piercer",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Metal Skin",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Bunch of Bullshit",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Phantom Strike",
+     "Plated Armor",
+     "Weighted Shots",
+     "Frenzy",
+     "Slowing Bullets",
+     "Opening Rounds",
+     "Restorative Shot",
+     "Titanic Magazine",
+     "Healing Rite",
+     "Spellbreaker",
+     "Transcendent Cooldown",
+     "Sprint Boots",
+     "Lucky Shot",
+     "Bullet Lifesteal",
+     "Siphon Bullets",
+     "Fleetfoot",
+     "Extra Spirit"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Dance of Death",
+  "id": 262104,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 163664,
+  "win": 56.9,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Extended Magazine",
+     "Swift Striker",
+     "Extra Health",
+     "Active Reload",
+     "Titanic Magazine",
+     "Bullet Lifesteal",
+     "Bullet Resist Shredder",
+     "Burst Fire",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     "Fury Trance",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Weakening Headshot",
+     "Ricochet",
+     "Lucky Shot",
+     "Silencer",
+     "Crippling Headshot",
+     "Siphon Bullets",
+     "Vampiric Burst",
+     "Armor Piercer",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Key Items",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Mercurial Magnum",
+     "Cursed Relic",
+     "Focus Lens",
+     "Unstoppable",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Best Greens",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Surge of Power",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "End Greens",
+    "optional": true,
+    "items": [
+     "Cheat Death",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Tesla Bullets",
+     "Frenzy"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "420 JAMSIDE MLG BLAZE IT DOUBLE QUICKSCOPE ANNIHIL",
+  "id": 951864,
+  "updated": "2026-11-05",
+  "outdated": true,
+  "matches": 145440,
+  "win": 57.9,
+  "groups": [
+   {
+    "title": "Early Game",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Bullet Lifesteal",
+     "Swift Striker",
+     "Tesla Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "shit",
+    "optional": false,
+    "items": [
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Surge of Power",
+     "Burst Fire",
+     "Capacitor",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Extra Charge"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Mercurial Magnum",
+     "Boundless Spirit",
+     "Echo Shard",
+     "Leech"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Sleep Dagger",
+     "Echo Shard": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "dasdasdasadasdsdadadadadaddaddddadd",
+    "optional": false,
+    "items": [
+     "Siphon Bullets",
+     "Unstoppable",
+     "Transcendent Cooldown",
+     "Silencer",
+     "Armor Piercer",
+     "Crippling Headshot",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4 liberal sissies",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Escalating Resilience",
+     "Indomitable",
+     "Juggernaut",
+     "Spellbreaker",
+     "Plated Armor",
+     "Slowing Hex",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "THE DEMON BUILD - deadlocked.gg",
+  "id": 722327,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 112774,
+  "win": 54.1,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Rapid Rounds",
+     "Extra Spirit",
+     "Extra Health",
+     "Swift Striker",
+     "Active Reload",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Enchanter's Emblem",
+     "Extra Regen",
+     "Rebuttal",
+     "High-Velocity Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Surge of Power",
+     "Fortitude",
+     "Burst Fire",
+     "Bullet Lifesteal",
+     "Tesla Bullets"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Debuff Reducer",
+     "Rapid Recharge",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Capacitor",
+     "Silencer",
+     "Ricochet",
+     "Lucky Shot",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Cursed Relic",
+     "Armor Piercer",
+     "Spiritual Overflow",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Inhibitor",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Renon's Gun Haze (twitch.tv/renon)",
+  "id": 239009,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 83043,
+  "win": 53.0,
+  "groups": [
+   {
+    "title": "Ammo Option",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extended Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Rapid Rounds",
+     "Swift Striker",
+     "Active Reload",
+     "Kinetic Dash",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Sustain",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Grit",
+     "Extra Regen",
+     "Restorative Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Silence Wave Path",
+    "optional": false,
+    "items": [
+     "Silence Wave",
+     "Bullet Resist Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Burst Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Raw Damage",
+    "optional": false,
+    "items": [
+     "Hollow Point",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slow Hex Path",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Ricochet Route",
+    "optional": true,
+    "items": [
+     "Ricochet",
+     "Silencer",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Tank Route",
+    "optional": true,
+    "items": [
+     "Frenzy",
+     "Siphon Bullets",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Armor Piercer",
+     "Unstoppable",
+     "Titanic Magazine",
+     "Vampiric Burst",
+     "Fury Trance",
+     "Capacitor",
+     "Glass Cannon"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Spirit",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Spirit Resilience",
+     "Counterspell",
+     "Indomitable",
+     "Spellbreaker",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Anti-Gun",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Battle Vest",
+     "Escalating Resilience",
+     "Metal Skin",
+     "Bullet Resilience",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Route",
+    "optional": true,
+    "items": [
+     "Echo Shard",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Boundless Spirit",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Echo Shard": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Aim Training w/ Movespeed",
+    "optional": true,
+    "items": [
+     "Radiant Regeneration",
+     "Headhunter",
+     "Fleetfoot",
+     "Leech",
+     "High-Velocity Rounds",
+     "Blood Tribute",
+     "Enduring Speed",
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "HAZE RICOCHET CARRY [58% WR] [deadlocklabs.gg]",
+  "id": 923533,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 81604,
+  "win": 57.0,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Extra Health",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Sprint Boots",
+     "Rusted Barrel",
+     "Extra Regen",
+     "Battle Vest",
+     "Spirit Shielding",
+     "Active Reload",
+     "Quicksilver Reload"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Bullet Resist Shredder",
+     "Enduring Speed",
+     "Surge of Power",
+     "Burst Fire",
+     "Ricochet"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Weakening Headshot",
+     "Spirit Resilience",
+     "Hollow Point",
+     "Debuff Reducer",
+     "Slowing Hex",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Lucky Shot",
+     "Unstoppable",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Inhibitor",
+     "Dispel Magic",
+     "Counterspell",
+     "Knockdown",
+     "Spellbreaker",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Haze - Gun Build [56% WR] [tracklock.gg]",
+  "id": 317831,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 68419,
+  "win": 54.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Battle Vest",
+     "Swift Striker",
+     "Bullet Lifesteal",
+     "Tesla Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Bullet Resist Shredder",
+     "Surge of Power",
+     "Burst Fire",
+     "Capacitor"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ricochet",
+     "Rapid Recharge",
+     "Silencer",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Extra Health",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Debuff Reducer",
+     "Spellbreaker",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Active Reload",
+     "Enduring Speed",
+     "Titanic Magazine",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Toxic Bullets",
+     "Fury Trance",
+     "Spiritual Overflow",
+     "Lucky Shot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Sleep Dagger"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SITUATION HAZE",
+  "id": 778543,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 57322,
+  "win": 54.9,
+  "groups": [
+   {
+    "title": "L>R",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Active Reload",
+     "Extra Health",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Fury Trance",
+     "Enduring Speed",
+     "Tesla Bullets",
+     "Capacitor",
+     "Surge of Power",
+     "Bullet Resist Shredder",
+     "Toxic Bullets",
+     "Ricochet",
+     "Unstoppable",
+     "Silencer",
+     "Siphon Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "BUY 1 OR 2",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Spirit Shielding",
+     "Metal Skin",
+     "Juggernaut",
+     "Spirit Resilience",
+     "Warp Stone",
+     "Fortitude",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Weakening Headshot",
+     "Inhibitor",
+     "Rapid Recharge",
+     "Cursed Relic",
+     "Recharging Rush",
+     "Armor Piercer",
+     "Burst Fire",
+     "Blood Tribute",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DEMBEK's M1 AIM GUN BUILD",
+  "id": 407725,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 48414,
+  "win": 57.0,
+  "groups": [
+   {
+    "title": "1. EARLY",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extended Magazine",
+     "Extra Health",
+     "Rapid Rounds",
+     "Active Reload",
+     "Titanic Magazine",
+     "Swift Striker",
+     "Bullet Resist Shredder",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "2. MIDGAME",
+    "optional": false,
+    "items": [
+     "Fury Trance",
+     "Burst Fire",
+     "Fortitude",
+     "Hollow Point",
+     "Lucky Shot",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CC OPTION",
+    "optional": true,
+    "items": [
+     "Silence Wave",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3A. SURVIVE",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Unstoppable",
+     "Spellbreaker",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3B. KILL",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3C. DEBUFF",
+    "optional": true,
+    "items": [
+     "Silencer",
+     "Inhibitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "NICHE ITEMS",
+    "optional": true,
+    "items": [
+     "Capacitor",
+     "Crippling Headshot",
+     "Frenzy",
+     "Glass Cannon",
+     "Rapid Recharge",
+     "Siphon Bullets",
+     "Metal Skin",
+     "Plated Armor",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Chrome's Advanced Rapid Haze",
+  "id": 3166,
+  "updated": "2026-11-02",
+  "outdated": true,
+  "matches": 34208,
+  "win": 52.5,
+  "groups": [
+   {
+    "title": "Lane Any Order",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Sprint Boots"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Active Reload",
+     "Swift Striker",
+     "Weakening Headshot",
+     "Enduring Speed",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Tech",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Rebuttal",
+     "Grit",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core Build",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Juggernaut",
+     "Burst Fire",
+     "Recharging Rush",
+     "Tesla Bullets",
+     "Capacitor",
+     "Lucky Shot",
+     "Cursed Relic"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Prio Vital Tech",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Spirit Resilience",
+     "Warp Stone",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Tech",
+    "optional": true,
+    "items": [
+     "Silencer",
+     "Inhibitor",
+     "Armor Piercer",
+     "Toxic Bullets",
+     "Ethereal Shift",
+     "Extra Charge",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Damage",
+    "optional": true,
+    "items": [
+     "Hollow Point",
+     "Spellslinger",
+     "Frenzy",
+     "Crippling Headshot",
+     "Ricochet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Sustain",
+    "optional": true,
+    "items": [
+     "Siphon Bullets",
+     "Healing Tempo",
+     "Plated Armor",
+     "Indomitable",
+     "Spellbreaker",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "UPDATED 11/01",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "an1k0n | МИНИГАН ГАН ГАН",
+  "id": 825681,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 30638,
+  "win": 53.6,
+  "groups": [
+   {
+    "title": "Лайн",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Active Reload",
+     "Bullet Resist Shredder",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Начальный деф",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Healing Booster",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Мид",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Surge of Power",
+     "Tesla Bullets",
+     "Burst Fire",
+     "Ricochet",
+     "Capacitor",
+     "Vampiric Burst"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Мид деф",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Counterspell",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Лейт",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Silencer",
+     "Lucky Shot",
+     "Glass Cannon",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Frenzy"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Лейт деф",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Juggernaut",
+     "Cheat Death",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Мб",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Weakening Headshot",
+     "Slowing Hex",
+     "Titanic Magazine",
+     "Toxic Bullets",
+     "Fortitude",
+     "Fury Trance",
+     "Inhibitor",
+     "Spiritual Overflow",
+     "Mercurial Magnum"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DNLP Jamside",
+  "id": 932220,
+  "updated": "2026-10-25",
+  "outdated": true,
+  "matches": 28327,
+  "win": 57.3,
+  "groups": [
+   {
+    "title": "Ранний этап",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Enchanter's Emblem",
+     "Swift Striker",
+     "Battle Vest",
+     "Tesla Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Середина матча",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Surge of Power",
+     "Bullet Resist Shredder",
+     "Burst Fire",
+     "Ricochet",
+     "Unstoppable",
+     "Capacitor"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Поздний этап",
+    "optional": false,
+    "items": [
+     "Vampiric Burst",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Silencer",
+     "Mercurial Magnum",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Smoke Bomb"
+    }
+   }
+  ]
+ },
+ {
+  "name": "b3 | NEW META'S HAZE t.tv/qtarsis",
+  "id": 516841,
+  "updated": "2026-11-28",
+  "outdated": false,
+  "matches": 26385,
+  "win": 51.1,
+  "groups": [
+   {
+    "title": "1-Tier | Eearly Game",
+    "optional": false,
+    "items": [
+     "Active Reload",
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Extra Health",
+     "Kinetic Dash",
+     "Surge of Power",
+     "Slowing Hex",
+     "Fortitude"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Heall <3",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Battle Vest",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2-Tier | Mid Game",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Tesla Bullets",
+     "Capacitor",
+     "Burst Fire",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Vampiric Burst",
+     "Unstoppable",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armor",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3-Tier | Late Game/End Game",
+    "optional": false,
+    "items": [
+     "Silencer",
+     "Spiritual Overflow",
+     "Inhibitor",
+     "Lucky Shot",
+     "Siphon Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Warp Stone",
+     "Dispel Magic",
+     "Fury Trance",
+     "Veil Walker",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Toxic Bullets",
+     "Blood Tribute",
+     "Armor Piercer",
+     "Glass Cannon",
+     "Frenzy",
+     "Bullet Resilience",
+     "Lightning Scroll",
+     "Transcendent Cooldown",
+     "Focus Lens",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Dristanor Haze: уснул на работе",
+  "id": 954286,
+  "updated": "2026-11-02",
+  "outdated": true,
+  "matches": 25945,
+  "win": 53.3,
+  "groups": [
+   {
+    "title": "1",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Active Reload",
+     "Swift Striker",
+     "Battle Vest",
+     "Tesla Bullets",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ситуация",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Bullet Lifesteal",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2",
+    "optional": false,
+    "items": [
+     "Surge of Power",
+     "Bullet Resist Shredder",
+     "Burst Fire",
+     "Capacitor",
+     "Glass Cannon",
+     "Cursed Relic"
+    ],
+    "imbue": {
+     "Surge of Power": "Sleep Dagger"
+    }
+   },
+   {
+    "title": "Ситуация",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Урон",
+    "optional": false,
+    "items": [
+     "Lucky Shot",
+     "Siphon Bullets",
+     "Silencer",
+     "Crippling Headshot",
+     "Ricochet",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Жить",
+    "optional": false,
+    "items": [
+     "Vampiric Burst",
+     "Spellbreaker",
+     "Inhibitor",
+     "Unstoppable",
+     "Plated Armor",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "прикол",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Ethereal Shift",
+     "Mercurial Magnum",
+     "Focus Lens"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "bRKN's / Метовая Хейза через Секс (id:771100)",
+  "id": 771100,
+  "updated": "2026-11-22",
+  "outdated": true,
+  "matches": 19551,
+  "win": 54.9,
+  "groups": [
+   {
+    "title": "Старт на лайне",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Extra Health",
+     "Extended Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Порядок не важен — важно закрыть все",
+    "optional": false,
+    "items": [
+     "Burst Fire",
+     "Titanic Magazine",
+     "Fortitude",
+     "Bullet Resist Shredder",
+     "Surge of Power"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Bullet Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Capacitor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Читай описание",
+    "optional": false,
+    "items": [
+     "Inhibitor",
+     "Silencer",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Утил",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Cursed Relic",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Хилкат",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Toxic Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spiritual Overflow",
+     "Fleetfoot",
+     "Escalating Resilience",
+     "Ricochet",
+     "Siphon Bullets",
+     "Healing Tempo",
+     "Spirit Resilience",
+     "Lucky Shot",
+     "Vampiric Burst",
+     "Enduring Speed",
+     "Juggernaut",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ситуативные айтемы",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Phantom Strike",
+     "Focus Lens"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

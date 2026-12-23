@@ -1,0 +1,538 @@
+[
+ {
+  "name": "Dew",
+  "id": 207750,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 144198,
+  "win": 44.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Monster Rounds",
+     "Battle Vest",
+     "Cultist Sacrifice",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Situationals",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Enchanter's Emblem",
+     "Mystic Vulnerability",
+     "Cold Front",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Compress Cooldown",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Mystic Expansion",
+     "Majestic Leap",
+     "Duration Extender",
+     "Spirit Burn",
+     "Superior Duration",
+     "Greater Expansion",
+     "Ethereal Shift"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flying Cloak",
+     "Mystic Expansion": "Barrage",
+     "Duration Extender": "Flying Cloak"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Spiritual Overflow",
+     "Cheat Death",
+     "Spellslinger",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Situationals",
+    "optional": true,
+    "items": [
+     "Boundless Spirit",
+     "Vampiric Burst",
+     "Spellbreaker",
+     "Crippling Headshot",
+     "Lucky Shot",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Situational",
+    "optional": true,
+    "items": [
+     "Spirit Sap",
+     "Slowing Hex",
+     "Restorative Locket",
+     "Healbane",
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Situationals #2",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Cursed Relic",
+     "Unstoppable",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Natan's Pocket Infinite Damage Glitch Edition",
+  "id": 261968,
+  "updated": "2026-12-15",
+  "outdated": false,
+  "matches": 79181,
+  "win": 46.5,
+  "groups": [
+   {
+    "title": "Lane Sustain",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Sustain",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Cold Front",
+     "Extra Spirit",
+     "Mystic Vulnerability",
+     "Majestic Leap",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "junk if you're boring booo",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Swift Striker",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Mystic Expansion",
+     "Arctic Blast",
+     "Dispel Magic",
+     "Duration Extender",
+     "Superior Duration",
+     "Spirit Burn",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flying Cloak",
+     "Mystic Expansion": "Barrage",
+     "Duration Extender": "Flying Cloak"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Warp Stone",
+     "Counterspell",
+     "Stamina Mastery",
+     "Grit",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Cheat Death",
+     "Phantom Strike",
+     "Boundless Spirit",
+     "Transcendent Cooldown",
+     "Vortex Web",
+     "Ethereal Shift",
+     "Refresher",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "eid o pocket",
+  "id": 768157,
+  "updated": "2026-08-16",
+  "outdated": true,
+  "matches": 50024,
+  "win": 42.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds",
+     "Mystic Burst",
+     "Extra Stamina",
+     "Cultist Sacrifice",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flying Cloak"
+    }
+   },
+   {
+    "title": "usually all 3, can skip 1 for t2 green",
+    "optional": false,
+    "items": [
+     "Majestic Leap",
+     "Warp Stone",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-Late Game",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Tankbuster",
+     "Mystic Expansion",
+     "Duration Extender",
+     "Superior Duration",
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Spirit Lifesteal",
+     "Spiritual Overflow",
+     "Transcendent Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Affliction",
+     "Duration Extender": "Affliction"
+    }
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Cheat Death",
+     "Indomitable",
+     "Refresher",
+     "Boundless Spirit",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "optional defensives",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Enchanter's Emblem",
+     "Restorative Locket",
+     "Mystic Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "random junk 70k souls type beat",
+    "optional": true,
+    "items": [
+     "Spellslinger",
+     "Infuser",
+     "Unstoppable",
+     "Crippling Headshot",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SPIRIT GLOCKET - hybrid pocket meta - by Topgoombs",
+  "id": 740719,
+  "updated": "2026-10-31",
+  "outdated": true,
+  "matches": 42538,
+  "win": 40.4,
+  "groups": [
+   {
+    "title": "Early Game -",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Cold Front",
+     "Rapid Rounds",
+     "Quicksilver Reload",
+     "Mystic Expansion",
+     "Monster Rounds",
+     "Swift Striker",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Flying Cloak",
+     "Mystic Expansion": "Affliction"
+    }
+   },
+   {
+    "title": "fill your 4.8k/help lane",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Battle Vest",
+     "Healbane",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Compress Cooldown",
+     "Tankbuster",
+     "Spirit Burn",
+     "Duration Extender",
+     "Superior Duration",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Flying Cloak"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spellslinger",
+     "Mercurial Magnum",
+     "Greater Expansion",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Flying Cloak"
+    }
+   },
+   {
+    "title": "Strong",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Focus Lens",
+     "Diviner's Kevlar",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Don't DIE",
+    "optional": true,
+    "items": [
+     "Ethereal Shift",
+     "Dispel Magic",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mobility",
+    "optional": true,
+    "items": [
+     "Extra Stamina",
+     "Stamina Mastery",
+     "Majestic Leap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MORE GUN!",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Mystic Shot",
+     "Weakening Headshot",
+     "Point Blank",
+     "Glass Cannon",
+     "Crippling Headshot",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "dew test",
+  "id": 977967,
+  "updated": "2026-11-10",
+  "outdated": true,
+  "matches": 42206,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Cold Front",
+     "Improved Spirit",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Mystic Shot",
+     "Warp Stone",
+     "Enchanter's Emblem",
+     "Majestic Leap",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Superior Duration",
+     "Ethereal Shift",
+     "Greater Expansion",
+     "Arctic Blast",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Dispel Magic",
+     "Counterspell",
+     "Spellbreaker",
+     "Plated Armor",
+     "Cheat Death",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Barrage",
+     "Compress Cooldown": "Barrage"
+    }
+   }
+  ]
+ },
+ {
+  "name": "cosmetical",
+  "id": 745642,
+  "updated": "2026-12-14",
+  "outdated": false,
+  "matches": 40168,
+  "win": 43.2,
+  "groups": [
+   {
+    "title": "main build",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Close Quarters",
+     "Battle Vest",
+     "Monster Rounds",
+     "Cultist Sacrifice",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Warp Stone",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Majestic Leap",
+     "Spirit Burn",
+     "Mystic Expansion",
+     "Duration Extender",
+     "Superior Duration",
+     "Greater Expansion",
+     "Ethereal Shift",
+     "Transcendent Cooldown",
+     "Arctic Blast"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Flying Cloak",
+     "Mystic Expansion": "Barrage",
+     "Duration Extender": "Flying Cloak"
+    }
+   },
+   {
+    "title": "t4 options",
+    "optional": true,
+    "items": [
+     "Boundless Spirit",
+     "Cheat Death",
+     "Spiritual Overflow",
+     "Divine Barrier",
+     "Diviner's Kevlar",
+     "Unstoppable",
+     "Indomitable",
+     "Refresher",
+     "Vortex Web",
+     "Crippling Headshot",
+     "Spellslinger",
+     "Lucky Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "options",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Weapon Shielding",
+     "Spirit Lifesteal",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Metal Skin",
+     "Counterspell",
+     "Grit",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

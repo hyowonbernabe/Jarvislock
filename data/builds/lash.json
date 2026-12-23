@@ -1,0 +1,715 @@
+[
+ {
+  "name": "AShires' E6 Spirit Slam Lash",
+  "id": 515322,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 324927,
+  "win": 54.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Extra Charge",
+     "Improved Spirit",
+     "Healbane"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Flog"
+    }
+   },
+   {
+    "title": "Late lane green spikes",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Mystic Expansion",
+     "Enchanter's Emblem",
+     "Stamina Mastery"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Death Slam"
+    }
+   },
+   {
+    "title": "healing rite",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-game",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Greater Expansion",
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-game optional items, not L>R",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Alchemical Fire",
+     "Dispel Magic",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "OPTIONAL GUN SPIKE (before tankbuster)",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Headhunter"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Later Game Spirit NOT L>R",
+    "optional": true,
+    "items": [
+     "Mystic Reverb",
+     "Arctic Blast",
+     "Refresher",
+     "Spirit Burn",
+     "Siphon Bullets",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Ground Strike"
+    }
+   },
+   {
+    "title": "Late Game Living",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Divine Barrier",
+     "Counterspell",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional stuff (check annotations)",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Cursed Relic",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Spirit Rend",
+     "Trophy Collector",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Cold Front",
+     "Restorative Locket",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Death Slam"
+    }
+   },
+   {
+    "title": "they rolled bad team comp",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Plated Armor",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Deathy's FULL SPIRIT LASH IS BACK",
+  "id": 239725,
+  "updated": "2026-12-11",
+  "outdated": false,
+  "matches": 159090,
+  "win": 51.3,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Mystic Shot",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flog"
+    }
+   },
+   {
+    "title": "Opt.",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Majestic Leap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid-game spikes",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Headhunter",
+     "Stamina Mastery",
+     "Improved Spirit",
+     "Tankbuster",
+     "Warp Stone",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Unstoppable"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Death Slam"
+    }
+   },
+   {
+    "title": "Late-game - Spirit",
+    "optional": true,
+    "items": [
+     "Cursed Relic",
+     "Mystic Reverb",
+     "Transcendent Cooldown",
+     "Magic Carpet"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Ground Strike"
+    }
+   },
+   {
+    "title": "Late-game - Survival",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Counterspell",
+     "Diviner's Kevlar",
+     "Metal Skin",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional stuff (check annotations)",
+    "optional": true,
+    "items": [
+     "Spirit Rend",
+     "Silence Wave",
+     "Alchemical Fire",
+     "Focus Lens",
+     "Suppressor",
+     "Refresher",
+     "Siphon Bullets",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "LASH SKY SLAM [55% WR] [deadlocklabs.gg]",
+  "id": 923540,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 102595,
+  "win": 52.0,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Spirit",
+     "Quicksilver Reload",
+     "Extra Charge",
+     "Improved Spirit",
+     "Extra Stamina"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Flog"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "Grit",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Restorative Locket",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Stamina Mastery",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Death Slam"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Compress Cooldown",
+     "Mystic Shot",
+     "Bullet Resist Shredder",
+     "Majestic Leap",
+     "Dispel Magic",
+     "Reactive Barrier"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Death Slam"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Magic Carpet",
+     "Boundless Spirit",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Ground Strike"
+    }
+   },
+   {
+    "title": "Stay in the fight",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Unstoppable",
+     "Counterspell",
+     "Spellbreaker",
+     "Spirit Resilience",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Big damage absolute chad lash, bebop sucks",
+  "id": 204894,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 99628,
+  "win": 51.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Mystic Burst",
+     "Extra Spirit",
+     "Cold Front",
+     "Trophy Collector",
+     "Extra Charge",
+     "Improved Spirit",
+     "Mystic Shot",
+     "Extra Stamina",
+     "Headhunter"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "big dummy losing lane",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Enchanter's Emblem",
+     "Extra Regen",
+     "Monster Rounds",
+     "Restorative Shot",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "After lane, everything up to expansion core.",
+    "optional": false,
+    "items": [
+     "Stamina Mastery",
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Tankbuster",
+     "Spirit Burn",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Death Slam"
+    }
+   },
+   {
+    "title": "Armours",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Bullet Resilience",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Upgrades to top off your damage",
+    "optional": false,
+    "items": [
+     "Magic Carpet",
+     "Rapid Recharge",
+     "Majestic Leap",
+     "Warp Stone",
+     "Refresher",
+     "Unstoppable",
+     "Transcendent Cooldown",
+     "Vortex Web",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Alchemical Fire",
+     "Ballistic Enchantment",
+     "Silencer",
+     "Sharpshooter",
+     "Recharging Rush"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters/optionals",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Knockdown",
+     "Spirit Sap",
+     "Silence Wave",
+     "Escalating Exposure",
+     "Metal Skin",
+     "Return Fire",
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Divine Barrier",
+     "Rebuttal",
+     "Plated Armor",
+     "Healbane",
+     "Spellbreaker",
+     "Reactive Barrier",
+     "Disarming Hex",
+     "Counterspell",
+     "Juggernaut",
+     "Indomitable",
+     "Cheat Death",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Some tips i thought of",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttv lordnm gun",
+  "id": 894515,
+  "updated": "2026-12-12",
+  "outdated": false,
+  "matches": 92811,
+  "win": 54.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Quicksilver Reload",
+     "Mystic Burst",
+     "Bullet Resist Shredder",
+     "Extra Charge",
+     "Headhunter",
+     "Recharging Rush",
+     "Battle Vest",
+     "Dispel Magic"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Flog"
+    }
+   },
+   {
+    "title": "1600 options",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Slowing Hex",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Long Range",
+     "Sharpshooter",
+     "Siphon Bullets",
+     "Tankbuster",
+     "Greater Expansion",
+     "Weakening Headshot",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Flog"
+    }
+   },
+   {
+    "title": "awesome",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Stamina Mastery",
+     "Metal Skin",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ult",
+    "optional": false,
+    "items": [
+     "Debuff Reducer",
+     "Unstoppable",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Spellslinger",
+     "Mercurial Magnum",
+     "Silencer",
+     "Inhibitor",
+     "Indomitable",
+     "Plated Armor",
+     "Spellbreaker",
+     "Toxic Bullets"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Flog"
+    }
+   },
+   {
+    "title": "awesome items",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Monster Rounds",
+     "Extra Regen",
+     "Rebuttal",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "mina ult",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "axl's Stylish® Lash",
+  "id": 444606,
+  "updated": "2026-11-19",
+  "outdated": true,
+  "matches": 92341,
+  "win": 52.3,
+  "groups": [
+   {
+    "title": "laning L to R // @axl_dl on youtube",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Headshot Booster",
+     "Extra Spirit",
+     "Quicksilver Reload",
+     "Extra Charge",
+     "Improved Spirit",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Flog"
+    }
+   },
+   {
+    "title": "hard lane",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Rebuttal",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "believer OR doubter?",
+    "optional": false,
+    "items": [
+     "Majestic Leap",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "core spikes",
+    "optional": false,
+    "items": [
+     "Mystic Shot",
+     "Headhunter",
+     "Compress Cooldown",
+     "Tankbuster",
+     "Superior Cooldown",
+     "Stamina Mastery"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Death Slam"
+    }
+   },
+   {
+    "title": "good to get at some point",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Death Slam"
+    }
+   },
+   {
+    "title": "IF NEEDED",
+    "optional": false,
+    "items": [
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "damage (UNSTOP WHEN NEEDED)",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Ground Strike"
+    }
+   },
+   {
+    "title": "lategame JUICE",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "spirit stuff",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "gun stuff",
+    "optional": true,
+    "items": [
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "counters/optionals",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Reactive Barrier",
+     "Healbane",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "rare ult technologia",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Silence Wave",
+     "Spirit Snatch"
+    ],
+    "imbue": {
+     "Duration Extender": "Death Slam"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,8632 @@
+{
+ "window": [
+  "2026-12-01",
+  "2026-12-21"
+ ],
+ "heroes": {
+  "Abrams": {
+   "maxed_first": [
+    {
+     "ability": "Shoulder Charge",
+     "share": 82.4,
+     "win": 52.3,
+     "matches": 1367061
+    },
+    {
+     "ability": "Siphon Life",
+     "share": 8.1,
+     "win": 50.1,
+     "matches": 133894
+    },
+    {
+     "ability": "Infernal Resilience",
+     "share": 6.0,
+     "win": 50.6,
+     "matches": 98710
+    },
+    {
+     "ability": "Seismic Impact",
+     "share": 2.6,
+     "win": 49.3,
+     "matches": 43466
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 20.6,
+     "matches": 15324
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Seismic Impact"
+     ],
+     "matches": 379346,
+     "win": 52.6
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Infernal Resilience",
+      "Seismic Impact",
+      "Seismic Impact"
+     ],
+     "matches": 269677,
+     "win": 53.0
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Siphon Life"
+     ],
+     "matches": 43177,
+     "win": 52.7
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Siphon Life"
+     ],
+     "matches": 27177,
+     "win": 52.2
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Siphon Life"
+     ],
+     "matches": 20393,
+     "win": 54.5
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Seismic Impact"
+     ],
+     "matches": 20353,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Seismic Impact",
+      "Seismic Impact"
+     ],
+     "matches": 10030,
+     "win": 53.7
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Infernal Resilience",
+      "Seismic Impact"
+     ],
+     "matches": 8425,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Siphon Life",
+      "Seismic Impact",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Infernal Resilience"
+     ],
+     "matches": 8409,
+     "win": 50.4
+    },
+    {
+     "order": [
+      "Infernal Resilience",
+      "Infernal Resilience",
+      "Shoulder Charge",
+      "Shoulder Charge",
+      "Siphon Life",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Shoulder Charge",
+      "Seismic Impact",
+      "Siphon Life"
+     ],
+     "matches": 8033,
+     "win": 53.1
+    }
+   ]
+  },
+  "Apollo": {
+   "maxed_first": [
+    {
+     "ability": "Flawless Advance",
+     "share": 90.1,
+     "win": 50.3,
+     "matches": 1109346
+    },
+    {
+     "ability": "Disengaging Sigil",
+     "share": 4.4,
+     "win": 46.5,
+     "matches": 54263
+    },
+    {
+     "ability": "Itani Lo Sahn",
+     "share": 3.0,
+     "win": 44.1,
+     "matches": 36348
+    },
+    {
+     "ability": "Riposte",
+     "share": 1.6,
+     "win": 45.2,
+     "matches": 20201
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 21.2,
+     "matches": 11045
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Flawless Advance",
+      "Flawless Advance",
+      "Disengaging Sigil",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Disengaging Sigil"
+     ],
+     "matches": 93851,
+     "win": 49.7
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Disengaging Sigil"
+     ],
+     "matches": 88292,
+     "win": 53.5
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte"
+     ],
+     "matches": 62260,
+     "win": 51.0
+    },
+    {
+     "order": [
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Disengaging Sigil"
+     ],
+     "matches": 53072,
+     "win": 53.0
+    },
+    {
+     "order": [
+      "Flawless Advance",
+      "Flawless Advance",
+      "Disengaging Sigil",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Itani Lo Sahn"
+     ],
+     "matches": 32515,
+     "win": 51.5
+    },
+    {
+     "order": [
+      "Flawless Advance",
+      "Flawless Advance",
+      "Disengaging Sigil",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Riposte"
+     ],
+     "matches": 27042,
+     "win": 51.4
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Riposte",
+      "Riposte"
+     ],
+     "matches": 24996,
+     "win": 54.1
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Disengaging Sigil",
+      "Disengaging Sigil"
+     ],
+     "matches": 22852,
+     "win": 53.6
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Riposte",
+      "Disengaging Sigil"
+     ],
+     "matches": 19282,
+     "win": 49.9
+    },
+    {
+     "order": [
+      "Disengaging Sigil",
+      "Flawless Advance",
+      "Flawless Advance",
+      "Riposte",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Flawless Advance",
+      "Itani Lo Sahn",
+      "Riposte",
+      "Riposte"
+     ],
+     "matches": 16171,
+     "win": 50.5
+    }
+   ]
+  },
+  "Baba": {
+   "maxed_first": [
+    {
+     "ability": "Threadsap",
+     "share": 70.1,
+     "win": 54.9,
+     "matches": 271239
+    },
+    {
+     "ability": "Granny Long Legs",
+     "share": 19.1,
+     "win": 51.1,
+     "matches": 73864
+    },
+    {
+     "ability": "Feed The Birds",
+     "share": 5.8,
+     "win": 51.8,
+     "matches": 22403
+    },
+    {
+     "ability": "Baba's Brew",
+     "share": 3.5,
+     "win": 49.0,
+     "matches": 13610
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.5,
+     "win": 26.7,
+     "matches": 5641
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Threadsap",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Threadsap",
+      "Baba's Brew"
+     ],
+     "matches": 50303,
+     "win": 56.0
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Threadsap",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Threadsap",
+      "Feed The Birds"
+     ],
+     "matches": 15286,
+     "win": 62.0
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Threadsap",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Threadsap",
+      "Baba's Brew"
+     ],
+     "matches": 11119,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Threadsap",
+      "Baba's Brew",
+      "Feed The Birds",
+      "Baba's Brew",
+      "Threadsap",
+      "Granny Long Legs"
+     ],
+     "matches": 10664,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Threadsap",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Threadsap",
+      "Feed The Birds"
+     ],
+     "matches": 9321,
+     "win": 62.2
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Threadsap",
+      "Feed The Birds",
+      "Feed The Birds",
+      "Feed The Birds",
+      "Threadsap",
+      "Baba's Brew"
+     ],
+     "matches": 7291,
+     "win": 55.9
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Threadsap",
+      "Baba's Brew",
+      "Feed The Birds",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Granny Long Legs"
+     ],
+     "matches": 6529,
+     "win": 50.3
+    },
+    {
+     "order": [
+      "Baba's Brew",
+      "Baba's Brew",
+      "Threadsap",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Granny Long Legs",
+      "Threadsap"
+     ],
+     "matches": 6506,
+     "win": 46.2
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Threadsap",
+      "Granny Long Legs",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Baba's Brew"
+     ],
+     "matches": 3417,
+     "win": 57.2
+    },
+    {
+     "order": [
+      "Threadsap",
+      "Threadsap",
+      "Granny Long Legs",
+      "Baba's Brew",
+      "Threadsap",
+      "Feed The Birds",
+      "Granny Long Legs",
+      "Granny Long Legs",
+      "Threadsap",
+      "Baba's Brew"
+     ],
+     "matches": 2936,
+     "win": 57.2
+    }
+   ]
+  },
+  "Bebop": {
+   "maxed_first": [
+    {
+     "ability": "Exploding Uppercut",
+     "share": 44.4,
+     "win": 49.0,
+     "matches": 966151
+    },
+    {
+     "ability": "Grapple Arm",
+     "share": 26.4,
+     "win": 48.2,
+     "matches": 575052
+    },
+    {
+     "ability": "Sticky Bomb",
+     "share": 19.9,
+     "win": 47.8,
+     "matches": 433522
+    },
+    {
+     "ability": "Hyper Beam",
+     "share": 8.2,
+     "win": 47.3,
+     "matches": 178196
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 30.0,
+     "matches": 24694
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Exploding Uppercut",
+      "Hyper Beam",
+      "Grapple Arm",
+      "Grapple Arm",
+      "Grapple Arm"
+     ],
+     "matches": 167957,
+     "win": 49.1
+    },
+    {
+     "order": [
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Exploding Uppercut"
+     ],
+     "matches": 138328,
+     "win": 51.2
+    },
+    {
+     "order": [
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Exploding Uppercut"
+     ],
+     "matches": 102794,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Exploding Uppercut",
+      "Hyper Beam",
+      "Grapple Arm",
+      "Grapple Arm",
+      "Exploding Uppercut"
+     ],
+     "matches": 96729,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Grapple Arm"
+     ],
+     "matches": 48767,
+     "win": 45.2
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Hyper Beam",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Exploding Uppercut"
+     ],
+     "matches": 48277,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Grapple Arm"
+     ],
+     "matches": 36910,
+     "win": 47.4
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Grapple Arm",
+      "Grapple Arm"
+     ],
+     "matches": 20527,
+     "win": 48.4
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Grapple Arm",
+      "Exploding Uppercut",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Hyper Beam",
+      "Grapple Arm",
+      "Grapple Arm",
+      "Hyper Beam"
+     ],
+     "matches": 18959,
+     "win": 47.7
+    },
+    {
+     "order": [
+      "Sticky Bomb",
+      "Sticky Bomb",
+      "Exploding Uppercut",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Sticky Bomb",
+      "Hyper Beam",
+      "Exploding Uppercut",
+      "Grapple Arm",
+      "Exploding Uppercut"
+     ],
+     "matches": 18733,
+     "win": 49.4
+    }
+   ]
+  },
+  "Billy": {
+   "maxed_first": [
+    {
+     "ability": "Bashdown",
+     "share": 72.2,
+     "win": 49.6,
+     "matches": 1319922
+    },
+    {
+     "ability": "Rising Ram",
+     "share": 15.3,
+     "win": 49.3,
+     "matches": 280598
+    },
+    {
+     "ability": "Blasted",
+     "share": 9.1,
+     "win": 48.2,
+     "matches": 166216
+    },
+    {
+     "ability": "Chain Gang",
+     "share": 1.8,
+     "win": 45.2,
+     "matches": 33529
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.5,
+     "win": 21.9,
+     "matches": 28249
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Blasted",
+      "Blasted",
+      "Bashdown",
+      "Rising Ram",
+      "Blasted",
+      "Rising Ram",
+      "Chain Gang",
+      "Rising Ram",
+      "Bashdown",
+      "Bashdown"
+     ],
+     "matches": 358204,
+     "win": 50.3
+    },
+    {
+     "order": [
+      "Blasted",
+      "Blasted",
+      "Bashdown",
+      "Rising Ram",
+      "Blasted",
+      "Chain Gang",
+      "Chain Gang",
+      "Rising Ram",
+      "Rising Ram",
+      "Bashdown"
+     ],
+     "matches": 121060,
+     "win": 49.8
+    },
+    {
+     "order": [
+      "Bashdown",
+      "Blasted",
+      "Blasted",
+      "Rising Ram",
+      "Blasted",
+      "Rising Ram",
+      "Chain Gang",
+      "Rising Ram",
+      "Bashdown",
+      "Bashdown"
+     ],
+     "matches": 84737,
+     "win": 51.1
+    },
+    {
+     "order": [
+      "Bashdown",
+      "Bashdown",
+      "Blasted",
+      "Blasted",
+      "Rising Ram",
+      "Blasted",
+      "Chain Gang",
+      "Rising Ram",
+      "Rising Ram",
+      "Bashdown"
+     ],
+     "matches": 55431,
+     "win": 49.4
+    },
+    {
+     "order": [
+      "Blasted",
+      "Blasted",
+      "Bashdown",
+      "Rising Ram",
+      "Blasted",
+      "Bashdown",
+      "Chain Gang",
+      "Bashdown",
+      "Bashdown",
+      "Rising Ram"
+     ],
+     "matches": 27601,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Blasted",
+      "Blasted",
+      "Bashdown",
+      "Rising Ram",
+      "Blasted",
+      "Chain Gang",
+      "Rising Ram",
+      "Rising Ram",
+      "Bashdown",
+      "Bashdown"
+     ],
+     "matches": 27411,
+     "win": 49.9
+    },
+    {
+     "order": [
+      "Blasted",
+      "Blasted",
+      "Bashdown",
+      "Rising Ram",
+      "Blasted",
+      "Chain Gang",
+      "Chain Gang",
+      "Bashdown",
+      "Rising Ram",
+      "Bashdown"
+     ],
+     "matches": 23593,
+     "win": 54.6
+    },
+    {
+     "order": [
+      "Bashdown",
+      "Rising Ram",
+      "Rising Ram",
+      "Blasted",
+      "Rising Ram",
+      "Blasted",
+      "Chain Gang",
+      "Blasted",
+      "Bashdown",
+      "Bashdown"
+     ],
+     "matches": 21472,
+     "win": 51.0
+    },
+    {
+     "order": [
+      "Bashdown",
+      "Blasted",
+      "Blasted",
+      "Rising Ram",
+      "Rising Ram",
+      "Rising Ram",
+      "Chain Gang",
+      "Blasted",
+      "Chain Gang",
+      "Bashdown"
+     ],
+     "matches": 15387,
+     "win": 51.2
+    },
+    {
+     "order": [
+      "Bashdown",
+      "Bashdown",
+      "Rising Ram",
+      "Rising Ram",
+      "Blasted",
+      "Rising Ram",
+      "Chain Gang",
+      "Blasted",
+      "Blasted",
+      "Bashdown"
+     ],
+     "matches": 13503,
+     "win": 50.0
+    }
+   ]
+  },
+  "Calico": {
+   "maxed_first": [
+    {
+     "ability": "Leaping Slash",
+     "share": 46.9,
+     "win": 50.6,
+     "matches": 479109
+    },
+    {
+     "ability": "Return to Shadows",
+     "share": 31.7,
+     "win": 49.3,
+     "matches": 324392
+    },
+    {
+     "ability": "Ava",
+     "share": 13.9,
+     "win": 50.4,
+     "matches": 142200
+    },
+    {
+     "ability": "Gloom Bombs",
+     "share": 6.5,
+     "win": 45.2,
+     "matches": 66827
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 25.1,
+     "matches": 9726
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Gloom Bombs"
+     ],
+     "matches": 102031,
+     "win": 50.8
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Leaping Slash",
+      "Return to Shadows",
+      "Leaping Slash",
+      "Ava",
+      "Ava",
+      "Gloom Bombs"
+     ],
+     "matches": 97046,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Leaping Slash",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Leaping Slash",
+      "Return to Shadows",
+      "Ava"
+     ],
+     "matches": 83200,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows"
+     ],
+     "matches": 75066,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows"
+     ],
+     "matches": 35987,
+     "win": 51.1
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows"
+     ],
+     "matches": 34606,
+     "win": 52.3
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Leaping Slash"
+     ],
+     "matches": 13858,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Leaping Slash",
+      "Return to Shadows",
+      "Leaping Slash",
+      "Ava",
+      "Ava",
+      "Return to Shadows"
+     ],
+     "matches": 10858,
+     "win": 53.3
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Ava",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Leaping Slash",
+      "Leaping Slash"
+     ],
+     "matches": 8833,
+     "win": 52.7
+    },
+    {
+     "order": [
+      "Leaping Slash",
+      "Leaping Slash",
+      "Gloom Bombs",
+      "Ava",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Return to Shadows",
+      "Leaping Slash",
+      "Leaping Slash",
+      "Ava"
+     ],
+     "matches": 8545,
+     "win": 53.9
+    }
+   ]
+  },
+  "Celeste": {
+   "maxed_first": [
+    {
+     "ability": "Light Eater",
+     "share": 58.4,
+     "win": 49.7,
+     "matches": 940968
+    },
+    {
+     "ability": "Radiant Daggers",
+     "share": 19.4,
+     "win": 47.1,
+     "matches": 313347
+    },
+    {
+     "ability": "Dazzling Trick",
+     "share": 13.8,
+     "win": 49.8,
+     "matches": 222948
+    },
+    {
+     "ability": "Shining Wonder",
+     "share": 7.3,
+     "win": 46.7,
+     "matches": 116848
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 22.5,
+     "matches": 17491
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Light Eater",
+      "Light Eater",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Light Eater",
+      "Radiant Daggers",
+      "Shining Wonder",
+      "Radiant Daggers",
+      "Light Eater",
+      "Dazzling Trick"
+     ],
+     "matches": 106495,
+     "win": 50.5
+    },
+    {
+     "order": [
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Light Eater",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Shining Wonder"
+     ],
+     "matches": 101009,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Radiant Daggers"
+     ],
+     "matches": 77290,
+     "win": 51.9
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Light Eater",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Radiant Daggers"
+     ],
+     "matches": 46926,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Shining Wonder",
+      "Dazzling Trick",
+      "Dazzling Trick",
+      "Light Eater"
+     ],
+     "matches": 33247,
+     "win": 51.2
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Shining Wonder"
+     ],
+     "matches": 28166,
+     "win": 53.3
+    },
+    {
+     "order": [
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Light Eater",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Dazzling Trick"
+     ],
+     "matches": 26711,
+     "win": 50.5
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Dazzling Trick"
+     ],
+     "matches": 26189,
+     "win": 51.7
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Light Eater",
+      "Shining Wonder",
+      "Light Eater",
+      "Dazzling Trick",
+      "Dazzling Trick"
+     ],
+     "matches": 25928,
+     "win": 53.5
+    },
+    {
+     "order": [
+      "Light Eater",
+      "Light Eater",
+      "Radiant Daggers",
+      "Radiant Daggers",
+      "Dazzling Trick",
+      "Radiant Daggers",
+      "Shining Wonder",
+      "Light Eater",
+      "Light Eater",
+      "Shining Wonder"
+     ],
+     "matches": 22981,
+     "win": 50.9
+    }
+   ]
+  },
+  "Deadman Danny": {
+   "maxed_first": [
+    {
+     "ability": "Chimera Mk1",
+     "share": 60.8,
+     "win": 52.4,
+     "matches": 548677
+    },
+    {
+     "ability": "Strix Salvo",
+     "share": 23.2,
+     "win": 50.6,
+     "matches": 209449
+    },
+    {
+     "ability": "Jettison Fuel",
+     "share": 7.7,
+     "win": 49.2,
+     "matches": 69494
+    },
+    {
+     "ability": "Close The Deal",
+     "share": 7.2,
+     "win": 49.4,
+     "matches": 65456
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 28.0,
+     "matches": 9988
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1"
+     ],
+     "matches": 98213,
+     "win": 53.8
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Jettison Fuel",
+      "Chimera Mk1",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Strix Salvo",
+      "Jettison Fuel"
+     ],
+     "matches": 41201,
+     "win": 48.6
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Strix Salvo",
+      "Chimera Mk1"
+     ],
+     "matches": 23436,
+     "win": 53.5
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Close The Deal",
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1"
+     ],
+     "matches": 20191,
+     "win": 51.9
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Chimera Mk1"
+     ],
+     "matches": 19184,
+     "win": 54.0
+    },
+    {
+     "order": [
+      "Jettison Fuel",
+      "Jettison Fuel",
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Close The Deal",
+      "Strix Salvo",
+      "Jettison Fuel"
+     ],
+     "matches": 18908,
+     "win": 49.8
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Close The Deal",
+      "Strix Salvo",
+      "Chimera Mk1"
+     ],
+     "matches": 16603,
+     "win": 53.1
+    },
+    {
+     "order": [
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Close The Deal",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Jettison Fuel"
+     ],
+     "matches": 16420,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Jettison Fuel",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Chimera Mk1"
+     ],
+     "matches": 6947,
+     "win": 55.7
+    },
+    {
+     "order": [
+      "Strix Salvo",
+      "Chimera Mk1",
+      "Chimera Mk1",
+      "Jettison Fuel",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Close The Deal",
+      "Chimera Mk1",
+      "Close The Deal",
+      "Jettison Fuel"
+     ],
+     "matches": 6648,
+     "win": 50.1
+    }
+   ]
+  },
+  "Drifter": {
+   "maxed_first": [
+    {
+     "ability": "Rend",
+     "share": 72.2,
+     "win": 52.0,
+     "matches": 1678091
+    },
+    {
+     "ability": "Stalker's Mark",
+     "share": 15.0,
+     "win": 53.0,
+     "matches": 349461
+    },
+    {
+     "ability": "Bloodscent",
+     "share": 10.7,
+     "win": 52.5,
+     "matches": 249124
+    },
+    {
+     "ability": "Eternal Night",
+     "share": 1.0,
+     "win": 49.3,
+     "matches": 24184
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 23.4,
+     "matches": 22746
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Bloodscent"
+     ],
+     "matches": 160367,
+     "win": 52.8
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Stalker's Mark",
+      "Rend",
+      "Bloodscent"
+     ],
+     "matches": 147006,
+     "win": 53.9
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend"
+     ],
+     "matches": 116241,
+     "win": 52.7
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Bloodscent",
+      "Rend",
+      "Stalker's Mark"
+     ],
+     "matches": 107646,
+     "win": 53.7
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Bloodscent",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Bloodscent",
+      "Stalker's Mark",
+      "Bloodscent"
+     ],
+     "matches": 94084,
+     "win": 54.8
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Rend",
+      "Rend",
+      "Bloodscent"
+     ],
+     "matches": 90687,
+     "win": 54.3
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Bloodscent",
+      "Stalker's Mark",
+      "Rend",
+      "Eternal Night",
+      "Rend",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Bloodscent"
+     ],
+     "matches": 73403,
+     "win": 51.4
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Stalker's Mark",
+      "Eternal Night",
+      "Bloodscent",
+      "Rend",
+      "Rend"
+     ],
+     "matches": 28628,
+     "win": 53.0
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Bloodscent",
+      "Eternal Night",
+      "Eternal Night",
+      "Rend",
+      "Stalker's Mark"
+     ],
+     "matches": 17718,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Rend",
+      "Rend",
+      "Stalker's Mark",
+      "Bloodscent",
+      "Rend",
+      "Eternal Night",
+      "Rend",
+      "Stalker's Mark",
+      "Stalker's Mark",
+      "Bloodscent"
+     ],
+     "matches": 16539,
+     "win": 51.5
+    }
+   ]
+  },
+  "Dynamo": {
+   "maxed_first": [
+    {
+     "ability": "Kinetic Pulse",
+     "share": 77.7,
+     "win": 53.0,
+     "matches": 1092548
+    },
+    {
+     "ability": "Rejuvenating Aurora",
+     "share": 14.8,
+     "win": 52.9,
+     "matches": 208132
+    },
+    {
+     "ability": "Singularity",
+     "share": 4.8,
+     "win": 49.6,
+     "matches": 67143
+    },
+    {
+     "ability": "Quantum Entanglement",
+     "share": 2.1,
+     "win": 48.2,
+     "matches": 29306
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.7,
+     "win": 25.2,
+     "matches": 9646
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Quantum Entanglement"
+     ],
+     "matches": 111853,
+     "win": 55.3
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Rejuvenating Aurora",
+      "Rejuvenating Aurora"
+     ],
+     "matches": 94771,
+     "win": 55.3
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Singularity",
+      "Rejuvenating Aurora",
+      "Rejuvenating Aurora"
+     ],
+     "matches": 49455,
+     "win": 53.4
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Singularity",
+      "Singularity",
+      "Rejuvenating Aurora"
+     ],
+     "matches": 47692,
+     "win": 54.5
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Quantum Entanglement",
+      "Quantum Entanglement",
+      "Quantum Entanglement"
+     ],
+     "matches": 43228,
+     "win": 53.7
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Singularity",
+      "Rejuvenating Aurora",
+      "Singularity"
+     ],
+     "matches": 42701,
+     "win": 55.1
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Singularity",
+      "Singularity",
+      "Rejuvenating Aurora",
+      "Singularity",
+      "Rejuvenating Aurora"
+     ],
+     "matches": 37777,
+     "win": 53.6
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Quantum Entanglement",
+      "Rejuvenating Aurora",
+      "Singularity"
+     ],
+     "matches": 31700,
+     "win": 52.9
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Singularity",
+      "Singularity",
+      "Singularity"
+     ],
+     "matches": 27838,
+     "win": 52.8
+    },
+    {
+     "order": [
+      "Kinetic Pulse",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Quantum Entanglement",
+      "Kinetic Pulse",
+      "Singularity",
+      "Kinetic Pulse",
+      "Rejuvenating Aurora",
+      "Rejuvenating Aurora",
+      "Singularity"
+     ],
+     "matches": 23307,
+     "win": 53.2
+    }
+   ]
+  },
+  "Graves": {
+   "maxed_first": [
+    {
+     "ability": "Grasping Hands",
+     "share": 47.9,
+     "win": 57.7,
+     "matches": 963870
+    },
+    {
+     "ability": "Jar of Dead",
+     "share": 31.7,
+     "win": 58.3,
+     "matches": 636990
+    },
+    {
+     "ability": "Essence Theft",
+     "share": 12.4,
+     "win": 54.7,
+     "matches": 249372
+    },
+    {
+     "ability": "Borrowed Decree",
+     "share": 7.1,
+     "win": 53.7,
+     "matches": 142668
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 24.0,
+     "matches": 18750
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Grasping Hands",
+      "Borrowed Decree",
+      "Grasping Hands",
+      "Borrowed Decree",
+      "Grasping Hands"
+     ],
+     "matches": 161836,
+     "win": 60.8
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Jar of Dead",
+      "Jar of Dead",
+      "Essence Theft"
+     ],
+     "matches": 128958,
+     "win": 61.4
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Grasping Hands",
+      "Grasping Hands",
+      "Grasping Hands"
+     ],
+     "matches": 78927,
+     "win": 57.4
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Jar of Dead",
+      "Borrowed Decree",
+      "Jar of Dead",
+      "Essence Theft",
+      "Essence Theft"
+     ],
+     "matches": 52123,
+     "win": 61.1
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Grasping Hands",
+      "Borrowed Decree",
+      "Grasping Hands",
+      "Grasping Hands",
+      "Essence Theft"
+     ],
+     "matches": 50585,
+     "win": 59.7
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Jar of Dead",
+      "Borrowed Decree",
+      "Jar of Dead",
+      "Essence Theft",
+      "Essence Theft",
+      "Essence Theft"
+     ],
+     "matches": 42482,
+     "win": 62.8
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Borrowed Decree",
+      "Borrowed Decree",
+      "Grasping Hands",
+      "Grasping Hands",
+      "Grasping Hands"
+     ],
+     "matches": 39256,
+     "win": 57.9
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Essence Theft",
+      "Grasping Hands",
+      "Grasping Hands"
+     ],
+     "matches": 28144,
+     "win": 56.4
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Essence Theft",
+      "Essence Theft",
+      "Grasping Hands",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Jar of Dead",
+      "Jar of Dead",
+      "Essence Theft"
+     ],
+     "matches": 27569,
+     "win": 60.2
+    },
+    {
+     "order": [
+      "Jar of Dead",
+      "Jar of Dead",
+      "Grasping Hands",
+      "Grasping Hands",
+      "Essence Theft",
+      "Essence Theft",
+      "Borrowed Decree",
+      "Borrowed Decree",
+      "Grasping Hands",
+      "Grasping Hands"
+     ],
+     "matches": 22923,
+     "win": 57.5
+    }
+   ]
+  },
+  "Grey Talon": {
+   "maxed_first": [
+    {
+     "ability": "Charged Shot",
+     "share": 49.5,
+     "win": 48.1,
+     "matches": 454670
+    },
+    {
+     "ability": "Guided Owl",
+     "share": 46.0,
+     "win": 48.0,
+     "matches": 422364
+    },
+    {
+     "ability": "Rain of Arrows",
+     "share": 3.3,
+     "win": 49.1,
+     "matches": 30395
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 29.3,
+     "matches": 9449
+    },
+    {
+     "ability": "Spirit Snare",
+     "share": 0.2,
+     "win": 48.2,
+     "matches": 2075
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Guided Owl",
+      "Rain of Arrows",
+      "Guided Owl",
+      "Guided Owl"
+     ],
+     "matches": 111556,
+     "win": 48.0
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Charged Shot",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot"
+     ],
+     "matches": 82684,
+     "win": 48.2
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Charged Shot",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Guided Owl"
+     ],
+     "matches": 59026,
+     "win": 49.2
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Charged Shot",
+      "Guided Owl"
+     ],
+     "matches": 26497,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Charged Shot",
+      "Guided Owl",
+      "Guided Owl",
+      "Rain of Arrows",
+      "Rain of Arrows",
+      "Guided Owl"
+     ],
+     "matches": 24851,
+     "win": 48.7
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Guided Owl",
+      "Charged Shot"
+     ],
+     "matches": 19029,
+     "win": 45.9
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Charged Shot"
+     ],
+     "matches": 18710,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Guided Owl",
+      "Spirit Snare"
+     ],
+     "matches": 17844,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Rain of Arrows",
+      "Spirit Snare",
+      "Charged Shot",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Spirit Snare"
+     ],
+     "matches": 16539,
+     "win": 49.3
+    },
+    {
+     "order": [
+      "Charged Shot",
+      "Charged Shot",
+      "Spirit Snare",
+      "Rain of Arrows",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Guided Owl",
+      "Charged Shot",
+      "Charged Shot"
+     ],
+     "matches": 14588,
+     "win": 48.7
+    }
+   ]
+  },
+  "Haze": {
+   "maxed_first": [
+    {
+     "ability": "Sleep Dagger",
+     "share": 53.2,
+     "win": 55.6,
+     "matches": 1158658
+    },
+    {
+     "ability": "Fixation",
+     "share": 36.5,
+     "win": 54.5,
+     "matches": 795433
+    },
+    {
+     "ability": "Bullet Dance",
+     "share": 7.8,
+     "win": 51.8,
+     "matches": 170901
+    },
+    {
+     "ability": "Smoke Bomb",
+     "share": 1.6,
+     "win": 52.5,
+     "matches": 35658
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 23.8,
+     "matches": 17946
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Sleep Dagger",
+      "Smoke Bomb"
+     ],
+     "matches": 264541,
+     "win": 56.0
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb"
+     ],
+     "matches": 199706,
+     "win": 56.3
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Sleep Dagger",
+      "Fixation"
+     ],
+     "matches": 145748,
+     "win": 59.0
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Fixation",
+      "Smoke Bomb"
+     ],
+     "matches": 101312,
+     "win": 58.1
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Sleep Dagger"
+     ],
+     "matches": 54613,
+     "win": 54.1
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Smoke Bomb",
+      "Sleep Dagger",
+      "Sleep Dagger"
+     ],
+     "matches": 38915,
+     "win": 57.8
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Fixation"
+     ],
+     "matches": 25188,
+     "win": 53.5
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Bullet Dance",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Sleep Dagger"
+     ],
+     "matches": 23987,
+     "win": 53.9
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Sleep Dagger",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Fixation",
+      "Smoke Bomb"
+     ],
+     "matches": 19928,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Fixation",
+      "Fixation",
+      "Sleep Dagger",
+      "Smoke Bomb",
+      "Fixation",
+      "Bullet Dance",
+      "Sleep Dagger",
+      "Sleep Dagger",
+      "Sleep Dagger",
+      "Smoke Bomb"
+     ],
+     "matches": 17504,
+     "win": 56.0
+    }
+   ]
+  },
+  "Holliday": {
+   "maxed_first": [
+    {
+     "ability": "Powder Keg",
+     "share": 79.7,
+     "win": 47.3,
+     "matches": 799578
+    },
+    {
+     "ability": "Crackshot",
+     "share": 17.7,
+     "win": 46.0,
+     "matches": 177976
+    },
+    {
+     "ability": "Spirit Lasso",
+     "share": 1.0,
+     "win": 43.2,
+     "matches": 9857
+    },
+    {
+     "ability": "Bounce Pad",
+     "share": 0.8,
+     "win": 45.4,
+     "matches": 8369
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 24.8,
+     "matches": 8060
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Crackshot"
+     ],
+     "matches": 161961,
+     "win": 48.4
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Spirit Lasso",
+      "Spirit Lasso"
+     ],
+     "matches": 132375,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Crackshot",
+      "Crackshot",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot"
+     ],
+     "matches": 70333,
+     "win": 47.4
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Crackshot"
+     ],
+     "matches": 42841,
+     "win": 48.8
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Crackshot",
+      "Crackshot",
+      "Bounce Pad"
+     ],
+     "matches": 32094,
+     "win": 46.9
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Spirit Lasso",
+      "Spirit Lasso"
+     ],
+     "matches": 24337,
+     "win": 47.5
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Bounce Pad",
+      "Bounce Pad"
+     ],
+     "matches": 11051,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Bounce Pad",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Spirit Lasso"
+     ],
+     "matches": 7440,
+     "win": 48.0
+    },
+    {
+     "order": [
+      "Crackshot",
+      "Crackshot",
+      "Powder Keg",
+      "Bounce Pad",
+      "Crackshot",
+      "Spirit Lasso",
+      "Crackshot",
+      "Powder Keg",
+      "Powder Keg",
+      "Powder Keg"
+     ],
+     "matches": 6884,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Powder Keg",
+      "Powder Keg",
+      "Crackshot",
+      "Bounce Pad",
+      "Powder Keg",
+      "Spirit Lasso",
+      "Powder Keg",
+      "Bounce Pad",
+      "Bounce Pad",
+      "Spirit Lasso"
+     ],
+     "matches": 6507,
+     "win": 46.5
+    }
+   ]
+  },
+  "Infernus": {
+   "maxed_first": [
+    {
+     "ability": "Afterburn",
+     "share": 61.0,
+     "win": 49.1,
+     "matches": 1084737
+    },
+    {
+     "ability": "Flame Dash",
+     "share": 32.3,
+     "win": 50.5,
+     "matches": 573695
+    },
+    {
+     "ability": "Napalm",
+     "share": 4.3,
+     "win": 47.9,
+     "matches": 77117
+    },
+    {
+     "ability": "Concussive Combustion",
+     "share": 1.5,
+     "win": 46.5,
+     "matches": 26768
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 22.9,
+     "matches": 14736
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Afterburn",
+      "Concussive Combustion",
+      "Afterburn",
+      "Napalm",
+      "Flame Dash"
+     ],
+     "matches": 261985,
+     "win": 49.8
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Flame Dash",
+      "Concussive Combustion",
+      "Flame Dash",
+      "Napalm",
+      "Napalm"
+     ],
+     "matches": 104981,
+     "win": 49.6
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Flame Dash",
+      "Concussive Combustion",
+      "Flame Dash",
+      "Napalm",
+      "Concussive Combustion"
+     ],
+     "matches": 58864,
+     "win": 53.4
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Flame Dash",
+      "Concussive Combustion",
+      "Flame Dash",
+      "Napalm",
+      "Afterburn"
+     ],
+     "matches": 56734,
+     "win": 51.2
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Napalm",
+      "Flame Dash",
+      "Afterburn",
+      "Concussive Combustion",
+      "Afterburn",
+      "Napalm",
+      "Napalm",
+      "Napalm"
+     ],
+     "matches": 54911,
+     "win": 47.7
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Flame Dash",
+      "Concussive Combustion",
+      "Afterburn",
+      "Afterburn",
+      "Napalm"
+     ],
+     "matches": 29030,
+     "win": 51.7
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Napalm",
+      "Concussive Combustion",
+      "Flame Dash",
+      "Flame Dash",
+      "Afterburn"
+     ],
+     "matches": 28926,
+     "win": 50.5
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Concussive Combustion",
+      "Concussive Combustion",
+      "Concussive Combustion",
+      "Afterburn",
+      "Afterburn"
+     ],
+     "matches": 24695,
+     "win": 48.6
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash",
+      "Napalm",
+      "Afterburn",
+      "Concussive Combustion",
+      "Afterburn",
+      "Flame Dash",
+      "Flame Dash"
+     ],
+     "matches": 23886,
+     "win": 50.8
+    },
+    {
+     "order": [
+      "Afterburn",
+      "Afterburn",
+      "Flame Dash",
+      "Napalm",
+      "Flame Dash",
+      "Afterburn",
+      "Concussive Combustion",
+      "Afterburn",
+      "Napalm",
+      "Flame Dash"
+     ],
+     "matches": 12701,
+     "win": 51.1
+    }
+   ]
+  },
+  "Ivy": {
+   "maxed_first": [
+    {
+     "ability": "Kudzu Connection",
+     "share": 51.7,
+     "win": 52.0,
+     "matches": 496038
+    },
+    {
+     "ability": "Stone Form",
+     "share": 21.1,
+     "win": 52.4,
+     "matches": 202519
+    },
+    {
+     "ability": "Air Drop",
+     "share": 13.6,
+     "win": 49.3,
+     "matches": 130315
+    },
+    {
+     "ability": "Entangling Thorns",
+     "share": 12.5,
+     "win": 48.9,
+     "matches": 119714
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 27.4,
+     "matches": 10019
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Entangling Thorns",
+      "Kudzu Connection",
+      "Air Drop",
+      "Kudzu Connection",
+      "Stone Form",
+      "Stone Form"
+     ],
+     "matches": 38625,
+     "win": 53.4
+    },
+    {
+     "order": [
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Entangling Thorns",
+      "Entangling Thorns",
+      "Kudzu Connection",
+      "Air Drop",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Stone Form"
+     ],
+     "matches": 28732,
+     "win": 53.3
+    },
+    {
+     "order": [
+      "Stone Form",
+      "Stone Form",
+      "Entangling Thorns",
+      "Kudzu Connection",
+      "Stone Form",
+      "Entangling Thorns",
+      "Air Drop",
+      "Entangling Thorns",
+      "Stone Form",
+      "Air Drop"
+     ],
+     "matches": 28531,
+     "win": 53.5
+    },
+    {
+     "order": [
+      "Entangling Thorns",
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Air Drop",
+      "Kudzu Connection",
+      "Air Drop",
+      "Stone Form"
+     ],
+     "matches": 28455,
+     "win": 54.9
+    },
+    {
+     "order": [
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Stone Form",
+      "Entangling Thorns",
+      "Kudzu Connection",
+      "Air Drop",
+      "Kudzu Connection",
+      "Air Drop",
+      "Air Drop",
+      "Air Drop"
+     ],
+     "matches": 19002,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Entangling Thorns",
+      "Entangling Thorns",
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Stone Form",
+      "Air Drop",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Kudzu Connection"
+     ],
+     "matches": 16930,
+     "win": 53.3
+    },
+    {
+     "order": [
+      "Entangling Thorns",
+      "Entangling Thorns",
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Air Drop",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Air Drop"
+     ],
+     "matches": 16842,
+     "win": 53.7
+    },
+    {
+     "order": [
+      "Entangling Thorns",
+      "Entangling Thorns",
+      "Stone Form",
+      "Stone Form",
+      "Kudzu Connection",
+      "Stone Form",
+      "Air Drop",
+      "Kudzu Connection",
+      "Entangling Thorns",
+      "Kudzu Connection"
+     ],
+     "matches": 15393,
+     "win": 48.3
+    },
+    {
+     "order": [
+      "Stone Form",
+      "Stone Form",
+      "Entangling Thorns",
+      "Kudzu Connection",
+      "Stone Form",
+      "Air Drop",
+      "Air Drop",
+      "Kudzu Connection",
+      "Kudzu Connection",
+      "Kudzu Connection"
+     ],
+     "matches": 15038,
+     "win": 51.0
+    },
+    {
+     "order": [
+      "Entangling Thorns",
+      "Entangling Thorns",
+      "Stone Form",
+      "Kudzu Connection",
+      "Entangling Thorns",
+      "Stone Form",
+      "Air Drop",
+      "Stone Form",
+      "Air Drop",
+      "Air Drop"
+     ],
+     "matches": 10101,
+     "win": 52.9
+    }
+   ]
+  },
+  "Kelvin": {
+   "maxed_first": [
+    {
+     "ability": "Frost Grenade",
+     "share": 59.5,
+     "win": 50.3,
+     "matches": 285670
+    },
+    {
+     "ability": "Arctic Beam",
+     "share": 35.1,
+     "win": 48.4,
+     "matches": 168538
+    },
+    {
+     "ability": "Frozen Shelter",
+     "share": 2.7,
+     "win": 47.0,
+     "matches": 13036
+    },
+    {
+     "ability": "Ice Path",
+     "share": 1.5,
+     "win": 46.0,
+     "matches": 7178
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.2,
+     "win": 24.7,
+     "matches": 5892
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Ice Path",
+      "Ice Path",
+      "Frost Grenade"
+     ],
+     "matches": 39620,
+     "win": 51.0
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Ice Path",
+      "Frozen Shelter",
+      "Arctic Beam",
+      "Arctic Beam",
+      "Arctic Beam"
+     ],
+     "matches": 34531,
+     "win": 53.4
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Frozen Shelter",
+      "Frozen Shelter",
+      "Ice Path",
+      "Arctic Beam",
+      "Ice Path"
+     ],
+     "matches": 15193,
+     "win": 51.9
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Arctic Beam",
+      "Frost Grenade",
+      "Frozen Shelter"
+     ],
+     "matches": 13863,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Arctic Beam",
+      "Ice Path",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Frost Grenade",
+      "Frost Grenade",
+      "Ice Path"
+     ],
+     "matches": 11795,
+     "win": 52.0
+    },
+    {
+     "order": [
+      "Arctic Beam",
+      "Arctic Beam",
+      "Frost Grenade",
+      "Frost Grenade",
+      "Ice Path",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Frost Grenade",
+      "Frost Grenade",
+      "Ice Path"
+     ],
+     "matches": 10311,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Arctic Beam",
+      "Arctic Beam",
+      "Ice Path"
+     ],
+     "matches": 9950,
+     "win": 47.9
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Ice Path",
+      "Frozen Shelter",
+      "Frost Grenade",
+      "Ice Path",
+      "Frozen Shelter"
+     ],
+     "matches": 8500,
+     "win": 53.1
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Ice Path",
+      "Frost Grenade",
+      "Ice Path"
+     ],
+     "matches": 6068,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Frost Grenade",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Ice Path",
+      "Frost Grenade",
+      "Arctic Beam",
+      "Frozen Shelter",
+      "Arctic Beam",
+      "Ice Path",
+      "Arctic Beam"
+     ],
+     "matches": 4207,
+     "win": 53.2
+    }
+   ]
+  },
+  "Lady Geist": {
+   "maxed_first": [
+    {
+     "ability": "Essence Bomb",
+     "share": 85.4,
+     "win": 53.5,
+     "matches": 1087831
+    },
+    {
+     "ability": "Life Drain",
+     "share": 12.6,
+     "win": 49.6,
+     "matches": 160054
+    },
+    {
+     "ability": "Soul Exchange",
+     "share": 0.8,
+     "win": 45.7,
+     "matches": 10325
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 22.0,
+     "matches": 10170
+    },
+    {
+     "ability": "Malice",
+     "share": 0.4,
+     "win": 45.7,
+     "matches": 5375
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Life Drain",
+      "Life Drain",
+      "Life Drain"
+     ],
+     "matches": 382006,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Malice",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Malice",
+      "Life Drain"
+     ],
+     "matches": 60982,
+     "win": 54.3
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Life Drain",
+      "Life Drain"
+     ],
+     "matches": 54904,
+     "win": 50.8
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Life Drain",
+      "Soul Exchange",
+      "Life Drain",
+      "Life Drain",
+      "Malice"
+     ],
+     "matches": 20384,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Life Drain",
+      "Life Drain"
+     ],
+     "matches": 20242,
+     "win": 54.8
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Life Drain",
+      "Soul Exchange",
+      "Life Drain",
+      "Essence Bomb",
+      "Soul Exchange"
+     ],
+     "matches": 15939,
+     "win": 52.6
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Malice"
+     ],
+     "matches": 13003,
+     "win": 57.9
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Malice",
+      "Life Drain",
+      "Essence Bomb",
+      "Malice",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Malice",
+      "Malice"
+     ],
+     "matches": 11651,
+     "win": 51.4
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Malice",
+      "Life Drain",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Essence Bomb",
+      "Life Drain",
+      "Life Drain"
+     ],
+     "matches": 10195,
+     "win": 56.3
+    },
+    {
+     "order": [
+      "Essence Bomb",
+      "Essence Bomb",
+      "Life Drain",
+      "Life Drain",
+      "Malice",
+      "Essence Bomb",
+      "Soul Exchange",
+      "Life Drain",
+      "Essence Bomb",
+      "Soul Exchange"
+     ],
+     "matches": 10163,
+     "win": 53.0
+    }
+   ]
+  },
+  "Lash": {
+   "maxed_first": [
+    {
+     "ability": "Ground Strike",
+     "share": 59.2,
+     "win": 52.8,
+     "matches": 1107911
+    },
+    {
+     "ability": "Flog",
+     "share": 34.6,
+     "win": 52.4,
+     "matches": 647772
+    },
+    {
+     "ability": "Death Slam",
+     "share": 3.8,
+     "win": 49.8,
+     "matches": 70758
+    },
+    {
+     "ability": "Grapple",
+     "share": 1.5,
+     "win": 52.4,
+     "matches": 28768
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 26.7,
+     "matches": 15735
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Ground Strike",
+      "Ground Strike",
+      "Flog",
+      "Flog",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Ground Strike",
+      "Ground Strike",
+      "Flog"
+     ],
+     "matches": 302835,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Flog",
+      "Flog",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Flog",
+      "Grapple",
+      "Grapple",
+      "Grapple"
+     ],
+     "matches": 117624,
+     "win": 55.6
+    },
+    {
+     "order": [
+      "Flog",
+      "Flog",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Flog",
+      "Grapple",
+      "Ground Strike",
+      "Ground Strike"
+     ],
+     "matches": 106452,
+     "win": 51.9
+    },
+    {
+     "order": [
+      "Flog",
+      "Flog",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Ground Strike",
+      "Death Slam",
+      "Grapple",
+      "Ground Strike",
+      "Ground Strike"
+     ],
+     "matches": 52869,
+     "win": 52.2
+    },
+    {
+     "order": [
+      "Flog",
+      "Flog",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Flog",
+      "Ground Strike",
+      "Ground Strike",
+      "Death Slam"
+     ],
+     "matches": 46901,
+     "win": 51.5
+    },
+    {
+     "order": [
+      "Ground Strike",
+      "Flog",
+      "Flog",
+      "Grapple",
+      "Flog",
+      "Ground Strike",
+      "Death Slam",
+      "Ground Strike",
+      "Grapple",
+      "Death Slam"
+     ],
+     "matches": 32981,
+     "win": 53.0
+    },
+    {
+     "order": [
+      "Ground Strike",
+      "Ground Strike",
+      "Flog",
+      "Flog",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Ground Strike",
+      "Grapple",
+      "Death Slam"
+     ],
+     "matches": 30168,
+     "win": 52.5
+    },
+    {
+     "order": [
+      "Flog",
+      "Flog",
+      "Ground Strike",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Death Slam",
+      "Ground Strike",
+      "Ground Strike",
+      "Flog"
+     ],
+     "matches": 19630,
+     "win": 54.2
+    },
+    {
+     "order": [
+      "Ground Strike",
+      "Ground Strike",
+      "Flog",
+      "Grapple",
+      "Ground Strike",
+      "Death Slam",
+      "Ground Strike",
+      "Grapple",
+      "Flog",
+      "Flog"
+     ],
+     "matches": 19550,
+     "win": 51.8
+    },
+    {
+     "order": [
+      "Ground Strike",
+      "Ground Strike",
+      "Flog",
+      "Grapple",
+      "Ground Strike",
+      "Death Slam",
+      "Ground Strike",
+      "Flog",
+      "Flog",
+      "Death Slam"
+     ],
+     "matches": 17157,
+     "win": 49.9
+    }
+   ]
+  },
+  "McGinnis": {
+   "maxed_first": [
+    {
+     "ability": "Mini Turret",
+     "share": 46.0,
+     "win": 49.9,
+     "matches": 363004
+    },
+    {
+     "ability": "Spectral Wall",
+     "share": 27.6,
+     "win": 52.7,
+     "matches": 217660
+    },
+    {
+     "ability": "Heavy Barrage",
+     "share": 15.7,
+     "win": 54.6,
+     "matches": 124287
+    },
+    {
+     "ability": "Medicinal Specter",
+     "share": 9.8,
+     "win": 48.6,
+     "matches": 77473
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 26.5,
+     "matches": 7175
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Medicinal Specter",
+      "Spectral Wall"
+     ],
+     "matches": 29061,
+     "win": 52.0
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Heavy Barrage",
+      "Heavy Barrage",
+      "Heavy Barrage",
+      "Spectral Wall"
+     ],
+     "matches": 24937,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Spectral Wall",
+      "Heavy Barrage",
+      "Medicinal Specter",
+      "Medicinal Specter",
+      "Medicinal Specter"
+     ],
+     "matches": 21974,
+     "win": 51.0
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Mini Turret",
+      "Spectral Wall",
+      "Spectral Wall",
+      "Spectral Wall"
+     ],
+     "matches": 19732,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Mini Turret",
+      "Spectral Wall",
+      "Spectral Wall",
+      "Spectral Wall"
+     ],
+     "matches": 14885,
+     "win": 52.7
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Spectral Wall",
+      "Heavy Barrage",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Spectral Wall"
+     ],
+     "matches": 12913,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Mini Turret",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Mini Turret",
+      "Medicinal Specter",
+      "Spectral Wall",
+      "Spectral Wall"
+     ],
+     "matches": 12628,
+     "win": 50.3
+    },
+    {
+     "order": [
+      "Spectral Wall",
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Mini Turret",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Spectral Wall",
+      "Spectral Wall",
+      "Medicinal Specter"
+     ],
+     "matches": 9398,
+     "win": 53.6
+    },
+    {
+     "order": [
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Mini Turret",
+      "Mini Turret",
+      "Spectral Wall",
+      "Heavy Barrage",
+      "Spectral Wall",
+      "Spectral Wall",
+      "Medicinal Specter"
+     ],
+     "matches": 9117,
+     "win": 53.4
+    },
+    {
+     "order": [
+      "Spectral Wall",
+      "Medicinal Specter",
+      "Medicinal Specter",
+      "Mini Turret",
+      "Mini Turret",
+      "Mini Turret",
+      "Heavy Barrage",
+      "Heavy Barrage",
+      "Spectral Wall",
+      "Spectral Wall"
+     ],
+     "matches": 8665,
+     "win": 54.3
+    }
+   ]
+  },
+  "Mina": {
+   "maxed_first": [
+    {
+     "ability": "Rake",
+     "share": 81.8,
+     "win": 45.0,
+     "matches": 1414087
+    },
+    {
+     "ability": "Love Bites",
+     "share": 10.5,
+     "win": 43.5,
+     "matches": 181733
+    },
+    {
+     "ability": "Nox Nostra",
+     "share": 4.3,
+     "win": 42.3,
+     "matches": 74876
+    },
+    {
+     "ability": "Sanguine Retreat",
+     "share": 2.5,
+     "win": 45.0,
+     "matches": 42516
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 21.5,
+     "matches": 16360
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Love Bites",
+      "Nox Nostra",
+      "Love Bites",
+      "Rake",
+      "Sanguine Retreat"
+     ],
+     "matches": 216281,
+     "win": 46.4
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Rake",
+      "Love Bites",
+      "Love Bites",
+      "Sanguine Retreat"
+     ],
+     "matches": 178558,
+     "win": 46.5
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Love Bites",
+      "Rake",
+      "Sanguine Retreat"
+     ],
+     "matches": 174962,
+     "win": 44.5
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Rake",
+      "Love Bites",
+      "Sanguine Retreat"
+     ],
+     "matches": 85064,
+     "win": 44.5
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Rake",
+      "Sanguine Retreat",
+      "Sanguine Retreat",
+      "Sanguine Retreat"
+     ],
+     "matches": 82847,
+     "win": 46.6
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Rake",
+      "Sanguine Retreat",
+      "Sanguine Retreat"
+     ],
+     "matches": 39923,
+     "win": 45.3
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Sanguine Retreat",
+      "Nox Nostra",
+      "Nox Nostra",
+      "Rake",
+      "Love Bites"
+     ],
+     "matches": 20432,
+     "win": 43.4
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Love Bites",
+      "Nox Nostra",
+      "Love Bites",
+      "Rake",
+      "Nox Nostra"
+     ],
+     "matches": 12957,
+     "win": 45.3
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Sanguine Retreat"
+     ],
+     "matches": 11864,
+     "win": 46.7
+    },
+    {
+     "order": [
+      "Love Bites",
+      "Love Bites",
+      "Rake",
+      "Rake",
+      "Sanguine Retreat",
+      "Rake",
+      "Nox Nostra",
+      "Love Bites",
+      "Rake",
+      "Nox Nostra"
+     ],
+     "matches": 11213,
+     "win": 43.0
+    }
+   ]
+  },
+  "Mirage": {
+   "maxed_first": [
+    {
+     "ability": "Djinn's Mark",
+     "share": 89.4,
+     "win": 44.8,
+     "matches": 594802
+    },
+    {
+     "ability": "Dust Devil",
+     "share": 3.8,
+     "win": 45.4,
+     "matches": 25313
+    },
+    {
+     "ability": "Fire Scarabs",
+     "share": 3.4,
+     "win": 43.8,
+     "matches": 22781
+    },
+    {
+     "ability": "Traveler",
+     "share": 2.6,
+     "win": 43.5,
+     "matches": 17434
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 28.3,
+     "matches": 5262
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Traveler",
+      "Traveler",
+      "Dust Devil"
+     ],
+     "matches": 177546,
+     "win": 45.9
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Dust Devil",
+      "Traveler"
+     ],
+     "matches": 39870,
+     "win": 46.1
+    },
+    {
+     "order": [
+      "Fire Scarabs",
+      "Fire Scarabs",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Fire Scarabs",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Dust Devil"
+     ],
+     "matches": 16891,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Dust Devil",
+      "Dust Devil"
+     ],
+     "matches": 12986,
+     "win": 43.7
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Traveler",
+      "Traveler",
+      "Traveler"
+     ],
+     "matches": 7720,
+     "win": 47.0
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Traveler",
+      "Fire Scarabs",
+      "Traveler",
+      "Traveler"
+     ],
+     "matches": 7328,
+     "win": 40.8
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Fire Scarabs",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Dust Devil",
+      "Dust Devil"
+     ],
+     "matches": 5334,
+     "win": 43.8
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Traveler",
+      "Djinn's Mark",
+      "Traveler",
+      "Traveler"
+     ],
+     "matches": 4697,
+     "win": 38.8
+    },
+    {
+     "order": [
+      "Fire Scarabs",
+      "Fire Scarabs",
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Djinn's Mark",
+      "Traveler",
+      "Traveler"
+     ],
+     "matches": 3631,
+     "win": 45.9
+    },
+    {
+     "order": [
+      "Djinn's Mark",
+      "Djinn's Mark",
+      "Fire Scarabs",
+      "Dust Devil",
+      "Djinn's Mark",
+      "Traveler",
+      "Traveler",
+      "Traveler",
+      "Djinn's Mark",
+      "Dust Devil"
+     ],
+     "matches": 3404,
+     "win": 45.2
+    }
+   ]
+  },
+  "Mo & Krill": {
+   "maxed_first": [
+    {
+     "ability": "Burrow",
+     "share": 69.9,
+     "win": 49.8,
+     "matches": 530439
+    },
+    {
+     "ability": "Combo",
+     "share": 14.4,
+     "win": 46.5,
+     "matches": 108957
+    },
+    {
+     "ability": "Scorn",
+     "share": 13.4,
+     "win": 46.7,
+     "matches": 101939
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.2,
+     "win": 25.7,
+     "matches": 9026
+    },
+    {
+     "ability": "Sand Blast",
+     "share": 1.1,
+     "win": 45.2,
+     "matches": 8327
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Burrow",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Combo"
+     ],
+     "matches": 115969,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Burrow",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Scorn"
+     ],
+     "matches": 87751,
+     "win": 49.4
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Sand Blast",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Burrow"
+     ],
+     "matches": 70552,
+     "win": 52.0
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Burrow",
+      "Sand Blast",
+      "Scorn",
+      "Combo",
+      "Combo",
+      "Combo",
+      "Combo",
+      "Burrow"
+     ],
+     "matches": 29282,
+     "win": 47.9
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Burrow",
+      "Sand Blast",
+      "Scorn",
+      "Burrow",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Combo"
+     ],
+     "matches": 26508,
+     "win": 50.6
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Combo",
+      "Combo",
+      "Combo",
+      "Burrow",
+      "Burrow"
+     ],
+     "matches": 11405,
+     "win": 47.9
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Burrow",
+      "Sand Blast",
+      "Scorn",
+      "Burrow",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Scorn"
+     ],
+     "matches": 9816,
+     "win": 50.2
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Burrow",
+      "Sand Blast",
+      "Scorn",
+      "Burrow",
+      "Combo",
+      "Burrow",
+      "Combo",
+      "Combo"
+     ],
+     "matches": 8286,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Sand Blast",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Sand Blast"
+     ],
+     "matches": 5655,
+     "win": 49.6
+    },
+    {
+     "order": [
+      "Scorn",
+      "Scorn",
+      "Sand Blast",
+      "Burrow",
+      "Scorn",
+      "Combo",
+      "Burrow",
+      "Burrow",
+      "Burrow",
+      "Combo"
+     ],
+     "matches": 4994,
+     "win": 52.1
+    }
+   ]
+  },
+  "Nurse Harrow": {
+   "maxed_first": [
+    {
+     "ability": "Leech Therapy",
+     "share": 59.3,
+     "win": 52.6,
+     "matches": 622192
+    },
+    {
+     "ability": "Healing Needles",
+     "share": 26.5,
+     "win": 50.1,
+     "matches": 277794
+    },
+    {
+     "ability": "Lurking Terrors",
+     "share": 11.8,
+     "win": 49.0,
+     "matches": 123873
+    },
+    {
+     "ability": "Wretched Vapors",
+     "share": 1.3,
+     "win": 46.1,
+     "matches": 14063
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 27.0,
+     "matches": 10706
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors"
+     ],
+     "matches": 77124,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Lurking Terrors",
+      "Lurking Terrors"
+     ],
+     "matches": 76038,
+     "win": 57.1
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Wretched Vapors"
+     ],
+     "matches": 43876,
+     "win": 50.2
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Healing Needles",
+      "Healing Needles",
+      "Leech Therapy",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Healing Needles",
+      "Healing Needles",
+      "Lurking Terrors"
+     ],
+     "matches": 36542,
+     "win": 52.6
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Healing Needles",
+      "Healing Needles",
+      "Lurking Terrors"
+     ],
+     "matches": 33438,
+     "win": 52.4
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Leech Therapy",
+      "Wretched Vapors",
+      "Lurking Terrors"
+     ],
+     "matches": 32530,
+     "win": 47.1
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Lurking Terrors"
+     ],
+     "matches": 23391,
+     "win": 59.4
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Healing Needles"
+     ],
+     "matches": 20643,
+     "win": 50.3
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Leech Therapy",
+      "Lurking Terrors",
+      "Lurking Terrors"
+     ],
+     "matches": 12904,
+     "win": 50.4
+    },
+    {
+     "order": [
+      "Leech Therapy",
+      "Leech Therapy",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Leech Therapy",
+      "Healing Needles",
+      "Lurking Terrors",
+      "Healing Needles",
+      "Wretched Vapors",
+      "Lurking Terrors"
+     ],
+     "matches": 8661,
+     "win": 50.1
+    }
+   ]
+  },
+  "Paige": {
+   "maxed_first": [
+    {
+     "ability": "Bookwyrm",
+     "share": 54.5,
+     "win": 57.4,
+     "matches": 837616
+    },
+    {
+     "ability": "Plot Armor",
+     "share": 30.2,
+     "win": 56.1,
+     "matches": 464328
+    },
+    {
+     "ability": "Captivating Read",
+     "share": 11.7,
+     "win": 55.6,
+     "matches": 180245
+    },
+    {
+     "ability": "Rallying Charge",
+     "share": 2.7,
+     "win": 54.5,
+     "matches": 42027
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.7,
+     "win": 27.2,
+     "matches": 11494
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Bookwyrm",
+      "Bookwyrm",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Captivating Read",
+      "Captivating Read"
+     ],
+     "matches": 174345,
+     "win": 58.6
+    },
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Bookwyrm",
+      "Plot Armor",
+      "Captivating Read",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Plot Armor",
+      "Captivating Read"
+     ],
+     "matches": 51410,
+     "win": 58.0
+    },
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Bookwyrm",
+      "Plot Armor",
+      "Captivating Read",
+      "Rallying Charge",
+      "Captivating Read",
+      "Captivating Read",
+      "Rallying Charge"
+     ],
+     "matches": 48619,
+     "win": 55.5
+    },
+    {
+     "order": [
+      "Bookwyrm",
+      "Bookwyrm",
+      "Captivating Read",
+      "Plot Armor",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Captivating Read",
+      "Captivating Read",
+      "Captivating Read"
+     ],
+     "matches": 39970,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Captivating Read",
+      "Bookwyrm",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Rallying Charge",
+      "Plot Armor",
+      "Plot Armor"
+     ],
+     "matches": 35805,
+     "win": 55.4
+    },
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Bookwyrm",
+      "Plot Armor",
+      "Captivating Read",
+      "Rallying Charge",
+      "Rallying Charge",
+      "Captivating Read",
+      "Captivating Read"
+     ],
+     "matches": 18457,
+     "win": 56.3
+    },
+    {
+     "order": [
+      "Plot Armor",
+      "Plot Armor",
+      "Bookwyrm",
+      "Bookwyrm",
+      "Captivating Read",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Captivating Read",
+      "Captivating Read"
+     ],
+     "matches": 17695,
+     "win": 57.5
+    },
+    {
+     "order": [
+      "Bookwyrm",
+      "Bookwyrm",
+      "Captivating Read",
+      "Plot Armor",
+      "Bookwyrm",
+      "Plot Armor",
+      "Rallying Charge",
+      "Captivating Read",
+      "Rallying Charge",
+      "Bookwyrm"
+     ],
+     "matches": 17678,
+     "win": 60.2
+    },
+    {
+     "order": [
+      "Bookwyrm",
+      "Bookwyrm",
+      "Plot Armor",
+      "Plot Armor",
+      "Captivating Read",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Captivating Read",
+      "Captivating Read"
+     ],
+     "matches": 12728,
+     "win": 59.0
+    },
+    {
+     "order": [
+      "Bookwyrm",
+      "Bookwyrm",
+      "Plot Armor",
+      "Captivating Read",
+      "Captivating Read",
+      "Bookwyrm",
+      "Rallying Charge",
+      "Bookwyrm",
+      "Plot Armor",
+      "Plot Armor"
+     ],
+     "matches": 11297,
+     "win": 61.1
+    }
+   ]
+  },
+  "Paradox": {
+   "maxed_first": [
+    {
+     "ability": "Kinetic Carbine",
+     "share": 73.3,
+     "win": 46.8,
+     "matches": 978657
+    },
+    {
+     "ability": "Pulse Grenade",
+     "share": 20.1,
+     "win": 46.9,
+     "matches": 268617
+    },
+    {
+     "ability": "Paradoxical Swap",
+     "share": 3.1,
+     "win": 46.4,
+     "matches": 41259
+    },
+    {
+     "ability": "Time Wall",
+     "share": 2.3,
+     "win": 44.3,
+     "matches": 31297
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.2,
+     "win": 26.2,
+     "matches": 15438
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Time Wall",
+      "Time Wall",
+      "Paradoxical Swap"
+     ],
+     "matches": 119696,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Time Wall"
+     ],
+     "matches": 110348,
+     "win": 47.5
+    },
+    {
+     "order": [
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Paradoxical Swap"
+     ],
+     "matches": 66565,
+     "win": 46.9
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Paradoxical Swap"
+     ],
+     "matches": 66348,
+     "win": 46.0
+    },
+    {
+     "order": [
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Time Wall",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Paradoxical Swap"
+     ],
+     "matches": 55751,
+     "win": 47.1
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Pulse Grenade",
+      "Paradoxical Swap",
+      "Paradoxical Swap"
+     ],
+     "matches": 45871,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Pulse Grenade",
+      "Paradoxical Swap",
+      "Pulse Grenade",
+      "Time Wall",
+      "Time Wall",
+      "Paradoxical Swap"
+     ],
+     "matches": 29591,
+     "win": 48.4
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Paradoxical Swap"
+     ],
+     "matches": 29530,
+     "win": 46.7
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Paradoxical Swap"
+     ],
+     "matches": 24691,
+     "win": 46.2
+    },
+    {
+     "order": [
+      "Pulse Grenade",
+      "Kinetic Carbine",
+      "Kinetic Carbine",
+      "Pulse Grenade",
+      "Time Wall",
+      "Kinetic Carbine",
+      "Paradoxical Swap",
+      "Paradoxical Swap",
+      "Kinetic Carbine",
+      "Paradoxical Swap"
+     ],
+     "matches": 21391,
+     "win": 45.9
+    }
+   ]
+  },
+  "Pocket": {
+   "maxed_first": [
+    {
+     "ability": "Flying Cloak",
+     "share": 62.4,
+     "win": 43.8,
+     "matches": 598131
+    },
+    {
+     "ability": "Barrage",
+     "share": 22.8,
+     "win": 47.0,
+     "matches": 218952
+    },
+    {
+     "ability": "Affliction",
+     "share": 9.5,
+     "win": 45.2,
+     "matches": 91388
+    },
+    {
+     "ability": "Enchanter's Satchel",
+     "share": 4.2,
+     "win": 44.8,
+     "matches": 40239
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 25.9,
+     "matches": 9586
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Barrage"
+     ],
+     "matches": 275416,
+     "win": 43.6
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Barrage",
+      "Barrage",
+      "Barrage"
+     ],
+     "matches": 68959,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Barrage",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Affliction",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Barrage"
+     ],
+     "matches": 34076,
+     "win": 48.8
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Affliction"
+     ],
+     "matches": 30713,
+     "win": 44.1
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Enchanter's Satchel",
+      "Flying Cloak",
+      "Flying Cloak"
+     ],
+     "matches": 11716,
+     "win": 44.4
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Flying Cloak",
+      "Affliction",
+      "Enchanter's Satchel",
+      "Flying Cloak",
+      "Barrage"
+     ],
+     "matches": 11597,
+     "win": 41.3
+    },
+    {
+     "order": [
+      "Enchanter's Satchel",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel"
+     ],
+     "matches": 10999,
+     "win": 44.2
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Barrage"
+     ],
+     "matches": 9359,
+     "win": 44.7
+    },
+    {
+     "order": [
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Barrage"
+     ],
+     "matches": 9278,
+     "win": 42.8
+    },
+    {
+     "order": [
+      "Barrage",
+      "Barrage",
+      "Flying Cloak",
+      "Flying Cloak",
+      "Enchanter's Satchel",
+      "Enchanter's Satchel",
+      "Affliction",
+      "Enchanter's Satchel",
+      "Barrage",
+      "Barrage"
+     ],
+     "matches": 7832,
+     "win": 45.8
+    }
+   ]
+  },
+  "Rat King": {
+   "maxed_first": [
+    {
+     "ability": "Scrap Grenade",
+     "share": 45.3,
+     "win": 57.1,
+     "matches": 816821
+    },
+    {
+     "ability": "Royal Pestments",
+     "share": 28.9,
+     "win": 56.5,
+     "matches": 520844
+    },
+    {
+     "ability": "Rat Swarm",
+     "share": 19.7,
+     "win": 54.5,
+     "matches": 354507
+    },
+    {
+     "ability": "Rule, Ratannia!",
+     "share": 5.2,
+     "win": 54.5,
+     "matches": 93761
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 26.0,
+     "matches": 17398
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rule, Ratannia!",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Rat Swarm",
+      "Rat Swarm"
+     ],
+     "matches": 77046,
+     "win": 60.6
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Rule, Ratannia!"
+     ],
+     "matches": 69953,
+     "win": 59.2
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Rat Swarm"
+     ],
+     "matches": 59658,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments"
+     ],
+     "matches": 55450,
+     "win": 57.4
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Rule, Ratannia!",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Royal Pestments"
+     ],
+     "matches": 53208,
+     "win": 58.6
+    },
+    {
+     "order": [
+      "Royal Pestments",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rule, Ratannia!",
+      "Rat Swarm",
+      "Rat Swarm",
+      "Rat Swarm"
+     ],
+     "matches": 51384,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Rule, Ratannia!",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm"
+     ],
+     "matches": 43830,
+     "win": 57.8
+    },
+    {
+     "order": [
+      "Royal Pestments",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rat Swarm",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Rat Swarm"
+     ],
+     "matches": 34573,
+     "win": 56.5
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Scrap Grenade",
+      "Royal Pestments"
+     ],
+     "matches": 24467,
+     "win": 58.4
+    },
+    {
+     "order": [
+      "Scrap Grenade",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Scrap Grenade",
+      "Royal Pestments",
+      "Rule, Ratannia!",
+      "Royal Pestments",
+      "Rat Swarm",
+      "Royal Pestments"
+     ],
+     "matches": 23537,
+     "win": 58.2
+    }
+   ]
+  },
+  "Rem": {
+   "maxed_first": [
+    {
+     "ability": "Pillow Toss",
+     "share": 46.2,
+     "win": 47.9,
+     "matches": 783408
+    },
+    {
+     "ability": "Lil Helpers",
+     "share": 25.2,
+     "win": 46.4,
+     "matches": 426239
+    },
+    {
+     "ability": "Tag Along",
+     "share": 23.9,
+     "win": 46.0,
+     "matches": 405098
+    },
+    {
+     "ability": "Naptime",
+     "share": 3.8,
+     "win": 45.7,
+     "matches": 63772
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 23.1,
+     "matches": 15575
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Pillow Toss",
+      "Pillow Toss",
+      "Tag Along",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Naptime",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Tag Along"
+     ],
+     "matches": 77940,
+     "win": 50.6
+    },
+    {
+     "order": [
+      "Tag Along",
+      "Tag Along",
+      "Pillow Toss",
+      "Pillow Toss",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Naptime",
+      "Tag Along",
+      "Tag Along",
+      "Lil Helpers"
+     ],
+     "matches": 53964,
+     "win": 44.9
+    },
+    {
+     "order": [
+      "Pillow Toss",
+      "Pillow Toss",
+      "Tag Along",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Naptime",
+      "Lil Helpers",
+      "Tag Along",
+      "Pillow Toss"
+     ],
+     "matches": 52374,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Tag Along",
+      "Tag Along",
+      "Pillow Toss",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Naptime",
+      "Pillow Toss",
+      "Tag Along",
+      "Tag Along"
+     ],
+     "matches": 27008,
+     "win": 47.3
+    },
+    {
+     "order": [
+      "Lil Helpers",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Tag Along",
+      "Lil Helpers",
+      "Tag Along",
+      "Naptime",
+      "Pillow Toss",
+      "Tag Along",
+      "Naptime"
+     ],
+     "matches": 25549,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Lil Helpers",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Tag Along",
+      "Lil Helpers",
+      "Tag Along",
+      "Naptime",
+      "Pillow Toss",
+      "Pillow Toss",
+      "Pillow Toss"
+     ],
+     "matches": 19675,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Lil Helpers",
+      "Lil Helpers",
+      "Tag Along",
+      "Tag Along",
+      "Pillow Toss",
+      "Pillow Toss",
+      "Naptime",
+      "Pillow Toss",
+      "Tag Along",
+      "Tag Along"
+     ],
+     "matches": 19097,
+     "win": 46.6
+    },
+    {
+     "order": [
+      "Pillow Toss",
+      "Pillow Toss",
+      "Tag Along",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Naptime",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Pillow Toss"
+     ],
+     "matches": 15630,
+     "win": 41.5
+    },
+    {
+     "order": [
+      "Pillow Toss",
+      "Pillow Toss",
+      "Tag Along",
+      "Tag Along",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Naptime",
+      "Lil Helpers",
+      "Pillow Toss",
+      "Tag Along"
+     ],
+     "matches": 14273,
+     "win": 49.6
+    },
+    {
+     "order": [
+      "Tag Along",
+      "Tag Along",
+      "Pillow Toss",
+      "Pillow Toss",
+      "Lil Helpers",
+      "Lil Helpers",
+      "Naptime",
+      "Tag Along",
+      "Lil Helpers",
+      "Tag Along"
+     ],
+     "matches": 14052,
+     "win": 46.3
+    }
+   ]
+  },
+  "Seven": {
+   "maxed_first": [
+    {
+     "ability": "Power Surge",
+     "share": 59.7,
+     "win": 57.0,
+     "matches": 1143128
+    },
+    {
+     "ability": "Lightning Ball",
+     "share": 28.3,
+     "win": 56.8,
+     "matches": 542929
+    },
+    {
+     "ability": "Storm Cloud",
+     "share": 9.8,
+     "win": 55.9,
+     "matches": 186771
+    },
+    {
+     "ability": "Static Charge",
+     "share": 1.4,
+     "win": 53.8,
+     "matches": 26682
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 22.6,
+     "matches": 16053
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Power Surge",
+      "Power Surge",
+      "Static Charge",
+      "Lightning Ball",
+      "Power Surge",
+      "Static Charge",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Storm Cloud",
+      "Power Surge"
+     ],
+     "matches": 181420,
+     "win": 59.5
+    },
+    {
+     "order": [
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Static Charge",
+      "Power Surge",
+      "Storm Cloud",
+      "Power Surge",
+      "Lightning Ball",
+      "Storm Cloud",
+      "Static Charge"
+     ],
+     "matches": 103323,
+     "win": 58.4
+    },
+    {
+     "order": [
+      "Static Charge",
+      "Static Charge",
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Power Surge",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Power Surge",
+      "Lightning Ball"
+     ],
+     "matches": 63281,
+     "win": 57.8
+    },
+    {
+     "order": [
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Lightning Ball",
+      "Static Charge",
+      "Power Surge",
+      "Storm Cloud",
+      "Static Charge",
+      "Storm Cloud",
+      "Power Surge"
+     ],
+     "matches": 38813,
+     "win": 57.1
+    },
+    {
+     "order": [
+      "Static Charge",
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Power Surge",
+      "Lightning Ball",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Lightning Ball",
+      "Static Charge"
+     ],
+     "matches": 38324,
+     "win": 60.6
+    },
+    {
+     "order": [
+      "Static Charge",
+      "Static Charge",
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Power Surge",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Lightning Ball",
+      "Power Surge"
+     ],
+     "matches": 37141,
+     "win": 57.3
+    },
+    {
+     "order": [
+      "Static Charge",
+      "Static Charge",
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Power Surge",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Lightning Ball",
+      "Lightning Ball"
+     ],
+     "matches": 27377,
+     "win": 59.7
+    },
+    {
+     "order": [
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Static Charge",
+      "Power Surge",
+      "Storm Cloud",
+      "Power Surge",
+      "Static Charge",
+      "Lightning Ball",
+      "Lightning Ball"
+     ],
+     "matches": 26006,
+     "win": 55.9
+    },
+    {
+     "order": [
+      "Lightning Ball",
+      "Lightning Ball",
+      "Power Surge",
+      "Power Surge",
+      "Static Charge",
+      "Lightning Ball",
+      "Storm Cloud",
+      "Lightning Ball",
+      "Storm Cloud",
+      "Storm Cloud"
+     ],
+     "matches": 24969,
+     "win": 59.1
+    },
+    {
+     "order": [
+      "Power Surge",
+      "Power Surge",
+      "Lightning Ball",
+      "Static Charge",
+      "Power Surge",
+      "Storm Cloud",
+      "Storm Cloud",
+      "Power Surge",
+      "Lightning Ball",
+      "Lightning Ball"
+     ],
+     "matches": 19337,
+     "win": 54.7
+    }
+   ]
+  },
+  "Shiv": {
+   "maxed_first": [
+    {
+     "ability": "Serrated Knives",
+     "share": 85.3,
+     "win": 47.4,
+     "matches": 1978616
+    },
+    {
+     "ability": "Slice and Dice",
+     "share": 10.1,
+     "win": 46.6,
+     "matches": 233799
+    },
+    {
+     "ability": "Killing Blow",
+     "share": 3.3,
+     "win": 43.5,
+     "matches": 76983
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.9,
+     "win": 22.1,
+     "matches": 19777
+    },
+    {
+     "ability": "Bloodletting",
+     "share": 0.4,
+     "win": 41.9,
+     "matches": 9192
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Slice and Dice",
+      "Slice and Dice",
+      "Serrated Knives",
+      "Bloodletting",
+      "Slice and Dice",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Serrated Knives",
+      "Killing Blow"
+     ],
+     "matches": 311439,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Slice and Dice",
+      "Bloodletting",
+      "Slice and Dice",
+      "Killing Blow",
+      "Serrated Knives",
+      "Serrated Knives",
+      "Killing Blow"
+     ],
+     "matches": 297702,
+     "win": 48.0
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Killing Blow",
+      "Killing Blow",
+      "Bloodletting"
+     ],
+     "matches": 187045,
+     "win": 48.2
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Killing Blow",
+      "Killing Blow",
+      "Slice and Dice"
+     ],
+     "matches": 104457,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Slice and Dice",
+      "Slice and Dice"
+     ],
+     "matches": 67552,
+     "win": 46.5
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Slice and Dice",
+      "Slice and Dice",
+      "Bloodletting",
+      "Slice and Dice",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Serrated Knives",
+      "Killing Blow"
+     ],
+     "matches": 57663,
+     "win": 49.3
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Killing Blow",
+      "Serrated Knives",
+      "Killing Blow",
+      "Killing Blow"
+     ],
+     "matches": 48367,
+     "win": 46.6
+    },
+    {
+     "order": [
+      "Slice and Dice",
+      "Slice and Dice",
+      "Serrated Knives",
+      "Bloodletting",
+      "Slice and Dice",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Serrated Knives",
+      "Bloodletting"
+     ],
+     "matches": 38553,
+     "win": 46.9
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Killing Blow",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Slice and Dice",
+      "Killing Blow"
+     ],
+     "matches": 35578,
+     "win": 48.0
+    },
+    {
+     "order": [
+      "Serrated Knives",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Bloodletting",
+      "Serrated Knives",
+      "Slice and Dice",
+      "Killing Blow",
+      "Serrated Knives",
+      "Killing Blow",
+      "Slice and Dice"
+     ],
+     "matches": 22500,
+     "win": 48.5
+    }
+   ]
+  },
+  "Silver": {
+   "maxed_first": [
+    {
+     "ability": "Lycan Curse",
+     "share": 73.0,
+     "win": 48.3,
+     "matches": 1189858
+    },
+    {
+     "ability": "Slam Fire",
+     "share": 13.6,
+     "win": 44.8,
+     "matches": 222393
+    },
+    {
+     "ability": "Boot Kick",
+     "share": 11.3,
+     "win": 48.2,
+     "matches": 184931
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.2,
+     "win": 25.5,
+     "matches": 20369
+    },
+    {
+     "ability": "Entangling Bola",
+     "share": 0.8,
+     "win": 42.0,
+     "matches": 12287
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick"
+     ],
+     "matches": 156924,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Boot Kick",
+      "Entangling Bola",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick",
+      "Lycan Curse"
+     ],
+     "matches": 117040,
+     "win": 47.9
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse"
+     ],
+     "matches": 102301,
+     "win": 49.0
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Boot Kick",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick",
+      "Lycan Curse"
+     ],
+     "matches": 100204,
+     "win": 48.6
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick",
+      "Boot Kick"
+     ],
+     "matches": 80176,
+     "win": 49.8
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Boot Kick",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick"
+     ],
+     "matches": 67385,
+     "win": 48.2
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Boot Kick",
+      "Entangling Bola",
+      "Boot Kick",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse"
+     ],
+     "matches": 25738,
+     "win": 49.4
+    },
+    {
+     "order": [
+      "Boot Kick",
+      "Boot Kick",
+      "Slam Fire",
+      "Slam Fire",
+      "Entangling Bola",
+      "Slam Fire",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Boot Kick",
+      "Lycan Curse"
+     ],
+     "matches": 16981,
+     "win": 48.8
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Boot Kick",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse",
+      "Lycan Curse"
+     ],
+     "matches": 16610,
+     "win": 48.9
+    },
+    {
+     "order": [
+      "Slam Fire",
+      "Slam Fire",
+      "Boot Kick",
+      "Entangling Bola",
+      "Slam Fire",
+      "Boot Kick",
+      "Lycan Curse",
+      "Boot Kick",
+      "Lycan Curse",
+      "Lycan Curse"
+     ],
+     "matches": 15497,
+     "win": 49.7
+    }
+   ]
+  },
+  "Sinclair": {
+   "maxed_first": [
+    {
+     "ability": "Vexing Bolt",
+     "share": 79.9,
+     "win": 46.4,
+     "matches": 533193
+    },
+    {
+     "ability": "Spectral Assistant",
+     "share": 8.6,
+     "win": 45.7,
+     "matches": 57392
+    },
+    {
+     "ability": "Audience Participation",
+     "share": 8.0,
+     "win": 45.6,
+     "matches": 53151
+    },
+    {
+     "ability": "Rabbit Hex",
+     "share": 2.5,
+     "win": 44.2,
+     "matches": 16761
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 23.4,
+     "matches": 7118
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Audience Participation"
+     ],
+     "matches": 83171,
+     "win": 47.3
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Spectral Assistant",
+      "Audience Participation"
+     ],
+     "matches": 54188,
+     "win": 47.1
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Vexing Bolt",
+      "Spectral Assistant",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Spectral Assistant",
+      "Audience Participation"
+     ],
+     "matches": 49919,
+     "win": 47.4
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Vexing Bolt",
+      "Spectral Assistant",
+      "Audience Participation",
+      "Audience Participation",
+      "Spectral Assistant",
+      "Vexing Bolt"
+     ],
+     "matches": 18676,
+     "win": 46.2
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Spectral Assistant"
+     ],
+     "matches": 17227,
+     "win": 46.5
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Audience Participation",
+      "Spectral Assistant",
+      "Vexing Bolt"
+     ],
+     "matches": 15723,
+     "win": 46.7
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Spectral Assistant",
+      "Audience Participation",
+      "Audience Participation",
+      "Audience Participation",
+      "Audience Participation",
+      "Rabbit Hex"
+     ],
+     "matches": 15016,
+     "win": 46.3
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Spectral Assistant",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Audience Participation"
+     ],
+     "matches": 11088,
+     "win": 47.5
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Spectral Assistant",
+      "Spectral Assistant"
+     ],
+     "matches": 7658,
+     "win": 46.4
+    },
+    {
+     "order": [
+      "Spectral Assistant",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Rabbit Hex",
+      "Spectral Assistant",
+      "Vexing Bolt",
+      "Audience Participation",
+      "Vexing Bolt",
+      "Vexing Bolt",
+      "Rabbit Hex"
+     ],
+     "matches": 6882,
+     "win": 48.6
+    }
+   ]
+  },
+  "Solomon": {
+   "maxed_first": [
+    {
+     "ability": "Setup Bishop",
+     "share": 50.3,
+     "win": 48.9,
+     "matches": 315577
+    },
+    {
+     "ability": "Rook Battery",
+     "share": 22.8,
+     "win": 47.6,
+     "matches": 142996
+    },
+    {
+     "ability": "Develop Queen",
+     "share": 22.3,
+     "win": 49.7,
+     "matches": 139886
+    },
+    {
+     "ability": "Kingside Knight",
+     "share": 3.3,
+     "win": 47.7,
+     "matches": 20578
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.2,
+     "win": 29.6,
+     "matches": 7795
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen"
+     ],
+     "matches": 66474,
+     "win": 49.3
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen",
+      "Develop Queen",
+      "Develop Queen",
+      "Develop Queen"
+     ],
+     "matches": 35946,
+     "win": 50.6
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Develop Queen",
+      "Develop Queen",
+      "Kingside Knight",
+      "Kingside Knight",
+      "Rook Battery"
+     ],
+     "matches": 14095,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen",
+      "Kingside Knight",
+      "Develop Queen",
+      "Develop Queen"
+     ],
+     "matches": 12587,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Kingside Knight",
+      "Kingside Knight",
+      "Setup Bishop",
+      "Rook Battery",
+      "Setup Bishop",
+      "Setup Bishop",
+      "Develop Queen",
+      "Rook Battery",
+      "Rook Battery",
+      "Develop Queen"
+     ],
+     "matches": 5314,
+     "win": 48.3
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Develop Queen",
+      "Develop Queen",
+      "Setup Bishop",
+      "Kingside Knight"
+     ],
+     "matches": 4862,
+     "win": 46.8
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen",
+      "Develop Queen",
+      "Develop Queen",
+      "Rook Battery"
+     ],
+     "matches": 4624,
+     "win": 50.2
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Rook Battery",
+      "Kingside Knight",
+      "Kingside Knight",
+      "Setup Bishop",
+      "Develop Queen",
+      "Develop Queen",
+      "Setup Bishop",
+      "Rook Battery"
+     ],
+     "matches": 4403,
+     "win": 47.2
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Develop Queen",
+      "Develop Queen",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery"
+     ],
+     "matches": 3966,
+     "win": 47.7
+    },
+    {
+     "order": [
+      "Setup Bishop",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Rook Battery",
+      "Setup Bishop",
+      "Develop Queen",
+      "Kingside Knight",
+      "Setup Bishop",
+      "Kingside Knight",
+      "Develop Queen"
+     ],
+     "matches": 3910,
+     "win": 51.0
+    }
+   ]
+  },
+  "The Doorman": {
+   "maxed_first": [
+    {
+     "ability": "Call Bell",
+     "share": 45.6,
+     "win": 46.9,
+     "matches": 464614
+    },
+    {
+     "ability": "Doorway",
+     "share": 24.0,
+     "win": 45.0,
+     "matches": 244816
+    },
+    {
+     "ability": "Hotel Guest",
+     "share": 15.4,
+     "win": 45.0,
+     "matches": 157441
+    },
+    {
+     "ability": "Luggage Cart",
+     "share": 14.0,
+     "win": 45.0,
+     "matches": 142618
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 23.2,
+     "matches": 9727
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Luggage Cart",
+      "Doorway",
+      "Call Bell",
+      "Hotel Guest",
+      "Hotel Guest",
+      "Call Bell",
+      "Luggage Cart",
+      "Doorway"
+     ],
+     "matches": 73154,
+     "win": 48.0
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Doorway",
+      "Luggage Cart",
+      "Call Bell",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Doorway",
+      "Luggage Cart"
+     ],
+     "matches": 59456,
+     "win": 45.6
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Doorway",
+      "Luggage Cart",
+      "Call Bell",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Call Bell",
+      "Doorway"
+     ],
+     "matches": 31128,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Luggage Cart",
+      "Doorway",
+      "Call Bell",
+      "Hotel Guest",
+      "Hotel Guest",
+      "Call Bell",
+      "Luggage Cart",
+      "Luggage Cart"
+     ],
+     "matches": 22112,
+     "win": 45.4
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Doorway",
+      "Doorway",
+      "Luggage Cart",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Luggage Cart",
+      "Luggage Cart",
+      "Luggage Cart"
+     ],
+     "matches": 21196,
+     "win": 43.4
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Luggage Cart",
+      "Doorway",
+      "Call Bell",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Call Bell",
+      "Luggage Cart"
+     ],
+     "matches": 20376,
+     "win": 45.3
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Doorway",
+      "Luggage Cart",
+      "Call Bell",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Luggage Cart",
+      "Luggage Cart"
+     ],
+     "matches": 19287,
+     "win": 44.0
+    },
+    {
+     "order": [
+      "Luggage Cart",
+      "Luggage Cart",
+      "Doorway",
+      "Call Bell",
+      "Luggage Cart",
+      "Hotel Guest",
+      "Luggage Cart",
+      "Doorway",
+      "Doorway",
+      "Doorway"
+     ],
+     "matches": 15476,
+     "win": 45.7
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Doorway",
+      "Doorway",
+      "Luggage Cart",
+      "Doorway",
+      "Hotel Guest",
+      "Doorway",
+      "Luggage Cart",
+      "Luggage Cart"
+     ],
+     "matches": 13223,
+     "win": 44.5
+    },
+    {
+     "order": [
+      "Call Bell",
+      "Call Bell",
+      "Luggage Cart",
+      "Doorway",
+      "Call Bell",
+      "Hotel Guest",
+      "Call Bell",
+      "Hotel Guest",
+      "Hotel Guest",
+      "Hotel Guest"
+     ],
+     "matches": 9690,
+     "win": 48.7
+    }
+   ]
+  },
+  "Venator": {
+   "maxed_first": [
+    {
+     "ability": "Ira Domini",
+     "share": 75.7,
+     "win": 45.9,
+     "matches": 1580632
+    },
+    {
+     "ability": "Gutshot",
+     "share": 16.6,
+     "win": 45.1,
+     "matches": 347394
+    },
+    {
+     "ability": "Consecrating Grenade",
+     "share": 6.2,
+     "win": 43.3,
+     "matches": 128546
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 23.7,
+     "matches": 20055
+    },
+    {
+     "ability": "Hex-Lined Snap Trap",
+     "share": 0.5,
+     "win": 42.4,
+     "matches": 10830
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Consecrating Grenade"
+     ],
+     "matches": 589574,
+     "win": 46.7
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Gutshot"
+     ],
+     "matches": 333986,
+     "win": 46.3
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini"
+     ],
+     "matches": 85159,
+     "win": 46.2
+    },
+    {
+     "order": [
+      "Consecrating Grenade",
+      "Consecrating Grenade",
+      "Gutshot",
+      "Gutshot",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini"
+     ],
+     "matches": 38354,
+     "win": 45.3
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Gutshot",
+      "Ira Domini"
+     ],
+     "matches": 25237,
+     "win": 44.4
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Consecrating Grenade",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini"
+     ],
+     "matches": 20918,
+     "win": 46.5
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Consecrating Grenade",
+      "Ira Domini"
+     ],
+     "matches": 17015,
+     "win": 46.3
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini"
+     ],
+     "matches": 15823,
+     "win": 47.4
+    },
+    {
+     "order": [
+      "Gutshot",
+      "Gutshot",
+      "Consecrating Grenade",
+      "Consecrating Grenade",
+      "Hex-Lined Snap Trap",
+      "Hex-Lined Snap Trap",
+      "Ira Domini",
+      "Ira Domini",
+      "Gutshot",
+      "Ira Domini"
+     ],
+     "matches": 14696,
+     "win": 46.0
+    },
+    {
+     "order": [
+      "Consecrating Grenade",
+      "Gutshot",
+      "Gutshot",
+      "Hex-Lined Snap Trap",
+      "Gutshot",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Ira Domini",
+      "Gutshot"
+     ],
+     "matches": 13147,
+     "win": 47.5
+    }
+   ]
+  },
+  "Victor": {
+   "maxed_first": [
+    {
+     "ability": "Pain Battery",
+     "share": 57.4,
+     "win": 53.8,
+     "matches": 777442
+    },
+    {
+     "ability": "Shocking Reanimation",
+     "share": 27.1,
+     "win": 53.0,
+     "matches": 367430
+    },
+    {
+     "ability": "Aura of Suffering",
+     "share": 7.6,
+     "win": 53.4,
+     "matches": 102282
+    },
+    {
+     "ability": "Jumpstart",
+     "share": 6.9,
+     "win": 49.6,
+     "matches": 93164
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 23.4,
+     "matches": 13057
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Aura of Suffering",
+      "Aura of Suffering"
+     ],
+     "matches": 179298,
+     "win": 57.0
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Aura of Suffering",
+      "Shocking Reanimation"
+     ],
+     "matches": 126709,
+     "win": 54.5
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Aura of Suffering",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Jumpstart",
+      "Jumpstart"
+     ],
+     "matches": 47389,
+     "win": 50.6
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Aura of Suffering",
+      "Shocking Reanimation",
+      "Shocking Reanimation"
+     ],
+     "matches": 40233,
+     "win": 54.4
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering"
+     ],
+     "matches": 20814,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Aura of Suffering",
+      "Jumpstart",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering"
+     ],
+     "matches": 19331,
+     "win": 55.0
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Jumpstart"
+     ],
+     "matches": 16786,
+     "win": 53.1
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Aura of Suffering",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Pain Battery"
+     ],
+     "matches": 15819,
+     "win": 57.2
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation"
+     ],
+     "matches": 11530,
+     "win": 55.6
+    },
+    {
+     "order": [
+      "Pain Battery",
+      "Pain Battery",
+      "Jumpstart",
+      "Aura of Suffering",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Pain Battery",
+      "Shocking Reanimation",
+      "Shocking Reanimation",
+      "Shocking Reanimation"
+     ],
+     "matches": 8145,
+     "win": 55.1
+    }
+   ]
+  },
+  "Vindicta": {
+   "maxed_first": [
+    {
+     "ability": "Flight",
+     "share": 41.8,
+     "win": 49.6,
+     "matches": 607370
+    },
+    {
+     "ability": "Stake",
+     "share": 24.2,
+     "win": 50.4,
+     "matches": 352009
+    },
+    {
+     "ability": "Assassinate",
+     "share": 20.6,
+     "win": 48.6,
+     "matches": 299731
+    },
+    {
+     "ability": "Crow Familiar",
+     "share": 11.9,
+     "win": 48.0,
+     "matches": 172697
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.4,
+     "win": 28.2,
+     "matches": 20353
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Crow Familiar",
+      "Stake",
+      "Stake",
+      "Flight",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Stake",
+      "Stake",
+      "Crow Familiar"
+     ],
+     "matches": 118144,
+     "win": 51.1
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Crow Familiar",
+      "Stake",
+      "Flight",
+      "Crow Familiar",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Stake",
+      "Stake"
+     ],
+     "matches": 96010,
+     "win": 50.1
+    },
+    {
+     "order": [
+      "Stake",
+      "Stake",
+      "Crow Familiar",
+      "Flight",
+      "Stake",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Crow Familiar",
+      "Crow Familiar"
+     ],
+     "matches": 42561,
+     "win": 50.5
+    },
+    {
+     "order": [
+      "Stake",
+      "Stake",
+      "Flight",
+      "Crow Familiar",
+      "Stake",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Flight",
+      "Flight"
+     ],
+     "matches": 32105,
+     "win": 48.9
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Crow Familiar",
+      "Flight",
+      "Flight",
+      "Stake",
+      "Crow Familiar",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Crow Familiar"
+     ],
+     "matches": 28463,
+     "win": 46.1
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Flight",
+      "Stake",
+      "Stake",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Crow Familiar",
+      "Crow Familiar",
+      "Stake"
+     ],
+     "matches": 25976,
+     "win": 53.3
+    },
+    {
+     "order": [
+      "Stake",
+      "Stake",
+      "Crow Familiar",
+      "Flight",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Stake",
+      "Flight",
+      "Flight"
+     ],
+     "matches": 22868,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Crow Familiar",
+      "Stake",
+      "Stake",
+      "Flight",
+      "Flight",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Stake"
+     ],
+     "matches": 22063,
+     "win": 48.9
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Crow Familiar",
+      "Stake",
+      "Stake",
+      "Flight",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Stake",
+      "Stake"
+     ],
+     "matches": 20741,
+     "win": 49.9
+    },
+    {
+     "order": [
+      "Crow Familiar",
+      "Stake",
+      "Stake",
+      "Flight",
+      "Stake",
+      "Assassinate",
+      "Assassinate",
+      "Assassinate",
+      "Crow Familiar",
+      "Crow Familiar"
+     ],
+     "matches": 15512,
+     "win": 51.2
+    }
+   ]
+  },
+  "Violet": {
+   "maxed_first": [
+    {
+     "ability": "Living Ink",
+     "share": 78.1,
+     "win": 49.7,
+     "matches": 765668
+    },
+    {
+     "ability": "Still Life",
+     "share": 15.2,
+     "win": 48.3,
+     "matches": 149288
+    },
+    {
+     "ability": "Flow State",
+     "share": 3.5,
+     "win": 47.5,
+     "matches": 34512
+    },
+    {
+     "ability": "Abstract Landscape",
+     "share": 2.3,
+     "win": 47.8,
+     "matches": 22767
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 26.5,
+     "matches": 7934
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Living Ink",
+      "Living Ink",
+      "Still Life",
+      "Still Life",
+      "Flow State",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Abstract Landscape",
+      "Abstract Landscape"
+     ],
+     "matches": 64088,
+     "win": 52.3
+    },
+    {
+     "order": [
+      "Living Ink",
+      "Living Ink",
+      "Still Life",
+      "Flow State",
+      "Living Ink",
+      "Still Life",
+      "Abstract Landscape",
+      "Living Ink",
+      "Flow State",
+      "Abstract Landscape"
+     ],
+     "matches": 53056,
+     "win": 46.7
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Living Ink",
+      "Flow State",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Still Life",
+      "Still Life"
+     ],
+     "matches": 44646,
+     "win": 50.4
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Living Ink",
+      "Flow State",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Abstract Landscape",
+      "Abstract Landscape"
+     ],
+     "matches": 29580,
+     "win": 50.9
+    },
+    {
+     "order": [
+      "Living Ink",
+      "Living Ink",
+      "Still Life",
+      "Flow State",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Abstract Landscape",
+      "Abstract Landscape",
+      "Abstract Landscape"
+     ],
+     "matches": 29345,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Living Ink",
+      "Flow State",
+      "Still Life",
+      "Abstract Landscape",
+      "Living Ink",
+      "Living Ink",
+      "Still Life"
+     ],
+     "matches": 25223,
+     "win": 52.2
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Flow State",
+      "Still Life",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Living Ink",
+      "Abstract Landscape"
+     ],
+     "matches": 22366,
+     "win": 48.9
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Flow State",
+      "Flow State",
+      "Flow State",
+      "Abstract Landscape",
+      "Flow State",
+      "Abstract Landscape",
+      "Abstract Landscape"
+     ],
+     "matches": 18756,
+     "win": 48.3
+    },
+    {
+     "order": [
+      "Living Ink",
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Flow State",
+      "Living Ink",
+      "Abstract Landscape",
+      "Living Ink",
+      "Abstract Landscape",
+      "Abstract Landscape"
+     ],
+     "matches": 16751,
+     "win": 53.6
+    },
+    {
+     "order": [
+      "Still Life",
+      "Still Life",
+      "Living Ink",
+      "Living Ink",
+      "Flow State",
+      "Still Life",
+      "Abstract Landscape",
+      "Still Life",
+      "Flow State",
+      "Flow State"
+     ],
+     "matches": 13053,
+     "win": 48.6
+    }
+   ]
+  },
+  "Viscous": {
+   "maxed_first": [
+    {
+     "ability": "Splatter",
+     "share": 39.7,
+     "win": 45.6,
+     "matches": 292752
+    },
+    {
+     "ability": "Puddle Punch",
+     "share": 38.3,
+     "win": 49.3,
+     "matches": 282624
+    },
+    {
+     "ability": "The Cube",
+     "share": 16.6,
+     "win": 43.4,
+     "matches": 122767
+    },
+    {
+     "ability": "Goo Ball",
+     "share": 4.4,
+     "win": 46.5,
+     "matches": 32196
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 24.3,
+     "matches": 7425
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Puddle Punch",
+      "Puddle Punch",
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Splatter",
+      "Goo Ball",
+      "Puddle Punch",
+      "Puddle Punch",
+      "The Cube"
+     ],
+     "matches": 43954,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Goo Ball",
+      "Splatter",
+      "Puddle Punch",
+      "The Cube",
+      "The Cube"
+     ],
+     "matches": 42080,
+     "win": 45.8
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Goo Ball",
+      "Goo Ball",
+      "Goo Ball",
+      "Splatter",
+      "Goo Ball"
+     ],
+     "matches": 39891,
+     "win": 45.1
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Puddle Punch",
+      "Goo Ball",
+      "The Cube",
+      "The Cube",
+      "The Cube"
+     ],
+     "matches": 35861,
+     "win": 43.3
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Puddle Punch",
+      "Goo Ball",
+      "Puddle Punch",
+      "Puddle Punch",
+      "The Cube"
+     ],
+     "matches": 26369,
+     "win": 52.1
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Goo Ball",
+      "Splatter",
+      "Puddle Punch",
+      "Puddle Punch",
+      "Puddle Punch"
+     ],
+     "matches": 17642,
+     "win": 47.8
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Goo Ball",
+      "Splatter",
+      "Puddle Punch",
+      "Goo Ball",
+      "Goo Ball"
+     ],
+     "matches": 16279,
+     "win": 48.2
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Puddle Punch",
+      "Goo Ball",
+      "Puddle Punch",
+      "Puddle Punch",
+      "Splatter"
+     ],
+     "matches": 10947,
+     "win": 48.6
+    },
+    {
+     "order": [
+      "Puddle Punch",
+      "Puddle Punch",
+      "The Cube",
+      "The Cube",
+      "Splatter",
+      "The Cube",
+      "Goo Ball",
+      "The Cube",
+      "Splatter",
+      "Goo Ball"
+     ],
+     "matches": 9212,
+     "win": 38.9
+    },
+    {
+     "order": [
+      "Splatter",
+      "Splatter",
+      "The Cube",
+      "Puddle Punch",
+      "Splatter",
+      "Puddle Punch",
+      "Goo Ball",
+      "Goo Ball",
+      "Goo Ball",
+      "Goo Ball"
+     ],
+     "matches": 5716,
+     "win": 51.7
+    }
+   ]
+  },
+  "Vyper": {
+   "maxed_first": [
+    {
+     "ability": "Slither",
+     "share": 70.0,
+     "win": 49.0,
+     "matches": 560892
+    },
+    {
+     "ability": "Lethal Venom",
+     "share": 16.9,
+     "win": 47.2,
+     "matches": 135722
+    },
+    {
+     "ability": "Screwjab Dagger",
+     "share": 9.2,
+     "win": 42.7,
+     "matches": 74112
+    },
+    {
+     "ability": "Petrifying Bola",
+     "share": 2.7,
+     "win": 44.1,
+     "matches": 21547
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 21.5,
+     "matches": 9161
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Slither",
+      "Slither",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Screwjab Dagger",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Lethal Venom",
+      "Lethal Venom"
+     ],
+     "matches": 55412,
+     "win": 49.2
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Lethal Venom",
+      "Slither",
+      "Petrifying Bola",
+      "Petrifying Bola",
+      "Slither",
+      "Slither"
+     ],
+     "matches": 35286,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Slither",
+      "Slither",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Lethal Venom",
+      "Lethal Venom"
+     ],
+     "matches": 29073,
+     "win": 48.6
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Slither",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Petrifying Bola",
+      "Petrifying Bola"
+     ],
+     "matches": 24509,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Lethal Venom",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Slither",
+      "Lethal Venom"
+     ],
+     "matches": 24160,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Lethal Venom",
+      "Petrifying Bola",
+      "Slither",
+      "Petrifying Bola",
+      "Slither"
+     ],
+     "matches": 19667,
+     "win": 47.6
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Slither",
+      "Slither",
+      "Screwjab Dagger",
+      "Petrifying Bola",
+      "Slither",
+      "Slither",
+      "Petrifying Bola"
+     ],
+     "matches": 15942,
+     "win": 50.7
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Slither",
+      "Petrifying Bola"
+     ],
+     "matches": 11606,
+     "win": 49.1
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Lethal Venom",
+      "Slither",
+      "Lethal Venom",
+      "Petrifying Bola",
+      "Slither",
+      "Slither",
+      "Slither"
+     ],
+     "matches": 10127,
+     "win": 47.9
+    },
+    {
+     "order": [
+      "Screwjab Dagger",
+      "Screwjab Dagger",
+      "Lethal Venom",
+      "Slither",
+      "Slither",
+      "Slither",
+      "Petrifying Bola",
+      "Slither",
+      "Petrifying Bola",
+      "Petrifying Bola"
+     ],
+     "matches": 9475,
+     "win": 55.1
+    }
+   ]
+  },
+  "Warden": {
+   "maxed_first": [
+    {
+     "ability": "Alchemical Flask",
+     "share": 86.3,
+     "win": 52.4,
+     "matches": 991626
+    },
+    {
+     "ability": "Last Stand",
+     "share": 5.6,
+     "win": 49.0,
+     "matches": 64186
+    },
+    {
+     "ability": "Binding Word",
+     "share": 4.6,
+     "win": 48.2,
+     "matches": 52893
+    },
+    {
+     "ability": "Willpower",
+     "share": 2.7,
+     "win": 47.5,
+     "matches": 30975
+    },
+    {
+     "ability": "none maxed",
+     "share": 0.8,
+     "win": 24.6,
+     "matches": 8711
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Binding Word",
+      "Binding Word",
+      "Binding Word"
+     ],
+     "matches": 193189,
+     "win": 53.7
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Willpower",
+      "Willpower",
+      "Last Stand"
+     ],
+     "matches": 175591,
+     "win": 54.5
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Willpower",
+      "Willpower",
+      "Willpower"
+     ],
+     "matches": 100530,
+     "win": 53.6
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Last Stand",
+      "Last Stand",
+      "Willpower"
+     ],
+     "matches": 31979,
+     "win": 50.5
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Last Stand",
+      "Last Stand",
+      "Alchemical Flask",
+      "Willpower"
+     ],
+     "matches": 24995,
+     "win": 53.1
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Binding Word",
+      "Willpower",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Willpower",
+      "Willpower",
+      "Last Stand"
+     ],
+     "matches": 14812,
+     "win": 55.4
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Binding Word",
+      "Willpower",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Binding Word",
+      "Binding Word",
+      "Binding Word"
+     ],
+     "matches": 11529,
+     "win": 52.7
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Willpower",
+      "Willpower",
+      "Binding Word"
+     ],
+     "matches": 7539,
+     "win": 53.0
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Alchemical Flask",
+      "Last Stand",
+      "Last Stand",
+      "Binding Word"
+     ],
+     "matches": 6841,
+     "win": 51.9
+    },
+    {
+     "order": [
+      "Alchemical Flask",
+      "Alchemical Flask",
+      "Willpower",
+      "Willpower",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand",
+      "Binding Word",
+      "Alchemical Flask",
+      "Last Stand"
+     ],
+     "matches": 4375,
+     "win": 53.6
+    }
+   ]
+  },
+  "Wraith": {
+   "maxed_first": [
+    {
+     "ability": "Full Auto",
+     "share": 51.6,
+     "win": 47.4,
+     "matches": 549690
+    },
+    {
+     "ability": "Card Trick",
+     "share": 46.0,
+     "win": 46.2,
+     "matches": 490633
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.0,
+     "win": 20.5,
+     "matches": 10139
+    },
+    {
+     "ability": "Project Mind",
+     "share": 0.8,
+     "win": 45.4,
+     "matches": 8295
+    },
+    {
+     "ability": "Telekinesis",
+     "share": 0.7,
+     "win": 42.0,
+     "matches": 7527
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Full Auto",
+      "Telekinesis",
+      "Full Auto",
+      "Full Auto",
+      "Project Mind"
+     ],
+     "matches": 150109,
+     "win": 48.1
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Card Trick",
+      "Full Auto",
+      "Full Auto",
+      "Telekinesis"
+     ],
+     "matches": 91485,
+     "win": 49.6
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Full Auto",
+      "Telekinesis",
+      "Full Auto",
+      "Project Mind",
+      "Full Auto"
+     ],
+     "matches": 57993,
+     "win": 49.2
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Project Mind",
+      "Full Auto",
+      "Card Trick",
+      "Full Auto",
+      "Telekinesis",
+      "Full Auto",
+      "Full Auto",
+      "Card Trick"
+     ],
+     "matches": 35554,
+     "win": 49.4
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Telekinesis",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind"
+     ],
+     "matches": 29645,
+     "win": 46.6
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Card Trick",
+      "Telekinesis",
+      "Full Auto",
+      "Full Auto"
+     ],
+     "matches": 18415,
+     "win": 45.8
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Telekinesis",
+      "Card Trick",
+      "Project Mind",
+      "Full Auto"
+     ],
+     "matches": 16580,
+     "win": 48.5
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Project Mind",
+      "Telekinesis",
+      "Full Auto",
+      "Full Auto",
+      "Full Auto"
+     ],
+     "matches": 14687,
+     "win": 46.8
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Full Auto"
+     ],
+     "matches": 12280,
+     "win": 47.0
+    },
+    {
+     "order": [
+      "Card Trick",
+      "Card Trick",
+      "Full Auto",
+      "Project Mind",
+      "Card Trick",
+      "Telekinesis",
+      "Card Trick",
+      "Full Auto",
+      "Full Auto",
+      "Full Auto"
+     ],
+     "matches": 11888,
+     "win": 48.8
+    }
+   ]
+  },
+  "Yamato": {
+   "maxed_first": [
+    {
+     "ability": "Power Slash",
+     "share": 75.9,
+     "win": 48.1,
+     "matches": 937705
+    },
+    {
+     "ability": "Flying Slash",
+     "share": 15.7,
+     "win": 48.4,
+     "matches": 194468
+    },
+    {
+     "ability": "Crimson Slash",
+     "share": 4.9,
+     "win": 47.7,
+     "matches": 60432
+    },
+    {
+     "ability": "Shadow Transformation",
+     "share": 2.3,
+     "win": 45.3,
+     "matches": 28778
+    },
+    {
+     "ability": "none maxed",
+     "share": 1.1,
+     "win": 22.5,
+     "matches": 14023
+    }
+   ],
+   "first_10_points": [
+    {
+     "order": [
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Crimson Slash"
+     ],
+     "matches": 249330,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Power Slash"
+     ],
+     "matches": 171870,
+     "win": 48.1
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Shadow Transformation",
+      "Flying Slash",
+      "Crimson Slash",
+      "Crimson Slash",
+      "Crimson Slash"
+     ],
+     "matches": 35691,
+     "win": 51.3
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Flying Slash"
+     ],
+     "matches": 28773,
+     "win": 49.9
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Power Slash",
+      "Crimson Slash"
+     ],
+     "matches": 24340,
+     "win": 50.0
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Shadow Transformation"
+     ],
+     "matches": 23074,
+     "win": 49.6
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Shadow Transformation",
+      "Flying Slash",
+      "Crimson Slash",
+      "Crimson Slash"
+     ],
+     "matches": 18708,
+     "win": 50.1
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Crimson Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Power Slash",
+      "Power Slash"
+     ],
+     "matches": 11726,
+     "win": 47.7
+    },
+    {
+     "order": [
+      "Crimson Slash",
+      "Crimson Slash",
+      "Flying Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Power Slash",
+      "Shadow Transformation",
+      "Shadow Transformation",
+      "Flying Slash",
+      "Power Slash"
+     ],
+     "matches": 10277,
+     "win": 45.2
+    },
+    {
+     "order": [
+      "Power Slash",
+      "Power Slash",
+      "Crimson Slash",
+      "Flying Slash",
+      "Power Slash",
+      "Shadow Transformation",
+      "Power Slash",
+      "Crimson Slash",
+      "Crimson Slash",
+      "Crimson Slash"
+     ],
+     "matches": 8570,
+     "win": 46.5
+    }
+   ]
+  }
+ }
+}

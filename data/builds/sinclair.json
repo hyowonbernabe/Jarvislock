@@ -1,0 +1,846 @@
+[
+ {
+  "name": "CF3 Magic Bolts of Boom V2.2",
+  "id": 726719,
+  "updated": "2026-12-14",
+  "outdated": false,
+  "matches": 139175,
+  "win": 47.2,
+  "groups": [
+   {
+    "title": "OUCH",
+    "optional": true,
+    "items": [
+     "Extra Regen"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Magic Wand",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "THE GOOD STUFF",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ROAM AND BONE",
+    "optional": false,
+    "items": [
+     "Fortitude",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BOOM",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Good Veggies",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BREAD AND BUTTERS",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Duration Extender",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Vexing Bolt",
+     "Duration Extender": "Spectral Assistant"
+    }
+   },
+   {
+    "title": "BOOM2",
+    "optional": false,
+    "items": [
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "IM TIRED OF WAITING",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Spectral Assistant"
+    }
+   },
+   {
+    "title": "RICH AF",
+    "optional": false,
+    "items": [
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "NUKE or SEVEN",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BRAWL",
+    "optional": false,
+    "items": [
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "THE OLD WAYS",
+    "optional": true,
+    "items": [
+     "Trophy Collector",
+     "Veil Walker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "VALID",
+    "optional": true,
+    "items": [
+     "Arcane Surge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "BEBOP",
+    "optional": false,
+    "items": [
+     "Mystic Slow",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "CURSSSEE",
+    "optional": false,
+    "items": [
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "GOOFY",
+    "optional": false,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "THE EVIL COMBO",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Vortex Web"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "VINDICTA",
+    "optional": false,
+    "items": [
+     "Knockdown",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "SEVEN",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Infuser"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "DOUBLE",
+    "optional": false,
+    "items": [
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Rabbit Hex"
+    }
+   },
+   {
+    "title": "RARE",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "THAT DAMN GUN",
+    "optional": false,
+    "items": [
+     "Disarming Hex",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MORE ULTS",
+    "optional": false,
+    "items": [
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HOW TO",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "TESTER",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Mikey Bolt Sinclair",
+  "id": 992292,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 56424,
+  "win": 47.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Charge",
+     "Monster Rounds",
+     "Mystic Burst",
+     "Rapid Recharge",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Reactive Barrier",
+     "Boundless Spirit",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "Farm",
+    "optional": false,
+    "items": [
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Tankbuster",
+     "Spirit Burn",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Diviner's Kevlar",
+     "Magic Carpet",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Lightning Scroll",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Utility",
+    "optional": false,
+    "items": [
+     "Echo Shard",
+     "Vortex Web",
+     "Scourge",
+     "Guardian Ward",
+     "Divine Barrier",
+     "Cheat Death",
+     "Indomitable",
+     "Unstoppable"
+    ],
+    "imbue": {
+     "Echo Shard": "Rabbit Hex"
+    }
+   },
+   {
+    "title": "GREEN",
+    "optional": false,
+    "items": [
+     "Veil Walker",
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Metal Skin",
+     "Fortitude",
+     "Spirit Shielding",
+     "Weapon Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Ori's CF3 Rework (Fully, FULLY Annotated)",
+  "id": 696318,
+  "updated": "2026-12-01",
+  "outdated": false,
+  "matches": 46760,
+  "win": 45.7,
+  "groups": [
+   {
+    "title": "laning",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Mystic Burst",
+     "Rapid Recharge",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "alt lane",
+    "optional": true,
+    "items": [
+     "Compress Cooldown",
+     "Duration Extender",
+     "Spirit Sap"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Spectral Assistant",
+     "Duration Extender": "Spectral Assistant"
+    }
+   },
+   {
+    "title": "money is green for a reason",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Enchanter's Emblem",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "alt money is green",
+    "optional": true,
+    "items": [
+     "Restorative Locket",
+     "Dispel Magic",
+     "Debuff Reducer",
+     "Veil Walker",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "counterspell",
+    "optional": true,
+    "items": [
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "the important part",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Boundless Spirit",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Tankbuster",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Superior Duration",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Vexing Bolt",
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "moar everything",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "i hate Seven",
+    "optional": true,
+    "items": [
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "they schmoovin",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Knockdown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "trapping",
+    "optional": true,
+    "items": [
+     "Mystic Slow",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ult spam",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "anti Graves/Haze/Wraith/Fern technique",
+    "optional": true,
+    "items": [
+     "Disarming Hex",
+     "Metal Skin",
+     "Bullet Resilience",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2 + 3 + 1 + Q + 1 + Q",
+    "optional": true,
+    "items": [
+     "Echo Shard",
+     "Crushing Fists",
+     "Spirit Snatch",
+     "Lifestrike",
+     "Juggernaut"
+    ],
+    "imbue": {
+     "Echo Shard": "Rabbit Hex"
+    }
+   },
+   {
+    "title": "anti-spirit",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "i will show you the world",
+    "optional": true,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "dying during ults",
+    "optional": true,
+    "items": [
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "build ends here, test area below (if you make any conculsions or want to add to my build, text me on discord! my user is oriwaslost",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "testing",
+    "optional": true,
+    "items": [
+     "Focus Lens",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "tested",
+    "optional": true,
+    "items": [
+     "Arcane Surge",
+     "Surge of Power"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "RAIGEKI THE ULTIMATE WIZARD - RANK 1 SINCLAIR",
+  "id": 280256,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 39499,
+  "win": 45.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Rapid Recharge",
+     "Cultist Sacrifice",
+     "Opening Rounds",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Pick 1 for green spike",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core items",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Magic Carpet",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Current AP order is 22111233, from here put points in ult if you think its worth it against their comp or just max rabbit if not.",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Lategame Utility",
+    "optional": true,
+    "items": [
+     "Vortex Web",
+     "Echo Shard",
+     "Scourge",
+     "Spirit Burn",
+     "Divine Barrier",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {
+     "Echo Shard": "Rabbit Hex"
+    }
+   },
+   {
+    "title": "More damage if team lacks it",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Tankbuster",
+     "Mystic Reverb",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healbane",
+     "Metal Skin",
+     "Indomitable",
+     "Unstoppable",
+     "Slowing Hex",
+     "Disarming Hex",
+     "Knockdown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Only here so quickbuy works",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Vexing Bolt",
+     "Compress Cooldown": "Audience Participation",
+     "Duration Extender": "Rabbit Hex"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Styllar Bolt Magician",
+  "id": 397185,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 22741,
+  "win": 43.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy at least 1",
+    "optional": false,
+    "items": [
+     "Enchanter's Emblem",
+     "Reactive Barrier",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Mystic Expansion",
+     "Boundless Spirit",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "Greens",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Veil Walker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Utility",
+    "optional": false,
+    "items": [
+     "Echo Shard",
+     "Vortex Web",
+     "Divine Barrier",
+     "Diviner's Kevlar",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Cheat Death"
+    ],
+    "imbue": {
+     "Echo Shard": "Rabbit Hex"
+    }
+   },
+   {
+    "title": "Shit Team",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Grit",
+     "Cultist Sacrifice",
+     "Weapon Shielding",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Alchemical Fire",
+     "Surge of Power",
+     "Unstoppable",
+     "Indomitable",
+     "Knockdown",
+     "Magic Carpet"
+    ],
+    "imbue": {
+     "Surge of Power": "Vexing Bolt"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Sinclair - Spirit Build [52% WR] [tracklock.gg]",
+  "id": 317847,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 21204,
+  "win": 44.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Rapid Recharge",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Boundless Spirit",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Vexing Bolt"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Superior Cooldown",
+     "Escalating Exposure",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Fortitude",
+     "Dispel Magic",
+     "Extra Health",
+     "Diviner's Kevlar",
+     "Unstoppable",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Mystic Burst",
+     "Monster Rounds",
+     "High-Velocity Rounds",
+     "Grit",
+     "Healbane",
+     "Opening Rounds",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Tankbuster",
+     "Cultist Sacrifice",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Magic Carpet"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Vexing Bolt"
+    }
+   }
+  ]
+ }
+]

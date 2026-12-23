@@ -1,0 +1,663 @@
+[
+ {
+  "name": "BIG BELLY DYNAMO DADDY STEPS ON HIS STUDENTS",
+  "id": 625258,
+  "updated": "2026-11-16",
+  "outdated": true,
+  "matches": 160790,
+  "win": 54.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Trophy Collector",
+     "Headhunter",
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Optional Early",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Arcane Surge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Tankbuster",
+     "Greater Expansion",
+     "Spirit Resilience",
+     "Superior Cooldown",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid/Late Gun Items",
+    "optional": true,
+    "items": [
+     "Weighted Shots",
+     "Spirit Rend",
+     "Silencer",
+     "Spiritual Overflow",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Mystic Reverb",
+     "Refresher",
+     "Transcendent Cooldown",
+     "Unstoppable"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Counter Buys",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Metal Skin",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Optionals",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other viable items",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Indomitable",
+     "Echo Shard",
+     "Plated Armor",
+     "Spellbreaker",
+     "Healing Tempo",
+     "Divine Barrier",
+     "Juggernaut"
+    ],
+    "imbue": {
+     "Echo Shard": "Quantum Entanglement"
+    }
+   },
+   {
+    "title": "Big Belly Extras",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Disables",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Disarming Hex",
+     "Cursed Relic",
+     "Suppressor"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Dynamo - Spirit Build [60% WR] [tracklock.gg]",
+  "id": 317829,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 76161,
+  "win": 52.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Arcane Surge",
+     "Trophy Collector",
+     "Mystic Expansion",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Singularity",
+     "Compress Cooldown": "Singularity"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Duration Extender",
+     "Refresher"
+    ],
+    "imbue": {
+     "Duration Extender": "Singularity"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Superior Duration",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Unstoppable",
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Spirit Resilience",
+     "Battle Vest",
+     "Cheat Death",
+     "Diviner's Kevlar",
+     "Plated Armor",
+     "Witchmail",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "Healing Rite",
+     "Bullet Resist Shredder",
+     "Recharging Rush",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Headhunter",
+     "Cultist Sacrifice",
+     "Heroic Aura",
+     "Indomitable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "DA BIGGEST WAGH",
+  "id": 199220,
+  "updated": "2026-12-20",
+  "outdated": false,
+  "matches": 75619,
+  "win": 52.7,
+  "groups": [
+   {
+    "title": "Bottom feeda",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Extra Charge",
+     "Long Range",
+     "Sharpshooter",
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Mystic Expansion",
+     "Extra Spirit",
+     "Surge of Power"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Kinetic Pulse",
+     "Surge of Power": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Mobsta",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "WAAAGH MONGA!",
+    "optional": false,
+    "items": [
+     "Mystic Reverb",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Unstoppable",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Kinetic Pulse"
+    }
+   },
+   {
+    "title": "Lane Straggla",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Suppressor",
+     "Healbane",
+     "Golden Goose Egg",
+     "Reactive Barrier",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Straggla",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Enchanter's Emblem",
+     "Superior Duration",
+     "Battle Vest",
+     "Silence Wave",
+     "Counterspell",
+     "Greater Expansion",
+     "Stamina Mastery",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Straggla",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Cursed Relic",
+     "Spellbreaker",
+     "Plated Armor",
+     "Vortex Web",
+     "Scourge",
+     "Juggernaut",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "THE BIGGEST THE LARGEST (Halloween Edition)",
+  "id": 663674,
+  "updated": "2026-11-01",
+  "outdated": true,
+  "matches": 63468,
+  "win": 52.9,
+  "groups": [
+   {
+    "title": "Laning!!",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Arcane Surge",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Mystic Expansion",
+     "Healing Booster"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Singularity",
+     "Duration Extender": "Singularity",
+     "Mystic Expansion": "Singularity"
+    }
+   },
+   {
+    "title": "In Case of emergencies",
+    "optional": false,
+    "items": [
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Post-Laning",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Refresher",
+     "Greater Expansion",
+     "Superior Duration",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "EndGame!",
+    "optional": false,
+    "items": [
+     "Unstoppable",
+     "Witchmail",
+     "Plated Armor",
+     "Healing Tempo",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The G U N",
+    "optional": true,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Headshot Booster",
+     "Headhunter",
+     "Recharging Rush",
+     "Ballistic Enchantment",
+     "Close Quarters",
+     "Point Blank"
+    ],
+    "imbue": {
+     "Ballistic Enchantment": "Singularity"
+    }
+   },
+   {
+    "title": "Situationals",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Indomitable",
+     "Counterspell",
+     "Knockdown",
+     "Magic Carpet",
+     "Escalating Exposure",
+     "Cheat Death",
+     "Cursed Relic",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Tips and Tricks: You want to be able to ult as soon as posible during lane to be able to have it back for the first rift fight, after that you should have a timer to ult once before and during every rift fight so keep that tempo going until refresher",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Check: https://www.twitch.tv/leafar_odk_ To see me in action! also Check my YT Channel if you want to see some tips and short form content at: https://www.youtube.com/@Leafar_ODK  :)",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Venta Last Stomp/Singularity",
+  "id": 236021,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 61306,
+  "win": 54.9,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Extra Charge",
+     "Battle Vest",
+     "Swift Striker",
+     "Headhunter",
+     "Rapid Recharge",
+     "Compress Cooldown",
+     "Spirit Resilience",
+     "Recharging Rush",
+     "Warp Stone"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Singularity"
+    }
+   },
+   {
+    "title": "Early Optionals",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Debuff Reducer",
+     "Unstoppable",
+     "Duration Extender",
+     "Mystic Expansion",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Refresher",
+     "Indomitable"
+    ],
+    "imbue": {
+     "Duration Extender": "Singularity",
+     "Mystic Expansion": "Singularity"
+    }
+   },
+   {
+    "title": "Mid Optionals",
+    "optional": true,
+    "items": [
+     "Heroic Aura",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Scourge",
+     "Transcendent Cooldown",
+     "Cheat Death",
+     "Crippling Headshot",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other viable items",
+    "optional": true,
+    "items": [
+     "Plated Armor",
+     "Spellbreaker",
+     "Phantom Strike",
+     "Vortex Web",
+     "Juggernaut",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Disables",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Disarming Hex",
+     "Silence Wave",
+     "Knockdown",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter Buys",
+    "optional": true,
+    "items": [
+     "Decay",
+     "Dispel Magic",
+     "Counterspell",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Dynamo (twitch.tv/piggyxdd)",
+  "id": 552870,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 49066,
+  "win": 54.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Close Quarters",
+     "Extra Regen",
+     "Bullet Resist Shredder",
+     "Enchanter's Emblem",
+     "Heroic Aura",
+     "Recharging Rush"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "misc early",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "Monster Rounds",
+     "Rusted Barrel",
+     "Grit",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Extra Stamina",
+     "Arcane Surge",
+     "Warp Stone",
+     "Mystic Expansion",
+     "Duration Extender",
+     "Unstoppable",
+     "Superior Duration",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Singularity",
+     "Duration Extender": "Singularity"
+    }
+   },
+   {
+    "title": "Utility",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Restorative Locket",
+     "Rescue Beam",
+     "Slowing Hex",
+     "Suppressor",
+     "Silence Wave",
+     "Knockdown",
+     "Decay"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Greens",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Trophy Collector",
+     "Spirit Shielding",
+     "Counterspell",
+     "Bullet Resilience",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Greater Expansion",
+     "Tankbuster",
+     "Scourge",
+     "Colossus",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Mystic Reverb"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun options",
+    "optional": true,
+    "items": [
+     "Weakening Headshot",
+     "Opening Rounds",
+     "Headhunter",
+     "Hunter's Aura",
+     "Cultist Sacrifice",
+     "Crippling Headshot"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,669 @@
+[
+ {
+  "name": "Fleed's Spirit Gambit (Updated for Patch!)",
+  "id": 967698,
+  "updated": "2026-12-05",
+  "outdated": false,
+  "matches": 103946,
+  "win": 49.0,
+  "groups": [
+   {
+    "title": "Reasonable L->R",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Suppressor",
+     "Tankbuster",
+     "Greater Expansion",
+     "Arcane Surge",
+     "Mystic Vulnerability",
+     "Mystic Slow",
+     "Superior Cooldown",
+     "Boundless Spirit",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Setup Bishop",
+     "Compress Cooldown": "Setup Bishop"
+    }
+   },
+   {
+    "title": "The Item.",
+    "optional": false,
+    "items": [
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Lightning Scroll",
+     "Escalating Exposure",
+     "Vortex Web",
+     "Mystic Reverb",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Setup Bishop"
+    }
+   },
+   {
+    "title": "RUSH TO WIN LANE",
+    "optional": true,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "If you are going 4.8k green",
+    "optional": false,
+    "items": [
+     "Guardian Ward",
+     "Enchanter's Emblem",
+     "Healbane",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Definitely optimal",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Don't make me buy these please",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Cursed Relic",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Forbidden Late Game Survivability Green",
+    "optional": true,
+    "items": [
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "I used to build this",
+    "optional": false,
+    "items": [
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "YaBoyCJ Solomon Spirit Solved V1.2",
+  "id": 868430,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 48641,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "Early Core",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Mystic Burst",
+     "Enchanter's Emblem",
+     "Spirit Lifesteal",
+     "Guardian Ward",
+     "Superior Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Setup Bishop",
+     "Compress Cooldown": "Setup Bishop"
+    }
+   },
+   {
+    "title": "Early Support",
+    "optional": true,
+    "items": [
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Core",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Tankbuster",
+     "Boundless Spirit",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Lightning Scroll",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Witchmail",
+     "Diviner's Kevlar",
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Super Late Other Picks",
+    "optional": true,
+    "items": [
+     "Crippling Headshot",
+     "Mystic Reverb",
+     "Vortex Web",
+     "Echo Shard",
+     "Scourge",
+     "Focus Lens",
+     "Divine Barrier",
+     "Infuser"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Setup Bishop",
+     "Echo Shard": "Rook Battery"
+    }
+   },
+   {
+    "title": "Tips & Tricks",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "UPDATE LOG:",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : 亗 Zugzwang 亗 ( Solomon Spirit )",
+  "id": 868319,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 30867,
+  "win": 48.9,
+  "groups": [
+   {
+    "title": "1. Early",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Improved Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Extra Stamina",
+     "Guardian Ward",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Setup Bishop",
+     "Compress Cooldown": "Develop Queen"
+    }
+   },
+   {
+    "title": "4800 Guns",
+    "optional": true,
+    "items": [
+     "Opening Rounds",
+     "Alchemical Fire"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Tankbuster",
+     "Warp Stone",
+     "Mystic Slow",
+     "Stamina Mastery",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Armors",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3. End Game",
+    "optional": false,
+    "items": [
+     "Divine Barrier",
+     "Lightning Scroll",
+     "Transcendent Cooldown",
+     "Refresher",
+     "Vortex Web"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Cheat Death",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3200 Greens",
+    "optional": true,
+    "items": [
+     "Healing Nova",
+     "Dispel Magic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Spirit",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Mystic Reverb",
+     "Cursed Relic",
+     "Scourge",
+     "Ethereal Shift"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Setup Bishop"
+    }
+   },
+   {
+    "title": "3200 Spirit",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Disarming Hex",
+     "Superior Duration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1600 Greens",
+    "optional": true,
+    "items": [
+     "Reactive Barrier",
+     "Battle Vest",
+     "Healbane"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "CHECKMATE SPIRIT SOLOMON - deadlocked.gg",
+  "id": 869679,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 25108,
+  "win": 47.8,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Mystic Burst",
+     "Mystic Expansion",
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Setup Bishop",
+     "Compress Cooldown": "Setup Bishop"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Extra Stamina",
+     "Grit",
+     "Guardian Ward",
+     "Healbane",
+     "Extra Regen",
+     "Rebuttal",
+     "Spirit Shielding",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Mystic Vulnerability",
+     "Tankbuster",
+     "Mystic Slow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Arcane Surge",
+     "Warp Stone",
+     "Dispel Magic",
+     "Counterspell",
+     "Debuff Reducer",
+     "Reactive Barrier",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Magic Carpet",
+     "Escalating Exposure",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Lightning Scroll",
+     "Mystic Reverb",
+     "Ethereal Shift",
+     "Vortex Web",
+     "Spellbreaker",
+     "Indomitable",
+     "Plated Armor",
+     "Cursed Relic"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Setup Bishop"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Solomon (twitch.tv/piggyxdd)",
+  "id": 869710,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 22370,
+  "win": 48.2,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extra Spirit",
+     "Mystic Burst",
+     "Grit",
+     "Guardian Ward",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Setup Bishop",
+     "Compress Cooldown": "Setup Bishop"
+    }
+   },
+   {
+    "title": "Misc",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Monster Rounds",
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Enchanter's Emblem",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Warp Stone",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Util",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Knockdown",
+     "Rescue Beam",
+     "Decay",
+     "Cursed Relic",
+     "Echo Shard",
+     "Alchemical Fire",
+     "Disarming Hex"
+    ],
+    "imbue": {
+     "Echo Shard": "Kingside Knight"
+    }
+   },
+   {
+    "title": "Greens",
+    "optional": true,
+    "items": [
+     "Restorative Locket",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Stamina Mastery",
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Random",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Tankbuster",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Superior Duration",
+     "Mystic Vulnerability",
+     "Mystic Slow",
+     "Transcendent Cooldown",
+     "Magic Carpet",
+     "Escalating Exposure",
+     "Vortex Web",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "GUN",
+    "optional": true,
+    "items": [
+     "Swift Striker",
+     "Mystic Shot",
+     "Kinetic Dash",
+     "Long Range",
+     "Sharpshooter",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "GOTHAM CHESS MAXXING (FULLY annotated)",
+  "id": 869803,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 18693,
+  "win": 46.7,
+  "groups": [
+   {
+    "title": "Gun spike",
+    "optional": true,
+    "items": [
+     "Kinetic Dash",
+     "Mystic Shot",
+     "Spirit Shredder"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Arcane Surge",
+     "Improved Spirit",
+     "Mystic Slow",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early optionals",
+    "optional": true,
+    "items": [
+     "Mystic Regeneration",
+     "Guardian Ward",
+     "Suppressor",
+     "Slowing Hex",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "3.2k for Green invest",
+    "optional": true,
+    "items": [
+     "Stamina Mastery",
+     "Dispel Magic",
+     "Counterspell",
+     "Veil Walker",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Vortex Web",
+     "Boundless Spirit",
+     "Lightning Scroll",
+     "Magic Carpet"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Develop Queen"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Diviner's Kevlar",
+     "Mystic Reverb",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Setup Bishop"
+    }
+   },
+   {
+    "title": "Optionals",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Refresher",
+     "Spellbreaker",
+     "Indomitable",
+     "Radiant Regeneration",
+     "Spellslinger",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "SAY \"NO\" TO THIS ITEMS",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "High-Velocity Rounds",
+     "Mystic Burst",
+     "Opening Rounds",
+     "Titanic Magazine",
+     "Sharpshooter",
+     "Express Shot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Honest opinion of build",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,767 @@
+[
+ {
+  "name": "RawDawger (TTV RawDawgerDL)",
+  "id": 411712,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 193531,
+  "win": 56.3,
+  "groups": [
+   {
+    "title": "ᴄᴏʀᴇ",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Torment Pulse",
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Healing Booster",
+     "Mystic Vulnerability",
+     "Mystic Expansion",
+     "Infuser",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "ᴍɪᴅ ɢᴀᴍᴇ",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Ethereal Shift",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Shocking Reanimation"
+    }
+   },
+   {
+    "title": "Super Good Items But Enemy Comp Dependant.",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Debuff Reducer",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ʟᴀᴛᴇ",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Refresher",
+     "Juggernaut",
+     "Spellbreaker",
+     "Frenzy",
+     "Bullet Resilience",
+     "Unstoppable",
+     "Witchmail",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Big Damage",
+    "optional": true,
+    "items": [
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "if you want",
+    "optional": true,
+    "items": [
+     "Spirit Shredder",
+     "Extra Charge",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "NUCLEAR ANTI HEAL",
+    "optional": true,
+    "items": [
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Bad But Fun Larp Items.",
+    "optional": true,
+    "items": [
+     "Magic Carpet",
+     "Stamina Mastery",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Poo Item",
+    "optional": true,
+    "items": [
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "VICTOR PAIN AURA TANK [62% WR] [deadlocklabs.gg]",
+  "id": 923627,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 82204,
+  "win": 51.3,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Sprint Boots",
+     "Healbane",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Mystic Vulnerability",
+     "Mystic Expansion",
+     "Escalating Exposure",
+     "Compress Cooldown",
+     "Greater Expansion",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering",
+     "Compress Cooldown": "Shocking Reanimation"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Warp Stone",
+     "Radiant Regeneration",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Refresher",
+     "Frenzy",
+     "Healing Tempo",
+     "Spirit Burn",
+     "Ethereal Shift",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Witchmail",
+     "Juggernaut",
+     "Plated Armor",
+     "Indomitable"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Eido's Victor [Lockbuilds.com]",
+  "id": 652169,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 73837,
+  "win": 55.0,
+  "groups": [
+   {
+    "title": "Laning Phase.",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Improved Spirit",
+     "Torment Pulse",
+     "Spirit Lifesteal",
+     "Healing Booster",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional swaps",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Mystic Regeneration",
+     "Golden Goose Egg",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game.",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Mystic Expansion",
+     "Infuser",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "Mid Game Optional",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Final Form.",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Ethereal Shift",
+     "Transcendent Cooldown",
+     "Juggernaut",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game Optional.",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Spirit Burn",
+     "Cursed Relic",
+     "Leech",
+     "Witchmail",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Additional Guns",
+    "optional": true,
+    "items": [
+     "Ballistic Enchantment",
+     "Heroic Aura",
+     "Kinetic Dash",
+     "Berserker",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Against Gun Heroes",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "lomein  victor",
+  "id": 847995,
+  "updated": "2026-10-06",
+  "outdated": true,
+  "matches": 71734,
+  "win": 50.0,
+  "groups": [
+   {
+    "title": "ᴄᴏʀᴇ",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Extra Regen",
+     "Improved Spirit",
+     "Radiant Regeneration",
+     "Healing Booster",
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Extra Charge",
+     "Mystic Vulnerability",
+     "Mystic Expansion",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "ᴍɪᴅ ɢᴀᴍᴇ",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Infuser",
+     "Escalating Exposure",
+     "Suppressor",
+     "Transcendent Cooldown",
+     "Metal Skin",
+     "Ethereal Shift",
+     "Plated Armor",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Shocking Reanimation"
+    }
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "ʟᴀᴛᴇ",
+    "optional": true,
+    "items": [
+     "Spirit Burn",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Spellbreaker",
+     "Unstoppable",
+     "Refresher",
+     "Witchmail",
+     "Frenzy",
+     "Indomitable",
+     "Counterspell",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Slot Capped",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Boundless Spirit",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "the victor mpreg build",
+  "id": 623721,
+  "updated": "2026-12-16",
+  "outdated": false,
+  "matches": 69098,
+  "win": 53.4,
+  "groups": [
+   {
+    "title": "if you wanna be literal with the build name... READ EGG DESC",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Torment Pulse",
+     "Spirit Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "WALLBREAKSLOP",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Sprint Boots",
+     "Enduring Speed",
+     "Healing Booster",
+     "Mystic Expansion",
+     "Mystic Vulnerability",
+     "Infuser",
+     "Escalating Exposure",
+     "Refresher"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Ethereal Shift",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Transcendent Cooldown",
+     "Witchmail",
+     "Boundless Spirit",
+     "Juggernaut",
+     "Healing Tempo"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Shocking Reanimation"
+    }
+   },
+   {
+    "title": "top tier survival options",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "yeah yeah im the hidden king (hyperlate picks)",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Spirit Rend",
+     "Spiritual Overflow",
+     "Plated Armor",
+     "Frenzy",
+     "Spirit Burn",
+     "Mystic Reverb",
+     "Arctic Blast",
+     "Colossus",
+     "Leech"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pain Battery"
+    }
+   },
+   {
+    "title": "DEMONIC LANE OPTIONALS",
+    "optional": true,
+    "items": [
+     "Extra Charge",
+     "Rapid Recharge",
+     "Mystic Burst",
+     "Suppressor",
+     "Melee Lifesteal",
+     "Mystic Slow",
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "HATE LET ME TELL YOU HOW MUCH IVE COME TO HATE VINDICTA SINCE SHE BEGAN TO LIVE",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Knockdown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "NO MORE WALKERS",
+    "optional": true,
+    "items": [
+     "Monster Rounds",
+     "Cultist Sacrifice"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "FUN DETECTED",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Indomitable",
+     "Spirit Resilience",
+     "Slowing Hex",
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Unstoppable",
+     "Return Fire",
+     "Decay",
+     "Metal Skin",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "INFORMATIONAL SECTION 1: DA GAMEPLAN",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "INFORMATIONAL SECTION 2: DA LANING",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "INFORMATIONAL SECTION 3: DA MIDGAME",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "INFORMATIONAL SECTION 4: DA LATEGAME",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "INFORMATIONAL SECTION 5: DA EXTRAS",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "in case of fed baba, break glass (NOT L>R)",
+    "optional": true,
+    "items": [
+     "Berserker",
+     "Spellslinger",
+     "Siphon Bullets",
+     "Silencer",
+     "Toxic Bullets",
+     "Fleetfoot",
+     "Opening Rounds",
+     "Escalating Resilience",
+     "Kinetic Dash",
+     "Point Blank",
+     "Close Quarters",
+     "Vampiric Burst",
+     "Inhibitor",
+     "Capacitor",
+     "Swift Striker",
+     "Stalker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "i dont like them, but maybe you do?",
+    "optional": true,
+    "items": [
+     "Arcane Surge",
+     "Trophy Collector",
+     "Mystic Regeneration",
+     "Radiant Regeneration",
+     "Tankbuster",
+     "Spirit Snatch",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "op greens",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "mental warfare shop",
+    "optional": true,
+    "items": [
+     "Cheat Death",
+     "Lightning Scroll",
+     "Veil Walker",
+     "Majestic Leap",
+     "Magic Carpet",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Pain Battery"
+    }
+   },
+   {
+    "title": "for when he fucking dies again",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "OTHER RECCOMENDED VICTOR BULDS",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "frankenstein never dies (12/22/26)",
+  "id": 447067,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 65957,
+  "win": 53.8,
+  "groups": [
+   {
+    "title": "lane/early core",
+    "optional": false,
+    "items": [
+     "Extra Spirit",
+     "Improved Spirit",
+     "Extra Charge",
+     "Melee Lifesteal",
+     "Torment Pulse",
+     "Spirit Lifesteal",
+     "Enduring Speed",
+     "Healing Booster",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Aura of Suffering"
+    }
+   },
+   {
+    "title": "core yayy",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Infuser",
+     "Escalating Exposure",
+     "Warp Stone",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Ethereal Shift",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "READ",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "as needed (LATE STUFF)",
+    "optional": true,
+    "items": [
+     "Scourge",
+     "Spirit Burn",
+     "Plated Armor",
+     "Juggernaut",
+     "Refresher",
+     "Boundless Spirit",
+     "Witchmail",
+     "Divine Barrier",
+     "Mystic Reverb",
+     "Diviner's Kevlar",
+     "Spellbreaker",
+     "Indomitable"
+    ],
+    "imbue": {
+     "Mystic Reverb": "Pain Battery"
+    }
+   },
+   {
+    "title": "as needed (WHENEVER)",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Metal Skin",
+     "Return Fire",
+     "Counterspell",
+     "Unstoppable",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "hyper late game optionals",
+    "optional": true,
+    "items": [
+     "Decay",
+     "Phantom Strike",
+     "Spirit Snatch",
+     "Arctic Blast",
+     "Cursed Relic",
+     "Stamina Mastery",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "egg",
+    "optional": true,
+    "items": [
+     "Golden Goose Egg"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

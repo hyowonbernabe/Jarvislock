@@ -1,0 +1,573 @@
+[
+ {
+  "name": "PAIGE DRAGON SUPPORT [60% WR] [deadlocklabs.gg]",
+  "id": 923614,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 104353,
+  "win": 58.2,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Grit",
+     "Guardian Ward",
+     "Extra Charge",
+     "Extra Spirit",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Captivating Read"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Trophy Collector",
+     "Healing Rite",
+     "Mystic Burst",
+     "Spirit Shielding",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Improved Spirit",
+     "Duration Extender",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Plot Armor",
+     "Duration Extender": "Captivating Read"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Heroic Aura",
+     "Rapid Recharge",
+     "Slowing Hex",
+     "Rescue Beam",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Refresher",
+     "Spirit Burn",
+     "Escalating Exposure",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Indomitable",
+     "Spellbreaker",
+     "Counterspell",
+     "Spirit Resilience",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BEST SUPPORT PAIGE BUILD - deadlocked.gg",
+  "id": 722347,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 96839,
+  "win": 57.7,
+  "groups": [
+   {
+    "title": "EARLY GAME",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Grit",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Opening Rounds",
+     "Guardian Ward",
+     "Sprint Boots",
+     "Trophy Collector"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Captivating Read"
+    }
+   },
+   {
+    "title": "EARLY GAME",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Healbane",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Healing Rite",
+     "Extra Regen",
+     "Rebuttal",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MID GAME",
+    "optional": false,
+    "items": [
+     "Improved Spirit",
+     "Compress Cooldown",
+     "Rapid Recharge",
+     "Superior Cooldown",
+     "Duration Extender",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Plot Armor",
+     "Duration Extender": "Captivating Read"
+    }
+   },
+   {
+    "title": "MID GAME",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Rescue Beam",
+     "Dispel Magic",
+     "Counterspell",
+     "Alchemical Fire",
+     "Debuff Reducer",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Disarming Hex",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": false,
+    "items": [
+     "Divine Barrier",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "LATE GAME",
+    "optional": true,
+    "items": [
+     "Vortex Web",
+     "Escalating Exposure",
+     "Scourge",
+     "Spellbreaker",
+     "Cursed Relic",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ITwistI | Paige Spirit Caster/AOE Enjoyer",
+  "id": 308521,
+  "updated": "2026-12-04",
+  "outdated": false,
+  "matches": 87036,
+  "win": 56.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Express Shot",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Grit",
+     "Guardian Ward",
+     "Mystic Expansion",
+     "Extra Charge",
+     "Slowing Hex"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Captivating Read"
+    }
+   },
+   {
+    "title": "Healing",
+    "optional": true,
+    "items": [
+     "Healing Rite",
+     "Extra Health"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Vortex Web",
+     "Healbane",
+     "Rapid Recharge",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Rallying Charge",
+     "Echo Shard": "Captivating Read"
+    }
+   },
+   {
+    "title": "Mid Game | Duration",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Duration Extender": "Captivating Read"
+    }
+   },
+   {
+    "title": "Healing Mid Game",
+    "optional": true,
+    "items": [
+     "Rescue Beam"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Divine Barrier",
+     "Greater Expansion",
+     "Refresher",
+     "Diviner's Kevlar",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game | Optional",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Cheat Death",
+     "Cursed Relic",
+     "Scourge",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Survivability",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Stamina Mastery",
+     "Metal Skin",
+     "Counterspell",
+     "Dispel Magic",
+     "Spellbreaker",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Optional Good Items",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Disarming Hex",
+     "Knockdown",
+     "Decay",
+     "Alchemical Fire",
+     "Heroic Aura",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Piggy`s Support Paige (twitch.tv/piggyxdd)",
+  "id": 643097,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 80903,
+  "win": 55.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Grit",
+     "Opening Rounds",
+     "Guardian Ward",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "misc",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Close Quarters",
+     "Monster Rounds",
+     "Healing Rite",
+     "Extra Health",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Heroic Aura",
+     "Extra Spirit",
+     "Duration Extender",
+     "Divine Barrier",
+     "Vortex Web"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Captivating Read",
+     "Duration Extender": "Captivating Read"
+    }
+   },
+   {
+    "title": "UTIL",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Rescue Beam",
+     "Spirit Sap",
+     "Knockdown",
+     "Decay",
+     "Disarming Hex",
+     "Silence Wave",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Chonk",
+    "optional": true,
+    "items": [
+     "Spirit Shielding",
+     "Enchanter's Emblem",
+     "Enduring Speed",
+     "Healbane",
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Counterspell",
+     "Stamina Mastery"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     "Refresher",
+     "Greater Expansion",
+     "Mystic Vulnerability",
+     "Scourge",
+     "Spirit Burn",
+     "Cheat Death",
+     "Indomitable",
+     "Echo Shard",
+     "Transcendent Cooldown",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Rapid Recharge",
+     "Tankbuster",
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Deathy SECRET CHINESE BUBBLE GIRL (Experts Only)",
+  "id": 708617,
+  "updated": "2026-12-03",
+  "outdated": false,
+  "matches": 71270,
+  "win": 57.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Grit",
+     "Express Shot",
+     "Healbane",
+     "Weapon Shielding",
+     "Guardian Ward",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Captivating Read"
+    }
+   },
+   {
+    "title": "Vs Gun Lane",
+    "optional": true,
+    "items": [
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Superior Duration",
+     "Vortex Web",
+     "Transcendent Cooldown",
+     "Greater Expansion",
+     "Tankbuster",
+     "Spirit Burn",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Good utility",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Disarming Hex",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "You wanna be a good support? Ok fine.",
+    "optional": true,
+    "items": [
+     "Divine Barrier",
+     "Scourge",
+     "Refresher",
+     "Lightning Scroll",
+     "Extra Charge",
+     "Rescue Beam",
+     "Boundless Spirit",
+     "Trophy Collector",
+     "Reactive Barrier",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SwoleBenji YT Fast Farm MAX DPS Spell Spammer",
+  "id": 495693,
+  "updated": "2026-09-30",
+  "outdated": true,
+  "matches": 66503,
+  "win": 54.2,
+  "groups": [
+   {
+    "title": "Early Lane",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Extra Health",
+     "Extra Stamina",
+     "Sprint Boots",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Mystic Vulnerability",
+     "Enduring Speed"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Bookwyrm",
+     "Duration Extender": "Bookwyrm"
+    }
+   },
+   {
+    "title": "Roam / Jungle / Gank",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Surge of Power",
+     "Fortitude",
+     "Stamina Mastery",
+     "Escalating Exposure",
+     "Spirit Burn",
+     "Boundless Spirit",
+     "Mystic Reverb"
+    ],
+    "imbue": {
+     "Surge of Power": "Bookwyrm",
+     "Mystic Reverb": "Bookwyrm"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Echo Shard",
+     "Juggernaut"
+    ],
+    "imbue": {
+     "Echo Shard": "Bookwyrm"
+    }
+   },
+   {
+    "title": "Optional",
+    "optional": false,
+    "items": [
+     "Refresher"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

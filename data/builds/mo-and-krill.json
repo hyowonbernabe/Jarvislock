@@ -1,0 +1,683 @@
+[
+ {
+  "name": "Mo has been Krilled #RIP#BUFFMO(Annotated)",
+  "id": 540641,
+  "updated": "2026-11-30",
+  "outdated": false,
+  "matches": 95567,
+  "win": 51.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Cold Front",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Torment Pulse",
+     "Healbane"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Scorn",
+     "Quicksilver Reload": "Scorn"
+    }
+   },
+   {
+    "title": "Choose One",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Optionals",
+    "optional": true,
+    "items": [
+     "Debuff Reducer",
+     "Suppressor",
+     "Rebuttal",
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Enchanter's Emblem",
+     "Return Fire",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid to late game",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Spirit Resilience",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Escalating Exposure",
+     "Tankbuster"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Scorn"
+    }
+   },
+   {
+    "title": "Uber late game/ fed",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Arctic Blast",
+     "Colossus",
+     "Juggernaut",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Take based on what u need",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Dispel Magic",
+     "Unstoppable",
+     "Phantom Strike",
+     "Decay",
+     "Plated Armor",
+     "Boundless Spirit",
+     "Witchmail"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "DO. NOT. USE.",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Superior Duration",
+     "Point Blank"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "How to play this build!(IMPORTANT)",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Closing Statements",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "testing",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Mystic Regeneration",
+     "Radiant Regeneration",
+     "Spirit Strike",
+     "Extra Spirit",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Prenut Build 1 (NUMBER 1 MOLEMAN(MUST USE))",
+  "id": 237551,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 56116,
+  "win": 51.3,
+  "groups": [
+   {
+    "title": "Early Stuff",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Monster Rounds",
+     "Quicksilver Reload",
+     "Sprint Boots",
+     "Torment Pulse",
+     "Enduring Speed",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Cold Front",
+     "Warp Stone"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Scorn"
+    }
+   },
+   {
+    "title": "Early Optional",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Optional",
+    "optional": false,
+    "items": [
+     "Spirit Resilience",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Superior Duration",
+     "Arctic Blast",
+     "Superior Cooldown",
+     "Scourge",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Scorn",
+     "Duration Extender": "Combo"
+    }
+   },
+   {
+    "title": "Late Game Common Options",
+    "optional": true,
+    "items": [
+     "Cheat Death",
+     "Unstoppable",
+     "Debuff Reducer",
+     "Dispel Magic",
+     "Witchmail",
+     "Cursed Relic",
+     "Spellbreaker",
+     "Escalating Exposure",
+     "Echo Shard"
+    ],
+    "imbue": {
+     "Echo Shard": "Sand Blast"
+    }
+   },
+   {
+    "title": "Vit Items",
+    "optional": true,
+    "items": [
+     "Bullet Resilience",
+     "Metal Skin",
+     "Diviner's Kevlar",
+     "Phantom Strike",
+     "Juggernaut",
+     "Indomitable",
+     "Veil Walker",
+     "Colossus",
+     "Reactive Barrier",
+     "Radiant Regeneration",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Tankbuster",
+     "Fortitude",
+     "Knockdown",
+     "Decay",
+     "Vortex Web",
+     "Spiritual Overflow",
+     "Cultist Sacrifice",
+     "Heroic Aura",
+     "Silence Wave",
+     "Suppressor",
+     "Infuser",
+     "Stamina Mastery",
+     "Spirit Shielding",
+     "Weighted Shots",
+     "Stalker",
+     "Opening Rounds",
+     "Headhunter",
+     "Alchemical Fire",
+     "Ballistic Enchantment",
+     "Berserker",
+     "Tesla Bullets",
+     "Mercurial Magnum",
+     "Focus Lens",
+     "Greater Expansion",
+     "Surge of Power",
+     "Counterspell"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Falcon's Lightspeed Mauler (Annotations)",
+  "id": 157419,
+  "updated": "2026-11-14",
+  "outdated": true,
+  "matches": 47137,
+  "win": 48.7,
+  "groups": [
+   {
+    "title": "Early Lane",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Extra Spirit",
+     "Cold Front",
+     "Trophy Collector"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Scorn"
+    }
+   },
+   {
+    "title": "Lane Counter-Buys",
+    "optional": true,
+    "items": [
+     "Rebuttal",
+     "Monster Rounds",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Alternative Vitality Spikes",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Guardian Ward",
+     "Spirit Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Warp Stone",
+     "Torment Pulse",
+     "Compress Cooldown",
+     "Superior Duration",
+     "Arctic Blast",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Combo"
+    }
+   },
+   {
+    "title": "Armors",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Metal Skin",
+     "Plated Armor",
+     "Witchmail",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Superior Cooldown",
+     "Tankbuster",
+     "Spirit Burn",
+     "Scourge",
+     "Transcendent Cooldown",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter Items",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Juggernaut",
+     "Colossus",
+     "Divine Barrier",
+     "Disarming Hex",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Fortitude",
+     "Majestic Leap",
+     "Cheat Death",
+     "Indomitable",
+     "Duration Extender",
+     "Radiant Regeneration",
+     "Greater Expansion",
+     "Magic Carpet",
+     "Cursed Relic",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Duration Extender": "Combo"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Mo & Krill - Spirit Build [54% WR] [tracklock.gg]",
+  "id": 317836,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 43511,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Cold Front",
+     "Trophy Collector",
+     "Torment Pulse",
+     "Healbane"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Scorn"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Tankbuster",
+     "Scourge",
+     "Arctic Blast",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Dispel Magic",
+     "Juggernaut",
+     "Fortitude",
+     "Debuff Reducer",
+     "Battle Vest",
+     "Plated Armor",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Extra Spirit",
+     "Extra Regen",
+     "Enduring Speed",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Scorn"
+    }
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Greater Expansion",
+     "Phantom Strike",
+     "Boundless Spirit",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "money krill",
+  "id": 634791,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 39340,
+  "win": 47.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Close Quarters",
+     "Torment Pulse",
+     "Battle Vest",
+     "Extra Spirit",
+     "Cold Front"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 5",
+    "optional": true,
+    "items": [
+     "Return Fire",
+     "Debuff Reducer",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Enchanter's Emblem",
+     "Tankbuster",
+     "Duration Extender",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Juggernaut"
+    ],
+    "imbue": {
+     "Duration Extender": "Burrow"
+    }
+   },
+   {
+    "title": "Category 7",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Bullet Resilience",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Greater Expansion",
+     "Witchmail",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Arctic Blast",
+     "Plated Armor",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "VS CELESTE XD",
+    "optional": false,
+    "items": [
+     "Cursed Relic",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 4",
+    "optional": false,
+    "items": [
+     "Rebuttal",
+     "Metal Skin",
+     "Colossus",
+     "Indomitable",
+     "Healing Booster",
+     "Arcane Surge",
+     "Slowing Hex",
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Tanky Boi [Lockbuilds.com]",
+  "id": 794330,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 37104,
+  "win": 47.8,
+  "groups": [
+   {
+    "title": "Laning Phase",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Quicksilver Reload",
+     "Cold Front",
+     "Sprint Boots",
+     "Trophy Collector",
+     "Torment Pulse",
+     "Healbane",
+     "Mystic Regeneration",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Scorn",
+     "Compress Cooldown": "Scorn"
+    }
+   },
+   {
+    "title": "Laning Phase",
+    "optional": true,
+    "items": [
+     "Rusted Barrel",
+     "Grit",
+     "Mystic Expansion",
+     "Veil Walker",
+     "Extra Regen",
+     "Rebuttal"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Scorn"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Warp Stone",
+     "Superior Cooldown",
+     "Spirit Resilience",
+     "Arctic Blast",
+     "Superior Duration",
+     "Boundless Spirit",
+     "Tankbuster",
+     "Scourge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Fortitude",
+     "Spirit Shielding",
+     "Metal Skin",
+     "Weapon Shielding",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Spirit Burn",
+     "Cheat Death",
+     "Unstoppable",
+     "Colossus"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Phantom Strike",
+     "Echo Shard",
+     "Escalating Exposure",
+     "Witchmail",
+     "Greater Expansion"
+    ],
+    "imbue": {
+     "Echo Shard": "Scorn"
+    }
+   },
+   {
+    "title": "More Optionals.",
+    "optional": false,
+    "items": [
+     "Knockdown",
+     "Silence Wave",
+     "Slowing Hex",
+     "Stamina Mastery",
+     "Enduring Speed",
+     "Indomitable",
+     "Spellbreaker",
+     "Plated Armor",
+     "Cursed Relic",
+     "Ethereal Shift",
+     "Mercurial Magnum",
+     "Magic Carpet",
+     "Refresher"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

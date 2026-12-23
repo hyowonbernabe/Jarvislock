@@ -1,0 +1,648 @@
+[
+ {
+  "name": "lomein build",
+  "id": 930889,
+  "updated": "2026-11-16",
+  "outdated": true,
+  "matches": 28240,
+  "win": 63.7,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Spirit Strike",
+     "Torment Pulse",
+     "Spirit Snatch",
+     "Weapon Shielding",
+     "Healbane",
+     "Reactive Barrier",
+     "Mystic Expansion"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Threadsap"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Compress Cooldown",
+     "Superior Duration",
+     "Bullet Resilience",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Escalating Exposure",
+     "Debuff Reducer"
+    ],
+    "imbue": {
+     "Duration Extender": "Granny Long Legs",
+     "Compress Cooldown": "Granny Long Legs"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Alchemical Fire",
+     "Transcendent Cooldown",
+     "Boundless Spirit",
+     "Indomitable",
+     "Plated Armor",
+     "Unstoppable",
+     "Metal Skin",
+     "Restorative Locket",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ttvcrayon gun babababababa",
+  "id": 859407,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 24084,
+  "win": 49.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Regeneration",
+     "Rapid Rounds",
+     "Rapid Recharge",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Grit"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Threadsap"
+    }
+   },
+   {
+    "title": "HARD LANE",
+    "optional": true,
+    "items": [
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "pick 1",
+    "optional": false,
+    "items": [
+     "Weapon Shielding",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Bullet Resilience",
+     "Enduring Speed",
+     "Radiant Regeneration",
+     "Warp Stone",
+     "Duration Extender",
+     "Toxic Bullets",
+     "Superior Duration",
+     "Compress Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Granny Long Legs",
+     "Compress Cooldown": "Granny Long Legs"
+    }
+   },
+   {
+    "title": "DEFENSIVES PLEASE BUY",
+    "optional": false,
+    "items": [
+     "Metal Skin",
+     "Spirit Resilience",
+     "Plated Armor",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spellslinger",
+     "Superior Cooldown",
+     "Escalating Exposure",
+     "Juggernaut",
+     "Transcendent Cooldown",
+     "Greater Expansion",
+     "Boundless Spirit",
+     "Ethereal Shift",
+     "Diviner's Kevlar",
+     "Alchemical Fire",
+     "Healing Nova",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Category 7",
+    "optional": false,
+    "items": [
+     "Healbane"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "SN|P3R : Hex Marks the Spot ( Latest Patch )",
+  "id": 856179,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 22809,
+  "win": 50.2,
+  "groups": [
+   {
+    "title": "1. Early Game",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Regeneration",
+     "Quicksilver Reload",
+     "Rapid Recharge",
+     "Swift Striker",
+     "Healbane",
+     "Bullet Resilience",
+     "Toxic Bullets",
+     "Reactive Barrier"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Threadsap"
+    }
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Spirit Lifesteal",
+     "Radiant Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2. CORE",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Boundless Spirit",
+     "Superior Cooldown",
+     "Superior Duration",
+     "Greater Expansion",
+     "Transcendent Cooldown",
+     "Indomitable",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Titanic Magazine",
+     "Opening Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Unstoppable",
+     "Plated Armor",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "6400 Greens",
+    "optional": true,
+    "items": [
+     "Diviner's Kevlar",
+     "Juggernaut",
+     "Divine Barrier",
+     "Spellbreaker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1600 Greens",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Options",
+    "optional": true,
+    "items": [
+     "Mercurial Magnum",
+     "Ethereal Shift",
+     "Scourge",
+     "Cursed Relic"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Threadsap"
+    }
+   },
+   {
+    "title": "3200 Greens",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Spirit Utilities",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Suppressor",
+     "Mystic Slow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg]",
+  "id": 923517,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 21565,
+  "win": 56.4,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Regeneration",
+     "Extra Regen",
+     "Spirit Strike",
+     "Radiant Regeneration",
+     "Grit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Extra Spirit",
+     "Restorative Locket",
+     "Healing Booster",
+     "Reactive Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Torment Pulse",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Superior Duration"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Granny Long Legs",
+     "Compress Cooldown": "Threadsap",
+     "Duration Extender": "Granny Long Legs"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Spirit Snatch",
+     "Mystic Vulnerability",
+     "Alchemical Fire",
+     "Warp Stone",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late flex",
+    "optional": false,
+    "items": [
+     "Transcendent Cooldown",
+     "Escalating Exposure",
+     "Witchmail",
+     "Boundless Spirit",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Indomitable",
+     "Metal Skin",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Grandma Steals Your Cookies and Ganks You ASMR",
+  "id": 855686,
+  "updated": "2026-11-10",
+  "outdated": true,
+  "matches": 18459,
+  "win": 47.1,
+  "groups": [
+   {
+    "title": "Feeding pidgeons with the flesh of her enemies",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Melee Lifesteal",
+     "Extra Regen",
+     "Extra Spirit",
+     "Spirit Strike",
+     "Extra Charge",
+     "Mystic Regeneration"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lifealert",
+    "optional": true,
+    "items": [
+     "Trophy Collector"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Knitting ugly christmas sweaters",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Healbane",
+     "Melee Charge",
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Baking with fent",
+    "optional": false,
+    "items": [
+     "Healing Booster",
+     "Compress Cooldown",
+     "Quicksilver Reload",
+     "Spirit Lifesteal",
+     "Rapid Recharge"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Threadsap",
+     "Quicksilver Reload": "Threadsap"
+    }
+   },
+   {
+    "title": "Grandma needs her meds",
+    "optional": false,
+    "items": [
+     "Radiant Regeneration",
+     "Healing Tempo",
+     "Leech"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The part she punches you",
+    "optional": false,
+    "items": [
+     "Lifestrike",
+     "Spirit Snatch",
+     "Crushing Fists",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Fastest old lady in the west",
+    "optional": false,
+    "items": [
+     "Duration Extender",
+     "Greater Expansion",
+     "Superior Cooldown"
+    ],
+    "imbue": {
+     "Duration Extender": "Threadsap"
+    }
+   },
+   {
+    "title": "Her entire existence is fueled by spite",
+    "optional": false,
+    "items": [
+     "Mercurial Magnum",
+     "Superior Duration",
+     "Transcendent Cooldown",
+     "Spirit Burn"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Threadsap"
+    }
+   },
+   {
+    "title": "Stop those pesky rapscalions",
+    "optional": true,
+    "items": [
+     "Disarming Hex",
+     "Knockdown",
+     "Decay",
+     "Silence Wave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Grandma just tanks it",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Plated Armor",
+     "Witchmail",
+     "Bullet Resilience",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Metal Skin",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Send grandma into the stratosphere",
+    "optional": true,
+    "items": [
+     "Majestic Leap",
+     "Magic Carpet"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "AHHHHHH",
+    "optional": true,
+    "items": [
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Half off sale on avocados",
+    "optional": true,
+    "items": [
+     "Extra Stamina",
+     "Stamina Mastery",
+     "Sprint Boots",
+     "Enduring Speed",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "GILF BABA STEPS ALL OVER THE OPPONENTS",
+  "id": 855720,
+  "updated": "2026-11-24",
+  "outdated": true,
+  "matches": 17289,
+  "win": 59.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Mystic Regeneration",
+     "Torment Pulse",
+     "Weapon Shielding",
+     "Healbane",
+     "Enduring Speed",
+     "Spirit Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early OPTIONS (always 1 or 2 for green spike)",
+    "optional": true,
+    "items": [
+     "Mystic Expansion",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Enchanter's Emblem",
+     "Healing Booster"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Threadsap"
+    }
+   },
+   {
+    "title": "Mid Game (DONT FORGET GREENS)",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Bullet Resilience",
+     "Spirit Snatch",
+     "Radiant Regeneration",
+     "Greater Expansion",
+     "Superior Cooldown",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid options/greens (always 1)",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Metal Skin",
+     "Counterspell",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late items",
+    "optional": false,
+    "items": [
+     "Spiritual Overflow",
+     "Escalating Exposure",
+     "Transcendent Cooldown",
+     "Infuser",
+     "Spirit Burn",
+     "Leech",
+     "Juggernaut"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late OPTIONS/GREENS",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Plated Armor",
+     "Witchmail",
+     "Unstoppable",
+     "Healing Tempo"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other great situational items. game specific.",
+    "optional": true,
+    "items": [
+     "Rapid Recharge",
+     "Ethereal Shift",
+     "Lightning Scroll",
+     "Arctic Blast",
+     "Scourge",
+     "Refresher",
+     "Spirit Lifesteal",
+     "Warp Stone",
+     "Stamina Mastery",
+     "Toxic Bullets",
+     "Crippling Headshot",
+     "Silencer"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

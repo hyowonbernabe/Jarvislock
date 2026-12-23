@@ -1,0 +1,745 @@
+[
+ {
+  "name": "MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg]",
+  "id": 923607,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 53275,
+  "win": 51.5,
+  "groups": [
+   {
+    "title": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Extra Charge",
+     "Sprint Boots",
+     "Mystic Expansion",
+     "Extra Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Mini Turret"
+    }
+   },
+   {
+    "title": "Lane help",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Grit",
+     "Spirit Shielding",
+     "Extra Stamina",
+     "Suppressor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Improved Spirit",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Boundless Spirit"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Heavy Barrage"
+    }
+   },
+   {
+    "title": "Mid options",
+    "optional": true,
+    "items": [
+     "Duration Extender",
+     "Spirit Lifesteal",
+     "Heroic Aura",
+     "Stamina Mastery",
+     "Mystic Slow",
+     "Enduring Speed"
+    ],
+    "imbue": {
+     "Duration Extender": "Heavy Barrage"
+    }
+   },
+   {
+    "title": "Late Game",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Healing Tempo",
+     "Escalating Exposure",
+     "Lightning Scroll"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counters",
+    "optional": true,
+    "items": [
+     "Indomitable",
+     "Unstoppable",
+     "Divine Barrier",
+     "Spirit Resilience",
+     "Juggernaut",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Rey's Turrets REBORN!!!",
+  "id": 212760,
+  "updated": "2026-12-09",
+  "outdated": false,
+  "matches": 50178,
+  "win": 50.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Intensifying Magazine",
+     "Extra Charge",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Mystic Vulnerability",
+     "Enchanter's Emblem",
+     "Healing Booster",
+     "Healbane",
+     "Heroic Aura"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Mini Turret",
+     "Compress Cooldown": "Mini Turret"
+    }
+   },
+   {
+    "title": "Early/Mid Game",
+    "optional": false,
+    "items": [
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Improved Spirit",
+     "Escalating Exposure",
+     "Superior Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Healing Tempo",
+     "Spirit Burn",
+     "Boundless Spirit",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Ultra Late",
+    "optional": false,
+    "items": [
+     "Crippling Headshot",
+     "Ethereal Shift",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Buy these if you need them",
+    "optional": true,
+    "items": [
+     "Mystic Slow",
+     "Suppressor",
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Dispel Magic",
+     "Radiant Regeneration",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "MOVEMENT",
+    "optional": true,
+    "items": [
+     "Fleetfoot",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Stamina Mastery",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Chudginnus",
+  "id": 674301,
+  "updated": "2026-12-21",
+  "outdated": false,
+  "matches": 49224,
+  "win": 55.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Intensifying Magazine",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Mystic Vulnerability",
+     "Mystic Slow",
+     "Healbane",
+     "Enchanter's Emblem",
+     "Extra Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "green....",
+    "optional": false,
+    "items": [
+     "Debuff Reducer",
+     "Reactive Barrier",
+     "Indomitable",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Rapid Recharge",
+     "Mystic Expansion",
+     "Compress Cooldown",
+     "Escalating Exposure",
+     "Superior Cooldown",
+     "Greater Expansion",
+     "Improved Spirit",
+     "Boundless Spirit",
+     "Lightning Scroll"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Heavy Barrage",
+     "Compress Cooldown": "Heavy Barrage"
+    }
+   },
+   {
+    "title": "Common counter buys",
+    "optional": false,
+    "items": [
+     "Heroic Aura",
+     "Dispel Magic",
+     "Warp Stone"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Luxury Time",
+    "optional": false,
+    "items": [
+     "Refresher",
+     "Spirit Burn",
+     "Superior Duration",
+     "Diviner's Kevlar",
+     "Transcendent Cooldown"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Counters",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Enduring Speed",
+     "Slowing Hex",
+     "Grit",
+     "Battle Vest",
+     "Trophy Collector",
+     "Rebuttal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Other counters",
+    "optional": true,
+    "items": [
+     "Counterspell",
+     "Stamina Mastery",
+     "Spellbreaker",
+     "Metal Skin",
+     "Plated Armor",
+     "Spirit Resilience",
+     "Infuser",
+     "Bullet Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Testing",
+    "optional": false,
+    "items": [
+     "Tesla Bullets",
+     "Recharging Rush",
+     "Spirit Shredder",
+     "Spirit Rend"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Heavy Turret Focus",
+  "id": 246711,
+  "updated": "2026-12-13",
+  "outdated": false,
+  "matches": 37990,
+  "win": 49.9,
+  "groups": [
+   {
+    "title": "(1) Early Game: Identify enemy comp and build counters appropriately",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "1) Early",
+    "optional": false,
+    "items": [
+     "Battle Vest",
+     "Recharging Rush",
+     "Heroic Aura",
+     "Sprint Boots",
+     "Extra Charge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1) Sitch/Eco",
+    "optional": true,
+    "items": [
+     "Mystic Regeneration",
+     "Extra Regen",
+     "Extra Health",
+     "Trophy Collector",
+     "Healing Booster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "(2) Early Counters: Something to win lane with or to not get ganked",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "2) Anti-Bullet",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2) Anti-Spirit",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Mystic Vulnerability"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "2) Other",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Debuff Reducer",
+     "Healbane",
+     "Mystic Slow",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "(3) Mid Game: Follow the team leader and zone control objectives",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "3) Turret Core",
+    "optional": false,
+    "items": [
+     "Mystic Expansion",
+     "Rapid Recharge",
+     "Compress Cooldown",
+     "Greater Expansion",
+     "Improved Spirit"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Spectral Wall",
+     "Compress Cooldown": "Mini Turret"
+    }
+   },
+   {
+    "title": "3) Situational / Support Focus",
+    "optional": true,
+    "items": [
+     "Fortitude",
+     "Stamina Mastery",
+     "Radiant Regeneration",
+     "Healing Tempo",
+     "Healing Nova"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "(4) Counters: Buy what's needed to beat their lead player",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "4) Anti-Bullet",
+    "optional": true,
+    "items": [
+     "Juggernaut",
+     "Bullet Resilience",
+     "Disarming Hex"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4) Anti-Spirit",
+    "optional": true,
+    "items": [
+     "Witchmail",
+     "Spellbreaker",
+     "Spirit Resilience"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4) Other Counters",
+    "optional": true,
+    "items": [
+     "Knockdown",
+     "Cursed Relic",
+     "Plated Armor"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "(5) Late Game: Shop here when Core complete and nothing needed from (4).",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "5) Finishers",
+    "optional": false,
+    "items": [
+     "Spirit Shredder",
+     "Boundless Spirit",
+     "Transcendent Cooldown",
+     "Lightning Scroll",
+     "Spirit Burn"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "5) Uber-Late",
+    "optional": true,
+    "items": [
+     "Echo Shard",
+     "Spellslinger",
+     "Indomitable",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Echo Shard": "Spectral Wall"
+    }
+   },
+   {
+    "title": "Vanity",
+    "optional": true,
+    "items": [
+     "Headshot Booster",
+     "Headhunter",
+     "Tesla Bullets",
+     "Capacitor",
+     "Spiritual Overflow",
+     "Melee Charge",
+     "Torment Pulse"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "why did you scroll down this far",
+    "optional": true,
+    "items": [
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Duration Extender": "Medicinal Specter"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Elendilli - Heroic/Turret/Ult + Christmas Items",
+  "id": 258863,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 32576,
+  "win": 53.7,
+  "groups": [
+   {
+    "title": "Early Mid",
+    "optional": false,
+    "items": [
+     "Intensifying Magazine",
+     "Extra Charge",
+     "Heroic Aura",
+     "Rapid Recharge",
+     "Extra Stamina",
+     "Arcane Surge",
+     "Mystic Expansion",
+     "Mystic Slow",
+     "Stamina Mastery",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {
+     "Mystic Expansion": "Mini Turret"
+    }
+   },
+   {
+    "title": "Situational Lane",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid Late",
+    "optional": false,
+    "items": [
+     "Mystic Vulnerability",
+     "Healbane",
+     "Greater Expansion",
+     "Compress Cooldown",
+     "Duration Extender",
+     "Indomitable",
+     "Superior Duration",
+     "Superior Cooldown",
+     "Refresher"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Heavy Barrage",
+     "Duration Extender": "Heavy Barrage"
+    }
+   },
+   {
+    "title": "Late Luxury / Bought Often (Somewhat in order, you must choose)",
+    "optional": true,
+    "items": [
+     "Escalating Exposure",
+     "Unstoppable",
+     "Healing Booster",
+     "Healing Tempo",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Transcendent Cooldown",
+     "Cursed Relic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "More turret options // Some utility gun options (early - mid game)",
+    "optional": true,
+    "items": [
+     "Suppressor",
+     "Battle Vest",
+     "Echo Shard",
+     "Recharging Rush",
+     "Cultist Sacrifice",
+     "Alchemical Fire",
+     "Hunter's Aura",
+     "Healing Nova",
+     "Metal Skin"
+    ],
+    "imbue": {
+     "Echo Shard": "Spectral Wall"
+    }
+   },
+   {
+    "title": "Christmas Items: T1 - [[Wind-up Toy]] (For ULT), [[Snow Boots]] (Amazing slow resist and other stuff for fast movespeed + velocity during ult), T2 - [[Advent Calendar]] (FOR ULT), [[Santa's Workshop]] (For ULT but needs T3/T4 item for the most spirit) -->",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "[[Wish You Were Here]] (Turrets can apply from far away, but only really useful when you ult from far away), [[Dash-Away-All]] (Stamina Mastery abusers can abuse this).",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Christmas Items: T3 - [[Nutcracker]] Your turrets can apply gun debuffs like Toxic Bullets or Silencer ONLY if you cast turret recently, --->",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "[[Stroke of Midnight]] Your cooldowns reset every 5 mins. Use em before every 5m, [[Christmas Miracle]] Resets a cooldown. Refills ALL turrets if its chosen, --->",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "[[Christmas Miracle]] Prevents you from dying and resets a random ability on cooldown whether its ULT or TURRETS (fully restores all charges so use all charges first).",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Christmas Items: T4 - [[Deep Freeze Rounds]] COMBOS W/ [Nutcracker] to instantly apply Freeze during turret cast, [[Ghost of Christmas Present]] Your ghost casts another wall/heal/turret whatever you want after 2 seconds, --->",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "[[Letter to Santa]] Lets you choose a Legendary item after a short duration of time.",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "https://www.youtube.com/watch?v=NvAGDxTZWRw for new item breakdown (for spirit). Advice to all: This is going to be a clusterfuck , so I recommend you all buy Cheat Death very often simply to survive, avoid and learn all the new bullshit",
+    "optional": true,
+    "items": [
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Nutcracker Procs:",
+    "optional": true,
+    "items": [
+     "Spirit Shredder",
+     "Spirit Rend",
+     "Toxic Bullets",
+     "Silencer",
+     "Inhibitor",
+     "Slowing Bullets",
+     "Mystic Shot",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Close Quarters",
+     "Fleetfoot",
+     "Titanic Magazine",
+     "Active Reload",
+     "Trophy Collector",
+     "Reactive Barrier",
+     "Enduring Speed",
+     "Debuff Reducer",
+     "Spirit Lifesteal",
+     "Spirit Resilience",
+     "Counterspell",
+     "Warp Stone",
+     "Veil Walker",
+     "Juggernaut",
+     "Slowing Hex",
+     "Decay",
+     "Scourge",
+     "Lightning Scroll",
+     "Vortex Web"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "twitch.tv/oses",
+  "id": 747646,
+  "updated": "2026-12-08",
+  "outdated": false,
+  "matches": 30995,
+  "win": 49.3,
+  "groups": [
+   {
+    "title": "/build",
+    "optional": false,
+    "items": [
+     "Monster Rounds",
+     "Intensifying Magazine",
+     "Battle Vest",
+     "Extended Magazine",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Quicksilver Reload",
+     "Enduring Speed"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Fury Trance",
+     "Escalating Resilience",
+     "Mercurial Magnum",
+     "Fleetfoot",
+     "Berserker",
+     "Blood Tribute",
+     "Debuff Reducer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late items on choice",
+    "optional": true,
+    "items": [
+     "Ricochet",
+     "Silencer",
+     "Spellslinger",
+     "Crippling Headshot",
+     "Frenzy",
+     "Armor Piercer",
+     "Lucky Shot",
+     "Spiritual Overflow",
+     "Siphon Bullets",
+     "Spellbreaker",
+     "Juggernaut",
+     "Indomitable",
+     "Plated Armor",
+     "Inhibitor",
+     "Unstoppable",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

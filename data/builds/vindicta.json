@@ -1,0 +1,561 @@
+[
+ {
+  "name": "Cashcoryy Rank #1 Vindicta Build",
+  "id": 554386,
+  "updated": "2026-12-22",
+  "outdated": false,
+  "matches": 269740,
+  "win": 50.7,
+  "groups": [
+   {
+    "title": "Twitch.tv/cashcoryy",
+    "optional": false,
+    "items": [
+     "Long Range",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Battle Vest",
+     "Swift Striker",
+     "Active Reload"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Restorative Shot",
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Twitch.tv/cashcoryy",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Fleetfoot",
+     "Sharpshooter",
+     "Spellslinger",
+     "Burst Fire",
+     "Titanic Magazine",
+     "Indomitable",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Fury Trance",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Weapon Shielding",
+     "Enduring Speed",
+     "Trophy Collector",
+     "Spirit Shielding"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "Vindicta - Long Range Gun [58% WR] [tracklock.gg]",
+  "id": 317823,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 83665,
+  "win": 49.1,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Spirit",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Battle Vest",
+     "Long Range",
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Sharpshooter",
+     "Burst Fire",
+     "Titanic Magazine"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Spellslinger",
+     "Vampiric Burst",
+     "Indomitable",
+     "Armor Piercer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensives",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Enchanter's Emblem",
+     "Debuff Reducer",
+     "Spellbreaker",
+     "Unstoppable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Grit",
+     "Bullet Resist Shredder",
+     "Fleetfoot",
+     "Improved Spirit",
+     "Quicksilver Reload",
+     "Bullet Lifesteal",
+     "Enduring Speed"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Crow Familiar"
+    }
+   },
+   {
+    "title": "Late Options",
+    "optional": true,
+    "items": [
+     "Blood Tribute",
+     "Spiritual Overflow",
+     "Lucky Shot",
+     "Mercurial Magnum",
+     "Crippling Headshot"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Crow Familiar"
+    }
+   }
+  ]
+ },
+ {
+  "name": "turbo absolute gun vindicta 95% WR top 10 EU RU NA",
+  "id": 216070,
+  "updated": "2026-12-14",
+  "outdated": false,
+  "matches": 58748,
+  "win": 48.4,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Mystic Burst",
+     "Extra Spirit",
+     "Sprint Boots",
+     "Extra Charge",
+     "Trophy Collector",
+     "Rapid Recharge",
+     "Enduring Speed",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Long Range",
+     "High-Velocity Rounds",
+     "Rapid Rounds",
+     "Counterspell",
+     "Sharpshooter",
+     "Burst Fire",
+     "Blood Tribute"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "∞ slots",
+    "optional": true,
+    "items": [
+     "Swift Striker"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Bullet Lifesteal",
+     "Vampiric Burst",
+     "Spellslinger",
+     "Lucky Shot",
+     "Spiritual Overflow",
+     "Mercurial Magnum",
+     "Ricochet",
+     "Armor Piercer"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Crow Familiar"
+    }
+   },
+   {
+    "title": "slotlock",
+    "optional": true,
+    "items": [
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "situational",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Weapon Shielding",
+     "Spirit Shielding",
+     "Warp Stone",
+     "Spirit Resilience",
+     "Dispel Magic",
+     "Metal Skin",
+     "Spellbreaker",
+     "Plated Armor",
+     "Indomitable",
+     "Unstoppable",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ju vindicta",
+  "id": 608133,
+  "updated": "2026-11-09",
+  "outdated": true,
+  "matches": 56754,
+  "win": 50.5,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Quicksilver Reload",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Long Range",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Fleetfoot"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Crow Familiar"
+    }
+   },
+   {
+    "title": "Lane Healing",
+    "optional": true,
+    "items": [
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "choose 1",
+    "optional": false,
+    "items": [
+     "Counterspell",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     "Battle Vest",
+     "Sharpshooter",
+     "Burst Fire",
+     "Titanic Magazine",
+     "Spellslinger",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     "Indomitable",
+     "Spellbreaker",
+     "Armor Piercer",
+     "Silencer",
+     "Mercurial Magnum",
+     "Unstoppable",
+     "Crippling Headshot",
+     "Spiritual Overflow",
+     "Lucky Shot"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Crow Familiar"
+    }
+   },
+   {
+    "title": "1.6k green spike alternatives",
+    "optional": true,
+    "items": [
+     "Enduring Speed",
+     "Spirit Shielding",
+     "Enchanter's Emblem",
+     "Bullet Lifesteal"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "defensive options",
+    "optional": true,
+    "items": [
+     "Spirit Resilience",
+     "Metal Skin"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "MAX SNIPE DMG",
+  "id": 813434,
+  "updated": "2026-09-17",
+  "outdated": true,
+  "matches": 51246,
+  "win": 45.7,
+  "groups": [
+   {
+    "title": "Early Game (L-R)",
+    "optional": false,
+    "items": [
+     "High-Velocity Rounds",
+     "Opening Rounds",
+     "Extra Spirit",
+     "Mystic Burst",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Mystic Vulnerability",
+     "Escalating Exposure",
+     "Improved Spirit",
+     "Boundless Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Healing Rite"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late Game (L-R)",
+    "optional": false,
+    "items": [
+     "Diviner's Kevlar",
+     "Enduring Speed",
+     "Recharging Rush",
+     "Burst Fire",
+     "Counterspell",
+     "Tankbuster",
+     "Surge of Power",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Defensive",
+    "optional": false,
+    "items": [
+     "Dispel Magic",
+     "Metal Skin",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Indomitable",
+     "Fury Trance"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Enduring Speed Replacements",
+    "optional": false,
+    "items": [
+     "Enchanter's Emblem",
+     "Healbane",
+     "Trophy Collector",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Battle Vest"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "APZ Carry Vindicta - Twitch.tv/Aypeasy",
+  "id": 668001,
+  "updated": "2026-11-27",
+  "outdated": false,
+  "matches": 41308,
+  "win": 48.8,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Battle Vest",
+     "Rapid Rounds",
+     "Extra Charge",
+     "Bullet Resist Shredder",
+     "Rapid Recharge",
+     "Active Reload",
+     "Long Range",
+     "Swift Striker",
+     "Fleetfoot",
+     "Fury Trance"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Stacks",
+    "optional": true,
+    "items": [
+     "Improved Spirit"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Sharpshooter",
+     "Burst Fire",
+     "Counterspell",
+     "Spellslinger"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Common Situational",
+    "optional": true,
+    "items": [
+     "Enchanter's Emblem",
+     "Spirit Shielding",
+     "Enduring Speed",
+     "Dispel Magic"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Debuffs",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Rusted Barrel",
+     "Slowing Hex",
+     "Spirit Sap"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     "Armor Piercer",
+     "Unstoppable",
+     "Silencer",
+     "Leech",
+     "Siphon Bullets",
+     "Crippling Headshot",
+     "Frenzy"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "The Forbidden Fruit",
+    "optional": true,
+    "items": [
+     "Shadow Weave",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Larp Larp Support",
+    "optional": true,
+    "items": [
+     "Guardian Ward",
+     "Rescue Beam",
+     "Divine Barrier"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Situational",
+    "optional": true,
+    "items": [
+     "Warp Stone",
+     "Spirit Resilience",
+     "Spellbreaker",
+     "Indomitable",
+     "Juggernaut",
+     "Vampiric Burst",
+     "Inhibitor",
+     "Toxic Bullets",
+     "Ricochet",
+     "Focus Lens",
+     "Cursed Relic",
+     "Ethereal Shift"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Lane Hack",
+    "optional": true,
+    "items": [
+     "Headshot Booster"
+    ],
+    "imbue": {}
+   }
+  ]
+ }
+]

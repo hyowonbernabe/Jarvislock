@@ -1,0 +1,599 @@
+[
+ {
+  "name": "Luentii Gun Holliday ( NEW PATCH )",
+  "id": 658359,
+  "updated": "2026-12-06",
+  "outdated": false,
+  "matches": 128974,
+  "win": 47.0,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Extra Charge",
+     "Battle Vest",
+     "Headhunter",
+     "Bullet Resist Shredder",
+     "Surge of Power",
+     "Titanic Magazine"
+    ],
+    "imbue": {
+     "Surge of Power": "Powder Keg"
+    }
+   },
+   {
+    "title": "Early Options",
+    "optional": true,
+    "items": [
+     "Extra Regen",
+     "Healing Rite",
+     "Monster Rounds"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Sharpshooter",
+     "Swift Striker",
+     "Stamina Mastery",
+     "Rapid Recharge",
+     "Glass Cannon"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     "Vampiric Burst",
+     "Lucky Shot",
+     "Spellslinger",
+     "Crippling Headshot",
+     "Mercurial Magnum"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Powder Keg"
+    }
+   },
+   {
+    "title": "Other Damage Options",
+    "optional": true,
+    "items": [
+     "Quicksilver Reload",
+     "Active Reload",
+     "Burst Fire",
+     "Hollow Point",
+     "Armor Piercer",
+     "Ricochet",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Options",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Fortitude",
+     "Spirit Resilience",
+     "Bullet Resilience",
+     "Metal Skin",
+     "Spirit Shielding",
+     "Spellbreaker",
+     "Indomitable",
+     "Inhibitor",
+     "Siphon Bullets"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Scroll down for tips and notes!",
+    "optional": true,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip 1",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip 2",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Tip 3",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Note 1",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Note 2",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   },
+   {
+    "title": "Note 3",
+    "optional": false,
+    "items": [],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "dato's holliday gun build [chudmaxxing]",
+  "id": 939235,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 85626,
+  "win": 47.3,
+  "groups": [
+   {
+    "title": "L - R",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Headshot Booster",
+     "Battle Vest",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Quicksilver Reload",
+     "Recharging Rush",
+     "Rapid Rounds",
+     "Swift Striker",
+     "Titanic Magazine",
+     "Armor Piercer",
+     "Dispel Magic"
+    ],
+    "imbue": {
+     "Quicksilver Reload": "Powder Keg"
+    }
+   },
+   {
+    "title": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     "Long Range",
+     "Sharpshooter",
+     "Spellslinger",
+     "Lucky Shot",
+     "Vampiric Burst"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Options",
+    "optional": true,
+    "items": [
+     "Hollow Point",
+     "Ricochet",
+     "Frenzy",
+     "Crippling Headshot",
+     "Silencer"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Green Optionals",
+    "optional": true,
+    "items": [
+     "Weapon Shielding",
+     "Reactive Barrier",
+     "Spirit Shielding",
+     "Stamina Mastery",
+     "Spirit Resilience",
+     "Counterspell",
+     "Fortitude",
+     "Metal Skin",
+     "Plated Armor",
+     "Cheat Death",
+     "Indomitable",
+     "Siphon Bullets",
+     "Inhibitor",
+     "Divine Barrier",
+     "Spellbreaker",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "ABL (TWITCH ABLKZ)",
+  "id": 892539,
+  "updated": "2026-12-19",
+  "outdated": false,
+  "matches": 56784,
+  "win": 47.6,
+  "groups": [
+   {
+    "title": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Rapid Recharge"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Battle Vest",
+     "Enchanter's Emblem",
+     "Healbane"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Counterspell",
+     "Warp Stone",
+     "Extra Stamina"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": false,
+    "items": [
+     "Recharging Rush",
+     "Veil Walker",
+     "Compress Cooldown",
+     "Superior Cooldown",
+     "Alchemical Fire",
+     "Superior Duration",
+     "Stamina Mastery",
+     "Tankbuster",
+     "Boundless Spirit",
+     "Spirit Burn",
+     "Mystic Vulnerability",
+     "Escalating Exposure"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Transcendent Cooldown",
+     "Diviner's Kevlar"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "",
+    "optional": true,
+    "items": [
+     "Spellbreaker",
+     "Indomitable",
+     "Plated Armor",
+     "Spirit Resilience",
+     "Vortex Web",
+     "Ethereal Shift",
+     "Cursed Relic",
+     "Slowing Hex"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "illaryaa \\|/",
+  "id": 551435,
+  "updated": "2026-12-23",
+  "outdated": false,
+  "matches": 47335,
+  "win": 48.2,
+  "groups": [
+   {
+    "title": "Early Game I",
+    "optional": false,
+    "items": [
+     "Extra Charge",
+     "Extra Spirit",
+     "Improved Spirit",
+     "Recharging Rush",
+     "Rapid Recharge",
+     "Extra Stamina"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "select one L>R prio",
+    "optional": false,
+    "items": [
+     "Healbane",
+     "Enchanter's Emblem"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "select one",
+    "optional": true,
+    "items": [
+     "Mystic Shot",
+     "Swift Striker",
+     "Slowing Bullets",
+     "Fleetfoot"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Midgame II",
+    "optional": false,
+    "items": [
+     "Opening Rounds",
+     "Stamina Mastery",
+     "Surge of Power",
+     "Tankbuster",
+     "Superior Duration",
+     "Boundless Spirit",
+     "Escalating Exposure"
+    ],
+    "imbue": {
+     "Surge of Power": "Powder Keg"
+    }
+   },
+   {
+    "title": "if need",
+    "optional": true,
+    "items": [
+     "Veil Walker",
+     "Dispel Magic",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late \\|/",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Cursed Relic",
+     "Diviner's Kevlar",
+     "Transcendent Cooldown",
+     "Magic Carpet",
+     "Superior Cooldown",
+     "Compress Cooldown",
+     "Duration Extender"
+    ],
+    "imbue": {
+     "Compress Cooldown": "Spirit Lasso",
+     "Duration Extender": "Spirit Lasso"
+    }
+   },
+   {
+    "title": "disables",
+    "optional": true,
+    "items": [
+     "Slowing Hex",
+     "Knockdown",
+     "Disarming Hex",
+     "Phantom Strike"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "optional",
+    "optional": true,
+    "items": [
+     "Alchemical Fire",
+     "Indomitable",
+     "Mercurial Magnum",
+     "Refresher"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "streams everyday",
+    "optional": false,
+    "items": [
+     "Hunter's Aura",
+     "Cheat Death",
+     "Suppressor",
+     "Mystic Slow"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "astro__goat spirit holliday",
+  "id": 827153,
+  "updated": "2026-12-16",
+  "outdated": false,
+  "matches": 43525,
+  "win": 45.9,
+  "groups": [
+   {
+    "title": "Early - L/R",
+    "optional": false,
+    "items": [
+     "Headshot Booster",
+     "Sprint Boots",
+     "Extra Charge",
+     "Rapid Recharge",
+     "Recharging Rush",
+     "Trophy Collector",
+     "Mystic Burst",
+     "Cold Front",
+     "Extra Stamina",
+     "Mystic Shot",
+     "Alchemical Fire",
+     "Tankbuster"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "4.8K GREEN",
+    "optional": true,
+    "items": [
+     "Dispel Magic",
+     "Stamina Mastery",
+     "Fortitude",
+     "Counterspell"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "1.6k Trophy Sub",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Enchanter's Emblem",
+     "Restorative Locket"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Gun Sub",
+    "optional": true,
+    "items": [
+     "Headhunter",
+     "Shadow Weave"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Mid - L/R",
+    "optional": false,
+    "items": [
+     "Superior Duration",
+     "Superior Cooldown",
+     "Arctic Blast"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Late - Any order",
+    "optional": false,
+    "items": [
+     "Spirit Burn",
+     "Boundless Spirit",
+     "Mystic Reverb",
+     "Transcendent Cooldown",
+     "Cursed Relic",
+     "Escalating Exposure",
+     "Crippling Headshot",
+     "Spiritual Overflow"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "T4 Green After Sup Cooldown",
+    "optional": false,
+    "items": [
+     "Diviner's Kevlar",
+     "Divine Barrier",
+     "Indomitable",
+     "Cheat Death"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "Counter's",
+    "optional": false,
+    "items": [
+     "Slowing Hex",
+     "Plated Armor",
+     "Phantom Strike",
+     "Spellbreaker",
+     "Spirit Resilience",
+     "Spirit Shielding",
+     "Reactive Barrier",
+     "Battle Vest",
+     "Rusted Barrel"
+    ],
+    "imbue": {}
+   }
+  ]
+ },
+ {
+  "name": "----- > [GUN] FUG RANK 1 HOLLIDAY  < ------",
+  "id": 727037,
+  "updated": "2026-11-29",
+  "outdated": false,
+  "matches": 40470,
+  "win": 48.1,
+  "groups": [
+   {
+    "title": "Core",
+    "optional": false,
+    "items": [
+     "Restorative Shot",
+     "Extra Charge",
+     "Battle Vest",
+     "Rapid Recharge",
+     "Quicksilver Reload",
+     "Recharging Rush",
+     "Extra Stamina",
+     "Reactive Barrier",
+     "Dispel Magic",
+     "Swift Striker",
+     "Long Range",
+     "Titanic Magazine",
+     "Sharpshooter",
+     "Spellslinger",
+     "Spirit Resilience",
+     "Indomitable"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "greens",
+    "optional": true,
+    "items": [
+     "Healbane",
+     "Counterspell",
+     "Stamina Mastery",
+     "Spellbreaker",
+     "Unstoppable",
+     "Enchanter's Emblem",
+     "Fortitude"
+    ],
+    "imbue": {}
+   },
+   {
+    "title": "frequently bought mid to late items, prio L->R",
+    "optional": false,
+    "items": [
+     "Crippling Headshot",
+     "Armor Piercer",
+     "Glass Cannon",
+     "Lucky Shot",
+     "Spiritual Overflow",
+     "Ethereal Shift",
+     "Ricochet",
+     "Mercurial Magnum",
+     "Hollow Point",
+     "Ballistic Enchantment"
+    ],
+    "imbue": {
+     "Mercurial Magnum": "Powder Keg"
+    }
+   }
+  ]
+ }
+]
