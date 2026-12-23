@@ -64,7 +64,7 @@ On Wraith, buy Mercurial Magnum and Cheat Death before Ricochet. Cheat Death doe
 | One big hit kills you | Spellbreaker before Ricochet |
 | Mostly stuns, little damage | Silencer, then Unstoppable or Indomitable. Ricochet last |
 
-Players say the bounces also work during Bullet Dance, but nobody has shown a hard test. Ricochet cannot set off Tesla Bullets or Capacitor. More: [Haze abilities](../heroes/haze/abilities.md).
+Guides say the bounces also work during Bullet Dance (source: upforge.gg, checked 2026-11-29), but nobody has shown a hard test. Ricochet cannot set off Tesla Bullets or Capacitor. More: [Haze abilities](../heroes/haze/abilities.md).
 
 ## Haze: Renon's Gun Haze
 
@@ -167,7 +167,7 @@ One, for a named problem.
 | Unstoppable | 6,400 | press: immune to control for 5.5s | -0.7 | a stun, lift or curse keeps ending your ult | the path item. Replaces Debuff Reducer |
 | Titanic Magazine | 1,600 | 100% ammo, 14% gun damage | -0.1~ | you run dry before the target is dead, outside the ult | replaces Extended Magazine |
 | Vampiric Burst | 6,400 | press: 75% lifesteal and fire rate | +0.1~ | you die in the middle of fights with a button free. Does about 3 points better on this build | Lucky Shot or a Lane Sustain item |
-| Fury Trance | 3,200 | press: fire rate and spirit resist, no casting | -1.2 | you will not ult after it. It blocks casting. Ult first and Trance second should work, not tested | do not sell anything for it |
+| Fury Trance | 3,200 | press: fire rate and spirit resist, no casting | -1.2 | almost never. It blocks casting, so press it only after Bullet Dance has started | do not sell anything for it |
 | Capacitor | 6,400 | better Tesla, plus a hard slow | -0.8 | before 20 minutes, one very slippery hero. Does nearly 3 points better on this build | Slowing Hex, it covers the same job |
 | Glass Cannon | 6,400 | 85% gun damage, less health | -0.6 | far ahead before 20 minutes and they cannot reach you | Active Reload. Never your only defensive item |
 
@@ -365,7 +365,7 @@ One, for the lane you have.
 |---|---|---|---|---|---|
 | Suppressor | 1,600 | spirit damage slows fire rate 28% | -0.7 | two fast shooting guns opposite you | Extra Regen |
 | Weapon Shielding | 1,600 | 300 shield after a gun burst | -2.2 | almost never. Reactive Barrier or Battle Vest is better | replaces Grit |
-| Reactive Barrier | 1,600 | 325 shield when you are stunned | +1.1 | you get stunned, chained or slept. The way to Indomitable | Battle Vest |
+| Reactive Barrier | 1,600 | 325 shield when you are stunned | +1.1 | you get stunned, chained, slept or hooked. The way to Indomitable | Battle Vest |
 | Rebuttal | 800 | parry heals and hits back | +0.9~ | a melee hero in lane and you can parry | Extra Regen |
 | Debuff Reducer | 1,600 | bad effects end 25% sooner | -0.4~ | only as a step to Unstoppable or Spellbreaker | Extra Regen |
 | Spirit Shielding | 1,600 | 300 shield after a spirit burst | +0.1~ | one burst caster in lane | replaces Grit |
@@ -398,7 +398,7 @@ Two buttons at most. Indomitable is the default.
 | Spirit Resilience | 3,200 | 30% spirit resist, more when low | +0.8 | two or more spirit damage heroes, not by habit. Does about 3 points worse on this build | Enchanter's Emblem |
 | Spellbreaker | 6,400 | next big spirit hit -65%, every 9s | -0.7 | one hero kills you with one spirit hit | Enchanter's Emblem. Replaces Debuff Reducer |
 | Plated Armor | 6,400 | 30% chance to ignore a bullet | -3.9 | an enemy Infernus carrying | Battle Vest |
-| Indomitable | 6,400 | cleanses the first stun by itself | +1.8 | one stun decides your fights. No button | replaces Reactive Barrier |
+| Indomitable | 6,400 | cleanses the first stun by itself | +1.8 | one stun or grab decides your fights. No button. Not against Dynamo's ult | replaces Reactive Barrier |
 
 ### Seven, Anti Tanks
 
@@ -461,3 +461,4 @@ In versions from before 2 December, gone from the current one.
 - Item texts and prices: `data/items.json`. Value: `data/stats/items/`, 2026-12-08 to 12-21, that hero only.
 - Build groups: `data/builds/` and the builds named in the headings. Order, routes and per enemy notes: the `builds.md` and `matchups.md` of each hero.
 - The "take it" and "sell" columns are our own judgment, backed by the value column.
+- Ricochet during Bullet Dance: [Haze guide, upforge.gg](https://upforge.gg/blog/haze-guide-deadlock), checked by its author 2026-11-29.

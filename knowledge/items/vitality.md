@@ -275,9 +275,9 @@ Looking for an answer to an enemy? Start at [by-problem.md](by-problem.md). Slot
 1,600 souls, always on. Built from Grit, so 800 more if you own it. Builds into Indomitable.
 
 - **Does:** When you are stunned, chained, rooted, slept or silenced you get a 325 shield for 10s, more with spirit power. Every 55s. 1 regen out of combat.
-- **When:** The first answer to any stun, chain, root, sleep or silence. Builds into Indomitable.
+- **When:** The first answer to any stun, chain, root, sleep, silence or hook. Builds into Indomitable.
 - **Against it:** Hit the target with a weak control effect first, then the real one.
-- **Mistake:** Buying it against slows or plain pulls. Slows do not trigger it, and neither does Bebop's hook, only a stun that follows the hook.
+- **Mistake:** Buying it against slows. Slows do not trigger it. It is a shield, it does not end the stun or the pull.
 - **Haze, Wraith, Seven:** Good on Seven, who gets stunned out of his ult.
 - **Value:** +0.4 on average, good on 15 heroes, bad on 5. Best on Baba, McGinnis, Sinclair, The Doorman. Most bought by Deadman Danny, Mina, Celeste, around minute 21 (stats).
 
@@ -403,7 +403,7 @@ Looking for an answer to an enemy? Start at [by-problem.md](by-problem.md). Slot
 - **Does:** For 6.5s you gain 32% fire rate, 40% spirit resist, 1.5m move speed and no slowdown while shooting, but you cannot use abilities or stamina. Every 18s. Always on: 15% bullet lifesteal, 100 health, 10% gun damage.
 - **When:** Pure gun fights against casters.
 - **Against it:** Fight the holder up close while they cannot dash.
-- **Mistake:** Pressing it before you have used your own abilities.
+- **Mistake:** Pressing it before you have used your own abilities. It does not end one that is already running, such as Bullet Dance.
 - **Haze, Wraith, Seven:** Haze is its biggest user and still does worse with it than without.
 - **Value:** -1.9 on average, good on 0 heroes, bad on 4. Most bought by Haze, Vindicta, McGinnis, around minute 20 (stats).
 - **Changed:** 10-30 active move speed +1m to +1.5m; 10-30 lifesteal 14% to 15%; 10-30 weapon damage 6% to 10%.
@@ -568,7 +568,7 @@ Looking for an answer to an enemy? Start at [by-problem.md](by-problem.md). Slot
 - **Does:** The next stun, chain, root, sleep, silence or fear is removed at once. You get a shield of 325 or more and your cooldowns drop by 20%. Every 55s. 10% bullet and 10% spirit resist, 2 regen out of combat.
 - **When:** Everyone whose death starts with being caught. Proven good on 28 heroes, bad on none.
 - **Against it:** Two control effects in a row. The first one is eaten, the second works.
-- **Mistake:** Forgetting it can be wasted by a tiny stun. Track the 55s.
+- **Mistake:** Forgetting it can be wasted by a tiny stun. Track the 55s. It does nothing against Dynamo's or Apollo's ult.
 - **Haze, Wraith, Seven:** One of Seven's best late items. Whether Storm Cloud keeps running after the stun it removes is not confirmed, so against several stuns press Unstoppable before the ult. Slightly good on Haze and Wraith.
 - **Value:** +1.0 on average, good on 28 heroes, bad on 0. Best on Baba, Dynamo, Infernus, Seven. Most bought by Seven, Deadman Danny, Mina, around minute 35 (stats).
 - **Changed:** 11-26 blocks the pigeon from Feed The Birds no to yes.
@@ -671,7 +671,7 @@ Looking for an answer to an enemy? Start at [by-problem.md](by-problem.md). Slot
 
 - **Does:** For 5.5s you cannot be stunned, silenced, slept, rooted or disarmed, and other bad effects are paused. Every 60s. Not usable while stunned or asleep. 125 health, 25% debuff resist.
 - **When:** You must finish a channel or a dive through several control effects.
-- **Against it:** Wait 5.5s. Raw damage still works.
+- **Against it:** Wait 5.5s. Raw damage still works. Cursed Relic does not remove it.
 - **Mistake:** Pressing it late. Once you are stunned it cannot be used.
 - **Haze, Wraith, Seven:** Bad on all three of ours on average. For Seven, Indomitable is the better choice and needs no button.
 - **Value:** -0.8 on average, good on 1 hero, bad on 19. Best on Baba. Most bought by Seven, Silver, Dynamo, around minute 34 (stats).

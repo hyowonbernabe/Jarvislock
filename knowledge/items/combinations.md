@@ -81,7 +81,7 @@ Source for the table: deadlock.wiki, late 2026 pages, and the 2026-11-26 patch n
 |---|---|
 | Titanic Magazine + Quicksilver Reload or Mercurial Magnum | the reload already gives you a full magazine |
 | Silencer + Focus Lens + Silence Wave | one silence is enough. Silencer's target is also immune to the build up for 10s |
-| Fury Trance + ability builds | you cannot cast while it runs. Haze has to press her ult first, and that order is not tested |
+| Fury Trance + ability builds | you cannot cast while it runs. On Haze it does work if she starts Bullet Dance first, but the item still does worse than its price on her (-1.2) |
 | Slowing Bullets with Mystic Slow or Point Blank | slows multiply, so the second one adds little |
 | Three anti-heal items | after two, the third adds little |
 | Metal Skin + Plated Armor | both only stop bullets |
@@ -111,4 +111,5 @@ Everything without a source on this page is judgment, built on the item texts in
 ## Sources
 
 - deadlock.wiki pages [Damage Resistance](https://deadlock.wiki/Damage_Resistance), [Fire Rate](https://deadlock.wiki/Fire_Rate), [Lifesteal](https://deadlock.wiki/Lifesteal), [Movement Slow](https://deadlock.wiki/Movement_Slow), [Healing](https://deadlock.wiki/Healing), [Ability Cooldown](https://deadlock.wiki/Ability_Cooldown), read 2026-12-24.
+- Fury Trance after Bullet Dance: deadlock.wiki page [Fury Trance](https://deadlock.wiki/Fury_Trance), read through search 2026-12-24. Game files agree: silence does not end the ult, and the item can be pressed during it.
 - [2026-11-26 patch](../patches/2026-11-26.md).

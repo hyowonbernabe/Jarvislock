@@ -14,8 +14,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Problem | Haze | Wraith | Seven |
 |---|---|---|---|
 | They heal too much | Inhibitor. Crippling Headshot is as good if you hit heads. Against Victor: Toxic Bullets | Toxic Bullets, Crippling Headshot | Healbane, Spirit Burn |
-| One stun, chain or sleep starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
-| Bebop's hook starts every kill | no item, stand behind a trooper or a teammate | same | same |
+| One stun, chain, sleep or hook starts every kill | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable | Reactive Barrier, Indomitable |
 | Stun after stun, or they stop my ult | Unstoppable | Unstoppable | Unstoppable |
 | Silences and roots | Reactive Barrier, Dispel Magic | Dispel Magic | Dispel Magic |
 | Burns, bleeds and marks | Smoke Bomb T3, Dispel Magic | Dispel Magic | Dispel Magic |
@@ -33,6 +32,7 @@ First item now, second item later. Same picks as the swap tables in the hero fol
 | Huge health | Siphon Bullets | Toxic Bullets, Spirit Rend | Escalating Exposure, Spirit Burn |
 | I just die too fast | Extra Health, Fortitude | Cheat Death | Indomitable, Infuser |
 
+- Indomitable does nothing against Dynamo's or Apollo's ult. Reactive Barrier still gives its shield there (source: deadlock.wiki, read 2026-12-24).
 - Against Victor: no Cheat Death and no Inhibitor on Haze or Wraith, both do clearly worse there (stats).
 - Seven on the player's build: Spirit Resilience does about 3 points worse than on Seven in general, so buy it only against two or more spirit damage heroes, not by habit (stats).
 - Reasons, and what to skip for it: the swap table in [Haze](../heroes/haze/builds.md), [Wraith](../heroes/wraith/builds.md) or [Seven](../heroes/seven/builds.md) builds.
@@ -94,7 +94,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 | Enduring Speed | 1,600 | no | no | no | no | 25% weaker | always on |
 | Dispel Magic | 3,200 | no | no | removes | removes | removes | press it, not while stunned or asleep, 52s cooldown |
 | Counterspell | 3,200 | blocks | blocks | blocks | blocks | blocks | parry at the right moment, 0.8s window, 23s cooldown |
-| Indomitable | 6,400 | removes | removes | removes | removes | no | automatic, one time every 55s |
+| Indomitable | 6,400 | removes | removes | removes | removes | no | automatic, one time every 55s. Not against Dynamo's or Apollo's ult |
 | Unstoppable | 6,400 | immune | immune | immune | immune | suppressed | press it first, 5.5s, 60s cooldown |
 | Divine Barrier | 6,400 | no | yes, from an ally | removes | removes | removes | press it on yourself or a teammate, 600 shield |
 | Cheat Death | 6,400 | no | removes | removes | removes | removes | only when you would have died |
@@ -108,10 +108,10 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 
 - One stun that starts the kill: Reactive Barrier at 1,600, upgrade to Indomitable.
 - Several stuns in one fight: Unstoppable, pressed before the first one.
-- Three effects Unstoppable is **not confirmed** to stop. Its text promises to suppress negative effects in general, but names only stun, silence, sleep, root and disarm (source: `data/items.json` and game files, 2026-12):
-  - **Nurse Harrow's fear.** It should give you back dash and movement abilities while she looks at you. Whether you still flee is unknown. Indomitable names fear, so buy that one.
-  - **Apollo's ult.** It should lift the lock on shooting, casting and items. Nothing says it lifts the slow motion, the healing block or the hit at the end. Do not count on it. Spellbreaker softens the hit.
-  - **Sinclair's Rabbit Hex.** The game files do not show what the rabbit blocks, so there is no answer. Hex does not end an ability that is already running, so start your ult first.
+- Three special ones for Unstoppable. Press it first. If it runs out while the effect is still on you, the rest can still land (source: deadlock.wiki, read 2026-12-24):
+  - **Nurse Harrow's fear.** Unstoppable suppresses it. Indomitable names fear too and needs no button.
+  - **Apollo's ult.** Unstoppable takes away the slow motion, but then the big hit lands almost at once. It does not save you. Spellbreaker softens the hit, Reactive Barrier gives a shield, Indomitable does nothing.
+  - **Sinclair's Rabbit Hex.** Unstoppable suppresses it. The hex does not end an ability that is already running, so you can also start your ult first.
 - Who stuns: Abrams, Danny, Dynamo, Grey Talon, Holliday, Infernus, Ivy, Lash, Mo & Krill, Paige, Rem, Seven, Solomon, Venator, Victor, Viscous, Violet. Vyper's petrify works the same way for you.
 
 ### Sleep
@@ -143,8 +143,10 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 ### Pulls, hooks, lifts and throws
 
 - Who: Bebop's hook, Lash, Dynamo's black hole, Wraith's lift, Billy's chain, Holliday's lasso, Kelvin and Viscous pushing, Danny grabbing you.
-- Reactive Barrier and Indomitable work when the grab stuns or chains you: Lash's Death Slam, Dynamo's black hole, Wraith's lift, Billy's chain. Bebop's hook does neither. In the game files it only blocks your movement, so both items stay quiet until a real stun follows.
-- Unstoppable, Counterspell or Ethereal Shift stop most of them if used in time. Whether Unstoppable stops Bebop's hook is not confirmed.
+- Reactive Barrier gives its shield on Bebop's hook, Billy's chain, Dynamo's black hole, Holliday's lasso, Lash's Death Slam and Wraith's lift. It softens what follows, it does not stop the pull. Kelvin does not set it off (source: deadlock.wiki, read 2026-12-24).
+- Indomitable takes the hold off Bebop's hook. On Billy's chain it only stops the pull at the end, on Dynamo's black hole nothing (source: deadlock.wiki, read 2026-12-24).
+- Unstoppable works if it runs before the grab, pressing it after changes nothing. The wiki lists Bebop's hook among the effects it suppresses, without saying whether you still get dragged (source: deadlock.wiki, read 2026-12-24).
+- Counterspell or Ethereal Shift stop most of them if used in time.
 - Warp Stone does not break a grab, but it gets you out of the spot where the grab lands you.
 - Best cheap answer is standing behind troopers or cover, since most hooks need a clear line (judgment).
 
@@ -152,7 +154,7 @@ Crowd control means anything that takes your controls away: stun, sleep, silence
 
 - Disarm means you cannot shoot. It comes from Disarming Hex, Phantom Strike, Cursed Relic, Grey Talon and Mo & Krill.
 - Dispel Magic, Unstoppable and Divine Barrier clear it.
-- Curse (Cursed Relic) is silence, disarm and no items at once, so nothing you press will work. While Unstoppable runs, the silence, disarm and item block of a curse are switched off (source: game files, 2026-12). Not confirmed: curse also strips non-ultimate buffs, and that could include Unstoppable itself. Otherwise a teammate has to use Divine Barrier on you.
+- Curse (Cursed Relic) is silence, disarm and no items at once, so nothing you press will work. While Unstoppable runs, the silence, disarm and item block of a curse are switched off (source: game files, 2026-12). Curse does not remove Unstoppable either, it blocks all of it (source: deadlock.wiki, read 2026-12-24). Already cursed? Then a teammate has to use Divine Barrier on you.
 
 ## Spirit damage
 
@@ -286,7 +288,7 @@ Source: game files, 2026-12, checked against ability text.
 |---|---|
 | Seven, Storm Cloud | break line of sight; Knockdown; Spirit Resilience |
 | Haze, Bullet Dance | leave its 16m; Metal Skin; Juggernaut; Knockdown |
-| Dynamo, Singularity | spread out; Unstoppable; a teammate's stun |
+| Dynamo, Singularity | spread out; Unstoppable before he catches you; a teammate's stun. Indomitable does nothing |
 | Lash, Death Slam | break line of sight during the lock; Warp Stone; Unstoppable |
 | Wraith, Telekinesis | stay out of its 10m (16m upgraded); Reactive Barrier; Indomitable |
 | Mo & Krill, Combo | Reactive Barrier; Indomitable; a teammate's stun |
@@ -396,5 +398,6 @@ You want to stop one enemy from using their kit. Two families do it.
 - Item numbers: `data/items.json`. Values: `data/stats/items/`, 2026-12-08 to 12-21.
 - Ability flags and what interrupts them: [GameTracking-Deadlock](https://github.com/SteamDatabase/GameTracking-Deadlock), game files, December 2026.
 - Stacking rules: deadlock.wiki pages [Damage Resistance](https://deadlock.wiki/Damage_Resistance), [Healing](https://deadlock.wiki/Healing), [Movement Slow](https://deadlock.wiki/Movement_Slow), read 2026-12-24.
+- What triggers Reactive Barrier and Indomitable, what Unstoppable suppresses: deadlock.wiki pages [Reactive Barrier](https://deadlock.wiki/Reactive_Barrier), [Indomitable](https://deadlock.wiki/Indomitable), [Unstoppable](https://deadlock.wiki/Unstoppable), [Bebop](https://deadlock.wiki/Bebop), read through search 2026-12-24. The wiki is written by players.
 - What the hex turns off: deadlock.wiki pages [Slowing Hex](https://deadlock.wiki/Slowing_Hex) and [Capacitor](https://deadlock.wiki/Capacitor), read 2026-12-24.
 - [Anti-heal guide, deadlockitembuilder.com](https://deadlockitembuilder.com/guides/anti-heal), read 2026-12-24.
