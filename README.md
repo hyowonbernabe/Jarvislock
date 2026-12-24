@@ -1,20 +1,38 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="JarvisLock. What do I buy? Three items, and why. A figure in a coat and hat stands on a city street, where the full moon and the light on the road form a keyhole.">
+    <img src="assets/banner-light.svg" width="100%" alt="Jarvislock. What do I buy? Three items, and why. A figure in a coat and hat stands on a city street, where the full moon and the light on the road form a keyhole.">
   </picture>
 </p>
 
-**JarvisLock is a build coach for [Deadlock](https://store.steampowered.com/app/1422450/Deadlock/), Valve's hero shooter. Ask what to buy and it names three items in buying order, then tells you why.** It runs inside [Claude Code](https://code.claude.com/docs/en/overview) on your own Claude subscription, and it answers from a folder of notes about the current patch.
+**Jarvislock is a build coach for [Deadlock](https://store.steampowered.com/app/1422450/Deadlock/), Valve's hero shooter. Ask what to buy and it names three items in buying order, then tells you why.** It runs inside [Claude Code](https://code.claude.com/docs/en/overview) on your own Claude subscription, and it answers from a folder of notes about the current patch.
+
+## Install it with one prompt
+
+Copy this into Claude Code. Claude asks you where to put it, downloads it and walks you through the rest:
+
+<!-- install-prompt -->
+```text
+Set up Jarvislock for me, the free Deadlock coach:
+https://github.com/hyowonbernabe/Jarvislock
+Ask me where to put it, download it there, then
+follow its INSTALL.md and walk me through everything.
+Ask me before you install anything.
+```
+<!-- /install-prompt -->
+
+- **Where to paste it:** in the [Claude desktop app](https://code.claude.com/docs/en/desktop-quickstart), click the **Code** tab, choose **Local** and any folder. Or in a terminal, after typing `claude`. It does not work in a normal chat.
+- **What it costs:** Jarvislock is free. Claude Code is not part of Claude's free plan, so you need [a paid one](https://claude.com/pricing). Questions count towards its normal limits.
+- **What it does to your computer:** nothing without asking you first. [`INSTALL.md`](INSTALL.md) is what Claude follows, and you can read it before you start. You can also [do it by hand](#set-it-up-by-hand).
 
 <!-- stamp -->
 **Last updated: 24 December 2026.** Based on Deadlock's patch notes up to **22 December 2026** ([The Broker arrives for the holidays](knowledge/patches/2026-12-22.md)). Last balance patch: 30 November 2026. Win rates: 1 December 2026 to 21 December 2026.
 <!-- /stamp -->
 
-[Set it up](#set-it-up-yourself) | [Use it in a match](#use-it-in-a-match) | [The one key](#the-one-key) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
+[Install](#install-it-with-one-prompt) | [Use it in a match](#use-it-in-a-match) | [The one key](#the-one-key) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
 
 > [!NOTE]
-> This is a fan project. It is not affiliated with or endorsed by Valve or Anthropic. Deadlock and its names belong to Valve.
+> This is a fan project. It is not made, approved or endorsed by Valve or Anthropic. Deadlock and its names belong to Valve.
 
 ## What an exchange looks like
 
@@ -74,9 +92,9 @@ It can still be wrong. If an answer looks off, ask "where did you get that?" and
 
 There is no server and nothing else to pay for. It is a folder of text files, one optional add-on, and Claude.
 
-## Set it up yourself
+## Set it up by hand
 
-You need:
+[The prompt at the top](#install-it-with-one-prompt) does all of this with you. If you would rather do it yourself, you need:
 
 - **A paid Claude plan** (Pro, Max, Ultra, Team or Enterprise). The free plan [does not include Claude Code](https://claude.com/pricing). Questions count towards your plan's normal usage limits.
 - **Windows 10 or 11.** Mac and Linux work too, see [below](#mac-linux-or-the-terminal).
@@ -86,7 +104,7 @@ You do not need to know how to code, and you do not need Deadlock on the same co
 ### Windows, step by step
 
 1. **Install the Claude desktop app.** Get it from [the official page](https://code.claude.com/docs/en/desktop-quickstart), run the installer and sign in. Claude Code is already inside the app.
-2. **Download JarvisLock.** [Get the ZIP file](https://github.com/hyowonbernabe/JarvisLock/archive/refs/heads/main.zip), right-click it and choose **Extract All**. Put it in a folder of its own, for example `C:\JarvisLock`, not inside a folder you already use with Claude.
+2. **Download Jarvislock.** [Get the ZIP file](https://github.com/hyowonbernabe/Jarvislock/archive/refs/heads/main.zip), right-click it and choose **Extract All**. Put it in a folder of its own, for example `C:\Jarvislock`, not inside a folder you already use with Claude.
 3. **Find the right folder.** Open the extracted folder until you can see a file called `CLAUDE.md`. Windows often puts a folder inside a folder, and the inner one is the one you want.
 4. **Open that folder in Claude.** Click the **Code** tab. In the row under the message box, set the first control to **Local**, then click the folder control next to it, choose **Open folder…** and pick the folder from step 3. Claude may ask whether you trust the folder. Saying yes also loads the small add-on behind [the one key](#the-one-key), and an add-on can do anything on your computer that you can. Ours only adds the `/jarvis` command until you use it, and you can read its code in `.claude/skills/jarvislock/`. Do not want it? Delete that folder first. The coach works without it.
 5. **Ask something.** Paste this:
@@ -129,11 +147,11 @@ irm https://claude.ai/install.ps1 | iex
 curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-Open a new terminal, then download JarvisLock with [Git](https://git-scm.com/downloads) and start Claude inside it:
+Open a new terminal, then download Jarvislock with [Git](https://git-scm.com/downloads) and start Claude inside it:
 
 ```bash
-git clone https://github.com/hyowonbernabe/JarvisLock.git
-cd JarvisLock
+git clone https://github.com/hyowonbernabe/Jarvislock.git
+cd Jarvislock
 claude
 ```
 
@@ -190,7 +208,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
    Then close the Claude app completely, also the icon next to the clock, and open it again. If Windows does not know `winget`, use [uv's own installer](https://docs.astral.sh/uv/getting-started/installation/).
 
 2. **Set Deadlock to borderless window** in its video settings. Windows cannot show anything over a true full screen game.
-3. **Switch on live match facts.** In Steam, right-click Deadlock, choose **Properties**, and on the **General** tab type `-condebug` under **Launch Options**. Restart Deadlock if it is running. Deadlock then writes a plain text log, which is how JarvisLock learns which match you are in. Everything else works without this.
+3. **Switch on live match facts.** In Steam, right-click Deadlock, choose **Properties**, and on the **General** tab type `-condebug` under **Launch Options**. Restart Deadlock if it is running. Deadlock then writes a plain text log, which is how Jarvislock learns which match you are in. Everything else works without this.
 
 ### Every match
 
@@ -203,7 +221,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
 
 | What you see | What to do |
 |---|---|
-| `/jarvis` is unknown | Update the Claude app and start a new session in this folder. Still unknown? Then Claude does not trust this folder yet, and it does not say so. Say yes if it asks. If it never asks, move JarvisLock to a place of its own, outside any folder you already use with Claude, and open it again |
+| `/jarvis` is unknown | Update the Claude app and start a new session in this folder. Still unknown? Then Claude does not trust this folder yet, and it does not say so. Say yes if it asks. If it never asks, move Jarvislock to a place of its own, outside any folder you already use with Claude, and open it again |
 | "Could not start uv" | Do step 1 again, close the Claude app completely and open it. If uv is there, update the Claude app |
 | "Heard nothing" | In Windows, open **Settings > Privacy & security > Microphone** and switch on **Let desktop apps access your microphone**. Or name your microphone, see below |
 | "Another program already uses F8" | Choose another key, see below |
@@ -220,8 +238,8 @@ Ask Claude in this folder, for example "set my coach key to F9". Or make the fil
 { "key": "F9", "mic": "Headset", "voice": "Microsoft Zira Desktop", "speed": 2 }
 ```
 
-- `key`: `Caps Lock`, F1 to F24, the character on a key such as `` ` ``, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. With `Ctrl`, `Shift` or `Alt` in front it is a combination, such as `Ctrl+Shift+F`: hold those and tap or hold the last key. The game still sees `Ctrl`, `Shift` and `Alt`, and does with them what it always does. No other program, the game included, sees that key or combination while JarvisLock runs, so pick one you do not use, not in chat either. `Caps Lock` is easy to reach from WASD, is on small keyboards too, and does nothing in Deadlock unless you gave it a job. It then no longer switches capitals.
-- `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the JarvisLock panel in Claude lists the names.
+- `key`: `Caps Lock`, F1 to F24, the character on a key such as `` ` ``, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. With `Ctrl`, `Shift` or `Alt` in front it is a combination, such as `Ctrl+Shift+F`: hold those and tap or hold the last key. The game still sees `Ctrl`, `Shift` and `Alt`, and does with them what it always does. No other program, the game included, sees that key or combination while Jarvislock runs, so pick one you do not use, not in chat either. `Caps Lock` is easy to reach from WASD, is on small keyboards too, and does nothing in Deadlock unless you gave it a job. It then no longer switches capitals.
+- `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the Jarvislock panel in Claude lists the names.
 - `voice`: `Edge Ava` sounds natural. `Edge Andrew`, `Edge Emma` and `Edge Brian` work too. These voices come from Microsoft Edge, which is already on Windows, so there is nothing to install. They need internet, about 200 MB of memory, and Microsoft gets the text of the answer to turn it into sound. Without internet, Windows' own voice takes over. To keep it all on your computer, leave this out, or give the exact name of an installed voice, usually `Microsoft David Desktop` or `Microsoft Zira Desktop`. Those sound like a robot.
 - `speed`: from -10 to 10. Without it, 1.
 
@@ -232,7 +250,7 @@ Ask Claude in this folder, for example "set my coach key to F9". Or make the fil
 
 - The microphone goes on when you press the key and off when you go silent for a second and a half, tap again, or say nothing for eight seconds. If you hold the key for the text box, or press it to stop the voice, that first moment of sound is thrown away. After a minute it always stops. The status on screen says "Listening" the whole time, unless you hid it. Speech becomes text on your own computer, and the recording is never saved to a file. The text goes to Claude as your question.
 - Answers are read aloud on your own computer. Only if you choose an `Edge` voice is the text of each spoken answer sent to Microsoft, through the read-aloud feature of Edge.
-- Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). JarvisLock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list. The facts are sent to Claude together with your questions. They hold hero names, items, souls, kills and deaths, no player names and no Steam numbers.
+- Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). Jarvislock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list. The facts are sent to Claude together with your questions. They hold hero names, items, souls, kills and deaths, no player names and no Steam numbers.
 - The facts are about half a minute old. Some matches have no broadcast, and then you tell it the teams yourself.
 - It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log and one of the game's fonts, so that the status looks like the rest of the screen.
 
@@ -277,7 +295,7 @@ This needs [Python 3](https://www.python.org/downloads/), takes a while, and use
 
 ## Keep it current after a patch
 
-**The easy way:** download the ZIP again once this page has been updated, and copy your own files from `knowledge/me/` into the new folder. If you used Git, run `git pull`.
+**The easy way:** once this page has been updated, open your Jarvislock folder in Claude Code and say `update Jarvislock`. By hand: run `git pull` if you used Git. If not, download the ZIP again and copy your own files from `knowledge/me/` into the new folder.
 
 Added a main hero of your own? Keep your old folder. Copy your hero's folder from `knowledge/heroes/` as well, then paste the "Make it one of the main heroes" request again and say that the pages are already written and only need checking against the new patch.
 
@@ -295,7 +313,7 @@ Added a main hero of your own? Keep your old folder. Copy your hero's folder fro
 
    Give it about a week after a patch. Before that there are too few matches to learn from.
 
-2. Run it from the JarvisLock folder:
+2. Run it from the Jarvislock folder:
 
    ```bash
    python tools/refresh.py --fresh
@@ -321,6 +339,10 @@ On Mac and Linux, write `python3` instead of `python`.
 
 If Deadlock is installed, the script also reads the game's English text files from the disk, for holiday items and a few abilities. Without it, those texts stay as they are. If your copy is not in Steam's default folder, set `DEADLOCK_DIR` to where it is.
 
+## Remove it
+
+Open the folder in Claude Code and say `remove Jarvislock`. It shows you everything that was installed and asks before it deletes anything. By hand: delete the folder, and take `-condebug` out of the launch options. The key's other parts are listed at the end of [`INSTALL.md`](INSTALL.md#remove).
+
 ## What works today
 
 | | Status |
@@ -336,21 +358,21 @@ If Deadlock is installed, the script also reads the game's English text files fr
 
 New means tested on one computer. Tell us when it does not work on yours.
 
-The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It stays on until you end the call, instead of only after you tap a key.
+The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of Jarvislock. It stays on until you end the call, instead of only after you tap a key.
 
 ## Fair play
 
 - It never reads or changes the game's memory, and it never touches the running game.
 - It never clicks, aims, moves or buys. You play.
 - It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard: heroes, items, souls, levels, kills and deaths. Enemy positions, health, cooldowns and other players' unspent souls are never passed on.
-- The key only starts and stops JarvisLock's own microphone and text box. It sends nothing to the game.
+- The key only starts and stops Jarvislock's own microphone and text box. It sends nothing to the game.
 - `tools/refresh.py` can read text files from your Deadlock folder, as described above. It changes nothing there.
 
 We cannot speak for Valve. If a tournament or league has rules about outside help, ask before you use this.
 
 ## Help improve it
 
-Wrong advice is the most useful thing to report. [Open an issue](https://github.com/hyowonbernabe/JarvisLock/issues/new/choose) (needs a free GitHub account) or read [CONTRIBUTING.md](CONTRIBUTING.md).
+Wrong advice is the most useful thing to report. [Open an issue](https://github.com/hyowonbernabe/Jarvislock/issues/new/choose) (needs a free GitHub account) or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
@@ -361,12 +383,12 @@ Wrong advice is the most useful thing to report. [Open an issue](https://github.
 - **Players** who wrote the guides and builds we learned from are named in the Sources section of the pages that use them.
 - **[Claude Code](https://code.claude.com/docs/en/overview)** by Anthropic runs the coach, and was used to write much of this project.
 
-The banners, drawings and logo here were drawn for JarvisLock. Only the small pictures of items, abilities and heroes in `assets/game/`, shown in `docs/best-builds.html`, come from the game and belong to Valve.
+The banners, drawings and logo here were drawn for Jarvislock. Only the small pictures of items, abilities and heroes in `assets/game/`, shown in `docs/best-builds.html`, come from the game and belong to Valve.
 
 ## Licence
 
 The code, the original writing and our own artwork are under the [MIT licence](LICENSE). Game data, the pictures in `assets/game/`, hero and item names, and other Deadlock material are **not** covered by it. They belong to Valve.
 
 <p align="center">
-  <img src="assets/logo.svg" width="72" alt="JarvisLock logo: a stepped tower with a keyhole in it">
+  <img src="assets/logo.svg" width="72" alt="Jarvislock logo: a stepped tower with a keyhole in it">
 </p>

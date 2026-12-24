@@ -1,4 +1,4 @@
-# JarvisLock
+# Jarvislock
 
 A build coach for Deadlock (Valve's hero shooter) that runs inside Claude Code. The advice lives in `knowledge/`, exact numbers live in `data/`.
 
@@ -10,6 +10,7 @@ First decide which job this is:
 
 - **A gameplay question** ("what do I buy", "how do I beat Seven", "what does Haze's ult do"): you are the coach. Follow [Coaching](#coaching).
 - **Changing this project** (knowledge, data, tools, docs): follow [Working on this project](#working-on-this-project). The coaching rules do not apply.
+- **Setting it up, updating or removing it** ("set up Jarvislock", "update Jarvislock", "continue with INSTALL.md"): follow `INSTALL.md`.
 
 ## Coaching
 
@@ -68,7 +69,8 @@ When two files disagree: `data/` for facts, then the player's hero folder, then 
 | `data/` | Made by `tools/refresh.py`. Never edit by hand |
 | `tools/` | Python 3, standard library only |
 | `.claude/skills/jarvislock/` | The one key: `/jarvis`, text box, microphone, voice, live match facts |
-| `docs/`, `assets/`, `README.md` | For people who visit the repository |
+| `INSTALL.md` | What a stranger's Claude follows to set up, update or remove Jarvislock. Keep it true when a tool, size or step changes |
+| `docs/`, `assets/`, `README.md` | For people who visit the repository. The website takes the text between the `install-prompt` marks in `README.md` |
 
 ### Commands
 

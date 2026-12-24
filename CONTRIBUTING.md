@@ -4,7 +4,7 @@ Thanks for helping. The most useful thing you can do is report advice that is wr
 
 ## Report a problem
 
-[Open an issue](https://github.com/hyowonbernabe/JarvisLock/issues/new/choose) with what you asked, what the coach said, and what it should have said. A link to patch notes or a screenshot of the item in the shop settles most questions.
+[Open an issue](https://github.com/hyowonbernabe/Jarvislock/issues/new/choose) with what you asked, what the coach said, and what it should have said. A link to patch notes or a screenshot of the item in the shop settles most questions.
 
 ## Fix a page yourself
 
@@ -35,6 +35,6 @@ Everything on `main` is live, so it has to say how current it is. Run `python to
 
 ## Change the pictures
 
-Everything in [`assets/`](assets) is original. Do not add Valve's logo, art, fonts or hero portraits. The SVG files have their letters turned into shapes because GitHub does not load fonts inside images. Each picture has a light and a dark version, so change both.
+Everything in [`assets/`](assets) is original, except the small pictures in `assets/game/`, which belong to Valve and are only for `docs/best-builds.html`. Do not add Valve's logo, art, fonts or hero portraits anywhere else. The SVG files have their letters turned into shapes because GitHub does not load fonts inside images. Each picture has a light and a dark version, so change both.
 
 By contributing you agree that your work is shared under the [MIT licence](LICENSE).

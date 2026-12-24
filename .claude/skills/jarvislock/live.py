@@ -29,7 +29,7 @@ ITEMS = {i["id"]: i["name"] for i in load("items.json")}
 
 
 def get(url, timeout=15):
-    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "JarvisLock"}), timeout=timeout)
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Jarvislock"}), timeout=timeout)
 
 
 def running_match(log_text):

@@ -74,7 +74,7 @@ async function listen($: EngineInterface, args: string, online: boolean): Promis
 }
 
 async function toggle($: EngineInterface, args: string): Promise<string> {
-  if (isStarting) return 'JarvisLock is already starting.'
+  if (isStarting) return 'Jarvislock is already starting.'
   if (child !== undefined) {
     const token = child
     child = undefined
@@ -82,13 +82,13 @@ async function toggle($: EngineInterface, args: string): Promise<string> {
     facts = ''
     await update($, panel, () => off)
 
-    return 'JarvisLock stopped.'
+    return 'Jarvislock stopped.'
   }
   isStarting = true
   void listen($, args, false)
-  void $.ui.open({ id: PANE, title: 'JarvisLock' })
+  void $.ui.open({ id: PANE, title: 'Jarvislock' })
 
-  return 'JarvisLock is starting. The small status at the top right of the screen says when it is ready.'
+  return 'Jarvislock is starting. The small status at the top right of the screen says when it is ready.'
 }
 
 export const register: Register = on => {

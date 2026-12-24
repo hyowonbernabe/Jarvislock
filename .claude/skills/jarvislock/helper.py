@@ -357,7 +357,7 @@ MICROPHONE = [(0, arc(10, 4.5, 3.5, 180, 360) + arc(10, 9.5, 3.5, 0, 180)), (2, 
               (2, [(6, 19), (14, 19)])]
 SPEAKER = [(0, [(0, 7), (4, 7), (9, 2), (9, 18), (4, 13), (0, 13)]), (2, arc(8, 10, 5, -45, 45))]
 ARROW = (-1.3, 0), (-1.3, -5.5), (-4, -5.5), (0, -10), (4, -5.5), (1.3, -5.5), (1.3, 0)
-KEYHOLE = arc(10, 6, 5.5, 125, 415) + [(15.5, 20), (4.5, 20)]        # JarvisLock's own
+KEYHOLE = arc(10, 6, 5.5, 125, 415) + [(15.5, 20), (4.5, 20)]        # Jarvislock's own
 SIGNS = {       # one with several pictures moves
     "Listening": [MICROPHONE, MICROPHONE + [(2, arc(10, 8, 10, a - 28, a + 28)) for a in (0, 180)]],
     "Thinking": [dots(0), dots(1), dots(2), dots(3)],
@@ -836,7 +836,7 @@ def main():
 
     def replaced():
         kernel32.WaitForSingleObject(leave, -1)
-        send(error="JarvisLock moved to another Claude session.")
+        send(error="Jarvislock moved to another Claude session.")
         screen.put(("quit",))
 
     threading.Thread(target=replaced, daemon=True).start()

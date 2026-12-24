@@ -1,6 +1,6 @@
 {
   "name": "jarvislock",
   "version": "0.1.0",
-  "description": "One key for the JarvisLock coach that works while Deadlock is in front: tap to talk, hold to type, spoken answers, live match facts.",
+  "description": "One key for the Jarvislock coach that works while Deadlock is in front: tap to talk, hold to type, spoken answers, live match facts.",
   "types": "./types/index.d.ts"
 }

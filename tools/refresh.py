@@ -41,7 +41,7 @@ def get(name, path, **q):
     url = f"{API}{path}" + ("?" + urllib.parse.urlencode(q) if q else "")
     for attempt in range(8):   # heavy queries often time out once or twice, then come back cached
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "JarvisLock-refresh"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Jarvislock-refresh"})
             body = urllib.request.urlopen(req, timeout=120).read()
             data = json.loads(body)
             f.write_bytes(body)
