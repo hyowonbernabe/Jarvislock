@@ -90,6 +90,7 @@ python tools/stamp.py          # write the "Last updated" line, needs internet
 - Shared files are for every player. What only fits one person belongs in `knowledge/me/`.
 - No email addresses, account names or paths from someone's computer in shared files.
 - Plain words, no em dashes.
+- The name is Jarvislock, only the J is a capital. `JarvisLockLeave` and `JarvisLockHelper` in `helper.py` stay as they are: an older copy that is still running listens for them.
 - Fair play: never read game memory, never click, aim, move or buy for the player, never show what a spectator could not see.
 
 ### Before every push to main

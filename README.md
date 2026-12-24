@@ -15,9 +15,9 @@ Copy this into Claude Code. Claude asks you where to put it, downloads it and wa
 ```text
 Set up Jarvislock for me, the free Deadlock coach:
 https://github.com/hyowonbernabe/Jarvislock
-Ask me where to put it, download it there, then
-follow its INSTALL.md and walk me through everything.
-Ask me before you install anything.
+Read its INSTALL.md and follow it step by step.
+Ask me where to put it, walk me through everything,
+and ask before you download or install anything.
 ```
 <!-- /install-prompt -->
 
