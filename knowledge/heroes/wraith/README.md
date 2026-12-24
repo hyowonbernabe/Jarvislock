@@ -31,7 +31,7 @@ The Quick block is for people who play against Wraith. If you play Wraith yourse
 ## If you play Wraith: the 60 second version
 
 - **Main build:** SN|P3R : Wraith's Wrath (245681). Everything here assumes it, with ten changes explained in [builds.md](builds.md#the-short-answer).
-- **Buy:** Monster Rounds, Quicksilver Reload, Grit (Headshot Booster if you hit heads), Rapid Rounds, Extra Health, Bullet Resist Shredder, Fortitude, Spirit Shielding, Surge of Power, Tesla Bullets, Swift Striker, **Cheat Death**. Then Spirit Shredder into Spirit Rend, Spellslinger, Boundless Spirit for picks or Silencer for team fights, and Mercurial Magnum when your slots are full. Spirit Resilience or Dispel Magic before Cheat Death if one thing keeps killing you.
+- **Buy:** Monster Rounds, Quicksilver Reload, Headshot Booster (Grit if they jump on you or you mostly hit bodies), Rapid Rounds, Extra Health, Bullet Resist Shredder, Surge of Power, Fortitude, Tesla Bullets, Swift Striker, **Cheat Death**. Keep dying? Fortitude before Surge of Power. Then Spirit Shredder into Spirit Rend, Spellslinger, Boundless Spirit for picks or Silencer for team fights, and Mercurial Magnum when your slots are full. Spirit Resilience or Dispel Magic before Cheat Death if one thing keeps killing you.
 - **Imbue:** everything on Card Trick.
 - **Level:** Card Trick twice, Full Auto, Project Mind, Card T2, Full Auto to T3, Card T3, then Project Mind. Take the ult the moment it unlocks, upgrade it last.
 - **Kill one person:** full hand, Diamond, lift, throw them behind you, Full Auto, all cards. Alone it works on a soft hero under about 70% health. See [playing.md](playing.md#the-pick-lift-one-person-and-kill-them).

@@ -383,7 +383,7 @@ Mostly for the ult and for farming.
 - **Stops your ult?** Not confirmed: her ult makes you flee in fear after 1.75s of looking at her.
 - **Why:** Long fights suit her. She heals and numbs damage on others and drains the time off your buffs.
 - **Do:** Start the ult from behind cover or with her out of view. Turn your camera away from her bag. Mark the tank she stands behind.
-- **Buy:** Healbane, then Spirit Burn. Lightning Scroll. Indomitable handles fear.
+- **Buy:** Healbane, then Spirit Burn. Lightning Scroll if you ult in most big fights. Indomitable handles fear.
 - **Fight when:** her ult is used (200s) and she is in the open.
 - **Leave when:** she has ten leeches and a tank in front.
 

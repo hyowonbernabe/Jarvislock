@@ -24,12 +24,12 @@ From: builds.md, smallest changes and buy order
 From: builds.md, buy order
 
 **I'm done with the cheap stuff, what big item?**
-> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is your safest big item, then one thing that keeps you alive, then damage that goes on your dagger. If guns are killing you take Inhibitor instead of Spirit Resilience, and if you miss most daggers take Frenzy instead of Magnum.
+> Silencer, Fortitude, Mercurial Magnum. Silencer is your safest big item, then health, then damage that goes on your dagger. If guns are killing you take Inhibitor before Fortitude, and if you miss most daggers take Frenzy instead of Magnum.
 
 From: builds.md, late routes
 
 **I can afford a big item and nobody is a problem.**
-> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is good in every game, the second keeps you alive, and Magnum goes on your dagger and refills your gun. If nothing has killed you twice, Magnum can come before Spirit Resilience.
+> Silencer, Fortitude, Mercurial Magnum. Silencer is good in every game, Fortitude keeps you alive and is an upgrade of Extra Health, and Magnum goes on your dagger. If something killed you twice, buy its answer before Fortitude.
 
 From: builds.md, late routes
 
@@ -61,7 +61,7 @@ From: builds.md, what to sell
 ## Your build: path and route
 
 **They have Seven, Lady Geist, Yamato and Warden.**
-> Silence Wave, Burst Fire, Fortitude. All four have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in. Fortitude is the upgrade of your Extra Health.
+> Silence Wave, Burst Fire, Surge of Power. All four have to be silenced before they start, and hex does nothing to Seven. Throw it from smoke, then go in. Surge is the upgrade of your Extra Spirit.
 
 From: matchups.md, path count
 
@@ -71,12 +71,12 @@ From: matchups.md, path count
 From: matchups.md, path count
 
 **They have Venator, Victor and Kelvin, which path?**
-> Burst Fire, Surge of Power, Fortitude. Take neither path, no silence or hex wins you anything there. Surge and Fortitude are upgrades of items you own.
+> Burst Fire, Surge of Power, Hollow Point. Take neither path, no silence or hex wins you anything there. Surge is the upgrade of your Extra Spirit.
 
 From: matchups.md, path count
 
 **They have Dynamo, Lash and Abrams.**
-> Burst Fire, Surge of Power, Fortitude. Two runners are not enough for hex, unless Lash or Abrams is far ahead, then Slowing Hex comes first. Surge and Fortitude are upgrades of items you own.
+> Burst Fire, Surge of Power, Hollow Point. Two runners are not enough for hex, unless Lash or Abrams is far ahead, then Slowing Hex comes first. Surge is the upgrade of your Extra Spirit.
 
 From: matchups.md, path count and utility options
 
@@ -91,12 +91,12 @@ From: builds.md, decision 2
 From: builds.md, decision 1
 
 **Do I need Surge of Power on the silence path?**
-> Yes, but later, after Fortitude. Silence Wave and the Shredder already give you the purple bonus.
+> Yes, right after Burst Fire, then Hollow Point and Silencer. It goes on your dagger.
 
 From: builds.md, buy order
 
 **Which route after Silencer?**
-> First the answer to whatever keeps killing you. Then Mercurial Magnum if more than half your daggers hit, Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead. If nothing fits, Frenzy.
+> First the answer to whatever keeps killing you, else Fortitude. Then Mercurial Magnum if more than half your daggers hit, Ricochet if they stand together, tank if they're big or fights go long, Lucky Shot if you're ahead. If nothing fits, Frenzy.
 
 From: routes.md, step 4
 
@@ -106,9 +106,9 @@ From: routes.md, step 4
 From: builds.md, tank route
 
 **When do I go Hollow Point and Lucky Shot?**
-> When you're ahead and nobody dives you, and Hollow Point only before twenty minutes. It turns off once you drop to about two thirds health.
+> Hollow Point right after Surge of Power, before Silencer. It turns off below about two thirds health, so if you keep dying take Fortitude first. Lucky Shot is late, when you're ahead.
 
-From: builds.md, raw damage
+From: best-build.md, Hollow Point; builds.md, raw damage
 
 **I have Slowing Hex and my slots are full.**
 > Sell it. If one enemy still ruins every fight, turn it into Cursed Relic, otherwise into your next route item.
@@ -126,7 +126,7 @@ From: builds.md, anti-spirit and utility options
 From: builds.md, spirit route
 
 **I'm way ahead, do I still need Fortitude?**
-> You can skip it for now and go straight to Silencer, if you're roaming for kills and confident. Buy it as soon as you start dying.
+> Not yet. Hollow Point and Silencer first, Fortitude after. If you start dying, buy it right away.
 
 From: builds.md, when you are ahead
 
@@ -138,7 +138,7 @@ From: builds.md, how good is this build
 ## Buying: against their team
 
 **They have lots of spirit users, what do I buy?**
-> Silencer, Spirit Resilience, Mercurial Magnum. Silencer already makes their spells softer, the second keeps you alive, and Ricochet comes after Magnum if they stand together. If one of them is fed or spells killed you twice, Spirit Resilience goes first.
+> Silencer, Spirit Resilience, Fortitude. Silencer already makes their spells softer, then you survive the rest, and Magnum and Ricochet come after. If one of them is fed or spells killed you twice, Spirit Resilience goes first.
 
 From: builds.md, decision 2
 
@@ -183,7 +183,7 @@ From: builds.md, swap table; abilities.md, Fixation
 From: builds.md, swap table
 
 **They heal too much.**
-> Silencer, Inhibitor, Mercurial Magnum. Inhibitor is the healing cut in your build, and it comes right after Silencer. If the healer is Victor, take Crippling Headshot instead, that's outside your build.
+> Silencer, Inhibitor, Fortitude. Inhibitor is the healing cut in your build, then Fortitude upgrades your Extra Health and Magnum follows. If the healer is Victor, take Crippling Headshot instead of Inhibitor, that's outside your build.
 
 From: builds.md, swap table
 
@@ -193,37 +193,37 @@ From: builds.md, swap table
 From: matchups.md, Vindicta
 
 **They always group as five.**
-> Silencer, Mercurial Magnum, Ricochet. The bounces carry the silence to the people next to your target. If you miss most daggers, skip Magnum and go straight to Ricochet. If one of them keeps healing, Inhibitor goes second.
+> Silencer, Fortitude, Mercurial Magnum. Then Ricochet, the bounces carry the silence to the people next to your target. If you miss most daggers, take Ricochet instead of Magnum. If one of them keeps healing, Inhibitor goes second.
 
 From: builds.md, Ricochet route
 
 **They group as five and one of them keeps healing.**
-> Silencer, Inhibitor, Mercurial Magnum. Inhibitor goes second, because a target that heals back never dies. Ricochet comes after Magnum. If the healer is Victor, take Crippling Headshot instead of Inhibitor, that's outside your build.
+> Silencer, Inhibitor, Fortitude. Inhibitor goes second, because a target that heals back never dies, and Magnum and Ricochet come after. If the healer is Victor, take Crippling Headshot instead of Inhibitor, that's outside your build.
 
 From: routes.md, step 4, row 2 before rows 3 and 4
 
 **Bebop hooks me every time.**
-> Silence Wave, Burst Fire, Fortitude. Throw the wave when you see him, or right after the hook lands, then there is no uppercut and no bomb. Stand behind a trooper, the hook grabs the first body it touches. Fortitude is the upgrade of your Extra Health.
+> Silence Wave, Burst Fire, Surge of Power. Throw the wave when you see him, or right after the hook lands, then there is no uppercut and no bomb. Stand behind a trooper, the hook grabs the first body it touches. If he still kills you, buy Fortitude next.
 
 That is the answer from 6,400 to 20,000 souls. The other two:
 
 - **Still in lane:** "Extra Health, Enchanter's Emblem, Bullet Resist Shredder. Nothing you can afford yet stops a hook, so stand behind a trooper. If he gets you, dash after the uppercut, not before."
-- **From 20,000 souls:** "Silencer, Indomitable, Mercurial Magnum. Shoot him and your bullets silence him, and Indomitable breaks the hold by itself. If the hook mostly ends your ult, take Unstoppable instead of Indomitable."
+- **From 20,000 souls:** "Silencer, Indomitable, Fortitude. Shoot him and your bullets silence him, and Indomitable breaks the hold by itself. If the hook mostly ends your ult, take Unstoppable instead of Indomitable."
 
 From: routes.md, step 3
 
 **A curse or a hook keeps ending my ult.**
-> Unstoppable, Silencer, Spirit Resilience. Turn Unstoppable on first, it lasts longer than your whole ult. If it only happens now and then, Silencer goes first.
+> Unstoppable, Silencer, Fortitude. Turn Unstoppable on first, it lasts longer than your whole ult. If it only happens now and then, Silencer goes first.
 
 From: abilities.md, Bullet Dance
 
 **I told you all six, which path and which route?**
-> Count them. Four big casters means Silence Wave, three runners means Slowing Hex, anything else is plain. Then Burst Fire, Fortitude, Silencer, and we pick the ending when we see how fights go.
+> Count them. Four big casters means Silence Wave, three runners means Slowing Hex, anything else is plain. Then Burst Fire, Surge of Power, Hollow Point, Silencer, and we pick the ending when we see how fights go.
 
 From: routes.md, steps 2 to 4
 
 **They have Paige, Rem, Celeste, Solomon, Harrow and Warden.**
-> Silence Wave, Burst Fire, Fortitude. They stand together and everything they do is a cast, so one wave catches several. Fortitude is the upgrade of your Extra Health. Later Silencer, Spirit Resilience, Mercurial Magnum and then Ricochet.
+> Silence Wave, Burst Fire, Surge of Power. They stand together and everything they do is a cast, so one wave catches several. Surge is the upgrade of your Extra Spirit. Later Hollow Point, Silencer, Spirit Resilience, Fortitude, Mercurial Magnum and then Ricochet.
 
 From: routes.md, example 6
 
@@ -243,14 +243,14 @@ From: routes.md, switching in the middle
 From: routes.md, switching in the middle
 
 **My aim is good, what do I change?**
-> Almost nothing, the whole build gets better by itself. Skip the magazines and the cheap headshot items. After Silencer take Mercurial Magnum on your dagger, strong players do best with it.
+> Almost nothing, the whole build gets better by itself. Skip the magazines and the cheap headshot items. After Silencer and Fortitude take Mercurial Magnum on your dagger, strong players do best with it.
 
 From: builds.md, if your aim is good
 
 ## Ahead and behind
 
 **I'm fed, what do I rush?**
-> Silencer, Spirit Resilience, Mercurial Magnum. Silencer is worth even more early. Get one defensive item before the second big damage item, your death pays them the most. If you miss most daggers, take Lucky Shot instead of Magnum.
+> Silencer, Fortitude, Mercurial Magnum. Silencer is worth even more early, and Fortitude keeps you alive, your death pays them the most. If you miss most daggers, take Lucky Shot instead of Magnum.
 
 From: builds.md, when you are ahead
 

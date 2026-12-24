@@ -12,9 +12,9 @@ load = lambda f: json.loads((ROOT / "data" / f).read_text("utf8"))
 ITEMS = {i["name"]: i for i in load("items.json") if i["kind"] == "normal"}
 HERO = {h["slug"]: h for h in load("heroes.json")}
 RULES = load("rules.json")
-COLOUR = {"weapon": "orange", "vitality": "green", "spirit": "purple"}
+GROUP = ("weapon", "vitality", "spirit")      # the three groups of the shop
 START = 600                 # souls everybody begins with. They do not count for levels
-JUMP = 4800                 # the big step in all three colours
+JUMP = 4800                 # the big step in all three groups
 
 # ---- measured in real games, not in data/. Look at them again after a big patch. ----
 # souls of a normal player by minute, from knowledge/game/matches-by-numbers.md
@@ -393,34 +393,34 @@ def stage_ends(d):
 
 
 def jumps(d):
-    """{colour: the step at which it reaches the big jump}"""
-    return {s: next((t for t in d["steps"] if t["spent"][s] >= JUMP), None) for s in COLOUR}
+    """{group: the step at which it reaches the big jump}"""
+    return {s: next((t for t in d["steps"] if t["spent"][s] >= JUMP), None) for s in GROUP}
 
 
 def unit(slot):
     return "" if slot == "spirit" else "%"
 
 
-def t_colours(d, _):
-    rows, last = [], dict.fromkeys(COLOUR, 0)
+def t_thresholds(d, _):
+    rows, last = [], dict.fromkeys(GROUP, 0)
     for t in d["steps"]:
         news = []
-        for s, c in COLOUR.items():
+        for s in GROUP:
             a, b = shop(s, last[s]), shop(s, t["spent"][s])
             if a != b:
                 big = last[s] < JUMP <= t["spent"][s]
-                news.append(("**" if big else "") + f"{c} +{a:g} to +{b:g}{unit(s)}" + (", the big jump**" if big else ""))
+                news.append(("**" if big else "") + f"{s} +{a:g} to +{b:g}{unit(s)}" + (", the big jump**" if big else ""))
         rows.append([t["n"], t["name"], f"{t['total']:,}", minute(d["hero"], t["total"]),
-                     *(f"{t['spent'][s]:,} (+{shop(s, t['spent'][s]):g}{unit(s)})" for s in COLOUR), ", ".join(news) or "nothing"])
+                     *(f"{t['spent'][s]:,} (+{shop(s, t['spent'][s]):g}{unit(s)})" for s in GROUP), ", ".join(news) or "nothing"])
         last = t["spent"]
-    return md(["Step", "Item", "Souls", "Minute", "Orange, gun damage", "Green, base health", "Purple, spirit", "What changes"], rows)
+    return md(["Step", "Item", "Souls", "Minute", "Weapon, gun damage", "Vitality, base health", "Spirit, spirit power", "What changes"], rows)
 
 
 def t_jumps(d, _):
     rows = []
     for s, t in sorted(jumps(d).items(), key=lambda x: x[1]["total"] if x[1] else 9e9):
         if not t:
-            rows.append([COLOUR[s], "never", "", "", "", ""])
+            rows.append([s, "never", "", "", "", ""])
             continue
         before = d["steps"][t["n"] - 2]["spent"][s] if t["n"] > 1 else 0
         gain = shop(s, t["spent"][s]) - shop(s, before)
@@ -430,12 +430,12 @@ def t_jumps(d, _):
         else:
             a, b = fight(d, t, extra={"weapon" if s == "weapon" else "spirit": -gain}).about10(), fight(d, t).about10()
             worth = f"{100 * (b / a - 1):.0f}% more damage in a 10 second fight"
-        rows.append([COLOUR[s], f"{t['n']}. {t['name']}", f"{t['total']:,}", minute(d["hero"], t["total"]), f"+{shop(s, before):g} to +{shop(s, t['spent'][s]):g}{unit(s)}", worth])
-    return md(["Colour", "Item that does it", "Souls", "Minute", "Bonus", "What the jump alone gives you at that moment"], rows)
+        rows.append([s, f"{t['n']}. {t['name']}", f"{t['total']:,}", minute(d["hero"], t["total"]), f"+{shop(s, before):g} to +{shop(s, t['spent'][s]):g}{unit(s)}", worth])
+    return md(["Group", "Item that does it", "Souls", "Minute", "Bonus", "What the jump alone gives you at that moment"], rows)
 
 
 def walk(names):
-    """[(total souls, {colour: spent})] after every buy of this list, or None if the order is not possible."""
+    """[(total souls, {group: spent})] after every buy of this list, or None if the order is not possible."""
     own, total, out = [], 0, []
     for n in names:
         used = [p for p in ITEMS[n]["builds_from"] if p in own]
@@ -443,12 +443,12 @@ def walk(names):
             return None
         own = [x for x in own if x not in used] + [n]
         total += ITEMS[n]["cost"] - sum(ITEMS[p]["cost"] for p in used)
-        out.append((total, {s: spent(own, s) for s in COLOUR}))
+        out.append((total, {s: spent(own, s) for s in GROUP}))
     return out
 
 
 def reach(way):
-    return {s: next((total for total, sp in way if sp[s] >= JUMP), None) for s in COLOUR}
+    return {s: next((total for total, sp in way if sp[s] >= JUMP), None) for s in GROUP}
 
 
 def t_swaps(d, _):
@@ -464,10 +464,10 @@ def t_swaps(d, _):
         if a in ITEMS[b]["builds_from"]:
             continue
         new = reach(walk(names[:i] + [b, a] + names[i + 2:]))
-        ch = {s: new[s] - base[s] for s in COLOUR if new[s] and base[s] and new[s] != base[s]}
+        ch = {s: new[s] - base[s] for s in GROUP if new[s] and base[s] and new[s] != base[s]}
         if any(v < 0 for v in ch.values()):
-            rows.append([f"{b} before {a}", ", ".join(f"{COLOUR[s]} at {new[s]:,} instead of {base[s]:,}" for s, v in ch.items() if v < 0),
-                         ", ".join(f"{COLOUR[s]} at {new[s]:,} instead of {base[s]:,}" for s, v in ch.items() if v > 0) or "nothing"])
+            rows.append([f"{b} before {a}", ", ".join(f"{s} at {new[s]:,} instead of {base[s]:,}" for s, v in ch.items() if v < 0),
+                         ", ".join(f"{s} at {new[s]:,} instead of {base[s]:,}" for s, v in ch.items() if v > 0) or "nothing"])
     return md(["Swap", "Comes sooner", "Comes later"], rows) if rows else "No swap of two neighbours brings any of the three jumps sooner."
 
 
@@ -478,9 +478,9 @@ def t_selling(d, _):
         s, now = ITEMS[n]["slot"], t["spent"][ITEMS[n]["slot"]]
         a, b = shop(s, now), shop(s, now - ITEMS[n]["cost"])
         if ITEMS[n]["cost"] <= 3200:
-            rows.append([n, f"{ITEMS[n]['cost'] // 2:,}", COLOUR[s], f"{now:,} to {now - ITEMS[n]['cost']:,}",
+            rows.append([n, f"{ITEMS[n]['cost'] // 2:,}", s, f"{now:,} to {now - ITEMS[n]['cost']:,}",
                          f"+{a:g} to +{b:g}{unit(s)}" if a != b else "nothing"])
-    return md(["Sell", "You get back", "Colour", "Souls in that colour", "Bonus you lose"], rows)
+    return md(["Sell", "You get back", "Group", "Souls in that group", "Bonus you lose"], rows)
 
 
 def t_routes(d, _):
@@ -489,10 +489,10 @@ def t_routes(d, _):
         for b in r["branches"]:
             if b["buy"]:
                 sp = b["spent"]
-                under = [COLOUR[s] for s in COLOUR if sp[s] < JUMP]
-                rows.append([b["name"], r["after"], " then ".join(x["name"] for x in b["buy"]), f"{b['buy'][-1]['total']:,}", *(f"{sp[s]:,} (+{shop(s, sp[s]):g}{unit(s)})" for s in COLOUR),
+                under = [s for s in GROUP if sp[s] < JUMP]
+                rows.append([b["name"], r["after"], " then ".join(x["name"] for x in b["buy"]), f"{b['buy'][-1]['total']:,}", *(f"{sp[s]:,} (+{shop(s, sp[s]):g}{unit(s)})" for s in GROUP),
                              " and ".join(under) if under else "none"])
-    return md(["Branch", "After step", "Buys", "Souls", "Orange", "Green", "Purple", "Still under 4,800"], rows)
+    return md(["Branch", "After step", "Buys", "Souls", "Weapon", "Vitality", "Spirit", "Still under 4,800"], rows)
 
 
 def t_damage(d, _):
@@ -532,7 +532,7 @@ def t_health(d, _):
         heal = gun * s["gunheal"] / 100 + (f.total / 10 - gun) * s["spiritheal"] / 100
         rows.append([t["n"], t["name"], f"{t['total']:,}", f"{s['base_hp']:,.0f}", f"+{s['green']:g}%", f"{s['health']:,.0f}", f"**{s['hp']:,.0f}**", f"{s['br']:.0f}% / {s['sr']:.0f}%",
                      f"{s['vs_gun']:,.0f}", f"{s['vs_spirit']:,.0f}", f"{heal:.0f}" if heal else ""])
-    return md(["Step", "Item", "Souls", "Base health", "Green bonus", "From items", "Health", "Resist, bullet / spirit", "Lasts as long against guns as", "against spirit as", "Healed a second while you shoot"], rows)
+    return md(["Step", "Item", "Souls", "Base health", "Threshold bonus", "From items", "Health", "Resist, bullet / spirit", "Lasts as long against guns as", "against spirit as", "Healed a second while you shoot"], rows)
 
 
 def t_close(d, args):
@@ -649,7 +649,7 @@ def t_enemy(d, _):
 def t_bonus(d, _):
     b = RULES["shop_bonus"]
     rows = [[f"{o[0]:,}", f"+{o[1]:g}%", f"+{g[1]:g}%", f"+{p[1]:g}"] for o, g, p in zip(b["weapon"], b["vitality"], b["spirit"], strict=True)]
-    return md(["Souls in one colour", "Orange, gun damage", "Green, base health", "Purple, spirit"], [[f"**{c}**" for c in r] if r[0] == f"{JUMP:,}" else r for r in rows])
+    return md(["Souls in one group", "Weapon, gun damage", "Vitality, base health", "Spirit, spirit power"], [[f"**{c}**" for c in r] if r[0] == f"{JUMP:,}" else r for r in rows])
 
 
 TABLES = {k[2:]: v for k, v in dict(globals()).items() if k.startswith("t_")}
@@ -673,7 +673,7 @@ if __name__ == "__main__":
     import best_builds
     data = {h: best_builds.read(h)[0] for h in CURVE}
     lift = {t["total"]: fight(data["wraith"], t, ult=True).at(2.25) for t in data["wraith"]["steps"]}
-    for souls_, want in ((12800, 1330), (16800, 1620), (38800, 2410)):                            # wraith/playing.md, against a bit more resist
+    for souls_, want in ((12000, 1330), (16000, 1620), (38000, 2410)):                            # wraith/playing.md, against a bit more resist
         assert near(lift[souls_], want, .25), (souls_, lift[souls_])
     assert all(fight(data[h], data[h]["steps"][-1]).at(10) > fight(data[h], data[h]["steps"][5]).at(10) for h in data)
     print("ok")

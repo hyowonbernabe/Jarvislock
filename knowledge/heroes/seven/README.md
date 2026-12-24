@@ -38,7 +38,7 @@
 
 For the Power Surge carry:
 
-- **Buy** (BurgerCat's | Electricity Storm, with changes from tests): Monster Rounds, Enchanter's Emblem or Battle Vest, Mystic Expansion, Healbane, Mystic Slow, Duration Extender, Superior Duration, Greater Expansion, Spirit Lifesteal, Spirit Burn, Indomitable, Lightning Scroll, Boundless Spirit, Escalating Exposure, Transcendent Cooldown. Infuser only if plain damage kills you. Step by step: [best-build.md](best-build.md).
+- **Buy** (BurgerCat's | Electricity Storm, with changes from tests): Monster Rounds, Enchanter's Emblem or Battle Vest, Mystic Expansion, Healbane, Mystic Slow, Duration Extender, Superior Duration, Greater Expansion, Spirit Lifesteal, Spirit Burn, Indomitable, Transcendent Cooldown, Boundless Spirit, Escalating Exposure, Infuser (earlier only if plain damage kills you). Lightning Scroll only if you ult in most big fights. Step by step: [best-build.md](best-build.md).
 - **Optional:** Fleetfoot if you slide and shoot all the time. **Skip:** Extra Regen, Opening Rounds, Surge of Power (below average even for shooters), magazines, Spiritual Overflow, Refresher.
 - **Anti stun item:** Indomitable, however many stuns they have. Unstoppable only for ult play or against Dynamo's hole.
 - **Level:** two upgrades in Power Surge, then one cheap upgrade each in Static Charge, Lightning Ball and Storm Cloud, then the last Power Surge upgrade, then max Static Charge, then Storm Cloud, ball last. The order in the build, Power Surge maxed first, is also fine.

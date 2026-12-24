@@ -51,7 +51,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Deadman Danny | 52.5% | -0.8 | 52.2% | -1.1 | Uphill | **Hex** | Unstoppable against the grab, Inhibitor |
 | Warden | 52.7% | -0.2 | 53.5% | +0.5 | Uphill | **Silence** | Silencer, then Inhibitor for the healing |
 | Ivy | 53.2% | -0.3 | 53.5% | 0.0 | Uphill | silence, light | Silencer, Inhibitor for the healing |
-| McGinnis | 53.3% | -0.2 | 53.1% | -0.4 | Uphill | silence, light | Hollow Point, Lucky Shot |
+| McGinnis | 53.3% | -0.2 | 53.1% | -0.4 | Uphill | silence, light | Lucky Shot |
 | Nurse Harrow | 53.6% | 0.0 | 53.7% | +0.2 | Uphill | silence, light | Silencer, Inhibitor for the healing |
 | Calico | 54.0% | -1.0 | 53.8% | -1.2 | Normal, counters you a bit | **Hex** | Silencer, Spirit Resilience |
 | Violet | 54.9% | -0.5 | 54.7% | -0.7 | Normal | silence, light | Dispel Magic, Silencer |
@@ -66,7 +66,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 | Bebop | 56.5% | +0.1 | 56.5% | +0.2 | Good | silence, light | Silencer, then Indomitable. Unstoppable instead if the hook ends your ults |
 | Celeste | 56.5% | +0.6 | 56.2% | +0.3 | Good | **Silence** | Silencer, Spirit Resilience |
 | Yamato | 56.7% | -0.2 | 56.4% | -0.5 | Good | **Silence** | Silencer, Unstoppable |
-| Kelvin | 56.8% | +1.4 | 57.7% | +2.3 | Good, you counter them | plain | Hollow Point, Siphon Bullets, Inhibitor against the dome healing |
+| Kelvin | 56.8% | +1.4 | 57.7% | +2.3 | Good, you counter them | plain | Siphon Bullets, Inhibitor against the dome healing |
 | Grey Talon | 57.1% | +0.4 | 56.9% | +0.2 | Good | **Silence** | Silencer, Spirit Resilience |
 | Holliday | 57.1% | -0.5 | 56.5% | -1.2 | Good | **Silence** | Silencer, Unstoppable |
 | Paradox | 57.3% | -0.6 | 57.1% | -0.9 | Good | silence, light | Silencer, then Indomitable |
@@ -305,7 +305,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Biggest body in the game, slow, and your stacks love it. The only real problem is the dome, which can turn a fight around.
 - **Do:** Shoot him on sight. Get stacks before he skates. If the dome closes with only you and him inside, you can usually win it: 90 health a second is less than you deal with full stacks.
 - **Path:** plain path, neither tool is worth it here: you win this anyway, spend on damage.
-- **Later:** Hollow Point, Siphon Bullets, Inhibitor against the dome healing.
+- **Later:** Siphon Bullets, Inhibitor against the dome healing.
 - **Buy:** Inhibitor, it also cuts the dome's healing. Crippling Headshot if you hit heads.
 - **Ult:** free, but not into the dome from outside.
 - **Fight when:** almost always, above all in lane.
@@ -345,7 +345,7 @@ Full route picker with worked teams: [routes.md](routes.md).
 - **Why:** Turrets hold an area, the wall cuts your team in half, and her ult and gun both punish standing still.
 - **Do:** Do not fight inside the turret nest. Smoke behind her: up close she is weak. Push the wave fast, because her turrets eat towers.
 - **Path:** Silence Wave path if this is the one hurting you, else plain: it stops the wall and the rockets before they start, not rockets already flying.
-- **Later:** Hollow Point, Lucky Shot.
+- **Later:** Lucky Shot.
 - **Buy:** Slowing Hex does nothing useful here. Battle Vest if she is on a gun build.
 - **Ult:** free once you are past the wall.
 - **Fight when:** she is out of position without the healing spirit.

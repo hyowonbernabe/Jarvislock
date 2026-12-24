@@ -49,7 +49,7 @@ The 600 souls you start with do not count here. So "3,200 earned" shows as about
 
 ## Investment bonus: why staying in one colour pays
 
-The shop gives a bonus for the total you have spent in each colour. It counts every item of that colour you own.
+The shop gives a bonus for the total you have spent in each colour: weapon items are orange, vitality items green, spirit items purple. The step at 4,800 is also called the threshold. It counts every item of that colour you own.
 
 | Spent in one colour | Weapon: gun and melee damage | Vitality: base health | Spirit: spirit power |
 |---|---|---|---|

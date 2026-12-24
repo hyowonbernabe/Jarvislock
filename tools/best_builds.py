@@ -7,10 +7,10 @@
 Edit knowledge/heroes/<hero>/best-build.md and best-build-math.md, never what stands between <!--auto:...--> and <!--/auto-->.
 The sums come from build_math.py. Standard library only.
 """
-import datetime as dt, html, json, re, sys
+import base64, datetime as dt, html, json, re, sys
 from pathlib import Path
 
-from build_math import COLOUR, HERO, ITEMS, JUMP, ROOT, RULES, TABLES, bonus, fill, jumps, minute, shop, spent, unit
+from build_math import GROUP, HERO, ITEMS, JUMP, ROOT, RULES, TABLES, bonus, fill, jumps, minute, shop, spent, unit
 
 REVIEW = ROOT / "tools/best_builds_reviewed.json"               # what the builds were last checked against. Written by --reviewed
 sys.stdout.reconfigure(encoding="utf8")
@@ -109,20 +109,20 @@ def read(hero):
             item = ITEMS[name]
             later = [n for n, i in ITEMS.items() if name in i["builds_from"]]
             facts = [f"{price:,} souls" + (f" more (full price {item['cost']:,}, uses up {' and '.join(used)})" if used else ""),
-                     f"total {bag.total:,} at about minute {minute(hero, bag.total)}", COLOUR[item["slot"]],
+                     f"total {bag.total:,} at about minute {minute(hero, bag.total)}", item["slot"],
                      f"{len(bag.own)} slot{'s' * (len(bag.own) > 1)} used",
-                     f"{COLOUR[item['slot']]} now {bag.spent(item['slot']):,}: {bonus(item['slot'], bag.spent(item['slot']))}"]
+                     f"{item['slot']} now {bag.spent(item['slot']):,}: {bonus(item['slot'], bag.spent(item['slot']))}"]
             facts.append("grows into " + " or ".join(later) if later else "does not grow into anything")
             facts = ", ".join(facts[:4]) + ". " + facts[4][0].upper() + facts[4][1:] + ". " + facts[5][0].upper() + facts[5][1:] + "."
             text = re.sub(rf"(^#### {re.escape(head)}\n(?:(?!^#).*\n)*?- \*\*Facts:\*\*).*$", lambda m: f"{m[1]} {facts}", text, count=1, flags=re.M)
             if fields.get("Facts") != facts:
                 wrong.append(f"{where}: Facts line is out of date, run with --write")
-            for need in ("What", "Why here", "Why now", "Skip when", "Instead", "Sell it"):
+            for need in ("Logic", "What", "Why here", "Why now", "Skip when", "Instead", "Sell it"):
                 if need not in fields:
                     wrong.append(f"{where}: no '{need}' line")
             steps.append(dict(n=len(steps) + 1, name=name, stage=stage, price=price, total=bag.total, slot=item["slot"],
                               used=used, sold=sold, slots=len(bag.own), button=item["active"], fields=fields,
-                              own=list(bag.own), spent={s: bag.spent(s) for s in COLOUR}))
+                              own=list(bag.own), spent={s: bag.spent(s) for s in GROUP}))
             after[len(steps)] = Bag(bag)
 
     routes = []
@@ -132,7 +132,7 @@ def read(hero):
             continue
         _, rows = table(body)
         branches = []
-        for branch, when, buy, then in (r[:4] for r in rows):
+        for branch, when, buy, then, short, also, why in rows:
             b, chain, pending = Bag(after[int(m[1])]), [], []
             for token in names(buy):
                 sell = token.startswith("sell ")
@@ -151,7 +151,17 @@ def read(hero):
                 except ValueError as e:
                     wrong.append(f"route {head} / {branch}: {e}")
             wrong += [f"route {head} / {branch}: {p}" for p in b.problems("Late" if b.total > 40000 else "Mid-late")]
-            branches.append(dict(name=branch, when=when, buy=chain, then=then, spent={s: b.spent(s) for s in COLOUR}))
+            branches.append(dict(name=branch, when=when, buy=chain, then=then, short=short, also=also, why=why, spent={s: b.spent(s) for s in GROUP}))
+            if chain:
+                w = swap(steps, int(m[1]), branches[-1])
+                if w["go"] and w["go"]["name"] in b.own:
+                    wrong.append(f"route {head} / {branch}: goes on with {w['go']['name']}, which is already bought")
+                if w["changed"] and not also:
+                    wrong.append(f"route {head} / {branch}: changes step {', '.join(map(str, w['changed']))}, so 'Also' must say how")
+                if not why:
+                    wrong.append(f"route {head} / {branch}: no 'Why'")
+        if branches[0]["buy"] or not branches[0]["short"]:
+            wrong.append(f"route {head}: the first row must be the normal answer, with an empty Buy cell")
         routes.append(dict(title=re.sub(r"\s*\(after step \d+\)", "", head), after=int(m[1]), stage=steps[int(m[1]) - 1]["stage"], branches=branches))
 
     for t in ("Optional items",):
@@ -173,7 +183,7 @@ def read(hero):
         wrong.append(f"Copy into the game: the numbered groups are not the item list, first difference: {next((a or b for a, b in zip([*copied, None], [*(t['name'] for t in steps), None]) if a != b), 'length')}")
     wrong += [f"Copy into the game: not a normal shop item: {r[1]}" for r in copy_list(top) if r[1] not in ITEMS]
     wrong += [f"missing section: {s}" for s in ("Quick", "Stages", "Routes", "Optional items", "Ability order", "Power curve", "Farm plan",
-                                                "Game plan", "Heroes that counter you", "Heroes you counter", "Common mistakes", "Colours", "Copy into the game", "What would make this outdated",
+                                                "Game plan", "Heroes that counter you", "Heroes you counter", "Common mistakes", "Thresholds", "Copy into the game", "What would make this outdated",
                                                 "What to change in the main build", "Sources") if s not in top]
     return dict(hero=hero, steps=steps, routes=routes, top=top, text=text, path=path, math=path.with_name("best-build-math.md")), wrong
 
@@ -200,7 +210,7 @@ def leans(d):
     names += [r[0] for r in table(d["top"]["Optional items"])[1] if r[0] in ITEMS]
     closes = re.findall(r"<!--auto:close \d+: (.+?)-->", d["math"].read_text("utf8"))       # what the build was compared with and turned down
     names += [part.split("=")[0].strip() for c in closes for part in c.split("|")]
-    out = {f"level souls": str(RULES["levels"]), **{f"shop bonus {COLOUR[k]}": str(v) for k, v in RULES["shop_bonus"].items()}}
+    out = {f"level souls": str(RULES["levels"]), **{f"shop bonus {k}": str(v) for k, v in RULES["shop_bonus"].items()}}
     for n in dict.fromkeys(names):
         out |= {f"{n}, price": ITEMS[n]["cost"], f"{n}, made from": ", ".join(ITEMS[n]["builds_from"]), **{f"{n}, {k}": v for k, v in ITEMS[n]["stats"].items()}}
     h = HERO[d["hero"]]
@@ -297,124 +307,137 @@ def markdown(text):
     return "\n".join(out)
 
 
-def draw(d):
-    """One hero: map, panel, and the rest of the file folded underneath."""
-    h, steps, routes, top = d["hero"], d["steps"], d["routes"], d["top"]
-    ways = []
-    for r in routes:
-        for b in r["branches"]:
-            if b["buy"]:
-                m = re.search(r"step (\d+)", b["then"])
-                ways.append(dict(b, start=r["after"], end=int(m[1]) if m else None, title=r["title"]))
-    # columns: every branch must fit between the stop where it leaves and the stop where it returns
-    gap = [112] * len(steps)
-    for w in ways:
-        if w["end"] and w["end"] > w["start"]:
-            span, need = range(w["start"], w["end"]), len(w["buy"]) * 108
-            lack = need - sum(gap[k] for k in span)
-            for k in span:
-                gap[k] += max(0, lack) / len(span)
-    x = [70]
-    for g in gap[1:]:
-        x.append(x[-1] + g)
-    X = lambda n: x[n - 1]
-    rows = []                                                         # rows of branch lines, shortest on top
-    for w in sorted(ways, key=lambda w: (len(w["buy"]), w["start"])):
-        a, many, n = X(w["start"]), len(w["buy"]), w["start"]
-        if n + many <= len(x) and (not w["end"] or n + many <= w["end"]):     # in the middle between two stops, so no line runs through a name
-            w["x"] = [(x[n - 1 + k] + x[n + k]) / 2 for k in range(many)]
-        else:
-            wide = (X(w["end"]) - a) / many if w["end"] else 112
-            w["x"] = [a + wide * (k + .5) for k in range(many)]
-        w["to"] = X(w["end"]) if w["end"] else w["x"][-1] + 30
-        w["row"] = next(k for k in range(99) if all(w["to"] <= X(o["start"]) or a >= o["to"] for o in rows if o["row"] == k))
-        rows.append(w)
-    y0, step_y = 200, 108
-    deep = 1 + max((w["row"] for w in ways), default=-1)
-    options = table(top["Optional items"])[1] if "Optional items" in top else []
-    y_opt = y0 + 50 + deep * step_y
-    y_pow = y_opt + 150
-    height, width = y_pow + 110, max([x[-1] + 90] + [w["to"] + 40 for w in ways])
+def swap(steps, after, b):
+    """What a branch does to the main line: which later steps it changes, and the step where you go on (None: the end)."""
+    bought = [x["name"] for x in b["buy"]]
+    m = re.search(r"step (\d+)", b["then"])
+    end = int(m[1]) if m else len(steps) + 1
+    left_out = [t for t in steps[after:end - 1] if t["name"] not in bought]
+    # later steps that no longer fit: already bought, or they upgrade or sell something this branch leaves out
+    changed = [t["n"] for t in steps[end - 1:] if t["name"] in bought or {x["name"] for x in left_out} & {*t["used"], *t["sold"]}]
+    return dict(changed=changed, go=steps[end - 1] if end <= len(steps) else None)
 
-    edges, zones = [0], []
-    for s in STAGES:
-        mine = [t for t in steps if t["stage"] == s]
-        if not mine:
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def icon(kind, name, label=""):
+    """A picture from assets/game/. icons() puts each one on the page once."""
+    said = f'role="img" aria-label="{html.escape(label)}" title="{html.escape(label)}"' if label else 'aria-hidden="true"'
+    return f'<i class="{kind} {kind}-{slug(name)}" {said}></i>'
+
+
+def icons(page):
+    css, gone = [], []
+    for kind, key in sorted(set(re.findall(r'<i class="(\w+) (\w+-[\w-]+)"', page))):
+        file = next((ROOT / "assets/game").glob(f"{key}.*"), None)
+        if not file:
+            gone.append(f"no picture assets/game/{key}.webp. data/raw/items.json and heroes.json say where to download it")
             continue
-        last = mine[-1]["n"]
-        edges.append(width if last == len(steps) else (X(last) + X(last + 1)) / 2)
-        zones.append((s, edges[-2], edges[-1]))
-    info = {r[0]: r for r in table(top["Stages"])[1]} if "Stages" in top else {}
-    o, panel = [], []
+        data = f"url(data:image/{'svg+xml' if file.suffix == '.svg' else 'webp'};base64,{base64.b64encode(file.read_bytes()).decode()})"
+        css.append(f".{key}{{--i:{data}}}")
+    return "\n".join(css), gone
 
-    def article(key, title, facts, fields):
-        body = "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in fields if v)
-        panel.append(f'<article id="{key}" hidden><h3>{html.escape(title)}</h3><p class="facts">{inline(facts)}</p><dl>{body}</dl></article>')
 
-    for s, a, b in zones:
-        r = info.get(s, ["", "", ""])
-        o.append(f'<div class="zone" style="left:{a:.0f}px;width:{b - a:.0f}px"><b>{s}</b><span>{html.escape(r[1])} souls</span><span>minute {html.escape(r[2])}</span></div>')
-    lines = []
-    for w in ways:
-        a, y, end = X(w["start"]), y0 + 78 + w["row"] * step_y, w["to"]
-        back = f"H{end - 16:.0f}L{end:.0f} {y - 16}V{y0}" if w["end"] else f"H{end:.0f}M{end:.0f} {y - 9}V{y + 9}"
-        lines.append(f'<path d="M{a:.0f} {y0}V{y - 16}L{a + 16:.0f} {y}{back}"/>')
-    o.append(f'<svg width="{width:.0f}" height="{height}" aria-hidden="true" fill="none"><g stroke="var(--branch)" stroke-width="5" stroke-linejoin="round">{"".join(lines)}</g>'
-             f'<path stroke="var(--line)" stroke-width="10" d="M{x[0]:.0f} {y0}H{x[-1]:.0f}"/></svg>')
-    dot = '<span class="dot"></span>'
-    jump = {t["n"]: COLOUR[s] for s, t in jumps(d).items() if t}
-    for t in steps:
-        key, f = f"{h}-{t['n']}", t["fields"]
-        sold = "".join(f'<span class="num">sell {html.escape(n)}</span>' for n in t["sold"])
-        o.append(f'<button type="button" class="stop main {t["slot"]}" data-show="{key}" style="left:{X(t["n"]):.0f}px;bottom:{height - y0 - 15}px">'
-                 f'{sold}<span class="name">{html.escape(t["name"])}</span><span class="num">{t["price"]:,}</span><span class="num">total {t["total"]:,}</span>{f'<span class="num jump">{jump[t["n"]]} at {JUMP:,}</span>' if t["n"] in jump else ""}{dot}</button>')
-        colours = ", ".join(f"{c} {t['spent'][s]:,} (+{shop(s, t['spent'][s]):g}{unit(s)})" for s, c in COLOUR.items())
-        article(key, f"{t['n']}. {t['name']}", f.get("Facts", ""), [(k, v) for k, v in f.items() if k != "Facts"] + [("All three colours", colours + (f". **The big jump at 4,800 for {jump[t['n']]}.**" if t["n"] in jump else ""))])
-    for k, w in enumerate(ways):
-        key, y = f"{h}-way{k}", y0 + 78 + w["row"] * step_y
-        o.append(f'<button type="button" class="way" data-show="{key}" style="left:{X(w["start"]) + 14:.0f}px;top:{y - 36}px">{html.escape(w["name"])}</button>')
-        article(key, w["name"], w["title"], [("Take it when", w["when"]), ("Buy", ", then ".join("".join(f"sell {q}, " for q in b["sold"]) + f"{b['name']} ({b['total']:,})" for b in w["buy"])), ("Joins again", w["then"])]
-                + [(b["name"], DOES.get(b["name"], "")) for b in w["buy"]])
-        for b, bx in zip(w["buy"], w["x"]):
-            o.append(f'<button type="button" class="stop side {b["slot"]}" data-show="{key}" style="left:{bx:.0f}px;top:{y - 11}px">{dot}'
-                     f'<span class="name">{html.escape(b["name"])}</span><span class="num">{b["total"]:,}</span></button>')
-    for s, a, b in zones:
-        mine = [r for r in options if s in [p.strip() for p in r[1].split(",")] and r[0] in ITEMS]
-        if mine:
-            o.append(f'<div class="options" style="left:{a:.0f}px;width:{b - a:.0f}px;top:{y_opt}px"><p>If the game asks for it</p>')
-            for r in mine:
-                key = f"{h}-opt-{re.sub(r'[^a-z]+', '-', (s + ' ' + r[0]).lower())}"
-                o.append(f'<button type="button" class="chip {ITEMS[r[0]]["slot"]}" data-show="{key}">{html.escape(r[0])}</button>')
-                article(key, r[0], f"Optional, {ITEMS[r[0]]['cost']:,} souls, {COLOUR[ITEMS[r[0]]['slot']]}.", [("What", DOES.get(r[0], "")), ("Take it when", r[2]), ("Instead of", r[3])])
-            o.append("</div>")
+def heads(cell):
+    """Hero names, separated by commas, as pictures. "not Victor" says so in words. Numbers in brackets are dropped."""
+    out = []
+    for n in names(cell):
+        who = n.removeprefix("not ")
+        out.append(icon("hero", who, n) if who == n else f'<span class="not">not against {icon("hero", who, who)}</span>')
+    return f'<span class="heads">{"".join(out)}</span>' if out else ""
 
-    def at(souls):                                                    # place on the line for a number of souls
-        pts = [(0, 0)] + [(t["total"], X(t["n"])) for t in steps]
-        for (s1, x1), (s2, x2) in zip(pts, pts[1:]):
-            if souls <= s2:
-                return x1 + (x2 - x1) * (souls - s1) / max(1, s2 - s1)
-        return width
-    if "Power curve" in top:
-        rows_ = [r for r in table(top["Power curve"])[1]]
-        starts = [int(re.search(r"\d[\d,]*", r[0])[0].replace(",", "")) for r in rows_]
-        xs = [at(v) for v in starts] + [width]
-        size = {"Weak": 26, "Growing": 42, "Strong": 62, "Peak": 84, "Holding": 62, "Fading": 42}
-        o.append(f'<div class="power" style="left:0;top:{y_pow}px;height:100px;width:{width:.0f}px">' + "".join(
-            f'<div style="width:{b - a:.0f}px;height:{size.get(r[2], 42)}px"><strong>{html.escape(r[2])}</strong></div>' for r, a, b in zip(rows_, xs, xs[1:])) + "</div>")
-    lead = re.search(r"^- \*\*In one breath:\*\* (.+)$", top.get("Quick", ""), re.M)
-    skip = ("The whole build in one line", "Every item in order")
-    fold = lambda parts: "".join(f"<details{' open' if k == 'Quick' else ''}><summary>{html.escape(k)}</summary><div class=\"text\">{markdown(v)}</div></details>" for k, v in parts if k not in skip)
-    rest = fold(top.items()) + "<h3>The math</h3>" + fold(sections(d["math"].read_text("utf8"), 2))
-    quick = dict(re.findall(r"\*\*(.+?):\*\* (.+?)(?= \*\*[^*]+:\*\*|$)", top["Quick"], re.M))
-    who = lambda k: ", ".join([r[0] for r in table(re.search(r"(?:^\|.*\n?)+", top[k], re.M)[0])[1]][:5])       # its first table
-    glance = [("Peak", quick["Peak"]), ("Weak", quick["Weak"]), ("Start farming", quick["Start farming"]), ("Fight with the team", quick.get("Start grouping") or quick["Start fighting with the team"]),
-              ("Ability points", quick["Points"]), ("Colours at 4,800", ", ".join(f"{COLOUR[s]} with {t['name']} at {t['total']:,}, minute {minute(h, t['total'])}" if t else f"{COLOUR[s]} never" for s, t in sorted(jumps(d).items(), key=lambda x: x[1]["total"] if x[1] else 9e9))),
-              ("Hard for you", who("Heroes that counter you")), ("Good for you", who("Heroes you counter"))]
-    glance = "".join(f"<div><dt>{k}</dt><dd>{inline(v[0].upper() + v[1:])}</dd></div>" for k, v in glance)
-    return (f'<section class="hero" id="{h}"><h2>{h.title()}</h2><p class="lead">{inline(lead[1]) if lead else ""}</p><dl class="glance">{glance}</dl>'
-            f'<p class="hint">The line goes on to the right. Scroll sideways, or press a stop and use the arrow keys.</p>'
-            f'<div class="plan"><div class="map" tabindex="0" role="group" aria-label="{h.title()} build, left to right"><div class="board" style="width:{width:.0f}px;height:{height}px">{"".join(o)}</div></div>'
-            f'<div class="panel" aria-live="polite">{"".join(panel)}</div></div><div class="more">{rest}</div></section>')
+
+def draw(d):
+    """One hero: one line of numbered steps, each with its reason. A question stands in the line where the build can split."""
+    h, steps, top = d["hero"], d["steps"], d["top"]
+    main, cards = {t["name"]: t for t in steps}, {}
+    esc = html.escape
+    full = {t["n"]: s for s, t in jumps(d).items() if t}
+
+    def named(text):
+        """Never a bare number: "step 6" gets the name of the item."""
+        text = re.sub(r"\b[Ss]tep (\d+)\b", lambda m: f"{m[0]} ({steps[int(m[1]) - 1]['name']})" if int(m[1]) <= len(steps) else m[0], text)
+        return inline(text[:1].upper() + text[1:])
+
+    def card(name):
+        """The sheet that opens when you press an item. Returns its id."""
+        key, f = f"{h}-{slug(name)}-more", main[name]["fields"] if name in main else {"What": DOES.get(name, "")}
+        rows = lambda *keys: "".join(f"<dt>{word}</dt><dd>{named(f[k])}</dd>" for k, word in keys if f.get(k))
+        numbers = rows(("Why here", "Why this item"), ("Why now", "Why now"), ("Facts", "Souls"))
+        cards[key] = (f'<div popover id="{key}" role="dialog" aria-label="{esc(name)}" class="{ITEMS[name]["slot"]}"><button type="button" class="close" popovertarget="{key}">Close</button>{icon("item", name)}<h3>{esc(name)}</h3>'
+                      f'<dl>{rows(("What", "What it does"), ("Button", "Button"), ("Skip when", "Skip it when"), ("Instead", "Buy instead"), ("Sell it", "Sell it"))}</dl>'
+                      + (f"<details><summary>Numbers and tests</summary><dl>{numbers}</dl></details>" if numbers else "") + "</div>")
+        return key
+
+    def mini(name, step=""):
+        n = f"<b>{step}</b>" if step else ""
+        return f'<button type="button" class="mini {ITEMS[name]["slot"]}" popovertarget="{card(name)}">{icon("item", name)}{n}<span>{esc(name)}</span></button>'
+
+    def answer(short, buys, why="", also=""):
+        said, _, who = short.partition(": ")
+        return (f'<li><p class="said">{esc(said)}{"" if why else " <small>(usual answer)</small>"}{heads(who)}</p><div class="buys">{" <span>then</span> ".join(buys)}</div>'
+                + (f'<p class="why">{named(why)}.{f" <strong>{named(also)}.</strong>" if also else ""}</p>' if why else "") + "</li>")
+
+    asks = {}
+    for r in d["routes"]:
+        rows = []
+        for b in r["branches"]:
+            if not b["buy"]:
+                rows.append(answer(b["short"], [mini(steps[r["after"]]["name"], r["after"] + 1)]))
+                continue
+            go = swap(steps, r["after"], b)["go"]
+            buys = [(f'<span class="sell">sell {esc(", ".join(x["sold"]))}, buy</span> ' if x["sold"] else "") + mini(x["name"], main[x["name"]]["n"] if x["name"] in main else "") for x in b["buy"]]
+            rows.append(answer(b["short"], buys + [mini(go["name"], go["n"]) if go else '<span class="end">you are done</span>'], b["why"], b["also"]))
+        asks[r["after"] + 1] = (f'<li class="ask"><b aria-hidden="true">?</b><div><h4>Before you buy {esc(steps[r["after"]]["name"])}: {esc(r["title"][:1].lower() + r["title"][1:])}</h4>'
+                                f'<div class="cols"><span>Your answer</span><span>Buy, in this order</span></div><ul>{"".join(rows)}</ul></div></li>')
+
+    info, line = {r[0]: r for r in table(top["Stages"])[1]}, []
+    for stage in STAGES:
+        rows = []
+        for t in (t for t in steps if t["stage"] == stage):
+            n, s = t["n"], t["slot"]
+            tags = [f'<span>Made from {icon("item", x)} {esc(x)}</span>' for x in t["used"]] + [f'<span>Sell {icon("item", x)} {esc(x)} for it</span>' for x in t["sold"]]
+            if n in full:
+                g = full[n]
+                tags.append(f'<span class="full {g}">{icon("sym", g)} {g.title()} threshold reached, free bonus is now {gift(g, t["spent"][g])}</span>')
+            rows.append(asks.get(n, "") + f'<li id="{h}-{n}" class="step {s}"><b>{n}</b><button type="button" popovertarget="{card(t["name"])}" aria-label="{esc(t["name"])}, what it does">{icon("item", t["name"])}</button>'
+                        f'<div class="what"><h4>{esc(t["name"])} <span class="price">{icon("sym", "souls")}{t["price"]:,}</span></h4><p>{named(t["fields"]["Logic"])}</p>{f"""<p class="tags">{"".join(tags)}</p>""" if tags else ""}</div>'
+                        f'<p class="total"><small>Total souls</small>{t["total"]:,}</p></li>')
+        line.append(f'<h3>{stage} <span>{esc(re.sub(r"( and up)?$", r" souls\1", info[stage][1], count=1))}, minute {esc(info[stage][2])}</span></h3><p class="goal">Goal: {inline(info[stage][5])}.</p><ol class="line">{"".join(rows)}</ol>')
+
+    # an option that a question already offers is not shown twice
+    drawn = {x["name"] for r in d["routes"] for b in r["branches"] for x in b["buy"]}
+    rare = [r for r in table(top["Optional items"])[1] if r[0] in ITEMS and r[0] not in drawn]
+    many = len(rare)
+    rare = "".join(f'<li>{icon("item", n)}<div><strong>{esc(n)}</strong> <span>{esc(stage)}</span><p>{named(when)}</p><p class="cost">{named(instead if re.search("^nothing|later|^see", instead) else "Instead of " + instead)}</p></div></li>' for n, stage, when, instead in (r[:4] for r in rare))
+
+    points = re.search(r"Points: `(.+?)`", top["Ability order"])[1].split(", ")
+    points = "".join(f'<li>{icon("ability", re.sub(r" T\d$", "", p), p.replace(" T", ", upgrade "))}<span aria-hidden="true">{"I" * int(p[-1]) if re.search(r" T\d$", p) else "new"}</span></li>' for p in points)
+    who = lambda k: heads(", ".join(r[0] for r in table(re.search(r"(?:^\|.*\n?)+", top[k], re.M)[0])[1]))     # its first table
+    power, size = [], {"Weak": 1, "Growing": 2, "Strong": 3, "Peak": 4, "Holding": 3, "Fading": 2}
+    for r in table(top["Power curve"])[1]:
+        at = int(re.match(r"\d+", r[1])[0])
+        if not power or power[-1][1] != r[2]:
+            power.append((at, r[2]))
+    power = "".join(f'<li style="flex-grow:{b - a};--h:{size.get(word, 2)}"><strong>{word}</strong> <span>{a} min</span></li>' for (a, word), (b, _) in zip(power, power[1:] + [(50, "")]))
+
+    plan = re.search(r"\*\*In one breath:\*\* (.+)", top["Quick"])[1]
+    skip = ("The whole build in one line", "Every item in order", "Optional items")
+    fold = lambda parts: "".join(f'<details><summary>{esc(k)}</summary><div class="text">{markdown(v)}</div></details>' for k, v in parts if k not in skip)
+    strip = "".join(f'<li><a href="#{h}-{t["n"]}" class="{t["slot"]}">{icon("item", t["name"], t["name"])}<b>{t["n"]}</b></a></li>' for t in steps)
+    return (f'<section class="hero-build" id="{h}"><header>{icon("card", h)}<div><h2>{h.title()}</h2><p class="plan">{inline(plan)}</p><h4>Buy in this order</h4><ol class="strip">{strip}</ol>'
+            f'<h4>Ability points, in this order</h4><ol class="points">{points}</ol>'
+            f'<div class="side"><div><h4>How strong you are</h4><ol class="power">{power}</ol></div><div><h4>Hard for you</h4>{who("Heroes that counter you")}</div><div><h4>Easy for you</h4>{who("Heroes you counter")}</div></div></div></header>'
+            f'{"".join(line)}'
+            f'<details class="more"><summary>{many} more items, rarely needed</summary><ul class="rare">{rare}</ul></details>'
+            f'<details class="more"><summary>All details and the math</summary><div>{fold(top.items())}<h3>The math</h3>{fold(sections(d["math"].read_text("utf8"), 2))}</div></details>{"".join(cards.values())}</section>')
+
+
+def gift(group, spent):
+    """What the shop gives for free, in plain words."""
+    return f"+{shop(group, spent):g}" + {"weapon": "% gun damage", "vitality": "% health", "spirit": " spirit"}[group]
 
 
 def look(write=False):
@@ -432,7 +455,8 @@ def look(write=False):
         if write:
             d, wrong = read(hero)
         out.append((d, wrong, outdated(d)))
-    page, target = whole_page([d for d, _, _ in out]), ROOT / "docs/best-builds.html"
+    (page, gone), target = whole_page([d for d, _, _ in out]), ROOT / "docs/best-builds.html"
+    out[0][1].extend(gone)
     if write:
         target.write_text(page, "utf8", newline="\n")
     elif not target.exists() or target.read_text("utf8") != page:
@@ -442,11 +466,15 @@ def look(write=False):
 
 def whole_page(data):
     seen = json.loads(REVIEW.read_text("utf8"))
+    old = sum(len(outdated(d)) for d in data)
+    stamp = f"Checked {day(seen['checked'])}, against Valve's patch note of {day(seen['patch'])}." + (f" <strong>Outdated since then: {old} things changed.</strong>" if old else "")
     page = (ROOT / "tools/best_builds_page.html").read_text("utf8")
-    for mark, text in {"NAV": "".join(f'<a href="#{h}">{h.title()}</a>' for h in HEROES), "HEROES": "\n".join(map(draw, data)),
-                       "STAMP": markdown(t_stamp(data[0], "", *data[1:])), "CHECKED": seen["checked"]}.items():
+    for mark, text in {"NAV": "".join(f'<a href="#{h}">{icon("hero", h)}{h.title()}</a>' for h in HEROES), "HEROES": "\n".join(map(draw, data)),
+                       "STAMP": f"<summary>{stamp}</summary>{markdown(t_stamp(data[0], '', *data[1:]))}", "CHECKED": seen["checked"],
+                       "THRESHOLDS": "".join(f'<li class="{g}">{icon("sym", g)} {g.title()}: {gift(g, JUMP)}</li>' for g in GROUP)}.items():
         page = page.replace(f"<!--{mark}-->", text)
-    return page
+    css, gone = icons(page)
+    return page.replace("/*ICONS*/", css), gone
 
 
 def main():

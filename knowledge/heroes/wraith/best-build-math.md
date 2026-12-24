@@ -18,12 +18,12 @@ Every sum behind [best-build.md](best-build.md), so you can check it. For questi
 - **The best damage steps:** Surge of Power and Tesla Bullets (each about a third more in ten seconds, bonus included), then Spellslinger and Mercurial Magnum. Cheat Death and Fortitude: none.
 - **Good aim is worth about 14%,** less than on Haze, because cards do not care where you hit.
 
-## Colour totals
+## Threshold totals
 
 Every step the shop pays for. Only items you own now count, a sold item takes its souls with it.
 
 <!--auto:bonus-->
-| Souls in one colour | Orange, gun damage | Green, base health | Purple, spirit |
+| Souls in one group | Weapon, gun damage | Vitality, base health | Spirit, spirit power |
 | --- | --- | --- | --- |
 | 800 | +9% | +9% | +7 |
 | 1,600 | +12% | +12% | +11 |
@@ -41,40 +41,39 @@ Every step the shop pays for. Only items you own now count, a sold item takes it
 When this build crosses 4,800:
 
 <!--auto:jumps-->
-| Colour | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
+| Group | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
 | --- | --- | --- | --- | --- | --- |
-| green | 8. Spirit Shielding | 9,600 | 13 | +20 to +38% | 218 more health, 12% more than without it |
-| purple | 9. Surge of Power | 12,800 | 16 | +19 to +45 | 13% more damage in a 10 second fight |
-| orange | 10. Tesla Bullets | 16,000 | 18 | +12 to +46% | 9% more damage in a 10 second fight |
+| spirit | 7. Surge of Power | 9,600 | 13 | +19 to +45 | 13% more damage in a 10 second fight |
+| weapon | 9. Tesla Bullets | 15,200 | 18 | +15 to +46% | 8% more damage in a 10 second fight |
+| vitality | 11. Cheat Death | 22,400 | 23 | +20 to +46% | 421 more health, 17% more than without it |
 <!--/auto-->
 
-- **Why green first when purple does the damage:** tested, not worked out. Fortitude as first 3,200 item is 3.3 points better than Tesla Bullets at minute 9 to 11 and 5.5 at 11 to 13.
-- **Surge of Power before Spirit Shielding** would bring purple 800 souls sooner and green 3,200 later. In matches the two are level (+0.7 for Spirit Shielding, noise 0.6), and it costs a quarter of Surge of Power.
-- **Tesla Bullets before Surge of Power** brings orange at 12,800 instead of 16,000 and purple at 16,000 instead of 12,800. Sums put Surge a little ahead, matches 1.6 points.
-- **Three times 4,800 would be 14,400 souls.** You need 16,000, because Surge of Power lifts purple from 3,200 to 6,400 in one step. No order avoids that. Leaving out Bullet Resist Shredder would, but it is one of the best cheap items.
+- **Why spirit first:** it comes with Surge of Power, and spirit is more than half of your damage. As first 3,200 item it is 1 point behind Fortitude for all Wraiths and level on the main build. The aggressive build takes that.
+- **Vitality comes last,** with Cheat Death. Fortitude alone brings it to 4,000. Spirit Shielding would fill it earlier for 1,600 souls, see the routes.
+- **Tesla Bullets before Surge of Power** brings weapon sooner and spirit later. Sums put Surge a little ahead, matches 1.6 points.
+- **You reach all three at 22,400 souls.** An order with Spirit Shielding gets there by 16,000, but then you buy safety where this build buys kills.
 
 ### After every single buy
 
-<!--auto:colours-->
-| Step | Item | Souls | Minute | Orange, gun damage | Green, base health | Purple, spirit | What changes |
+<!--auto:thresholds-->
+| Step | Item | Souls | Minute | Weapon, gun damage | Vitality, base health | Spirit, spirit power | What changes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Monster Rounds | 800 | 0 | 800 (+9%) | 0 (+0%) | 0 (+0) | orange +0 to +9% |
-| 2 | Quicksilver Reload | 2,400 | 4 | 800 (+9%) | 0 (+0%) | 1,600 (+11) | purple +0 to +11 |
-| 3 | Grit | 3,200 | 5 | 800 (+9%) | 800 (+9%) | 1,600 (+11) | green +0 to +9% |
-| 4 | Rapid Rounds | 4,000 | 7 | 1,600 (+12%) | 800 (+9%) | 1,600 (+11) | orange +9 to +12% |
-| 5 | Extra Health | 4,800 | 8 | 1,600 (+12%) | 1,600 (+12%) | 1,600 (+11) | green +9 to +12% |
-| 6 | Bullet Resist Shredder | 6,400 | 10 | 1,600 (+12%) | 1,600 (+12%) | 3,200 (+19) | purple +11 to +19 |
-| 7 | Fortitude | 8,800 | 12 | 1,600 (+12%) | 4,000 (+20%) | 3,200 (+19) | green +12 to +20% |
-| 8 | Spirit Shielding | 9,600 | 13 | 1,600 (+12%) | 4,800 (+38%) | 3,200 (+19) | **green +20 to +38%, the big jump** |
-| 9 | Surge of Power | 12,800 | 16 | 1,600 (+12%) | 4,800 (+38%) | 6,400 (+45) | **purple +19 to +45, the big jump** |
-| 10 | Tesla Bullets | 16,000 | 18 | 4,800 (+46%) | 4,800 (+38%) | 6,400 (+45) | **orange +12 to +46%, the big jump** |
-| 11 | Swift Striker | 16,800 | 19 | 5,600 (+46%) | 4,800 (+38%) | 6,400 (+45) | nothing |
-| 12 | Cheat Death | 23,200 | 24 | 5,600 (+46%) | 11,200 (+50%) | 6,400 (+45) | green +38 to +50% |
-| 13 | Spirit Shredder | 24,800 | 25 | 7,200 (+54%) | 11,200 (+50%) | 6,400 (+45) | orange +46 to +54% |
-| 14 | Spirit Rend | 26,400 | 26 | 8,800 (+62%) | 11,200 (+50%) | 6,400 (+45) | orange +54 to +62% |
-| 15 | Spellslinger | 32,800 | 31 | 15,200 (+74%) | 11,200 (+50%) | 6,400 (+45) | orange +62 to +74% |
-| 16 | Boundless Spirit | 38,800 | 35 | 14,400 (+74%) | 11,200 (+50%) | 12,800 (+59) | purple +45 to +59 |
-| 17 | Mercurial Magnum | 43,600 | 38 | 14,400 (+74%) | 11,200 (+50%) | 17,600 (+66) | purple +59 to +66 |
+| 1 | Monster Rounds | 800 | 0 | 800 (+9%) | 0 (+0%) | 0 (+0) | weapon +0 to +9% |
+| 2 | Quicksilver Reload | 2,400 | 4 | 800 (+9%) | 0 (+0%) | 1,600 (+11) | spirit +0 to +11 |
+| 3 | Headshot Booster | 3,200 | 5 | 1,600 (+12%) | 0 (+0%) | 1,600 (+11) | weapon +9 to +12% |
+| 4 | Rapid Rounds | 4,000 | 7 | 2,400 (+15%) | 0 (+0%) | 1,600 (+11) | weapon +12 to +15% |
+| 5 | Extra Health | 4,800 | 8 | 2,400 (+15%) | 800 (+9%) | 1,600 (+11) | vitality +0 to +9% |
+| 6 | Bullet Resist Shredder | 6,400 | 10 | 2,400 (+15%) | 800 (+9%) | 3,200 (+19) | spirit +11 to +19 |
+| 7 | Surge of Power | 9,600 | 13 | 2,400 (+15%) | 800 (+9%) | 6,400 (+45) | **spirit +19 to +45, the big jump** |
+| 8 | Fortitude | 12,000 | 15 | 2,400 (+15%) | 3,200 (+20%) | 6,400 (+45) | vitality +9 to +20% |
+| 9 | Tesla Bullets | 15,200 | 18 | 5,600 (+46%) | 3,200 (+20%) | 6,400 (+45) | **weapon +15 to +46%, the big jump** |
+| 10 | Swift Striker | 16,000 | 18 | 6,400 (+54%) | 3,200 (+20%) | 6,400 (+45) | weapon +46 to +54% |
+| 11 | Cheat Death | 22,400 | 23 | 6,400 (+54%) | 9,600 (+46%) | 6,400 (+45) | **vitality +20 to +46%, the big jump** |
+| 12 | Spirit Shredder | 24,000 | 24 | 8,000 (+62%) | 9,600 (+46%) | 6,400 (+45) | weapon +54 to +62% |
+| 13 | Spirit Rend | 25,600 | 26 | 9,600 (+62%) | 9,600 (+46%) | 6,400 (+45) | nothing |
+| 14 | Spellslinger | 32,000 | 30 | 16,000 (+86%) | 9,600 (+46%) | 6,400 (+45) | weapon +62 to +86% |
+| 15 | Boundless Spirit | 38,000 | 34 | 15,200 (+74%) | 9,600 (+46%) | 12,800 (+59) | weapon +86 to +74%, spirit +45 to +59 |
+| 16 | Mercurial Magnum | 42,800 | 37 | 15,200 (+74%) | 9,600 (+46%) | 17,600 (+66) | spirit +59 to +66 |
 <!--/auto-->
 
 ### Would another order bring a jump sooner?
@@ -84,8 +83,9 @@ Two neighbours swapped, everything else the same.
 <!--auto:swaps-->
 | Swap | Comes sooner | Comes later |
 | --- | --- | --- |
-| Surge of Power before Spirit Shielding | purple at 12,000 instead of 12,800 | green at 12,800 instead of 9,600 |
-| Tesla Bullets before Surge of Power | orange at 12,800 instead of 16,000 | purple at 16,000 instead of 12,800 |
+| Surge of Power before Bullet Resist Shredder | spirit at 8,000 instead of 9,600 | nothing |
+| Tesla Bullets before Fortitude | weapon at 12,800 instead of 15,200 | nothing |
+| Cheat Death before Swift Striker | vitality at 21,600 instead of 22,400 | nothing |
 <!--/auto-->
 
 ### On the branches
@@ -93,22 +93,24 @@ Two neighbours swapped, everything else the same.
 The totals when the branch is bought, before you go back to the main line.
 
 <!--auto:routes-->
-| Branch | After step | Buys | Souls | Orange | Green | Purple | Still under 4,800 |
+| Branch | After step | Buys | Souls | Weapon | Vitality | Spirit | Still under 4,800 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Guns hurt | 1 | Battle Vest then Quicksilver Reload | 4,000 | 800 (+9%) | 1,600 (+12%) | 1,600 (+11) | orange and green and purple |
-| Spirit hurts | 1 | Enchanter's Emblem then Quicksilver Reload | 4,000 | 800 (+9%) | 1,600 (+12%) | 1,600 (+11) | orange and green and purple |
-| Good aim | 1 | Quicksilver Reload then Headshot Booster | 3,200 | 1,600 (+12%) | 0 (+0%) | 1,600 (+11) | orange and green and purple |
-| Poor | 7 | Tesla Bullets | 12,000 | 4,800 (+46%) | 4,000 (+20%) | 3,200 (+19) | green and purple |
-| Held | 8 | Dispel Magic | 12,800 | 1,600 (+12%) | 8,000 (+46%) | 3,200 (+19) | orange and purple |
-| Spirit damage | 11 | Spirit Resilience | 20,000 | 5,600 (+46%) | 8,000 (+46%) | 6,400 (+45) | none |
-| Stuns | 11 | Reactive Barrier | 18,400 | 5,600 (+46%) | 6,400 (+42%) | 6,400 (+45) | none |
-| Picks | 14 | Boundless Spirit | 32,800 | 8,800 (+62%) | 11,200 (+50%) | 12,800 (+59) | none |
-| Team fights | 14 | Silencer | 32,800 | 15,200 (+74%) | 11,200 (+50%) | 6,400 (+45) | none |
-| Long fights | 14 | Spiritual Overflow | 32,800 | 15,200 (+74%) | 11,200 (+50%) | 6,400 (+45) | none |
-| Headshots | 14 | Crippling Headshot | 32,800 | 15,200 (+74%) | 11,200 (+50%) | 6,400 (+45) | none |
-| They stand together | 14 | Ricochet | 32,800 | 15,200 (+74%) | 11,200 (+50%) | 6,400 (+45) | none |
-| Spirit stacker | 16 | Escalating Exposure | 45,200 | 14,400 (+74%) | 11,200 (+50%) | 19,200 (+66) | none |
-| Stunned every fight | 16 | Indomitable | 45,200 | 14,400 (+74%) | 17,600 (+54%) | 12,800 (+59) | none |
+| Jumped | 1 | Quicksilver Reload then Grit | 3,200 | 800 (+9%) | 800 (+9%) | 1,600 (+11) | weapon and vitality and spirit |
+| Guns hurt | 1 | Battle Vest then Quicksilver Reload | 4,000 | 800 (+9%) | 1,600 (+12%) | 1,600 (+11) | weapon and vitality and spirit |
+| Spirit hurts | 1 | Enchanter's Emblem then Quicksilver Reload | 4,000 | 800 (+9%) | 1,600 (+12%) | 1,600 (+11) | weapon and vitality and spirit |
+| Dying | 6 | Fortitude | 8,800 | 2,400 (+15%) | 3,200 (+20%) | 3,200 (+19) | weapon and vitality and spirit |
+| Poor | 6 | Fortitude then Tesla Bullets | 12,000 | 5,600 (+46%) | 3,200 (+20%) | 3,200 (+19) | vitality and spirit |
+| Held | 8 | Dispel Magic | 15,200 | 2,400 (+15%) | 6,400 (+42%) | 6,400 (+45) | weapon |
+| Burst | 8 | Spirit Shielding | 13,600 | 2,400 (+15%) | 4,800 (+38%) | 6,400 (+45) | weapon |
+| Spirit damage | 10 | Spirit Resilience | 19,200 | 6,400 (+54%) | 6,400 (+42%) | 6,400 (+45) | none |
+| Stuns | 10 | Reactive Barrier | 17,600 | 6,400 (+54%) | 4,800 (+38%) | 6,400 (+45) | none |
+| Picks | 13 | Boundless Spirit | 32,000 | 9,600 (+62%) | 9,600 (+46%) | 12,800 (+59) | none |
+| Team fights | 13 | Silencer | 32,000 | 16,000 (+86%) | 9,600 (+46%) | 6,400 (+45) | none |
+| Long fights | 13 | Spiritual Overflow | 32,000 | 16,000 (+86%) | 9,600 (+46%) | 6,400 (+45) | none |
+| Headshots | 13 | Crippling Headshot | 32,000 | 16,000 (+86%) | 9,600 (+46%) | 6,400 (+45) | none |
+| They stand together | 13 | Ricochet | 32,000 | 16,000 (+86%) | 9,600 (+46%) | 6,400 (+45) | none |
+| Spirit stacker | 15 | Escalating Exposure | 44,400 | 15,200 (+74%) | 9,600 (+46%) | 19,200 (+66) | none |
+| Stunned every fight | 15 | Indomitable | 44,400 | 15,200 (+74%) | 16,000 (+54%) | 12,800 (+59) | none |
 <!--/auto-->
 
 ### What selling costs
@@ -116,15 +118,15 @@ The totals when the branch is bought, before you go back to the main line.
 With the whole build, after the last step. Only cheap items, nobody sells the others.
 
 <!--auto:selling-->
-| Sell | You get back | Colour | Souls in that colour | Bonus you lose |
+| Sell | You get back | Group | Souls in that group | Bonus you lose |
 | --- | --- | --- | --- | --- |
-| Bullet Resist Shredder | 800 | purple | 17,600 to 16,000 | nothing |
-| Spirit Shielding | 800 | green | 11,200 to 9,600 | +50 to +46% |
-| Swift Striker | 800 | orange | 14,400 to 12,800 | nothing |
-| Fortitude | 1,600 | green | 11,200 to 8,000 | +50 to +46% |
-| Surge of Power | 1,600 | purple | 17,600 to 14,400 | +66 to +59 |
-| Tesla Bullets | 1,600 | orange | 14,400 to 11,200 | nothing |
-| Spirit Rend | 1,600 | orange | 14,400 to 11,200 | nothing |
+| Headshot Booster | 400 | weapon | 15,200 to 14,400 | nothing |
+| Bullet Resist Shredder | 800 | spirit | 17,600 to 16,000 | nothing |
+| Swift Striker | 800 | weapon | 15,200 to 13,600 | nothing |
+| Surge of Power | 1,600 | spirit | 17,600 to 14,400 | +66 to +59 |
+| Fortitude | 1,600 | vitality | 9,600 to 6,400 | +46 to +42% |
+| Tesla Bullets | 1,600 | weapon | 15,200 to 12,000 | nothing |
+| Spirit Rend | 1,600 | weapon | 15,200 to 12,000 | nothing |
 <!--/auto-->
 
 ## Damage
@@ -136,21 +138,20 @@ Against one middle enemy, with everything pressed. How it is worked out: [What t
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Monster Rounds | 800 | 6.3 | 10.6 | 1 | 436 | 574 | 1,067 | 25.7 s | 20.3 s | 25.7 s |
 | 2 | Quicksilver Reload | 2,400 | 6.8 | 10.6 | 15 | 622 | 840 | 1,067 | 16.6 s | 14.5 s | 16.6 s |
-| 3 | Grit | 3,200 | 7.1 | 10.6 | 18 | 870 | 1,144 | 1,067 | 8.5 s | 7.2 s | 8.5 s |
-| 4 | Rapid Rounds | 4,000 | 7.4 | 11.5 | 19 | 887 | 1,198 | 1,115 | 8.5 s | 7.3 s | 7.1 s |
-| 5 | Extra Health | 4,800 | 7.6 | 11.5 | 20 | 896 | 1,211 | 1,201 | 9.8 s | 8.4 s | 7.8 s |
-| 6 | Bullet Resist Shredder | 6,400 | 8.5 | 11.5 | 30 | 1,008 | 1,472 | 1,354 | 8.1 s | 7.3 s | 7.0 s |
-| 7 | Fortitude | 8,800 | 9.0 | 11.5 | 33 | 1,031 | 1,510 | 1,532 | 12.8 s | 8.4 s | 8.3 s |
-| 8 | Spirit Shielding | 9,600 | 9.2 | 11.5 | 34 | 1,440 | 2,114 | 1,616 | 6.3 s | 5.3 s | 5.3 s |
-| 9 | Surge of Power | 12,800 | 9.9 | 11.5 | 65 | 2,009 | 2,881 | 1,934 | 4.6 s | 4.0 s | 3.8 s |
-| 10 | Tesla Bullets | 16,000 | 13.3 | 11.5 | 68 | 2,643 | 4,076 | 2,203 | 3.5 s | 3.1 s | 3.1 s |
-| 11 | Swift Striker | 16,800 | 13.5 | 12.7 | 69 | 2,754 | 4,274 | 2,270 | 3.5 s | 3.0 s | 3.0 s |
-| 12 | Cheat Death | 23,200 | 14.4 | 12.7 | 74 | 2,771 | 4,311 | 2,671 | 4.7 s | 4.0 s | 4.3 s |
-| 13 | Spirit Shredder | 24,800 | 15.1 | 12.7 | 74 | 2,917 | 4,557 | 2,747 | 4.5 s | 3.9 s | 4.1 s |
-| 14 | Spirit Rend | 26,400 | 16.1 | 12.7 | 75 | 3,032 | 4,847 | 2,816 | 4.4 s | 3.8 s | 4.0 s |
-| 15 | Spellslinger | 32,800 | 18.0 | 12.7 | 78 | 3,839 | 6,302 | 3,076 | 3.9 s | 3.4 s | 3.4 s |
-| 16 | Boundless Spirit | 38,800 | 18.5 | 12.7 | 143 | 4,676 | 7,575 | 3,272 | 3.2 s | 2.8 s | 2.6 s |
-| 17 | Mercurial Magnum | 43,600 | 18.8 | 12.7 | 160 | 5,630 | 9,331 | 3,413 | 2.6 s | 2.3 s | 2.1 s |
+| 3 | Headshot Booster | 3,200 | 7.3 | 10.6 | 18 | 876 | 1,156 | 1,067 | 8.3 s | 7.1 s | 8.3 s |
+| 4 | Rapid Rounds | 4,000 | 7.6 | 11.5 | 19 | 893 | 1,210 | 1,115 | 8.3 s | 7.1 s | 7.1 s |
+| 5 | Extra Health | 4,800 | 7.8 | 11.5 | 20 | 903 | 1,224 | 1,201 | 9.6 s | 8.3 s | 7.6 s |
+| 6 | Bullet Resist Shredder | 6,400 | 8.7 | 11.5 | 30 | 1,016 | 1,487 | 1,354 | 8.0 s | 7.2 s | 6.9 s |
+| 7 | Surge of Power | 9,600 | 9.4 | 11.5 | 60 | 1,961 | 2,806 | 1,616 | 3.4 s | 2.9 s | 3.2 s |
+| 8 | Fortitude | 12,000 | 9.9 | 11.5 | 64 | 2,011 | 2,887 | 1,866 | 4.2 s | 3.6 s | 3.5 s |
+| 9 | Tesla Bullets | 15,200 | 13.1 | 11.5 | 67 | 2,628 | 4,051 | 2,136 | 3.4 s | 2.9 s | 3.1 s |
+| 10 | Swift Striker | 16,000 | 14.0 | 12.7 | 68 | 2,784 | 4,331 | 2,203 | 3.3 s | 2.8 s | 2.9 s |
+| 11 | Cheat Death | 22,400 | 14.9 | 12.7 | 72 | 2,802 | 4,369 | 2,633 | 4.5 s | 3.9 s | 4.0 s |
+| 12 | Spirit Shredder | 24,000 | 15.9 | 12.7 | 74 | 2,975 | 4,659 | 2,709 | 4.3 s | 3.7 s | 3.8 s |
+| 13 | Spirit Rend | 25,600 | 16.1 | 12.7 | 75 | 3,044 | 4,865 | 2,781 | 4.3 s | 3.7 s | 3.9 s |
+| 14 | Spellslinger | 32,000 | 18.9 | 12.7 | 77 | 3,911 | 6,439 | 3,049 | 3.8 s | 3.3 s | 3.2 s |
+| 15 | Boundless Spirit | 38,000 | 18.3 | 12.7 | 142 | 4,653 | 7,532 | 3,246 | 3.1 s | 2.7 s | 2.6 s |
+| 16 | Mercurial Magnum | 42,800 | 18.8 | 12.7 | 160 | 5,650 | 9,364 | 3,390 | 2.5 s | 2.2 s | 2.1 s |
 <!--/auto-->
 
 ### Where it comes from
@@ -158,14 +159,14 @@ Against one middle enemy, with everything pressed. How it is worked out: [What t
 In the first 10 seconds, at the end of each stage.
 
 <!--auto:shares-->
-| Where the damage comes from | Early, 6,400 souls | Mid, 23,200 souls | Mid-late, 32,800 souls | Late, 43,600 souls |
+| Where the damage comes from | Early, 6,400 souls | Mid, 22,400 souls | Mid-late, 32,000 souls | Late, 42,800 souls |
 | --- | --- | --- | --- | --- |
-| Bullets | 41% | 40% | 45% | 33% |
-| Cards | 48% | 33% | 28% | 25% |
-| Full Auto | 11% | 15% | 15% | 18% |
+| Bullets | 42% | 41% | 46% | 33% |
+| Cards | 47% | 33% | 27% | 25% |
+| Full Auto | 11% | 14% | 15% | 18% |
 | Magnum bullets |  |  |  | 13% |
 | Tesla Bullets |  | 12% | 12% | 10% |
-| **All gun damage** | **41%** | **40%** | **45%** | **33%** |
+| **All gun damage** | **42%** | **41%** | **46%** | **33%** |
 <!--/auto-->
 
 ### What a bit more is worth
@@ -173,11 +174,11 @@ In the first 10 seconds, at the end of each stage.
 How much more damage in about 10 seconds you get from the same small step in each value. The best answer to "gun or spirit".
 
 <!--auto:worth-->
-| What you add | Early, 6,400 souls | Mid, 23,200 souls | Mid-late, 32,800 souls | Late, 43,600 souls |
+| What you add | Early, 6,400 souls | Mid, 22,400 souls | Mid-late, 32,000 souls | Late, 42,800 souls |
 | --- | --- | --- | --- | --- |
-| 10% more weapon damage | +3.2% | +2.6% | +2.4% | +1.8% |
-| 10% more fire rate | +3.7% | +3.4% | +3.6% | +3.4% |
-| 10 more spirit | +5.5% | +3.7% | +3.4% | +3.2% |
+| 10% more weapon damage | +3.2% | +2.5% | +2.4% | +1.8% |
+| 10% more fire rate | +3.7% | +3.5% | +3.6% | +3.4% |
+| 10 more spirit | +5.4% | +3.6% | +3.3% | +3.2% |
 | 20% more bullets in the magazine | +8.3% | +0.8% | +0.4% | +0.5% |
 <!--/auto-->
 
@@ -194,44 +195,43 @@ Cards and the lift do the same at every distance.
 ## One shot, worked out
 
 <!--auto:example 9-->
-After step 9, Surge of Power: 12,800 souls on the scoreboard. Minus the 600 you start with that is level 19, so 18 boons.
+After step 9, Tesla Bullets: 15,200 souls on the scoreboard. Minus the 600 you start with that is level 21, so 20 boons.
 
-- **One bullet:** (5.64 + 18 boons x 0.14) x (1 + 12% shop + 9% items) = 8.16 x 1.21 = **9.9**. A headshot does 1.65 times that, 16.3.
+- **One bullet:** (5.64 + 20 boons x 0.14) x (1 + 46% shop + 9% items) = 8.44 x 1.55 = **13.1**. A headshot does 1.65 times that, 21.6.
 - **Shots a second:** 10.58 x (1 + 9% fire rate from items) = **11.53**.
-- **Spirit:** 45 shop + 18 boons x 1.1 + 0 items = **65**.
-- **Health:** (695 + 18 boons x 37) x (1 + 38% shop) + 375 items = **2,253**.
-- **What lands:** 57 of 100 bullets hit, 13 of 100 hits are heads. So an average shot is worth 9.9 x 0.57 x (1 + 0.13 x 0.65) = **6.1** before resists.
-- **One card:** 85 + 0.95 x 93 spirit (28 of it from Surge of Power, only for the cards) = **173**. A Spade does 1.6 times that. One card is worth 28 average shots.
-- **Full Auto:** 2 + 0.075 x 65 spirit = **6.9** on top of every bullet that hits.
-- **What gets through:** the typical enemy at this moment has 1,934 health, 5% bullet resist and 5% spirit resist. Your resist cuts come off that in points, below zero they add damage.
+- **Spirit:** 45 shop + 20 boons x 1.1 + 0 items = **67**.
+- **Health:** (695 + 20 boons x 37) x (1 + 20% shop) + 405 items = **2,127**.
+- **What lands:** 57 of 100 bullets hit, 13 of 100 hits are heads. So an average shot is worth 13.1 x 0.57 x (1 + 0.13 x 0.65) = **8.1** before resists.
+- **One card:** 85 + 0.95 x 95 spirit (28 of it from Surge of Power, only for the cards) = **175**. A Spade does 2 times that. One card is worth 22 average shots.
+- **Full Auto:** 2 + 0.075 x 67 spirit = **7.0** on top of every bullet that hits.
+- **What gets through:** the typical enemy at this moment has 2,136 health, 6% bullet resist and 6% spirit resist. Your resist cuts come off that in points, below zero they add damage.
 <!--/auto-->
 
 ## Health
 
 <!--auto:health-->
-| Step | Item | Souls | Base health | Green bonus | From items | Health | Resist, bullet / spirit | Lasts as long against guns as | against spirit as | Healed a second while you shoot |
+| Step | Item | Souls | Base health | Threshold bonus | From items | Health | Resist, bullet / spirit | Lasts as long against guns as | against spirit as | Healed a second while you shoot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Monster Rounds | 800 | 732 | +0% | 0 | **732** | 0% / 0% | 732 | 732 |  |
 | 2 | Quicksilver Reload | 2,400 | 843 | +0% | 0 | **843** | 0% / 0% | 843 | 843 |  |
-| 3 | Grit | 3,200 | 917 | +9% | 0 | **1,000** | 0% / 0% | 1,000 | 1,000 |  |
-| 4 | Rapid Rounds | 4,000 | 954 | +9% | 0 | **1,040** | 0% / 0% | 1,040 | 1,040 |  |
-| 5 | Extra Health | 4,800 | 991 | +12% | 210 | **1,320** | 0% / 0% | 1,320 | 1,320 |  |
-| 6 | Bullet Resist Shredder | 6,400 | 1,065 | +12% | 210 | **1,403** | 9% / 0% | 1,542 | 1,403 |  |
-| 7 | Fortitude | 8,800 | 1,176 | +20% | 375 | **1,786** | 9% / 0% | 1,963 | 1,786 |  |
-| 8 | Spirit Shielding | 9,600 | 1,213 | +38% | 375 | **2,049** | 9% / 0% | 2,252 | 2,049 |  |
-| 9 | Surge of Power | 12,800 | 1,361 | +38% | 375 | **2,253** | 9% / 0% | 2,476 | 2,253 |  |
-| 10 | Tesla Bullets | 16,000 | 1,472 | +38% | 375 | **2,406** | 9% / 0% | 2,644 | 2,406 |  |
-| 11 | Swift Striker | 16,800 | 1,509 | +38% | 375 | **2,457** | 9% / 0% | 2,700 | 2,457 |  |
-| 12 | Cheat Death | 23,200 | 1,657 | +50% | 575 | **3,060** | 23% / 0% | 3,957 | 3,060 |  |
-| 13 | Spirit Shredder | 24,800 | 1,657 | +50% | 575 | **3,060** | 23% / 0% | 3,957 | 3,060 | 28 |
-| 14 | Spirit Rend | 26,400 | 1,694 | +50% | 650 | **3,191** | 23% / 0% | 4,125 | 3,191 | 29 |
-| 15 | Spellslinger | 32,800 | 1,805 | +50% | 650 | **3,358** | 23% / 0% | 4,341 | 3,358 | 35 |
-| 16 | Boundless Spirit | 38,800 | 1,879 | +50% | 725 | **3,544** | 23% / 0% | 4,581 | 3,544 | 47 |
-| 17 | Mercurial Magnum | 43,600 | 1,916 | +50% | 725 | **3,599** | 23% / 0% | 4,653 | 3,599 | 63 |
+| 3 | Headshot Booster | 3,200 | 917 | +0% | 30 | **947** | 0% / 0% | 947 | 947 |  |
+| 4 | Rapid Rounds | 4,000 | 954 | +0% | 30 | **984** | 0% / 0% | 984 | 984 |  |
+| 5 | Extra Health | 4,800 | 991 | +9% | 240 | **1,320** | 0% / 0% | 1,320 | 1,320 |  |
+| 6 | Bullet Resist Shredder | 6,400 | 1,065 | +9% | 240 | **1,401** | 9% / 0% | 1,539 | 1,401 |  |
+| 7 | Surge of Power | 9,600 | 1,213 | +9% | 240 | **1,562** | 9% / 0% | 1,717 | 1,562 |  |
+| 8 | Fortitude | 12,000 | 1,324 | +20% | 405 | **1,994** | 9% / 0% | 2,191 | 1,994 |  |
+| 9 | Tesla Bullets | 15,200 | 1,435 | +20% | 405 | **2,127** | 9% / 0% | 2,337 | 2,127 |  |
+| 10 | Swift Striker | 16,000 | 1,472 | +20% | 405 | **2,171** | 9% / 0% | 2,386 | 2,171 |  |
+| 11 | Cheat Death | 22,400 | 1,620 | +46% | 605 | **2,970** | 23% / 0% | 3,840 | 2,970 |  |
+| 12 | Spirit Shredder | 24,000 | 1,657 | +46% | 605 | **3,024** | 23% / 0% | 3,910 | 3,024 | 28 |
+| 13 | Spirit Rend | 25,600 | 1,694 | +46% | 680 | **3,153** | 23% / 0% | 4,077 | 3,153 | 30 |
+| 14 | Spellslinger | 32,000 | 1,768 | +46% | 680 | **3,261** | 23% / 0% | 4,216 | 3,261 | 35 |
+| 15 | Boundless Spirit | 38,000 | 1,842 | +46% | 755 | **3,444** | 23% / 0% | 4,453 | 3,444 | 47 |
+| 16 | Mercurial Magnum | 42,800 | 1,916 | +46% | 755 | **3,552** | 23% / 0% | 4,593 | 3,552 | 63 |
 <!--/auto-->
 
-- **You own no lasting spirit resist in this build.** Against one fed spirit hero, that is the hole to close: Spirit Resilience after step 11, see [Routes](best-build.md#routes).
-- Not in the table: Spirit Shielding switches on after a big hit from abilities, at most every 45 seconds, and gives a barrier of 300 and 5 more for every level (about 400 at minute 20) with 15% spirit resist. Cheat Death itself is not in it either.
+- **You own no lasting spirit resist in this build.** Against one fed spirit hero, that is the hole to close: Spirit Resilience before Cheat Death, see [Routes](best-build.md#routes).
+- If you buy Spirit Shielding: it switches on after a big hit from abilities, at most every 45 seconds, and gives a barrier of 300 and 5 more for every level (about 400 at minute 20) with 15% spirit resist. Cheat Death itself is not in it either.
 - **Cheat Death is the biggest single jump:** a third more against guns.
 
 ## Close choices: sums against matches
@@ -240,41 +240,41 @@ Each item bought at that step instead of the one in the build. "What the matches
 
 ### The first 3,200 item, step 7
 
-<!--auto:close 7: Fortitude = best, 3.3 to 5.5 points ahead of Tesla Bullets | Surge of Power = second | Tesla Bullets = first only when far behind | Burst Fire = below average on Wraith (-0.2)-->
+<!--auto:close 7: Surge of Power = 1 point behind Fortitude for all Wraiths, level on the main build | Fortitude = safest, 3.3 to 5.5 points ahead of Tesla Bullets | Tesla Bullets = first only when far behind | Burst Fire = below average on Wraith (-0.2)-->
 | Item | Costs | More damage in about 10 s | per 1,000 souls | More health against guns / spirit | per 1,000 souls | What the matches say |
 | --- | --- | --- | --- | --- | --- | --- |
-| Fortitude | 2,400 | +0 (0%) | 0 | +285 / +259 | 113 | best, 3.3 to 5.5 points ahead of Tesla Bullets |
-| Surge of Power | 3,200 | +720 (35%) | 225 | +0 / +0 | 0 | second |
-| Tesla Bullets | 3,200 | +655 (32%) | 205 | +0 / +0 | 0 | first only when far behind |
-| Burst Fire | 2,400 | +120 (8%) | 50 | +0 / +0 | 0 | below average on Wraith (-0.2) |
+| Surge of Power | 3,200 | +722 (35%) | 226 | +0 / +0 | 0 | 1 point behind Fortitude for all Wraiths, level on the main build |
+| Fortitude | 2,400 | +0 (0%) | 0 | +323 / +294 | 129 | safest, 3.3 to 5.5 points ahead of Tesla Bullets |
+| Tesla Bullets | 3,200 | +632 (31%) | 198 | +0 / +0 | 0 | first only when far behind |
+| Burst Fire | 2,400 | +248 (17%) | 103 | +0 / +0 | 0 | below average on Wraith (-0.2) |
 <!--/auto-->
 
-**Sums and matches disagree, and the matches decide.** Fortitude adds no damage at all and wins the test clearly.
+Fortitude adds no damage at all and is still 1 point ahead for all Wraiths. On the main build Surge of Power is level with it, and it lets you start killing. So the aggressive build takes Surge of Power first and Fortitude right after, and people who keep dying turn the two around.
 
-### The first 6,400 item, step 12
+### The first 6,400 item, step 11
 
-<!--auto:close 12: Cheat Death = best, 7 points ahead of Magnum, 14 in high rank | Mercurial Magnum = weak as first big item | Silencer = second best | Boundless Spirit = average (0.0) | Spellslinger = good after minute 28 | Crippling Headshot = good (+1.1), few buyers-->
+<!--auto:close 11: Cheat Death = best, 7 points ahead of Magnum, 14 in high rank | Mercurial Magnum = weak as first big item | Silencer = second best | Boundless Spirit = average (0.0) | Spellslinger = good after minute 28 | Crippling Headshot = good (+1.1), few buyers-->
 | Item | Costs | More damage in about 10 s | per 1,000 souls | More health against guns / spirit | per 1,000 souls | What the matches say |
 | --- | --- | --- | --- | --- | --- | --- |
-| Cheat Death | 6,400 | +0 (0%) | 0 | +1,032 / +399 | 112 | best, 7 points ahead of Magnum, 14 in high rank |
-| Mercurial Magnum | 4,800 | +1,130 (27%) | 235 | +0 / +0 | 0 | weak as first big item |
-| Silencer | 6,400 | +298 (7%) | 47 | +0 / +363 | 28 | second best |
-| Boundless Spirit | 6,400 | +937 (23%) | 146 | +82 / +75 | 12 | average (0.0) |
-| Spellslinger | 6,400 | +1,471 (35%) | 230 | +0 / +0 | 0 | good after minute 28 |
-| Crippling Headshot | 6,400 | +832 (20%) | 130 | +137 / +125 | 20 | good (+1.1), few buyers |
+| Cheat Death | 6,400 | +0 (0%) | 0 | +1,259 / +621 | 147 | best, 7 points ahead of Magnum, 14 in high rank |
+| Mercurial Magnum | 4,800 | +1,126 (27%) | 235 | +0 / +0 | 0 | weak as first big item |
+| Silencer | 6,400 | +210 (5%) | 33 | +0 / +320 | 25 | second best |
+| Boundless Spirit | 6,400 | +938 (22%) | 147 | +82 / +75 | 12 | average (0.0) |
+| Spellslinger | 6,400 | +1,373 (33%) | 214 | +0 / +0 | 0 | good after minute 28 |
+| Crippling Headshot | 6,400 | +738 (18%) | 115 | +137 / +125 | 20 | good (+1.1), few buyers |
 <!--/auto-->
 
 The same again, and stronger. Cheat Death adds nothing to your damage, over 1,000 health against guns and, not in the table, 4.5 seconds in which you cannot die.
 
-### The second 6,400 item, step 15
+### The second 6,400 item, step 14
 
-<!--auto:close 15: Spellslinger = best from minute 28, 3.5 ahead of Boundless | Boundless Spirit = better for people who live from picks | Mercurial Magnum = cheap because you own Quicksilver, late | Silencer = 1.7 behind Spellslinger-->
+<!--auto:close 14: Spellslinger = best from minute 28, 3.5 ahead of Boundless | Boundless Spirit = better for people who live from picks | Mercurial Magnum = cheap because you own Quicksilver, late | Silencer = 1.7 behind Spellslinger-->
 | Item | Costs | More damage in about 10 s | per 1,000 souls | More health against guns / spirit | per 1,000 souls | What the matches say |
 | --- | --- | --- | --- | --- | --- | --- |
-| Spellslinger | 6,400 | +1,423 (31%) | 222 | +0 / +0 | 0 | best from minute 28, 3.5 ahead of Boundless |
-| Boundless Spirit | 6,400 | +1,022 (22%) | 160 | +97 / +75 | 13 | better for people who live from picks |
-| Mercurial Magnum | 4,800 | +1,320 (29%) | 275 | +0 / +0 | 0 | cheap because you own Quicksilver, late |
-| Silencer | 6,400 | +132 (3%) | 21 | +0 / +458 | 36 | 1.7 behind Spellslinger |
+| Spellslinger | 6,400 | +1,586 (34%) | 248 | +0 / +0 | 0 | best from minute 28, 3.5 ahead of Boundless |
+| Boundless Spirit | 6,400 | +1,024 (22%) | 160 | +97 / +75 | 13 | better for people who live from picks |
+| Mercurial Magnum | 4,800 | +1,327 (29%) | 276 | +0 / +0 | 0 | cheap because you own Quicksilver, late |
+| Silencer | 6,400 | +261 (6%) | 41 | +0 / +445 | 35 | 1.7 behind Spellslinger |
 <!--/auto-->
 
 Here both agree on Spellslinger. If not every card counts as a cast for it, it is weaker than this. (not tested) For a pick that is over in three seconds Boundless Spirit does more, it works from the first card.
@@ -311,21 +311,20 @@ At the income of a normal Wraith. Ahead or behind: multiply with your own souls 
 | --- | --- | --- | --- | --- | --- |
 | 1 | Monster Rounds | 800 | 492 | 0.4 | 0 |
 | 2 | Quicksilver Reload | 1,600 | 492 | 3.3 | 4 |
-| 3 | Grit | 800 | 492 | 1.6 | 5 |
+| 3 | Headshot Booster | 800 | 492 | 1.6 | 5 |
 | 4 | Rapid Rounds | 800 | 767 | 1.3 | 7 |
 | 5 | Extra Health | 800 | 767 | 1.0 | 8 |
 | 6 | Bullet Resist Shredder | 1,600 | 767 | 1.9 | 10 |
-| 7 | Fortitude | 2,400 | 967 | 2.5 | 12 |
-| 8 | Spirit Shielding | 800 | 1,100 | 0.7 | 13 |
-| 9 | Surge of Power | 3,200 | 1,100 | 2.9 | 16 |
-| 10 | Tesla Bullets | 3,200 | 1,180 | 2.7 | 18 |
-| 11 | Swift Striker | 800 | 1,180 | 0.7 | 19 |
-| 12 | Cheat Death | 6,400 | 1,380 | 4.8 | 24 |
-| 13 | Spirit Shredder | 1,600 | 1,380 | 1.2 | 25 |
-| 14 | Spirit Rend | 1,600 | 1,440 | 1.1 | 26 |
-| 15 | Spellslinger | 6,400 | 1,440 | 4.4 | 31 |
-| 16 | Boundless Spirit | 6,400, minus 400 from selling | 1,470 | 4.1 | 35 |
-| 17 | Mercurial Magnum | 4,800 | 1,530 | 3.2 | 38 |
+| 7 | Surge of Power | 3,200 | 967 | 3.2 | 13 |
+| 8 | Fortitude | 2,400 | 1,100 | 2.2 | 15 |
+| 9 | Tesla Bullets | 3,200 | 1,180 | 2.7 | 18 |
+| 10 | Swift Striker | 800 | 1,180 | 0.7 | 18 |
+| 11 | Cheat Death | 6,400 | 1,380 | 4.9 | 23 |
+| 12 | Spirit Shredder | 1,600 | 1,380 | 1.2 | 24 |
+| 13 | Spirit Rend | 1,600 | 1,380 | 1.1 | 26 |
+| 14 | Spellslinger | 6,400 | 1,440 | 4.4 | 30 |
+| 15 | Boundless Spirit | 6,400, minus 400 from selling | 1,470 | 4.1 | 34 |
+| 16 | Mercurial Magnum | 4,800 | 1,530 | 3.2 | 37 |
 <!--/auto-->
 
 ### What a death costs

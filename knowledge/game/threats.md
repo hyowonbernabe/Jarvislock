@@ -163,7 +163,7 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 |---|---|---|---|---|---|
 | Haze | [Renon's Gun Haze](../heroes/haze/builds.md) | **Silence Wave path**, then Silencer from the Ricochet route. Anti-Spirit group for damage, Unstoppable from Utility | **Slowing Hex path** | Battle Vest from Anti-Gun, later Inhibitor | Inhibitor from the Ricochet route |
 | Wraith | [Wraith's Wrath](../heroes/wraith/builds.md) | Dispel Magic from Early, Indomitable from Green Options, Silencer from Best Late Items | your own lift. Capacitor from Core only for one enemy you can never catch | Battle Vest from 1600 Greens, then Cheat Death. **Leave the Anti Gun group alone** | Toxic Bullets from Core, Crippling Headshot from Best Late Items |
-| Seven | [BurgerCat's Electricity Storm](../heroes/seven/builds.md) | Reactive Barrier from Lane Options, Indomitable and Spirit Resilience from Survivability | Mystic Slow, first half of Lightning Scroll from Ult Maxing | Battle Vest in lane, then Reactive Barrier and Indomitable | Healbane, then Spirit Burn, both in the main list |
+| Seven | [BurgerCat's Electricity Storm](../heroes/seven/builds.md) | Reactive Barrier from Lane Options, Indomitable and Spirit Resilience from Survivability | Mystic Slow, first half of Lightning Scroll from Ult Maxing. Keep it as it is if you play for Power Surge | Battle Vest in lane, then Reactive Barrier and Indomitable | Healbane, then Spirit Burn, both in the main list |
 
 ### Haze
 
@@ -213,9 +213,9 @@ The same answer is not equally good on everyone, or at every minute. Numbers are
 | Healing | Healbane (+0.6) | Healbane (+0.5), Spirit Burn if rich (+2.0) | Spirit Burn (+1.2), Healbane (+1.1) |
 | Tanky | Mystic Vulnerability (+0.3) | Mystic Vulnerability (+0.4), Spirit Burn if rich (+2.0) | Spirit Burn (+1.2), then Boundless Spirit |
 | I just die too fast | Emblem or Battle Vest | Reactive Barrier (+0.9) | Indomitable (+2.2) |
-| They escape | Mystic Slow (+1.9) | Mystic Slow (+2.4) | Mystic Slow (+3.1), it becomes Lightning Scroll |
+| They escape | Mystic Slow (+1.9) | Mystic Slow (+2.4) | Mystic Slow (+3.1). It can become Lightning Scroll if you use the ult a lot |
 
-- **You play for Power Surge and not for the ult?** The items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items in order: Spirit Burn (about 20,000 souls), Indomitable, Lightning Scroll, Boundless Spirit, Escalating Exposure, Transcendent Cooldown. Stuns are what kills you: Indomitable before Spirit Burn. Nobody can stun you: Lightning Scroll or Boundless Spirit before Indomitable. You hardly ever ult: Boundless Spirit before the Scroll. Infuser only when plain damage kills you. Skip Refresher. (reasons and tests: [builds.md](../heroes/seven/builds.md))
+- **You play for Power Surge and not for the ult?** Almost all items stay the same: among Sevens who upgrade Surge first, spirit, range and duration win and gun items lose, just like for everyone (stats). What changes is the reason. Indomitable beats Unstoppable, because you want to survive the catch and not protect a storm. Big items in order: Spirit Burn (about 20,000 souls), Indomitable, Transcendent Cooldown, Boundless Spirit, Escalating Exposure, Infuser. Stuns are what kills you: Indomitable before Spirit Burn. Nobody can stun you: Transcendent Cooldown and Boundless Spirit instead of Indomitable. You use the ult in most big fights: Lightning Scroll right after Transcendent Cooldown. Plain damage kills you: Infuser right after Spirit Burn. Skip Refresher. (reasons and tests: [builds.md](../heroes/seven/builds.md))
 - Healing or huge health: Spirit Burn first, as always. In games against Abrams, Mo & Krill, Warden, Dynamo, Victor or Kelvin it does 3.8 to 5.3 points better than Escalating Exposure (stats, test in the Seven folder).
 
 ### Reading the numbers
@@ -311,7 +311,7 @@ The bold line is the question, the quoted line is what to say, the last line is 
 ### Haze
 
 **"I'm Haze, 14 minutes, 11,000 souls. Bebop keeps hooking me and Lady Geist never dies."**
-> Silence Wave, Burst Fire, Fortitude. Take the silence route: thrown first, it stops both the hook and the health swap. Stand behind a trooper, the hook takes the first body.
+> Silence Wave, Burst Fire, Surge of Power. Take the silence route: thrown first, it stops both the hook and the health swap. Stand behind a trooper, the hook takes the first body. If he still kills you, buy Fortitude next.
 
 Two threats, one way of beating you: abilities. The build's author names Lady Geist for this route. Reactive Barrier would give a shield on the hook, but at the same souls it does 3.2 points worse here than Silence Wave (stats, test in the Haze folder). Silencer is the first big item after these three.
 
@@ -338,9 +338,9 @@ They get away with movement abilities. If their stuns were the problem it would 
 The sleep starts it, and Haze is the only one who catches you. One answer now, then the core item that is still missing at this minute, then the big one. If Surge is owned: Reactive Barrier, Cheat Death, Indomitable. Indomitable comes before Cheat Death only if the last two deaths both began with a stun and the barrier did not save you. Dispel Magic is the wrong item here, because you cannot press it while asleep. Metal Skin only if the ult is what kills.
 
 **"Wraith, 12 minutes, two spirit heroes in lane."**
-> Spirit Shielding, Fortitude, Surge of Power. Shielding is a cheap upgrade of your Grit, it isn't on your build page. Get Spirit Resilience next if it isn't enough.
+> Spirit Shielding, Fortitude, Surge of Power. Shielding isn't on your build page, and it is 800 cheaper if you own Grit. Get Spirit Resilience next if it isn't enough.
 
-Same way of killing, one answer. The normal order has Grit third, so the upgrade costs only 800. No Grit: Enchanter's Emblem instead, it is in the 1600 Greens group.
+Same way of killing, one answer. It costs 1,600, or 800 out of Grit. Fortitude comes before Surge of Power here, because two spirit heroes in lane means you are the one dying. Enchanter's Emblem does the same job in lane, it is in the 1600 Greens group.
 
 **"Wraith, 30 minutes, everyone jumps on me."**
 > Cheat Death, Indomitable, Spirit Resilience. Teleport away first and shoot second. Stand further behind your front line.
@@ -367,7 +367,7 @@ Same way: healing. All three are in the build. Spirit Burn needs 500 spirit dama
 **"Seven, 28 minutes, Haze is twelve and two."**
 > Reactive Barrier, Indomitable, Spirit Burn. The barrier saves you when the sleep lands and upgrades into Indomitable, then go back to damage. Stop farming alone when Haze is missing.
 
-Static Charge takes 3.5 seconds to go off, so it only stops the ult if it was already on Haze. Metal Skin scores below zero on Seven even against Haze. Spirit Burn is usually in by this minute. Then Lightning Scroll takes the third place.
+Static Charge takes 3.5 seconds to go off, so it only stops the ult if it was already on Haze. Metal Skin scores below zero on Seven even against Haze. Spirit Burn is usually in by this minute. Then Transcendent Cooldown takes the third place.
 
 **"Seven, 9 minutes, my build says Fleetfoot."**
 > Mystic Expansion, Healbane, Duration Extender. Fleetfoot can wait. It is only worth it after these, if you slide and shoot in every fight.

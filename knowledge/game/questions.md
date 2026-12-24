@@ -67,7 +67,7 @@ From: threats.md, two threats at once
 > That's burst, usually spirit damage. Get Spirit Shielding now and Spellbreaker later, and stand further back until their big ability is used.
 
 - **Haze:** "Spirit Resilience, Silencer, Spellbreaker." In lane, Enchanter's Emblem first.
-- **Wraith:** "Spirit Shielding, Spirit Resilience, Spellbreaker." Shielding is the cheap upgrade of Grit, outside the build. Without Grit, Enchanter's Emblem.
+- **Wraith:** "Spirit Shielding, Spirit Resilience, Spellbreaker." Shielding is outside the build, and 800 cheaper if you own Grit. In lane, Enchanter's Emblem.
 - **Seven:** "Spirit Resilience, Indomitable, Infuser." In lane, Enchanter's Emblem first.
 
 From: threats.md, step 2, by-problem.md
@@ -86,7 +86,7 @@ From: by-problem.md, they heal too much
 
 - **Haze:** "Slowing Hex, Burst Fire, Surge of Power." That is the hex route.
 - **Wraith:** "Don't buy for it. Lift them before they leave, and shoot someone else until then."
-- **Seven:** "Mystic Slow, Greater Expansion, Lightning Scroll." Mystic Slow is the first half of the Scroll.
+- **Seven:** "Mystic Slow, Greater Expansion, Superior Duration." Everyone you shock gets slower, from further away and for longer.
 
 From: by-problem.md, fast or slippery enemies
 
@@ -123,12 +123,12 @@ From: economy.md, decisions, buying.md
 **When do I buy defence?**
 > By twenty minutes at the latest, and right now if the same thing killed you twice.
 
-The usual first one: Haze Enchanter's Emblem in lane, then Fortitude. Wraith Grit in lane, then Fortitude and Spirit Shielding out of the Grit, then Cheat Death. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
+The usual first one: Haze Enchanter's Emblem in lane, then Fortitude after Silencer, or before Hollow Point if you keep dying. Wraith Extra Health in lane, then Fortitude after Surge of Power, or before it if you keep dying, then Cheat Death. Seven Enchanter's Emblem in lane, then Reactive Barrier into Indomitable.
 
 From: threats.md, step 5
 
 **Why does everyone talk about four thousand eight hundred?**
-> The shop gives a bonus for souls spent in one colour, and it jumps at four thousand eight hundred. Reach that in your main colour first, then in the second one.
+> The shop gives a free bonus for the souls you spend on one group: weapon, vitality or spirit. At four thousand eight hundred it makes its biggest leap. Reach that in your main group first, then in the second one.
 
 From: economy.md, investment bonus
 

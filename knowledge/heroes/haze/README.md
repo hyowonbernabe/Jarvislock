@@ -32,10 +32,10 @@ The Quick block is for people who play **against** Haze, also its times. You pla
 ## If you play Haze: the 60 second version
 
 - **Main build:** Renon's Gun Haze (id 239009, version 308). Everything in this folder assumes it.
-- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then the core: Burst Fire, Surge of Power, Fortitude. Then Silencer, the first big item. Then a route.
+- **Buy:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health, Enchanter's Emblem or Battle Vest, Bullet Resist Shredder. Then the path. Then the core: Burst Fire, Surge of Power, Hollow Point. Then Silencer, the first big item, then Fortitude. Then a route. Dying a lot or behind? Fortitude before Hollow Point.
 - **Path, at about 9 minutes:** count the names. Silence Wave from four points of casters, Slowing Hex from three points of runners, else neither. Most games are neither. Below 20,000 souls one enemy who beat you twice in the same way is enough too. Surge of Power on Sleep Dagger in all three.
 - **Before Silencer goes only:** the answer to whatever killed you the last two times, Unstoppable if every ult gets stopped, Spirit Resilience against a fed enemy who hits with spirit. In that order.
-- **Route, after Silencer:** the answer to whatever keeps killing you, then Mercurial Magnum when more than half of your daggers hit, then Ricochet if they stand together in most fights, then Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Lucky Shot when ahead. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
+- **Route, after Silencer:** the answer to whatever keeps killing you, then Fortitude, then Mercurial Magnum when more than half of your daggers hit, then Ricochet if they stand together in most fights, then Tank (Siphon Bullets, Healing Tempo, Frenzy) for big bodies and long fights, Lucky Shot when ahead. Nothing fits: Frenzy. All of it in [routes.md](routes.md).
 - **Skip from the build:** Active Reload, Kinetic Dash, Echo Shard, Boundless Spirit.
 - **Level:** Fixation, Fixation, Sleep Dagger, Smoke Bomb, Fixation, Sleep Dagger, Bullet Dance, then max Dagger, max Fixation, max Smoke, ult upgrades last. You keep getting caught? One point in Smoke before the last Dagger upgrade.
 - **Fight:** second in, one target, dagger then reload then shoot. Ult when the stuns are gone.

@@ -14,15 +14,15 @@ Every sum behind [best-build.md](best-build.md), so you can check it. For questi
 - **Gun or spirit? Spirit.** One burst of three bullets that hits at all brings one shock. In the middle of the game, with misses counted, the shock is worth about 45 for every burst you fire and the three bullets together about 35. If all three hit the body the two are about equal. What decides it: every enemy next to the target takes about 80 on top.
 - **Against one enemy the kill takes its time:** 12 to 20 seconds for a middle one from 8,000 souls on, with gun, Power Surge and stun. With a ball that keeps them inside for a moment, and shooting while you slide, it is about 9 to 14 (judgment). So do not chase a healthy enemy alone. At 20m with Surge, stun and ball ready the fight is fine.
 - **With two more enemies close by, your damage is two to three times as high.** Stand where they stand together.
-- **The best steps:** the last Power Surge upgrade with Superior Duration at 9,600 souls (the Surge then lasts 26 seconds instead of 12), then Boundless Spirit and Escalating Exposure late. Spirit Burn (+10%) and Indomitable (nothing) hardly move the number and are still the best big items in matches.
+- **The best steps:** the last Power Surge upgrade with Superior Duration at 9,600 souls (the Surge then lasts 26 seconds instead of 12), then Boundless Spirit and Escalating Exposure late. Transcendent Cooldown does not show in a ten second fight: it means the next Surge is ready before this one ends. Spirit Burn (+10%) and Indomitable (nothing) hardly move the number and are still the best big items in matches.
 - **Good aim is worth 8 to 12%.** One bullet of three is enough for the shock, so a near miss costs you less than it costs others.
 
-## Colour totals
+## Threshold totals
 
 Every step the shop pays for. Only items you own now count, a sold item takes its souls with it.
 
 <!--auto:bonus-->
-| Souls in one colour | Orange, gun damage | Green, base health | Purple, spirit |
+| Souls in one group | Weapon, gun damage | Vitality, base health | Spirit, spirit power |
 | --- | --- | --- | --- |
 | 800 | +9% | +9% | +7 |
 | 1,600 | +12% | +12% | +11 |
@@ -40,39 +40,39 @@ Every step the shop pays for. Only items you own now count, a sold item takes it
 When this build crosses 4,800:
 
 <!--auto:jumps-->
-| Colour | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
+| Group | Item that does it | Souls | Minute | Bonus | What the jump alone gives you at that moment |
 | --- | --- | --- | --- | --- | --- |
-| purple | 7. Superior Duration | 9,600 | 13 | +19 to +38 | 10% more damage in a 10 second fight |
-| green | 9. Spirit Lifesteal | 13,600 | 16 | +20 to +38% | 272 more health, 14% more than without it |
-| orange | never |  |  |  |  |
+| spirit | 7. Superior Duration | 9,600 | 13 | +19 to +38 | 10% more damage in a 10 second fight |
+| vitality | 9. Spirit Lifesteal | 13,600 | 16 | +20 to +38% | 272 more health, 14% more than without it |
+| weapon | never |  |  |  |  |
 <!--/auto-->
 
 - **Gun against spirit items, the sum:** the table below shows what 10% weapon damage, 10% fire rate and 10 spirit are worth. Against one enemy they are not far apart, and with very good aim (three of four bullets hit, a third are heads) they are level. As soon as others stand near, 10 spirit is worth four to five times as much as 10% weapon damage.
-- **Fire rate looks good on paper** (more bursts are more shocks), and is one of the worst things to buy in matches: Swift Striker -3.8 and Burst Fire -4.7 points. You pay for it with purple.
-- **4,800 in orange** would lift the bonus from 9% to 46%. That is about 10% more damage against one enemy and 4% with two more close by, for 4,000 souls. Mystic Vulnerability gives 23% for 1,600 in that same pile.
-- **Mystic Slow at step 5** is what makes purple jump at 9,600 instead of 10,400.
+- **Fire rate looks good on paper** (more bursts are more shocks), and is one of the worst things to buy in matches: Swift Striker -3.8 and Burst Fire -4.7 points. You pay for it with spirit.
+- **4,800 in weapon** would lift the bonus from 9% to 46%. That is about 10% more damage against one enemy and 4% with two more close by, for 4,000 souls. Mystic Vulnerability gives 23% for 1,600 in that same pile.
+- **Mystic Slow at step 5** is what makes spirit jump at 9,600 instead of 10,400.
 
 ### After every single buy
 
-<!--auto:colours-->
-| Step | Item | Souls | Minute | Orange, gun damage | Green, base health | Purple, spirit | What changes |
+<!--auto:thresholds-->
+| Step | Item | Souls | Minute | Weapon, gun damage | Vitality, base health | Spirit, spirit power | What changes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Monster Rounds | 800 | 0 | 800 (+9%) | 0 (+0%) | 0 (+0) | orange +0 to +9% |
-| 2 | Enchanter's Emblem | 2,400 | 4 | 800 (+9%) | 1,600 (+12%) | 0 (+0) | green +0 to +12% |
-| 3 | Mystic Expansion | 3,200 | 5 | 800 (+9%) | 1,600 (+12%) | 800 (+7) | purple +0 to +7 |
-| 4 | Healbane | 4,800 | 8 | 800 (+9%) | 3,200 (+20%) | 800 (+7) | green +12 to +20% |
-| 5 | Mystic Slow | 6,400 | 9 | 800 (+9%) | 3,200 (+20%) | 2,400 (+15) | purple +7 to +15 |
-| 6 | Duration Extender | 8,000 | 11 | 800 (+9%) | 3,200 (+20%) | 4,000 (+19) | purple +15 to +19 |
-| 7 | Superior Duration | 9,600 | 13 | 800 (+9%) | 3,200 (+20%) | 5,600 (+38) | **purple +19 to +38, the big jump** |
-| 8 | Greater Expansion | 12,000 | 15 | 800 (+9%) | 3,200 (+20%) | 8,000 (+52) | purple +38 to +52 |
-| 9 | Spirit Lifesteal | 13,600 | 16 | 800 (+9%) | 4,800 (+38%) | 8,000 (+52) | **green +20 to +38%, the big jump** |
-| 10 | Spirit Burn | 20,000 | 21 | 800 (+9%) | 4,800 (+38%) | 14,400 (+59) | purple +52 to +59 |
-| 11 | Indomitable | 26,400 | 26 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | green +38 to +50% |
-| 12 | Lightning Scroll | 31,200 | 29 | 800 (+9%) | 11,200 (+50%) | 19,200 (+66) | purple +59 to +66 |
-| 13 | Boundless Spirit | 37,600 | 34 | 800 (+9%) | 11,200 (+50%) | 25,600 (+75) | purple +66 to +75 |
-| 14 | Mystic Vulnerability | 39,200 | 35 | 800 (+9%) | 11,200 (+50%) | 27,200 (+75) | nothing |
-| 15 | Escalating Exposure | 44,000 | 38 | 800 (+9%) | 11,200 (+50%) | 32,000 (+100) | purple +75 to +100 |
-| 16 | Transcendent Cooldown | 50,000 | 42 | 0 (+0%) | 11,200 (+50%) | 38,400 (+100) | orange +9 to +0% |
+| 1 | Monster Rounds | 800 | 0 | 800 (+9%) | 0 (+0%) | 0 (+0) | weapon +0 to +9% |
+| 2 | Enchanter's Emblem | 2,400 | 4 | 800 (+9%) | 1,600 (+12%) | 0 (+0) | vitality +0 to +12% |
+| 3 | Mystic Expansion | 3,200 | 5 | 800 (+9%) | 1,600 (+12%) | 800 (+7) | spirit +0 to +7 |
+| 4 | Healbane | 4,800 | 8 | 800 (+9%) | 3,200 (+20%) | 800 (+7) | vitality +12 to +20% |
+| 5 | Mystic Slow | 6,400 | 9 | 800 (+9%) | 3,200 (+20%) | 2,400 (+15) | spirit +7 to +15 |
+| 6 | Duration Extender | 8,000 | 11 | 800 (+9%) | 3,200 (+20%) | 4,000 (+19) | spirit +15 to +19 |
+| 7 | Superior Duration | 9,600 | 13 | 800 (+9%) | 3,200 (+20%) | 5,600 (+38) | **spirit +19 to +38, the big jump** |
+| 8 | Greater Expansion | 12,000 | 15 | 800 (+9%) | 3,200 (+20%) | 8,000 (+52) | spirit +38 to +52 |
+| 9 | Spirit Lifesteal | 13,600 | 16 | 800 (+9%) | 4,800 (+38%) | 8,000 (+52) | **vitality +20 to +38%, the big jump** |
+| 10 | Spirit Burn | 20,000 | 21 | 800 (+9%) | 4,800 (+38%) | 14,400 (+59) | spirit +52 to +59 |
+| 11 | Indomitable | 26,400 | 26 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | vitality +38 to +50% |
+| 12 | Transcendent Cooldown | 32,800 | 30 | 800 (+9%) | 11,200 (+50%) | 20,800 (+66) | spirit +59 to +66 |
+| 13 | Boundless Spirit | 38,800 | 34 | 0 (+0%) | 11,200 (+50%) | 27,200 (+75) | weapon +9 to +0%, spirit +66 to +75 |
+| 14 | Mystic Vulnerability | 40,400 | 35 | 0 (+0%) | 11,200 (+50%) | 28,800 (+100) | spirit +75 to +100 |
+| 15 | Escalating Exposure | 45,200 | 38 | 0 (+0%) | 11,200 (+50%) | 33,600 (+100) | nothing |
+| 16 | Infuser | 50,000 | 42 | 0 (+0%) | 16,000 (+54%) | 33,600 (+100) | vitality +50 to +54% |
 <!--/auto-->
 
 ### Would another order bring a jump sooner?
@@ -82,7 +82,7 @@ Two neighbours swapped, everything else the same.
 <!--auto:swaps-->
 | Swap | Comes sooner | Comes later |
 | --- | --- | --- |
-| Spirit Lifesteal before Greater Expansion | green at 11,200 instead of 13,600 | nothing |
+| Spirit Lifesteal before Greater Expansion | vitality at 11,200 instead of 13,600 | nothing |
 <!--/auto-->
 
 ### On the branches
@@ -90,21 +90,20 @@ Two neighbours swapped, everything else the same.
 The totals when the branch is bought, before you go back to the main line.
 
 <!--auto:routes-->
-| Branch | After step | Buys | Souls | Orange | Green | Purple | Still under 4,800 |
+| Branch | After step | Buys | Souls | Weapon | Vitality | Spirit | Still under 4,800 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Guns | 1 | Battle Vest | 2,400 | 800 (+9%) | 1,600 (+12%) | 0 (+0) | orange and green and purple |
-| Cultist | 1 | Cultist Sacrifice | 3,200 | 3,200 (+18%) | 0 (+0%) | 0 (+0) | orange and green and purple |
-| One stun or grab | 8 | Reactive Barrier | 13,600 | 800 (+9%) | 4,800 (+38%) | 8,000 (+52) | orange |
-| Spirit damage | 8 | Spirit Resilience | 15,200 | 800 (+9%) | 6,400 (+42%) | 8,000 (+52) | orange |
-| Burn or root | 8 | Dispel Magic | 15,200 | 800 (+9%) | 6,400 (+42%) | 8,000 (+52) | orange |
-| Stunned | 9 | Indomitable then Spirit Burn | 26,400 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | orange |
-| Dynamo | 9 | Unstoppable then Spirit Burn | 26,400 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | orange |
-| Nobody can hold you | 10 | Lightning Scroll then Boundless Spirit | 31,200 | 800 (+9%) | 4,800 (+38%) | 25,600 (+75) | orange |
-| Plain damage | 10 | Infuser | 24,800 | 800 (+9%) | 9,600 (+46%) | 14,400 (+59) | orange |
-| Never ult | 10 | Indomitable then Boundless Spirit | 32,800 | 800 (+9%) | 11,200 (+50%) | 20,800 (+66) | orange |
-| Gun | 12 | Mercurial Magnum | 37,600 | 800 (+9%) | 11,200 (+50%) | 25,600 (+75) | orange |
-| Surge without a break | 12 | Transcendent Cooldown | 37,600 | 800 (+9%) | 11,200 (+50%) | 25,600 (+75) | orange |
-| One huge spirit hit | 12 | Spellbreaker | 37,600 | 800 (+9%) | 17,600 (+54%) | 19,200 (+66) | orange |
+| Guns | 1 | Battle Vest | 2,400 | 800 (+9%) | 1,600 (+12%) | 0 (+0) | weapon and vitality and spirit |
+| Cultist | 1 | Cultist Sacrifice | 3,200 | 3,200 (+18%) | 0 (+0%) | 0 (+0) | weapon and vitality and spirit |
+| One stun or grab | 8 | Reactive Barrier | 13,600 | 800 (+9%) | 4,800 (+38%) | 8,000 (+52) | weapon |
+| Spirit damage | 8 | Spirit Resilience | 15,200 | 800 (+9%) | 6,400 (+42%) | 8,000 (+52) | weapon |
+| Burn or root | 8 | Dispel Magic | 15,200 | 800 (+9%) | 6,400 (+42%) | 8,000 (+52) | weapon |
+| Stunned | 9 | Indomitable then Spirit Burn | 26,400 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | weapon |
+| Dynamo | 9 | Unstoppable then Spirit Burn | 26,400 | 800 (+9%) | 11,200 (+50%) | 14,400 (+59) | weapon |
+| Nobody can hold you | 10 | Transcendent Cooldown then Boundless Spirit | 32,800 | 800 (+9%) | 4,800 (+38%) | 27,200 (+75) | weapon |
+| Plain damage | 10 | Infuser | 24,800 | 800 (+9%) | 9,600 (+46%) | 14,400 (+59) | weapon |
+| Gun | 12 | Mercurial Magnum | 39,200 | 800 (+9%) | 11,200 (+50%) | 27,200 (+75) | weapon |
+| Ult | 12 | Lightning Scroll | 37,600 | 800 (+9%) | 11,200 (+50%) | 25,600 (+75) | weapon |
+| One huge spirit hit | 12 | Spellbreaker | 39,200 | 800 (+9%) | 17,600 (+54%) | 20,800 (+66) | weapon |
 <!--/auto-->
 
 ### What selling costs
@@ -112,13 +111,13 @@ The totals when the branch is bought, before you go back to the main line.
 With the whole build, after the last step. Only cheap items, nobody sells the others.
 
 <!--auto:selling-->
-| Sell | You get back | Colour | Souls in that colour | Bonus you lose |
+| Sell | You get back | Group | Souls in that group | Bonus you lose |
 | --- | --- | --- | --- | --- |
-| Enchanter's Emblem | 800 | green | 11,200 to 9,600 | +50 to +46% |
-| Healbane | 800 | green | 11,200 to 9,600 | +50 to +46% |
-| Spirit Lifesteal | 800 | green | 11,200 to 9,600 | +50 to +46% |
-| Superior Duration | 1,600 | purple | 38,400 to 35,200 | nothing |
-| Greater Expansion | 1,600 | purple | 38,400 to 35,200 | nothing |
+| Enchanter's Emblem | 800 | vitality | 16,000 to 14,400 | +54 to +50% |
+| Healbane | 800 | vitality | 16,000 to 14,400 | +54 to +50% |
+| Mystic Slow | 800 | spirit | 33,600 to 32,000 | nothing |
+| Superior Duration | 1,600 | spirit | 33,600 to 30,400 | nothing |
+| Greater Expansion | 1,600 | spirit | 33,600 to 30,400 | nothing |
 <!--/auto-->
 
 ## Damage
@@ -139,11 +138,11 @@ Against one middle enemy, with Power Surge on and one stun. No ball, no ult, no 
 | 9 | Spirit Lifesteal | 13,600 | 17.5 | 5.8 | 88 | 895 | 1,278 | 1,975 | 17.0 s | 15.5 s | 3,372 |
 | 10 | Spirit Burn | 20,000 | 18.8 | 5.8 | 100 | 1,191 | 1,752 | 2,482 | 16.0 s | 15.0 s | 4,285 |
 | 11 | Indomitable | 26,400 | 19.7 | 5.8 | 104 | 1,181 | 1,739 | 2,800 | 18.6 s | 17.0 s | 4,232 |
-| 12 | Lightning Scroll | 31,200 | 20.2 | 5.8 | 113 | 1,191 | 1,753 | 3,001 | 19.6 s | 17.6 s | 4,292 |
-| 13 | Boundless Spirit | 37,600 | 20.8 | 5.8 | 177 | 1,393 | 2,049 | 3,220 | 17.6 s | 16.5 s | 5,373 |
-| 14 | Mystic Vulnerability | 39,200 | 21.0 | 5.8 | 178 | 1,462 | 2,153 | 3,272 | 17.0 s | 16.0 s | 5,701 |
-| 15 | Escalating Exposure | 44,000 | 21.3 | 5.8 | 208 | 1,730 | 2,608 | 3,411 | 12.1 s | 11.6 s | 7,140 |
-| 16 | Transcendent Cooldown | 50,000 | 20.1 | 5.8 | 211 | 1,691 | 2,548 | 3,513 | 15.5 s | 12.1 s | 7,035 |
+| 12 | Transcendent Cooldown | 32,800 | 20.5 | 5.8 | 114 | 1,189 | 1,750 | 3,062 | 19.6 s | 18.1 s | 4,276 |
+| 13 | Boundless Spirit | 38,800 | 19.3 | 5.8 | 178 | 1,365 | 2,008 | 3,259 | 18.6 s | 17.0 s | 5,326 |
+| 14 | Mystic Vulnerability | 40,400 | 19.3 | 5.8 | 207 | 1,549 | 2,270 | 3,309 | 16.5 s | 15.5 s | 6,198 |
+| 15 | Escalating Exposure | 45,200 | 19.5 | 5.8 | 208 | 1,692 | 2,550 | 3,445 | 15.0 s | 11.6 s | 7,054 |
+| 16 | Infuser | 50,000 | 20.1 | 5.8 | 211 | 1,691 | 2,548 | 3,513 | 15.5 s | 12.1 s | 7,035 |
 <!--/auto-->
 
 ### Where it comes from
@@ -151,7 +150,7 @@ Against one middle enemy, with Power Surge on and one stun. No ball, no ult, no 
 In the first 10 seconds, at the end of each stage.
 
 <!--auto:shares-->
-| Where the damage comes from | Early, 6,400 souls | Mid, 20,000 souls | Mid-late, 31,200 souls | Late, 50,000 souls |
+| Where the damage comes from | Early, 6,400 souls | Mid, 20,000 souls | Mid-late, 32,800 souls | Late, 50,000 souls |
 | --- | --- | --- | --- | --- |
 | Shocks | 45% | 41% | 41% | 51% |
 | Bullets | 47% | 28% | 29% | 19% |
@@ -165,7 +164,7 @@ In the first 10 seconds, at the end of each stage.
 How much more damage in about 10 seconds you get from the same small step in each value. The best answer to "gun or spirit".
 
 <!--auto:worth-->
-| What you add | Early, 6,400 souls | Mid, 20,000 souls | Mid-late, 31,200 souls | Late, 50,000 souls |
+| What you add | Early, 6,400 souls | Mid, 20,000 souls | Mid-late, 32,800 souls | Late, 50,000 souls |
 | --- | --- | --- | --- | --- |
 | 10% more weapon damage | +4.5% | +2.6% | +2.7% | +1.9% |
 | 10% more fire rate | +8.5% | +4.3% | +4.4% | +5.8% |
@@ -205,7 +204,7 @@ After step 10, Spirit Burn: 20,000 souls on the scoreboard. Minus the 600 you st
 ## Health
 
 <!--auto:health-->
-| Step | Item | Souls | Base health | Green bonus | From items | Health | Resist, bullet / spirit | Lasts as long against guns as | against spirit as | Healed a second while you shoot |
+| Step | Item | Souls | Base health | Threshold bonus | From items | Health | Resist, bullet / spirit | Lasts as long against guns as | against spirit as | Healed a second while you shoot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Monster Rounds | 800 | 738 | +0% | 0 | **738** | 0% / 0% | 738 | 738 |  |
 | 2 | Enchanter's Emblem | 2,400 | 867 | +12% | 0 | **971** | 0% / 18% | 971 | 1,184 |  |
@@ -218,15 +217,15 @@ After step 10, Spirit Burn: 20,000 souls on the scoreboard. Minus the 600 you st
 | 9 | Spirit Lifesteal | 13,600 | 1,512 | +38% | 140 | **2,227** | 8% / 26% | 2,420 | 3,017 | 12 |
 | 10 | Spirit Burn | 20,000 | 1,727 | +38% | 140 | **2,523** | 8% / 26% | 2,743 | 3,419 | 19 |
 | 11 | Indomitable | 26,400 | 1,856 | +50% | 140 | **2,924** | 17% / 34% | 3,531 | 4,402 | 19 |
-| 12 | Lightning Scroll | 31,200 | 1,942 | +50% | 140 | **3,053** | 17% / 34% | 3,687 | 4,597 | 19 |
-| 13 | Boundless Spirit | 37,600 | 2,028 | +50% | 215 | **3,257** | 17% / 34% | 3,934 | 4,904 | 23 |
-| 14 | Mystic Vulnerability | 39,200 | 2,071 | +50% | 215 | **3,322** | 17% / 39% | 4,011 | 5,436 | 25 |
-| 15 | Escalating Exposure | 44,000 | 2,114 | +50% | 215 | **3,386** | 17% / 45% | 4,089 | 6,142 | 31 |
-| 16 | Transcendent Cooldown | 50,000 | 2,200 | +50% | 215 | **3,515** | 17% / 45% | 4,245 | 6,376 | 31 |
+| 12 | Transcendent Cooldown | 32,800 | 1,985 | +50% | 140 | **3,118** | 17% / 34% | 3,765 | 4,694 | 19 |
+| 13 | Boundless Spirit | 38,800 | 2,071 | +50% | 215 | **3,322** | 17% / 34% | 4,011 | 5,001 | 23 |
+| 14 | Mystic Vulnerability | 40,400 | 2,071 | +50% | 215 | **3,322** | 17% / 39% | 4,011 | 5,436 | 27 |
+| 15 | Escalating Exposure | 45,200 | 2,114 | +50% | 215 | **3,386** | 17% / 45% | 4,089 | 6,142 | 31 |
+| 16 | Infuser | 50,000 | 2,200 | +54% | 225 | **3,613** | 17% / 50% | 4,364 | 7,282 | 186 |
 <!--/auto-->
 
 - Seven gains the most health of the three with every level (43), and has good resists against both. At 26,400 souls he lasts a quarter longer against abilities than against guns.
-- **Guns are the hole.** Reactive Barrier at step 9 or Bullet Resilience late, if a gun hero hunts you.
+- **Guns are the hole.** Reactive Barrier in place of Spirit Lifesteal or Bullet Resilience late, if a gun hero hunts you.
 - Your lifesteal is small in a duel. It counts per enemy hit, so in a pile it is two to three times this number. (judgment)
 
 ## Close choices: sums against matches
@@ -303,11 +302,11 @@ At the income of a normal Seven. Ahead or behind: multiply with your own souls a
 | 9 | Spirit Lifesteal | 1,600 | 1,190 | 1.4 | 16 |
 | 10 | Spirit Burn | 6,400 | 1,190 | 5.2 | 21 |
 | 11 | Indomitable | 6,400 | 1,380 | 4.6 | 26 |
-| 12 | Lightning Scroll | 4,800 | 1,450 | 3.3 | 29 |
-| 13 | Boundless Spirit | 6,400 | 1,470 | 4.4 | 34 |
+| 12 | Transcendent Cooldown | 6,400 | 1,450 | 4.4 | 30 |
+| 13 | Boundless Spirit | 6,400, minus 400 from selling | 1,470 | 4.1 | 34 |
 | 14 | Mystic Vulnerability | 1,600 | 1,470 | 1.1 | 35 |
 | 15 | Escalating Exposure | 4,800 | 1,560 | 3.1 | 38 |
-| 16 | Transcendent Cooldown | 6,400, minus 400 from selling | 1,560 | 3.8 | 42 |
+| 16 | Infuser | 4,800 | 1,560 | 3.1 | 42 |
 <!--/auto-->
 
 ### What a death costs

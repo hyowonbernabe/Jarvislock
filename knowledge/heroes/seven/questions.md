@@ -25,12 +25,12 @@ From: builds.md, buy order by souls
 From: builds.md, buy order by souls
 
 **I have six thousand souls, nobody is a problem.**
-> Spirit Burn, Indomitable, Lightning Scroll. Whoever takes your shocks for five seconds burns and heals much less. Then the item that takes the first stun off you. If Greater Expansion or Spirit Lifesteal is still missing, buy that first.
+> Spirit Burn, Indomitable, Transcendent Cooldown. Whoever takes your shocks for five seconds burns and heals much less. Then the first stun comes off you by itself, and Power Surge should hardly ever stop. If Greater Expansion or Spirit Lifesteal is still missing, buy that first.
 
 From: builds.md, buy order by souls
 
 **What do I finish with?**
-> Lightning Scroll, Boundless Spirit, Escalating Exposure. The Scroll upgrades Mystic Slow, and Exposure upgrades Mystic Vulnerability. If you hardly ever ult, leave the Scroll out and start with Boundless, it makes every shock stronger.
+> Transcendent Cooldown, Boundless Spirit, Escalating Exposure. Surge comes back sooner, then every shock hits harder. After that Infuser, out of Spirit Lifesteal. If you ult in most big fights, take Lightning Scroll right after the Cooldown.
 
 From: builds.md, buy order by souls
 
@@ -60,7 +60,7 @@ From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 From: builds.md, buy order by souls
 
 **Do I buy Improved Spirit?**
-> Yes, when there is nothing urgent. It is cheap, helps every ability, and becomes Boundless Spirit at the end. Superior Duration and Greater Expansion come before it.
+> Yes, when there is nothing urgent. It is cheap, helps every ability, and becomes Boundless Spirit later. Superior Duration and Greater Expansion come before it.
 
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
@@ -70,12 +70,12 @@ From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 From: builds.md, Surge of Power, Fleetfoot and the other Surge items
 
 **Should I buy more gun items, my aim is good?**
-> No. Good aim already gives you the gun damage for free, and spirit makes the shocks, the stun and the ball stronger too. If you want one anyway, take Mercurial Magnum as your very last item.
+> No. Good aim already gives you the gun damage for free, and spirit makes the shocks, the stun and the ball stronger too. If you want one anyway, take Mercurial Magnum late, instead of Boundless Spirit.
 
 From: abilities.md, gun or shock
 
 **How do I keep Power Surge up longer?**
-> Duration Extender, Superior Duration, Superior Cooldown. The first upgrades into the second. Surge then lasts longer and comes back sooner.
+> Duration Extender, Superior Duration, Transcendent Cooldown. The first upgrades into the second, so Surge lasts longer and then comes back sooner. Superior Cooldown is a cheaper first half of the last one.
 
 From: abilities.md, how long it is up
 
@@ -85,12 +85,12 @@ From: abilities.md, how long it is up
 From: builds.md, Indomitable or Unstoppable
 
 **Unstoppable, Infuser or Spiritual Overflow first?**
-> None of them first. Spirit Burn, then Indomitable. Infuser only if plain damage keeps killing you, it upgrades your Spirit Lifesteal and needs no new slot. Leave Spiritual Overflow out.
+> None of them first. Spirit Burn, then Indomitable. Infuser is your last buy, and earlier only if plain damage keeps killing you. It upgrades Spirit Lifesteal and needs no new slot. Leave Spiritual Overflow out.
 
 From: builds.md, which big item first
 
 **What is a cheap item that is always fine?**
-> Mystic Slow. It tests best of everything on Seven, everyone you shock gets slower, and it becomes the Lightning Scroll in your build. It is outside your build on its own.
+> Mystic Slow. It tests best of everything on Seven, everyone you shock gets slower, so they are easier to hit and cannot run. It is outside your build on its own.
 
 From: builds.md, worth leaving the build for
 
@@ -105,7 +105,7 @@ From: builds.md, what to sell
 From: builds.md, when you are ahead
 
 **I'm behind, what do I buy?**
-> Mystic Expansion, Healbane, Mystic Slow. Small items that each work alone, and Mystic Slow becomes Lightning Scroll later. Stay on waves near your towers, you clear as well behind as ahead.
+> Mystic Expansion, Healbane, Mystic Slow. Small items that each work alone, and Mystic Slow makes them easier to hit. Stay on waves near your towers, you clear as well behind as ahead.
 
 From: builds.md, when you are behind
 

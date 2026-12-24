@@ -9,29 +9,29 @@
 ## Buying: the normal game
 
 **What do I buy first?**
-> Monster Rounds, Quicksilver Reload, Grit. Faster waves, then every charged card reloads your gun, then a shield for the first real trades. Put Quicksilver on Card Trick. If you hit heads, take Headshot Booster instead of Grit.
+> Monster Rounds, Quicksilver Reload, Headshot Booster. Faster waves, then every charged card reloads your gun, then extra damage on a headshot. Put Quicksilver on Card Trick. If they jump on you or you mostly hit bodies, take Grit instead of the Booster.
 
 From: builds.md, core build
 
 **The build says Extra Regen first, should I?**
-> No. Headshot Booster if you hit heads, Grit if you don't or if they keep jumping on you. Extra Regen tests badly on you at every stage.
+> No. Headshot Booster, or Grit if they keep jumping on you or you mostly hit bodies. Extra Regen tests badly on you at every stage.
 
 From: builds.md, the build's items
 
 **I have Quicksilver, what next?**
-> Grit, Rapid Rounds, Extra Health. All cheap, and all three turn into something better later. After that, Bullet Resist Shredder and then Fortitude.
+> Headshot Booster, Rapid Rounds, Extra Health. All cheap, and the last two turn into something bigger later. After that, Bullet Resist Shredder and then Surge of Power.
 
 From: builds.md, core build
 
 **It's ten minutes, what do I buy?**
-> Fortitude, Spirit Shielding, Surge of Power. The first two are upgrades of Extra Health and Grit, and they keep you alive when you walk between camps. Shielding isn't on your build page. Tesla Bullets comes right after.
+> Surge of Power, Fortitude, Tesla Bullets. Surge starts the killing, Fortitude keeps you alive, Tesla clears the waves. If you keep dying, buy Fortitude first.
 
 From: builds.md, core build
 
 **I have Tesla, Swift Striker and Extra Health. Next?**
-> Fortitude, Spirit Shielding, Surge of Power. Fortitude upgrades your Extra Health, and Spirit Shielding is a cheap upgrade of Grit. It isn't on your build page. Without Grit, take Enduring Speed.
+> Surge of Power, Fortitude, Cheat Death. Fortitude upgrades your Extra Health. If you keep dying, buy it before Surge.
 
-From: builds.md, green slot
+From: builds.md, core build
 
 **Ricochet or Mercurial Magnum first?**
 > Neither, buy Cheat Death first. Between those two it is close. Keep Magnum for when your slots are full, because it upgrades Quicksilver, and take Ricochet only if they always stand together.
@@ -39,7 +39,7 @@ From: builds.md, green slot
 From: builds.md, order questions
 
 **I finished Surge of Power, what now?**
-> Tesla Bullets, Swift Striker, Cheat Death. Swift Striker upgrades your Rapid Rounds, and Cheat Death is by far your best first big item, so save for it. If you own the first two already, go straight for Cheat Death. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
+> Fortitude, Tesla Bullets, Swift Striker. Then save for Cheat Death, by far your best first big item. If you own these already, go straight for it. Only if spirit damage or silences keep killing you, take Spirit Resilience or Dispel Magic before it.
 
 From: builds.md, next three items
 
@@ -54,7 +54,7 @@ From: builds.md, next three items
 From: builds.md, value tables
 
 **When do I buy Cheat Death?**
-> First big item, as soon as you own Fortitude, Surge of Power, Tesla Bullets and Swift Striker. It has the best results of all your late items, so do not leave it for the end.
+> First big item, as soon as you own Surge of Power, Fortitude, Tesla Bullets and Swift Striker. It has the best results of all your late items, so do not leave it for the end.
 
 From: builds.md, the fairer test
 
@@ -151,7 +151,7 @@ From: matchups.md, Abrams
 From: matchups.md, Lady Geist
 
 **One big ability takes my whole health bar.**
-> Spirit Shielding, Spirit Resilience, Spellbreaker. Shielding is a cheap upgrade of Grit, but it isn't on your build page. Without Grit, take Enchanter's Emblem. Spellbreaker cuts the big hit late.
+> Spirit Shielding, Spirit Resilience, Spellbreaker. Shielding switches on by itself, costs less if you have Grit, and isn't on your build page. Spellbreaker cuts the big hit late.
 
 From: builds.md, swap table
 
@@ -166,7 +166,7 @@ From: builds.md, swap table
 From: builds.md, swap table
 
 **Rat King's whole team runs me over.**
-> Fortitude, Enduring Speed, Juggernaut. Fortitude upgrades your Extra Health, and Juggernaut upgrades Enduring Speed, so take that instead of Spirit Shielding here. Back off when the banner goes up and come back when it is gone.
+> Fortitude, Enduring Speed, Juggernaut. Fortitude upgrades your Extra Health, and Juggernaut upgrades Enduring Speed. Back off when the banner goes up and come back when it is gone.
 
 From: matchups.md, Rat King
 
@@ -272,7 +272,7 @@ From: playing.md, when one lift is enough
 From: playing.md, which build choices help the pick most
 
 **My aim is really good, what should I change?**
-> Headshot Booster in lane instead of Grit, and Spirit Rend over Burst Fire. Ricochet stays a no, it needs them close together.
+> Keep Headshot Booster in lane, and take Spirit Rend over Burst Fire. Ricochet stays a no, it needs them close together.
 
 From: builds.md, if your aim is good
 
@@ -349,6 +349,6 @@ From: matchups.md, big picture
 From: synergies.md
 
 **Is my build bad?**
-> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, buy Fortitude and Surge of Power before Tesla Bullets, make Cheat Death your first big item, and skip Capacitor.
+> No, it does about as well as every popular Wraith build. Just swap Extra Regen out, buy Surge of Power and Fortitude before Tesla Bullets, make Cheat Death your first big item, and skip Capacitor.
 
 From: builds.md, how good is this build

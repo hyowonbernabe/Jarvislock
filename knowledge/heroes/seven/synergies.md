@@ -75,7 +75,7 @@ For a **ball or ult player** the best are the ones who block the way out: Dynamo
 - **Order of a team fight:** someone goes in, you mark the person standing in the middle, you press Power Surge, the stun lands, everybody shoots. The ult comes as Surge ends, or at once if it is maxed, three or more of them stand in the open and their stuns are used. If the ult is what starts the fight, everyone else should block the ways out.
 - **With another farmer** (Haze, Wraith, Infernus, Mina): take opposite sides. Two heroes at one wave get 54% each.
 - **With a diver** (Drifter, Billy, Lash, Abrams): follow three seconds behind, that is exactly your charge time.
-- **With a healer** (Kelvin, Ivy, Nurse Harrow, Paige): you can delay Infuser and buy damage or Indomitable first.
+- **With a healer** (Kelvin, Ivy, Nurse Harrow, Paige): you can skip Infuser and buy damage or Indomitable.
 - **With no front line:** you are the one they jump on. Reactive Barrier and Indomitable before Spirit Burn is not a waste.
 - **One item per team:** Mystic Vulnerability from two people does not add up. Healbane does, with less each time. Ask who has what.
 

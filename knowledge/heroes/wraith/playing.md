@@ -80,9 +80,9 @@ Two patches in a row cut her: less healing, slower cards, slower legs, slower te
 | Arriving with no cards | the gun alone is weak early | charge on a wave first, 10 seconds |
 | Teleporting into groups | one way out every 50 seconds | walk in, teleport out. Teleport in only for a clean pick |
 | Capacitor as a big item, Cheat Death as the last one | Capacitor is the weakest, Cheat Death the best, in the fair item test in [builds.md](builds.md#the-fairer-test-same-minute-same-souls) | Cheat Death as the first big item |
-| Extra Regen first | worse than what else 800 buys | Grit or Headshot Booster |
+| Extra Regen first | worse than what else 800 buys | Headshot Booster, or Grit if they jump on you |
 | Project Mind before the last Card Trick point | weaker cards for longer. Results are close to even, so this is a small one | Card Trick T3 right after Full Auto T3, unless you get dived |
-| No green item before 30 minutes | one death late is a lost Walker | Cheat Death by 24, or a 3,200 one before it if one thing keeps killing you |
+| No vitality item before 30 minutes | one death late is a lost Walker | Cheat Death by 24, or a 3,200 one before it if one thing keeps killing you |
 
 High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first two rows come from the match sample, the item and skill rows from the stats in the other files, the rest is judgment.
 
@@ -103,7 +103,7 @@ High rank Wraiths die 5.3 times a game, the average is 6.5 (stats). The first tw
 
 **Lanes to respect:** Paige, Rat King, Graves, Seven, Haze by plain win rate. Billy and Calico are a little worse than they look. Kelvin, Warden, Shiv and Graves go better than people think. See [matchups.md](matchups.md).
 
-**First power spike:** Surge of Power, about 12,800 souls: every card hits harder, and at most every 14 seconds one of them speeds up the gun for 8. **The real one:** Tesla Bullets with Swift Striker on top, about 16,800 souls. Waves and camps die much faster and cards fill quicker. Until then Fortitude is what lets you farm without dying.
+**First power spike:** Surge of Power, 9,600 souls: every card hits harder, and at most every 14 seconds one of them speeds up the gun for 8. **The next one:** Cheat Death, 22,400 souls, when you can stand where you could not before. In between, Fortitude at 12,000 keeps you alive, and Tesla Bullets with Swift Striker at 16,000 make waves and camps die much faster.
 
 ## Mid game (10 to 25 minutes)
 
@@ -134,7 +134,7 @@ This is where Wraith games are lost.
 
 (times from the game notes, rules are judgment)
 
-- By 20 minutes you should own Tesla Bullets, Swift Striker, Fortitude, Surge of Power and one 1,600 green.
+- By 20 minutes you should own Tesla Bullets, Swift Striker, Fortitude, Surge of Power.
 
 ## Late game (25 minutes on)
 
@@ -193,24 +193,24 @@ This is what Wraith does best: a full hand, one lift, one kill, gone. It is also
 
 ### When one lift is enough
 
-Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-build-by-souls), all 4 cards hitting, against someone who bought normal defensive items. "Top aim" means three of four bullets hit and four of ten of those are headshots. That is more than the best tenth we could measure (65 of 100 hit, 19 of 100 of those are heads, on Haze), so read it as the ceiling. "Normal" is a bit over half and one or two of ten. Never tested in a real match, so treat it as a guide.
+Worked out for Wraith's Wrath bought in the order of [builds.md](builds.md#core-build-by-souls), without the 45 extra damage Headshot Booster adds to one headshot. All 4 cards hit, against someone who bought normal defensive items. "Top aim" means three of four bullets hit and four of ten of those are headshots. That is more than the best tenth we could measure (65 of 100 hit, 19 of 100 of those are heads, on Haze), so read it as the ceiling. "Normal" is a bit over half and one or two of ten. Never tested in a real match, so treat it as a guide.
 
 | Your souls | Damage, normal aim | Damage, top aim | Soft hero dies below | Middle hero dies below | Tank dies below |
 |---|---|---|---|---|---|
 | 4,000, ult just unlocked | 870 | 970 | 65 to 75% health | 60 to 65% | 50 to 55% |
-| 12,800, Fortitude and Surge of Power | 1,330 | 1,480 | 70 to 80% | 55 to 65% | 45 to 50% |
-| 16,800, Tesla Bullets and Swift Striker | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
-| 23,200, Cheat Death | 1,620 | 1,890 | 65 to 75% | 50 to 60% | 40 to 45% |
-| 26,400, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
-| 32,800, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
-| 32,800, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 38,800, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
-| 43,600, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
+| 12,000, Surge of Power and Fortitude | 1,330 | 1,480 | 70 to 80% | 55 to 65% | 45 to 50% |
+| 16,000, Tesla Bullets and Swift Striker | 1,620 | 1,880 | 70 to 80% | 55 to 65% | 45 to 50% |
+| 22,400, Cheat Death | 1,620 | 1,890 | 65 to 75% | 50 to 60% | 40 to 45% |
+| 25,600, Spirit Rend | 1,750 | 2,140 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,000, Spellslinger | 1,950 | 2,440 | 65 to 80% | 50 to 60% | 40 to 50% |
+| 32,000, Boundless Spirit instead | 2,250 | 2,730 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 38,000, both | 2,410 | 2,990 | 75 to 90% | 55 to 70% | 45 to 55% |
+| 42,800, Mercurial Magnum too | 2,760 | 3,480 | 80 to 100% | 60 to 75% | 50 to 60% |
 
 (worked out from `data/`, first number for normal aim, second for top aim. The rows with Spellslinger count every card as a cast, which is not tested in a match)
 
 - **Easy rule: soft hero under 70%, middle hero under 60%, tank under half.** Then go alone.
-- **Between 23,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.
+- **Between 22,000 and 32,000 souls take off 5 to 10,** unless your aim is good. You bought Cheat Death instead of damage while they bought health. You win those minutes by not dying, not by killing faster.
 - **A soft hero at full health** needs about 4 seconds of shooting with good aim, not 2. That works when nobody comes to help. With normal aim, poke first or bring one friend.
 - **Best moments:** right after Surge of Power, and right after Tesla Bullets with Swift Striker. Late, Boundless Spirit is the next one.
 - **Seven:** headshots add little on him, but the table still fits. It drops by 1 to 2% (worked out). Aim for the body.
@@ -272,7 +272,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 
 ### If your aim is good
 
-- **Lane:** Headshot Booster instead of Grit, unless you are being dived. Do not grow it into Headhunter, Fortitude and Tesla Bullets do more.
+- **Lane:** Headshot Booster as normal. Grit only if you are being dived. Do not grow the Booster into Headhunter, Fortitude and Tesla Bullets do more.
 - **Spirit Rend before Burst Fire.** Each headshot takes more spirit resist away, for your cards too.
 - **Weakening Headshot, later Crippling Headshot,** once you own Cheat Death. Details in [builds.md](builds.md#if-your-aim-is-good).
 - **Ricochet: still no.** Aim does not make bullets bounce better. It needs people standing close together.
@@ -287,7 +287,7 @@ Extra damage on one lifted target, added to the 21,000 souls build. It counts th
 4. Standing still in the open while the teleport loads.
 5. Shooting the tank because he is close.
 6. Staying after a won fight with no teleport.
-7. Buying a third damage item with nothing green.
+7. Buying a third damage item without a single vitality item.
 8. Fighting at 30m. About a third of your damage is gone, and half at 37m.
 9. Farming the far lane at 35 minutes while Mid Boss is up.
 
@@ -317,7 +317,7 @@ Pick one at a time, five games each. (judgment)
 
 1. Never enter a fight with fewer than 3 cards.
 2. Never teleport into a group. Only onto one lonely target.
-3. Cheat Death as your first big item, by about 23,000 souls.
+3. Cheat Death as your first big item, by about 22,400 souls.
 4. More souls than your average teammate at 20 minutes, with 7 or more kills and assists together. That is what won games look like.
 5. No more than 5 deaths.
 

@@ -48,7 +48,7 @@ The build asks one question after lane: silence, hex, or neither. The enemy team
 | they have three or more runners: Calico, Lash, Abrams, Shiv, Mina. Counted the same way | **Slowing Hex path**, then Silencer |
 | both kinds | the tool for the enemy who is winning the game. Still equal: silence |
 | one enemy beats you twice with the same cast, or gets away every time | that one is enough: silence for the cast, hex for the runner |
-| neither, which is most games: Venator, Vyper, Victor, Kelvin | no path item. Burst Fire, Surge of Power, Fortitude, then Silencer |
+| neither, which is most games: Venator, Vyper, Victor, Kelvin | no path item. Burst Fire, Surge of Power, Hollow Point, then Silencer |
 | your team already has a silence or a hex | no path item, save the souls |
 | your team has holds (Dynamo, Lash, Seven, Solomon) | normal damage. They set up Bullet Dance for you |
 | your team has no front line | Fortitude before Burst Fire, second smoke only for leaving |
@@ -76,12 +76,12 @@ One enemy only: [matchups.md](../heroes/haze/matchups.md).
 
 | If | Then |
 |---|---|
-| your team holds people (Dynamo, Lash, Billy, Warden) | Greater Expansion early, Lightning Scroll late. Your storm hits people who cannot leave |
+| your team holds people (Dynamo, Lash, Billy, Warden) | Greater Expansion early. Play the ult more, then Lightning Scroll late: your storm hits people who cannot leave |
 | your team has no front line | Indomitable right after Spirit Burn, before it if stuns kill you. Cast from cover, do not be first |
 | you are the only spirit damage | they will buy spirit resist: Mystic Vulnerability early, it turns into Escalating Exposure |
 | they have many healers | Healbane now and keep it, Spirit Burn is your first big item anyway |
 | they have flyers or divers | keep Static Charge, Reactive Barrier early, then Indomitable |
-| nobody on their team can stop you | Lightning Scroll or Boundless Spirit before Indomitable |
+| nobody on their team can stop you | Transcendent Cooldown and Boundless Spirit instead of Indomitable |
 | many ways to stop you | Indomitable. Unstoppable, pressed first, only if you play around your ult or Dynamo's black hole is the problem |
 | they are mostly guns | Battle Vest instead of Enchanter's Emblem, in lane only |
 

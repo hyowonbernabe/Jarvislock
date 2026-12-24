@@ -9,8 +9,8 @@ The main build is **Renon's Gun Haze** (id 239009), version 308 of 2026-12-09. E
 1. **Start:** Extra Spirit, Rapid Rounds, Swift Striker, Extra Health
 2. **Lane slot:** Enchanter's Emblem (spirit lane) or Battle Vest (gun lane), **instead of** Active Reload and Kinetic Dash
 3. **Path:** Bullet Resist Shredder, then Silence Wave, or Slowing Hex, or most often neither
-4. **Core:** Burst Fire, Surge of Power, Fortitude (on the silence path Surge comes last). "Core" means these three on every Haze page, Silencer is not part of it
-5. **First big item:** Silencer
+4. **Core:** Burst Fire, Surge of Power, Hollow Point. "Core" means these three on every Haze page, Silencer is not part of it
+5. **First big item:** Silencer, then Fortitude. You keep dying or are behind: Fortitude before Hollow Point
 6. **Then a route:** the answer to what kills you, then Mercurial Magnum if your daggers hit, then Ricochet, Tank or Raw Damage
 
 Whole enemy team known? [routes.md](routes.md) picks the path and the route, with 19 worked teams.
@@ -57,7 +57,7 @@ Haze is a gun hero. About 72% of the damage is the gun and 28% is abilities (sou
 - First big buys between 20 and 30 minutes: Silencer 66.1%, Lucky Shot 59.2%, Ricochet 58.9%. Part of this gap is that richer players get to Silencer.
 - **After lane, at the same souls:** which of the three 3,200 items you buy first hardly matters (within 0.6 points). As the second one, Burst Fire is 1.0 ahead of Surge of Power and 1.9 ahead of Fortitude, in high rank 2.7 and 6.0. As first 6,400 item Silencer is ahead of Ricochet by 2.9 and Lucky Shot by 1.5, in high rank 4.2 and level. (stats, [best-build.md](best-build.md))
 
-What the author's order does better: Active Reload and Kinetic Dash bring you to 4,800 in orange at about 8 minutes, which is +46% weapon damage much earlier than here. If you win every lane that way and always hit the reload, keep Active Reload and only skip Kinetic Dash. What it misses: with the author's items you never reach 4,800 in green, so you stay at +20% health instead of +38%. One Emblem or Vest fixes that. (judgment from the shop bonus table)
+What the author's order does better: Active Reload and Kinetic Dash bring you to 4,800 in weapon at about 8 minutes, which is +46% weapon damage much earlier than here. If you win every lane that way and always hit the reload, keep Active Reload and only skip Kinetic Dash. What it misses: with the author's items you never reach 4,800 in vitality, so you stay at +20% health instead of +38%. One Emblem or Vest fixes that. (judgment from the shop bonus table)
 
 ## Buy order by souls
 
@@ -78,25 +78,26 @@ Then your path:
 |---|---|---|---|
 | 1 | Burst Fire (9,600, 13 min) | Slowing Hex (8,000, 11 min) | Silence Wave (9,600, 13 min) |
 | 2 | Surge of Power (12,000, 15 min) | Burst Fire (11,200, 14 min) | Burst Fire (12,800, 15 min) |
-| 3 | Fortitude (14,400, 17 min) | Surge of Power (13,600, 16 min) | Fortitude (15,200, 17 min) |
-| 4 | Silencer (20,800, 22 min) | Fortitude (16,000, 18 min) | Surge of Power (17,600, 19 min) |
-| 5 | first route item (27,200, 26 min) | Silencer (22,400, 23 min) | Silencer (24,000, 24 min) |
-| 6 | second route item (33,600, 30 min) | first route item (28,800, 27 min) | first route item (30,400, 28 min) |
+| 3 | Hollow Point (15,200, 17 min) | Surge of Power (13,600, 16 min) | Surge of Power (15,200, 17 min) |
+| 4 | Silencer (21,600, 22 min) | Hollow Point (16,800, 19 min) | Hollow Point (18,400, 20 min) |
+| 5 | Fortitude (24,000, 24 min) | Silencer (23,200, 23 min) | Silencer (24,800, 25 min) |
+| 6 | first route item (30,400, 28 min) | Fortitude (25,600, 25 min) | Fortitude (27,200, 26 min) |
+| 7 | second route item (33,600, 30 min) | first route item (32,000, 29 min) | first route item (33,600, 30 min) |
 
 - Surge of Power always goes on Sleep Dagger.
 - **What may go before Silencer:** the answer to whatever killed you the last two times (even before Burst Fire), Unstoppable if every ult gets stopped, Spirit Resilience (3,200) against a fed enemy who hits with spirit. In that order, see [routes.md](routes.md), step 3. Everything after it moves back by about 3 minutes. Four or more spirit heroes without a fed one: Spirit Resilience right after Silencer.
 - **Burst Fire comes first of the three.** Bought in the same minutes at the same souls it beats Surge of Power by 0.5 points before minute 16 and 1.6 after, and Fortitude by 0.7 and 1.9. In high rank the gap after minute 16 is 2.8 and 2.5. Among players of this exact build only the lead over Fortitude is proven. The exception: rich enough to buy one of them before minute 10? Then Fortitude, it beats both others by 2.9 there. (stats)
-- **After Silencer, when nobody forces you:** Spirit Resilience (24,000 souls, 24 min), Quicksilver Reload into Mercurial Magnum (30,400, 28 min), Crippling Headshot (36,800, 32 min, outside the build), Frenzy. You hit heads better than daggers? Swap Magnum and Crippling Headshot. The full list is in [best-build.md](best-build.md).
-- Surge of Power and Fortitude are close to even. Fortitude first when people keep reaching you. Delay it only when you are ahead and hunting (see below).
-- All three paths reach 4,800 in every colour by 17 or 18 minutes. That is the point of this order.
-- On the silence path you may go straight from Fortitude to Silencer and skip Surge for now (21,600, about 22 min), if one caster is winning the game.
-- An average Haze ends a match with about 45,000 souls. That is the core, Silencer, and two or three route items (stats).
+- **After Silencer, when nobody forces you:** Fortitude (24,000 souls, 24 min), Quicksilver Reload into Mercurial Magnum (30,400, 28 min), Spirit Resilience (33,600, 30 min), Crippling Headshot (40,000, 35 min, outside the build), Frenzy. You hit heads better than daggers? Swap Magnum and Crippling Headshot. The full list is in [best-build.md](best-build.md).
+- **Hollow Point before Fortitude** is the aggressive order. Owners of Burst Fire and Surge of Power do 3.2 points better with Hollow Point than with Fortitude at the same souls (noise 0.5), on the main build 4.1 (1.2), in high rank 2.9 (2.2). People buy health when they are already losing, so tests flatter skipping it: take it as "costs nothing measurable". Usually shot first or dying? Fortitude first. (stats)
+- All three paths have 4,800 in weapon and spirit by 17 minutes. Vitality waits for Fortitude, at 24 to 26 minutes, because this order kills first. Dying a lot? Fortitude before Hollow Point fills vitality early.
+- On the silence path you may skip Surge for now and have Silencer sooner, if one caster is winning the game.
+- An average Haze ends a match with about 45,000 souls. That is the core, Silencer, Fortitude, and two or three route items (stats).
 
-### Why 4,800 in each colour first
+### Why 4,800 in each group
 
-The shop pays a bonus for how much you have spent in each colour, and it jumps at 4,800:
+The shop pays a bonus for how much you have spent on each group (weapon, vitality, spirit), and it makes its biggest leap at 4,800:
 
-| Spent in one colour | Orange: weapon damage | Green: health | Purple: spirit |
+| Spent on one group | Weapon: gun damage | Vitality: health | Spirit: spirit |
 |---|---|---|---|
 | 3,200 | +18% | +20% | +19 |
 | **4,800** | **+46%** | **+38%** | **+38** |
@@ -105,8 +106,8 @@ The shop pays a bonus for how much you have spent in each colour, and it jumps a
 | 11,200 | +74% | +50% | +59 |
 | 16,000 | +86% | +54% | +66 |
 
-- Orange: Swift Striker and Burst Fire. Green: Fortitude and Emblem or Vest.
-- Purple, and this is the clever part of the build: Silence Wave with Bullet Resist Shredder is exactly 4,800, and Slowing Hex with Surge of Power is exactly 4,800. So is Shredder with Surge. Each path pays for its own bonus.
+- Weapon: Swift Striker and Burst Fire. Vitality: Fortitude and Emblem or Vest.
+- Spirit, and this is the clever part of the build: Silence Wave with Bullet Resist Shredder is exactly 4,800, and Slowing Hex with Surge of Power is exactly 4,800. So is Shredder with Surge. Each path pays for its own bonus.
 
 ## Decision 1: Extra Spirit or Extended Magazine first?
 
@@ -143,7 +144,7 @@ After Silencer, look at how fights go. The full list of questions, the order to 
 |---|---|---|
 | Two or more stand near your target in most fights | **Ricochet** | Silencer, Mercurial Magnum, Ricochet. Most of your daggers miss: skip Magnum. One fed hero or much healing: Inhibitor right after Silencer |
 | Long fights, enemies with 2,500 health or more, you often live at low health | **Tank**, after Mercurial Magnum | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
-| You are ahead, they have little armour, you win by picking people | **Raw Damage** | Lucky Shot. Hollow Point only before 20 minutes |
+| You are ahead, they have little armour, you win by picking people | **Raw Damage** | Lucky Shot |
 | You die to spells | **Anti-Spirit** first | Spirit Resilience, then back to a route |
 | You die to guns | **Anti-Gun** first | Inhibitor, then back to a route |
 | You die while stunned, or your ult keeps getting stopped | **Utility** | Unstoppable, then back to a route |
@@ -155,7 +156,7 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 |---|---|---|---|---|
 | Ricochet | teams that stand together: Paige, Rem, Celeste, Solomon, Harrow. Inhibitor for Lady Geist, Warden, Shiv, Ivy, Harrow | Raw Damage | Slowing Hex or Silence Wave, then Emblem or Vest | Silencer, Mercurial Magnum, Ricochet. Skip Magnum if most daggers miss. Inhibitor right after Silencer against one fed hero or much healing |
 | Tank | big health: Mo & Krill, Warden, Dynamo, Kelvin, Rat King, Abrams. After Mercurial Magnum | Ricochet | the path item, then Emblem or Vest | Frenzy first. Two or more huge heroes: Siphon Bullets, Healing Tempo, then Frenzy |
-| Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis | Ricochet | the path item, then Titanic Magazine | Lucky Shot. Hollow Point only before 20 minutes |
+| Raw Damage | soft or slow targets that cannot reach you: Kelvin, McGinnis | Ricochet | the path item, then Titanic Magazine | Lucky Shot |
 | Anti-Spirit | Seven, Infernus, Celeste, Graves, Grey Talon, Mina, Calico, Pocket, Lash, Vindicta | in lane the Vest and Active Reload, later one damage item | lane sustain first, then Emblem once Spirit Resilience is there | Emblem in lane, Spirit Resilience, then Dispel Magic or Spellbreaker |
 | Anti-Gun | Venator, Drifter, Silver, Wraith, Vyper | in lane the Emblem and Active Reload, later one damage item | lane sustain first, then Vest once Inhibitor is there | Vest in lane, Inhibitor late (it sits in the Ricochet group). Metal Skin only for Venator's ult |
 | Utility | Unstoppable: Dynamo, Lash, Mo & Krill, Bebop, Danny, Holliday, Yamato, Solomon, Billy. Armor Piercer: Mirage, or stacked armour | the second damage item | the path item | one item only, for one named problem |
@@ -163,9 +164,9 @@ Who each group is for, what it replaces and what to sell. Names are the "Later" 
 | Aim Training | nobody in particular. Enduring Speed against many slows | nothing in the core | first things to sell themselves | Enduring Speed only |
 
 - You can mix. A usual full build is Silencer, one defensive answer, and two route items.
-- One defensive item before the second damage item. You are fragile.
+- Fortitude right after Silencer is your health before the second big damage item. Something killed you twice: its answer comes before Fortitude.
 - They stand together **and** are big: Mercurial Magnum, then Ricochet, then Siphon Bullets. You miss most daggers? Start with Ricochet.
-- No free slot for the next route item? Sell the path item. On the silence and hex paths the first route item takes the ninth and last slot.
+- No free slot for the next route item? Sell the path item. On the silence and hex paths Silencer already takes the ninth slot, so the next new item needs a tenth slot or the path item sold.
 - Nothing fits: Mercurial Magnum if more than half of your daggers hit. Else Frenzy if you often live on low health, Crippling Headshot if you hit heads (outside the build), else Lucky Shot.
 
 ### Ricochet route
@@ -192,10 +193,10 @@ Few people play this route, and it tests best after 30 minutes. If you like stay
 
 | Item | Cost | Value | Take it when | Skip it when |
 |---|---|---|---|---|
-| Hollow Point | 3,200 | +0.1~ (-1.0) | you shoot from range and stay healthy: 35% weapon damage and 10% armour shred, only above 65% health | they dive you: then it is off most of the time |
+| Hollow Point | 3,200 | +0.1~ (-1.0) | you shoot from range and stay healthy: 35% weapon damage and 10% armour shred, only above 65% health | you are usually shot first: then it is off most of the time, take Fortitude first |
 | Lucky Shot | 6,400 | 0.0~ (-0.4) | you have all your fire rate already. A quarter of your bullets hit twice as hard, plus 30% ammo | you still miss a defensive item |
 
-Fine, never special. The build puts both straight after Burst Fire. Hollow Point there is all right when you are ahead: players who had it before Silencer did not do worse in a rough test. Lucky Shot is mixed evidence: it holds up well in tests at equal souls, but players of this exact build do 2.9 points worse with it than other Hazes. Silencer first, then Inhibitor or a tank item, then Lucky Shot. (stats)
+The build puts both straight after Burst Fire. Hollow Point is part of the core here, before Silencer: at the same souls, owners of Burst Fire and Surge of Power do better with it than with Fortitude (test under Buy order by souls). People buy health when they are already losing, so read that as "costs nothing measurable". Lucky Shot is mixed evidence: it holds up well in tests at equal souls, but players of this exact build do 2.9 points worse with it than other Hazes. So for Lucky Shot: Silencer first, then Inhibitor or a tank item. (stats)
 
 ### Utility options
 
@@ -304,7 +305,7 @@ Value of each item by rank, from low to top. The last column is small, so the ra
 | Active Reload | -1.4 | -1.6 | -2.5 | -1.4 | not about aim but about timing. On paper huge in long fights, in real games under average at every rank |
 | Headshot Booster | -3.2 | -4.4 | -1.2 | too few | a crutch. Its bonus is on a timer, one headshot now and then is enough, so more headshots add nothing |
 | Headhunter | -2.1 | -1.3 | too few | too few | same |
-| Hollow Point | +0.1 | -0.2 | -0.9 | -3.3 | rewards staying above 65% health, not aim |
+| Hollow Point | +0.1 | -0.2 | -0.9 | -3.3 | rewards staying above 65% health, not aim. Bought at any time, few matches in the last column. As the third 3,200 item it does fine in high rank too, see the test under Buy order by souls |
 | Lucky Shot | +0.1 | -0.6 | -0.3 | 0.0 | works on every hit, the same for everyone |
 | High-Velocity Rounds | -0.2 | -0.3 | -0.9 | too few | makes leading a target easier. Only as the first step to Armor Piercer, or against flyers |
 | Fleetfoot | -0.8 | -0.3 | +0.9 | +4.2 | rises with rank: full speed while you shoot. A hint, the one pick from Aim Training worth trying in lane |
@@ -312,7 +313,7 @@ Value of each item by rank, from low to top. The last column is small, so the ra
 
 (stats, own count per rank, 2026-12-08 to 12-21, deadlock-api.com)
 
-So with good aim: skip the magazines, skip the headshot bonus items, and spend on things that let you keep shooting: Fortitude, Spirit Resilience, Silencer. As second big item take Mercurial Magnum on Sleep Dagger: from minute 24 on it beats Lucky Shot by 4.8 points in high rank. Dembek's build for people who hit heads (Titanic Magazine, Hollow Point, Lucky Shot) wins 57.0%, but that is a whole build with its own players, not proof for the items.
+So with good aim: skip the magazines, skip the headshot bonus items, and spend on things that let you keep shooting: Silencer, Fortitude, Spirit Resilience. As second big item take Mercurial Magnum on Sleep Dagger: from minute 24 on it beats Lucky Shot by 4.8 points in high rank. Dembek's build for people who hit heads (Titanic Magazine, Hollow Point, Lucky Shot) wins 57.0%, but that is a whole build with its own players, not proof for the items.
 
 ## Skill order for this build
 
@@ -322,14 +323,14 @@ The build takes one point in every ability, then Fixation T1 and T2, Dagger T1 a
 
 **Lane (first 8 to 10 minutes).** Cheap items win lanes. Four 800 items beat one 3,200 item. If you are dying: Extra Health and Enchanter's Emblem (spirit lane) or Battle Vest (gun lane) before any more damage. Rusted Barrel at 800 is a fine answer to one strong gun hero in lane only: it loses value fast after 10 minutes.
 
-**Mid (about 9 to 22 minutes, 6,400 to 20,800 souls).** This is where you get rich and start hunting. Burst Fire, Surge of Power, Fortitude, then Silencer. This is also where the path is decided. Do not jump to a 6,400 item before Burst Fire unless you are far ahead.
+**Mid (about 9 to 22 minutes, 6,400 to 21,600 souls).** This is where you get rich and start hunting. Burst Fire, Surge of Power, Hollow Point, then Silencer at 21,600. Fortitude follows it, or comes before Hollow Point if you keep dying. This is also where the path is decided. Do not jump to a 6,400 item before Burst Fire unless you are far ahead.
 
 **Later (from about 22 minutes, once Silencer is in).** Every buy should answer a person on the enemy team: one defensive item for the thing that kills you, then damage. The finer split into mid-late and late is in [best-build.md](best-build.md).
 
 ### When you are ahead
 
-- Skip Fortitude for now and rush Silencer. It is worth more before 20 minutes (+1.9) than later (+1.2). (stats)
-- Leaving Fortitude out for a while is also what Parzelion, a top ranked Haze player, now does in most games: a hidden hunter picks fights that are already won, so health can wait until you feel you need it. They keep buying as usual and add it when they start to need it. They warn that it is only for confident, experienced players who roam for kills, and that taking the green early is safer. High rank numbers agree: Fortitude is +0.9 for everyone, -0.4 in high rank. (stats; source: Parzelion, video of about 2026-12-22)
+- Do not take Fortitude early. Get to Silencer, it is worth more before 20 minutes (+1.9) than later (+1.2). (stats)
+- Leaving Fortitude until later, the normal order here, is also what Parzelion, a top ranked Haze player, now does in most games: a hidden hunter picks fights that are already won, so health can wait until you feel you need it. They keep buying as usual and add it when they start to need it. They warn that it is only for confident, experienced players who roam for kills, and that taking the vitality early is safer. High rank numbers agree: Fortitude is +0.9 for everyone, -0.4 in high rank. (stats; source: Parzelion, video of about 2026-12-22)
 - Do not buy a second luxury damage item before one defensive one. Being ahead means your death pays them the most.
 
 ### When you are behind
@@ -348,7 +349,8 @@ You have 9 item slots, plus 3 more when your team destroys enemy Walkers (`knowl
 3. **Slowing Hex or Silence Wave**, once Silencer is up or the hero you bought it for stops mattering. The author sells it for Cursed Relic.
 4. **Battle Vest and Enchanter's Emblem** after 30 minutes. Under 65% health they keep the resist and lose the rest, and both turn negative late.
 5. Extended or Titanic Magazine, Bullet Lifesteal.
-6. **Swift Striker** last, for a 6,400 item, once you also have Burst Fire and another fire rate item.
+6. **Swift Striker**, for a 6,400 item, once you also have Burst Fire and another fire rate item.
+7. **Hollow Point**, then Bullet Resist Shredder, only late and if you still need the slot.
 
 Never sell Surge of Power, Burst Fire, Fortitude or Bullet Resist Shredder early: about 1% to 15% of players ever do. (stats)
 
@@ -439,7 +441,7 @@ There is no popular pure spirit Haze. Sites that list one ("Big Gordo AP") mixed
 2. What killed me the last two times? Spirit, gun, or being held. Take the first item of that group if I do not own an answer yet.
 3. At about 9 minutes: silence, hex or plain? Count the points.
 4. Nobody is killing me: next step of the path, up to Silencer.
-5. After Silencer: go down the questions in [routes.md](routes.md), one defensive item before the second damage item.
+5. After Silencer: Fortitude (if not owned), then go down the questions in [routes.md](routes.md).
 6. Check slots, buttons and what I already own before saying it.
 
 ## Christmas Broker picks

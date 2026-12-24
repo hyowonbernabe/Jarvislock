@@ -5,142 +5,192 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best builds for Haze, Wraith and Seven</title>
 <style>
+/* one dark look on purpose: the shop art and the white ability signs are made for it */
 :root {
-  color-scheme: light dark;
-  --page: #E6EEF0; --sheet: #FBFDFD; --zone: #DCE8EB; --ink: #15294A; --soft: #48627A; --rule: #B9CBD1;
-  --line: #15294A; --branch: #5E8794; --lamp: #B4650A; --focus: #0B63C5;
-  --weapon: #D9822B; --vitality: #4E9A5B; --spirit: #8A63C7;
-  --display: "Century Gothic", Futura, "Avenir Next", "URW Gothic", "Trebuchet MS", sans-serif;
+  color-scheme: dark;
+  --page: #102624; --sheet: #183532; --raise: #21443F; --ink: #F7ECD5; --soft: #AFC3B9; --rule: #3A615B; --souls: #83E6C8; --focus: #FFE08A;
+  --display: Rockwell, "Roboto Slab", "Sitka Heading", Georgia, serif;
   --body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #0F1F39; --sheet: #15294A; --zone: #1D3558; --ink: #FBE6A9; --soft: #A9C1CC; --rule: #35527A;
-    --line: #F0A63F; --branch: #7FA9B6; --lamp: #F0A63F; --focus: #8FC7FF;
-    --weapon: #F0A04B; --vitality: #7CC98A; --spirit: #B796EC;
-  }
-}
+.weapon { --c: #EE9A45; --plate: #4B3116; }
+.vitality { --c: #86C95A; --plate: #28451E; }
+.spirit { --c: #BE98F4; --plate: #3B2A5C; }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.55 var(--body); }
-a { color: var(--lamp); }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.45 var(--body); print-color-adjust: exact; }
+a { color: var(--souls); }
+ol, ul { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; color: inherit; text-align: left; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.wrap { max-width: 84rem; margin: 0 auto; padding: 0 1.25rem; }
+.wrap { max-width: 78rem; margin: 0 auto; padding: 0 1.25rem; }
 
-header.wrap { padding-top: 2.5rem; padding-bottom: 1.25rem; }
-h1 { font: 700 clamp(1.9rem, 5vw, 3.25rem)/1.05 var(--display); letter-spacing: -.02em; margin: 0 0 .75rem; text-wrap: balance; }
-header p { max-width: 62ch; margin: 0 0 .5rem; color: var(--soft); }
-.stamp { margin: 0 0 1.25rem; padding: .7rem 1rem; border: 2px solid var(--rule); max-width: 84ch; font-size: .92rem; line-height: 1.45; }
-.stamp ul { margin: 0; padding: 0; list-style: none; }
-#old { margin: .5rem 0 0; font-weight: 700; color: var(--ink); }
-nav { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 2px solid var(--line); }
-nav .wrap { display: flex; gap: 1.5rem; }
-nav a { font: 700 1.1rem/1 var(--display); color: var(--ink); text-decoration: none; padding: .9rem 0; }
+/* pictures. Each one is in the page once, as --i */
+i { display: inline-block; flex: none; }
+i.item, i.hero, i.card, i.ability { background: var(--i) center / cover no-repeat; }
+i.item { width: 2.5rem; height: 2.5rem; border-radius: 4px; box-shadow: 0 0 0 2px var(--c); }
+i.hero { width: 2.25rem; height: 2.25rem; border-radius: 50%; background-color: #6F9A90; }
+i.ability { width: 2.25rem; height: 2.25rem; }
+i.sym { width: 1.35rem; height: 1.35rem; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+
+h1, h2, h3, h4, nav a, .line b, .strip b { font-family: var(--display); }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.05; margin: 0 0 1.25rem; text-wrap: balance; }
+.top { padding-top: 2.25rem; padding-bottom: 1.5rem; }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem 2rem; }
+.how li { display: flex; gap: .8rem; align-items: start; max-width: 30rem; }
+.how .sample { flex: none; min-width: 3.25rem; height: 3.25rem; display: grid; place-items: center; border-radius: 6px; font: 700 1.4rem/1 var(--display); }
+.how .solid { background: var(--ink); color: var(--page); }
+.how .solid.ques { background: var(--focus); }
+.how .groups { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin-top: .3rem; }
+.how .groups li { gap: .35rem; color: var(--c); font-weight: 700; }
+.plan { margin: 0; max-width: 72ch; font-size: 1.08rem; }
+.stamp { margin-top: 1.25rem; color: var(--soft); font-size: .92rem; }
+.stamp summary { cursor: pointer; }
+.stamp ul { margin: .5rem 0 0 1.1rem; max-width: 80ch; }
+#old { margin: .75rem 0 0; font-weight: 700; color: var(--focus); }
+
+nav { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 2px solid var(--rule); }
+nav .wrap { display: flex; gap: 1.75rem; height: 3.25rem; align-items: center; }
+nav a { display: flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
 nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+nav i.hero { width: 2rem; height: 2rem; }
 
-.key { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: .92rem; color: var(--soft); }
-.key i { display: inline-block; width: .95em; height: .95em; border-radius: 50%; border: 4px solid var(--c); background: var(--sheet); vertical-align: -.1em; margin-right: .4em; }
-.weapon { --c: var(--weapon); } .vitality { --c: var(--vitality); } .spirit { --c: var(--spirit); }
+/* one hero */
+.hero-build { padding: 2.5rem 0 1rem; }
+.hero-build > header { display: grid; grid-template-columns: 13rem 1fr; gap: 2rem; align-items: start; margin-bottom: 2rem; }
+i.card { width: 13rem; aspect-ratio: 224 / 304; border-radius: 8px; background-color: #3F6B63; }
+h2 { font-size: 2.6rem; line-height: 1; margin: 0 0 .5rem; }
+h4 { font-size: 1rem; margin: 1rem 0 .4rem; }
+.strip { display: flex; flex-wrap: wrap; gap: .5rem; }
+.strip a { position: relative; display: block; }
+.strip i.item { display: block; width: 3rem; height: 3rem; }
+.strip b, .mini b { position: absolute; left: -.35rem; top: -.35rem; min-width: 1.25rem; padding: 0 .25rem; border-radius: 3px; background: var(--c); color: #14211F; font-size: .8rem; line-height: 1.25rem; text-align: center; }
+.points { display: flex; flex-wrap: wrap; gap: .35rem .5rem; }
+.points li { display: grid; justify-items: center; width: 2.5rem; font-size: .78rem; line-height: 1.2; color: var(--soft); }
+.side { display: flex; flex-wrap: wrap; gap: 0 2rem; }
+.side i.hero { width: 2.1rem; height: 2.1rem; }
+.heads { display: inline-flex; flex-wrap: wrap; gap: .3rem; }
+.not { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; }
+.not i { box-shadow: 0 0 0 3px #F0705A; }
+.power { display: flex; align-items: flex-end; min-width: min(22rem, 80vw); }
+.power li { flex: 1 1 4.2rem; height: calc(2.1rem + var(--h) * .45rem); padding: .15rem .45rem; border-top: 4px solid var(--souls); background: color-mix(in srgb, var(--souls) calc(var(--h) * 9%), transparent); font-size: .82rem; line-height: 1.2; white-space: nowrap; overflow: hidden; }
+.power span { color: var(--soft); display: block; }
 
-.hero { padding: 2.5rem 0 1rem; scroll-margin-top: 3rem; }
-.hero h2 { font: 700 2rem/1.1 var(--display); margin: 0 0 .4rem; }
-.lead { max-width: 75ch; margin: 0 0 1.25rem; }
-.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .8rem 2rem; margin: 0 0 1.25rem; line-height: 1.45; }
-.glance dt { font: 700 1rem/1.3 var(--display); }
-.glance dd { margin: 0; }
-.hint { margin: 0 0 .4rem; font-size: .92rem; color: var(--soft); }
+/* the build: one line from top to bottom. A question stands where it can split */
+.hero-build h3 { font-size: 1.5rem; margin: 2rem 0 0; }
+.hero-build h3 span { font: .95rem var(--body); color: var(--soft); margin-left: .5rem; }
+.goal { margin: .1rem 0 .8rem; color: var(--soft); }
+.line { position: relative; max-width: 62rem; }
+.line::before { content: ""; position: absolute; left: 1.4rem; top: 1rem; bottom: 1rem; width: 6px; background: var(--rule); }
+.line > li { position: relative; display: grid; gap: 0 1rem; align-items: start; padding-bottom: 1.5rem; }
+.line > li > b { font-size: 1.35rem; line-height: 1; display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border-radius: 8px; }
+.step { grid-template-columns: 3.1rem 4.5rem minmax(0, 1fr) 5.5rem; }
+.step > b { background: var(--c); color: #14211F; }
+.step > button { border: 0; padding: 0; background: none; border-radius: 6px; }
+.step > button:hover, .mini:hover i.item { filter: brightness(1.2); }
+.step > button i.item { display: block; width: 4.5rem; height: 4.5rem; background-color: var(--plate); box-shadow: 0 0 0 3px var(--c); }
+.what h4 { font-size: 1.2rem; line-height: 1.2; margin: 0; }
+.what p { margin: .25rem 0 0; max-width: 68ch; }
+.price { font: 600 .95rem var(--body); color: var(--souls); margin-left: .4rem; white-space: nowrap; }
+.price i.sym { width: .95rem; height: .95rem; vertical-align: -.1em; margin-right: .2rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; font-size: .9rem; color: var(--soft); }
+.tags span { display: inline-flex; align-items: center; gap: .4rem; }
+.tags i.item { width: 1.4rem; height: 1.4rem; border-radius: 3px; box-shadow: none; }
+.tags i.sym, .groups i.sym { width: 1.15rem; height: 1.15rem; }
+.full { color: var(--c); font-weight: 700; }
+.total { margin: 0; text-align: right; font-size: 1.1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.total small { display: block; font-size: .8rem; font-weight: 400; color: var(--soft); }
+:target.step { outline: 3px solid var(--focus); outline-offset: 6px; border-radius: 8px; }
 
-/* the map: one line per hero, left to right, with branch lines underneath */
-.map { position: relative; overflow-x: auto; background: var(--sheet); scrollbar-color: var(--branch) transparent;
-  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px); }
-.board { position: relative; }
-.board svg { position: absolute; inset: 0; }
-.zone { position: absolute; top: 0; bottom: 0; padding: .9rem .9rem 0; }
-.zone:nth-of-type(even) { background: var(--zone); }
-.zone b { display: block; font: 700 1.15rem/1.2 var(--display); }
-.zone span { display: block; font-size: .85rem; line-height: 1.35; color: var(--soft); }
-.stop { position: absolute; transform: translateX(-50%); width: 6.4rem; border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; padding: 0 .1rem;
-  display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stop .dot { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 7px solid var(--c); background: var(--sheet); }
-.stop .name { font-weight: 650; font-size: .86rem; line-height: 1.15; }
-.stop .num { font-size: .78rem; line-height: 1.25; color: var(--soft); font-variant-numeric: tabular-nums; }
-.stop .jump { color: var(--ink); font-weight: 700; }
-.main { justify-content: flex-end; }
-.main .dot { margin-top: .45rem; }
-.side .dot { width: 22px; height: 22px; border-width: 5px; margin-bottom: .3rem; }
-.side .name { font-size: .8rem; font-weight: 600; background: var(--sheet); }
-.stop:hover .name, .way:hover, .chip:hover { text-decoration: underline; text-underline-offset: .2em; }
-.stop[aria-pressed=true] .dot { background: var(--c); box-shadow: 0 0 0 4px var(--sheet), 0 0 0 7px var(--ink); }
-.way { position: absolute; border: 0; background: var(--sheet); color: var(--ink); font: 700 .84rem/1.2 var(--display); cursor: pointer; padding: .1rem .3rem; text-align: left; white-space: nowrap; }
-.way[aria-pressed=true], .chip[aria-pressed=true] { background: var(--ink); color: var(--sheet); }
-.options { position: absolute; display: flex; flex-wrap: wrap; align-content: flex-start; gap: .35rem; padding: 0 .9rem; }
-.options p { width: 100%; margin: 0; font-size: .82rem; color: var(--soft); }
-.chip { border: 2px solid var(--c); border-radius: 1rem; background: var(--sheet); color: var(--ink); font: 600 .8rem/1.2 var(--body); padding: .25rem .6rem; cursor: pointer; }
-.power { position: absolute; display: flex; align-items: flex-end; }
-.power div { flex: none; border-top: 5px solid var(--lamp); background: color-mix(in srgb, var(--lamp) 22%, transparent); font-size: .8rem; line-height: 1.2; padding: .25rem .5rem; overflow: hidden; }
+.ask { grid-template-columns: 3.1rem minmax(0, 1fr); }
+.ask > b { background: var(--focus); color: #14211F; }
+.ask > div { background: var(--sheet); border-radius: 8px; padding: .8rem 1rem .4rem; }
+.ask h4 { font-size: 1.15rem; line-height: 1.25; margin: 0 0 .5rem; color: var(--focus); }
+.cols, .ask li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: .15rem 1.25rem; }
+.cols { font-size: .85rem; color: var(--soft); }
+.ask li { border-top: 1px solid var(--rule); padding: .6rem 0; }
+.said { margin: 0; font-weight: 600; }
+.said .heads { margin: .35rem 0 0; display: flex; }
+.said i.hero { width: 1.75rem; height: 1.75rem; }
+.said .not { font-size: .85rem; }
+.said small { font-weight: 400; color: var(--soft); }
+.buys { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; color: var(--soft); }
+.why { grid-column: 2; margin: 0; font-size: .93rem; }
+.mini { position: relative; display: inline-flex; align-items: center; gap: .5rem; border: 0; background: none; color: var(--ink); padding: .2rem; font-weight: 600; line-height: 1.15; }
+.mini b { left: -.2rem; top: -.1rem; }
 
-/* stays in view at the bottom while the map scrolls behind it */
-.panel { position: sticky; bottom: 0; z-index: 3; max-height: 38vh; overflow-y: auto; background: var(--sheet); margin: .75rem 0 1.5rem; padding: 1rem 1.5rem 1.2rem; border-left: 8px solid var(--c, var(--branch)); box-shadow: 0 0 0 2px var(--ink); }
-.panel article[hidden] { display: none; }
-.panel h3 { font: 700 1.5rem/1.15 var(--display); margin: 0 0 .2rem; }
-.panel .facts { margin: 0 0 .6rem; font-size: .92rem; color: var(--soft); max-width: 90ch; }
-.panel dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .6rem 1.75rem; font-size: .95rem; line-height: 1.45; }
-.panel dt { font-weight: 700; }
-.panel dd { margin: 0; }
+/* press anything: a sheet at the bottom with the why */
+[popover] { inset: auto 0 0; margin: 0 auto; width: min(46rem, 100%); max-height: 75vh; overflow: auto; border: 0; border-top: 6px solid var(--c); border-radius: 10px 10px 0 0; background: var(--sheet); color: var(--ink); padding: 1.25rem 1.5rem 1.75rem; }
+[popover]::backdrop { background: rgb(4 14 13 / .6); }
+[popover] i.item { width: 4rem; height: 4rem; margin-right: .6rem; }
+[popover] h3 { margin: .6rem 0 .5rem; }
+[popover] dl { margin: 0; }
+[popover] dt { font-weight: 700; margin-top: .6rem; }
+[popover] dd { margin: 0; max-width: 72ch; }
+[popover] details { margin-top: 1rem; border-top: 1px solid var(--rule); padding-top: .7rem; color: var(--soft); }
+.close { float: right; border: 2px solid var(--rule); border-radius: 6px; background: none; padding: .3rem .8rem; }
 
-.more > h3 { font: 700 1.5rem/1.2 var(--display); margin: 2rem 0 .75rem; }
-.more details { border-top: 1px solid var(--rule); }
-.more details:last-child { border-bottom: 1px solid var(--rule); }
-.more summary { font: 700 1.1rem/1.3 var(--display); padding: .8rem 0; cursor: pointer; }
-.more .text { padding: 0 0 1.25rem; }
+details.more { border-top: 1px solid var(--rule); }
+summary { cursor: pointer; }
+.more > summary { font: 700 1.1rem/1.3 var(--display); padding: .8rem 0; }
+.more details { border-top: 1px solid var(--rule); margin-left: 1.1rem; }
+.more details summary { padding: .55rem 0; }
+.rare { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(22rem, 100%), 1fr)); gap: 1.1rem 2rem; padding: .25rem 0 1.5rem; }
+.rare li { display: flex; gap: .8rem; }
+.rare span { color: var(--soft); }
+.rare p { margin: .1rem 0 0; font-size: .92rem; }
+.rare .cost { color: var(--soft); }
+.text { padding: 0 0 1.25rem; }
 .text > p, .text > ul, .text > ol { max-width: 80ch; }
-.text h3, .text h4 { font: 700 1.05rem/1.3 var(--display); margin: 1.2rem 0 .3rem; }
-.text li { margin: .2rem 0; }
+.text ul, .text ol { list-style: revert; padding-left: 1.4rem; }
+.text li { margin: .25rem 0; }
+.text h3, .text h4, .more h3 { font-size: 1.1rem; margin: 1.2rem 0 .3rem; }
 .scroll { overflow-x: auto; }
-table { border-collapse: collapse; font-size: .93rem; line-height: 1.45; min-width: 40rem; }
+table { border-collapse: collapse; font-size: .93rem; min-width: 40rem; }
 th, td { text-align: left; vertical-align: top; padding: .5rem 1rem .5rem 0; border-bottom: 1px solid var(--rule); }
-th { font-weight: 700; }
 code { font-family: inherit; font-weight: 600; }
-footer.wrap { padding-top: 2rem; padding-bottom: 3rem; color: var(--soft); font-size: .92rem; }
-@media (max-width: 40rem) { .panel { padding: 1rem; } nav .wrap { gap: 1.1rem; } }
+footer.wrap { padding-top: 2rem; padding-bottom: 3rem; color: var(--soft); font-size: .9rem; }
+
+@media (max-width: 60rem) {
+  .hero-build > header { grid-template-columns: 1fr; gap: 1rem; }
+  .hero-build > header > i.card { width: 7rem; }
+}
+@media (max-width: 40rem) {
+  .line::before { left: 1rem; }
+  .line > li { gap: 0 .7rem; }
+  .line > li > b { width: 2.3rem; height: 2.3rem; font-size: 1.1rem; }
+  .step { grid-template-columns: 2.3rem 3.25rem minmax(0, 1fr); }
+  .step > button i.item { width: 3.25rem; height: 3.25rem; }
+  .step .total { grid-column: 3; text-align: left; font-size: .95rem; margin-top: .3rem; }
+  .total small { display: inline; margin-right: .4rem; font-size: inherit; }
+  .ask { grid-template-columns: 2.3rem minmax(0, 1fr); }
+  .cols { display: none; }
+  .ask li { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .why { grid-column: 1; }
+  .power li { font-size: .72rem; padding: .15rem .3rem; }
+  nav .wrap { gap: 1.1rem; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/*ICONS*/
 </style>
 </head>
 <body>
-<header class="wrap">
-  <h1>Three heroes, first buy to last</h1>
-  <div class="stamp"><!--STAMP--><p id="old" hidden>This page is more than 30 days old. Look at Valve's newest patch notes before you trust it.</p></div>
-  <p>Read each line from left to right. Every stop is one item, with the souls you need in total to own everything up to there. Lines that split off below are the other ways to go, and they show where you come back.</p>
-  <p>Press any stop, branch or option to see what it does, why it is there and when to skip it. Arrow keys walk along the line.</p>
-  <ul class="key">
-    <li class="weapon"><i></i>orange, weapon</li>
-    <li class="vitality"><i></i>green, vitality</li>
-    <li class="spirit"><i></i>purple, spirit</li>
-    <li>Souls are the number on the scoreboard. Minutes are a normal game, not a good one.</li>
+<header class="wrap top">
+  <h1>What to buy, step by step</h1>
+  <ul class="how">
+    <li><span class="sample solid">1</span><span><strong>Follow the numbers.</strong> That alone is a full build. Every step says why it comes now. Press an item to see what it does.</span></li>
+    <li><span class="sample solid ques">?</span><span><strong>Answer the question for your match.</strong> The first answer is the usual one. The others tell you what to buy first, and where you go on.</span></li>
+    <li><div><strong>Threshold:</strong> the shop gives a free bonus for the souls you spend on one group. At 4,800 souls in a group it makes its biggest leap, so we buy toward that.<ul class="groups"><!--THRESHOLDS--></ul></div></li>
   </ul>
+  <details class="stamp"><!--STAMP--></details>
+  <p id="old" hidden>This page is more than 30 days old. Look at Valve's newest patch notes before you trust it.</p>
 </header>
 <nav aria-label="Heroes"><div class="wrap"><!--NAV--></div></nav>
 <main class="wrap">
 <!--HEROES-->
 </main>
-<footer class="wrap">Made by <code>tools/best_builds.py</code> from the <code>best-build.md</code> and <code>best-build-math.md</code> files in <code>knowledge/heroes/</code>.</footer>
+<footer class="wrap">Fan project, not made or approved by Valve. Pictures and names of heroes, items and abilities belong to Valve. Made by <code>tools/best_builds.py</code> from <code>knowledge/heroes/</code>.</footer>
 <script>
 document.getElementById('old').hidden = Date.now() - Date.parse('<!--CHECKED-->') < 30 * 864e5;
-for (const hero of document.querySelectorAll('.hero')) {
-  const keys = [...hero.querySelectorAll('[data-show]')], panel = hero.querySelector('.panel');
-  const show = key => {
-    for (const k of keys) k.setAttribute('aria-pressed', k === key);
-    for (const a of panel.children) a.hidden = a.id !== key.dataset.show;
-    panel.style.setProperty('--c', getComputedStyle(key).getPropertyValue('--c') || 'var(--branch)');
-  };
-  for (const k of keys) k.addEventListener('click', () => show(k));
-  const line = keys.filter(k => k.classList.contains('main'));
-  hero.querySelector('.board').addEventListener('keydown', e => {
-    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key], next = line[line.indexOf(e.target) + step];
-    if (step && line.includes(e.target) && next) { e.preventDefault(); next.focus(); show(next); }
-  });
-  show(line[0]);
-}
 </script>
 </body>
 </html>
