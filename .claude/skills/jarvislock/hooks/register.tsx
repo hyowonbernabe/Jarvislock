@@ -88,12 +88,12 @@ async function toggle($: EngineInterface, args: string): Promise<string> {
   void listen($, args, false)
   void $.ui.open({ id: PANE, title: 'JarvisLock' })
 
-  return 'JarvisLock is starting. The note at the left edge of the screen says when it is ready.'
+  return 'JarvisLock is starting. The small status at the top right of the screen says when it is ready.'
 }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    await $.command.register({ name: 'jarvis', description: 'Start or stop the coach key: tap to type, hold to talk' })
+    await $.command.register({ name: 'jarvis', description: 'Start or stop the coach key: tap to talk, hold to type' })
     if (child === undefined) await update($, panel, () => off)
 
     return next(e)

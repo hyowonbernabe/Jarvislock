@@ -52,7 +52,7 @@ Everything the coach says should come from two folders you can open and read you
 
 The coach knows Haze, Wraith and Seven best. For any other hero it works from that hero's page and what their players usually buy, so the reasons are more general. You can [give your hero the full set](#make-it-yours).
 
-**Just want the build?** `docs/best-builds.html` in your copy draws the whole build for Haze, Wraith and Seven as a map: every buy in order, the souls you need, where the routes split, and why. Open it with a double click. The same as text: [Haze](knowledge/heroes/haze/best-build.md), [Wraith](knowledge/heroes/wraith/best-build.md), [Seven](knowledge/heroes/seven/best-build.md).
+**Just want the build?** `docs/best-builds.html` in your copy shows the whole build for Haze, Wraith and Seven: one numbered list with the reason for every item, and a short question wherever your match can change it. Press an item to see what it does. Open it with a double click. The same as text: [Haze](knowledge/heroes/haze/best-build.md), [Wraith](knowledge/heroes/wraith/best-build.md), [Seven](knowledge/heroes/seven/best-build.md).
 
 The win rates cover 1 to 21 December 2026, after the last balance patch: about 4.9 million matches at all ranks. [`knowledge/GUIDE.md`](knowledge/GUIDE.md) sets the rules for the notes: nothing from memory, and anything that is opinion or statistics gets labelled as such.
 
@@ -171,9 +171,11 @@ On Windows you never have to leave the game. One key does it all, and the answer
 
 | You do | What happens |
 |---|---|
-| Tap **F8** | A small text box opens over the game. Enter sends, Escape closes |
-| Hold **F8** and talk | It listens while you hold the key, up to a minute, then sends what you said. English only |
+| Tap **F8** and talk | It listens, and sends what you said once you go silent for a moment. A second tap sends at once. English only |
+| Hold **F8** | A small text box opens over the game. Enter sends, Escape closes |
 | Press **F8** while it speaks | It goes quiet |
+
+A small status at the top right says what the coach is doing: listening, thinking or speaking. It goes away when there is nothing to say. Drag it anywhere, right-click it to hide it. In the game you need a free mouse pointer for that, so hold the key: the text box opens, the status shows up too, and **Show status** in the box brings a hidden one back. The full answer is always in Claude.
 
 With live match facts switched on (step 3), it also knows both teams, everyone's items and your souls, so "what next" is enough.
 
@@ -192,7 +194,7 @@ With live match facts switched on (step 3), it also knows both teams, everyone's
 
 ### Every match
 
-1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A note at the left edge of the screen says **Ready**.
+1. Start a new session in this folder and send `/jarvis`. The first time, it downloads the speech model, about 600 MB in total. A small status at the top right of the screen says **Ready**.
 2. Play. With live match facts on, the coach reads up on all twelve heroes once your match is found (one or two minutes in), and tells you who to watch. Without them, tell it both teams yourself.
 3. Send `/jarvis` again to stop. If you forget and start it in a new session, the new one takes over the key. After `/clear` the key keeps working, so do not send `/jarvis` again.
 
@@ -218,9 +220,9 @@ Ask Claude in this folder, for example "set my coach key to F9". Or make the fil
 { "key": "F9", "mic": "Headset", "voice": "Microsoft Zira Desktop", "speed": 2 }
 ```
 
-- `key`: F1 to F24, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. No other program, the game included, sees that key while JarvisLock runs, so pick one you do not use.
-- `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the note on screen lists the names.
-- `voice`: the exact name of a voice on your computer. Usually there are `Microsoft David Desktop` and `Microsoft Zira Desktop`. Without it, Windows picks an English one.
+- `key`: `Caps Lock`, F1 to F24, the character on a key such as `` ` ``, or a [Windows key number](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) such as `0xDC`. With `Ctrl`, `Shift` or `Alt` in front it is a combination, such as `Ctrl+Shift+F`: hold those and tap or hold the last key. The game still sees `Ctrl`, `Shift` and `Alt`, and does with them what it always does. No other program, the game included, sees that key or combination while JarvisLock runs, so pick one you do not use, not in chat either. `Caps Lock` is easy to reach from WASD, is on small keyboards too, and does nothing in Deadlock unless you gave it a job. It then no longer switches capitals.
+- `mic`: part of the microphone's name. Without it, Windows' default is used. If nothing is heard, the JarvisLock panel in Claude lists the names.
+- `voice`: `Edge Ava` sounds natural. `Edge Andrew`, `Edge Emma` and `Edge Brian` work too. These voices come from Microsoft Edge, which is already on Windows, so there is nothing to install. They need internet, about 200 MB of memory, and Microsoft gets the text of the answer to turn it into sound. Without internet, Windows' own voice takes over. To keep it all on your computer, leave this out, or give the exact name of an installed voice, usually `Microsoft David Desktop` or `Microsoft Zira Desktop`. Those sound like a robot.
 - `speed`: from -10 to 10. Without it, 1.
 
 </details>
@@ -228,10 +230,11 @@ Ask Claude in this folder, for example "set my coach key to F9". Or make the fil
 <details>
 <summary><b>What it listens to, and what leaves your computer</b></summary>
 
-- The microphone is on only while you hold the key. Speech becomes text on your own computer, and the recording is deleted straight away. The text goes to Claude as your question.
+- The microphone goes on when you press the key and off when you go silent for a second and a half, tap again, or say nothing for eight seconds. If you hold the key for the text box, or press it to stop the voice, that first moment of sound is thrown away. After a minute it always stops. The status on screen says "Listening" the whole time, unless you hid it. Speech becomes text on your own computer, and the recording is never saved to a file. The text goes to Claude as your question.
+- Answers are read aloud on your own computer. Only if you choose an `Edge` voice is the text of each spoken answer sent to Microsoft, through the read-aloud feature of Edge.
 - Live facts come from Valve's own spectator broadcast, through [deadlock-api.com](https://deadlock-api.com). JarvisLock sends it the number of your match and nothing about you. Your Steam number is compared on your computer to find your line in the list. The facts are sent to Claude together with your questions. They hold hero names, items, souls, kills and deaths, no player names and no Steam numbers.
 - The facts are about half a minute old. Some matches have no broadcast, and then you tell it the teams yourself.
-- It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log.
+- It is a separate program with an ordinary window. It does not touch the game, its memory or its files, apart from reading that log and one of the game's fonts, so that the status looks like the rest of the screen.
 
 More detail: [how the one key is built](docs/the-one-key.md).
 
@@ -333,7 +336,7 @@ If Deadlock is installed, the script also reads the game's English text files fr
 
 New means tested on one computer. Tell us when it does not work on yours.
 
-The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It stays on until you end the call, instead of only while you hold a key.
+The Claude desktop app also has a voice call of its own, a **Talk to Claude** button in public beta. It is Anthropic's feature, not part of JarvisLock. It stays on until you end the call, instead of only after you tap a key.
 
 ## Fair play
 
@@ -358,11 +361,11 @@ Wrong advice is the most useful thing to report. [Open an issue](https://github.
 - **Players** who wrote the guides and builds we learned from are named in the Sources section of the pages that use them.
 - **[Claude Code](https://code.claude.com/docs/en/overview)** by Anthropic runs the coach, and was used to write much of this project.
 
-All artwork here was drawn for JarvisLock. None of it comes from the game.
+The banners, drawings and logo here were drawn for JarvisLock. Only the small pictures of items, abilities and heroes in `assets/game/`, shown in `docs/best-builds.html`, come from the game and belong to Valve.
 
 ## Licence
 
-The code, the original writing and the artwork are under the [MIT licence](LICENSE). Game data, hero and item names, and other Deadlock material are **not** covered by it. They belong to Valve.
+The code, the original writing and our own artwork are under the [MIT licence](LICENSE). Game data, the pictures in `assets/game/`, hero and item names, and other Deadlock material are **not** covered by it. They belong to Valve.
 
 <p align="center">
   <img src="assets/logo.svg" width="72" alt="JarvisLock logo: a stepped tower with a keyhole in it">

@@ -12,9 +12,10 @@ Use what Claude Code, Windows or Valve already offer. Write code only for what i
 | Coaching rules | `CLAUDE.md` | text only |
 | One key while the game is in front | Windows' global hotkeys. Claude Code has none on Windows that reaches an open session | `helper.py` |
 | Typing over the game | A small ordinary window. It gives the keyboard back to the game afterwards | `helper.py` |
-| Microphone | Windows' own recorder, on only while the key is held | `helper.py` |
+| Microphone | Windows' own sound input, on from a tap until you go silent | `helper.py` |
+| Noticing that you went silent | The speech detector inside faster-whisper. It knows speech from keyboard noise, loudness alone does not | library |
 | Speech to text | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), on this computer, with hero and item names as hints | library |
-| Spoken answers | Windows' built in voices | `helper.py` |
+| Spoken answers | Windows' built in voices, or the natural ones of Microsoft Edge if you choose one. Edge runs without a window and is told what to say through a page that only this computer can open | `helper.py` |
 | Getting text into the session and answers out | A Claude Code hooks module | `hooks/register.tsx` |
 | Match facts | Valve's public broadcast through [deadlock-api.com](https://deadlock-api.com) | `live.py` |
 
@@ -39,7 +40,10 @@ With `-condebug`, Deadlock writes a text log. It names the match number when a m
 ## Tried and rejected
 
 - **Claude's "Talk to Claude" voice call.** It is good, but it stays on until you end the call, hears you talk to your team, and has no key. It stays an option for people who like it.
-- **Windows voice typing (Win+H).** No download, but it types into the window in front, which is the game, and has no hold to talk.
+- **Claude Code's own dictation (`/voice`).** It works in the terminal and in VS Code, only while that window is in front, and an add-on cannot start it.
+- **Claude's own voice for the answers.** Only the voice call has it. An add-on can only use the voices of the system.
+- **A speech model on this computer, such as Kokoro.** Natural, but a large download that would work next to the game.
+- **Windows voice typing (Win+H).** No download, but it types into the window in front, which is the game.
 - **Overwolf.** A second program to install, and a sign-up fee for developers.
 - **Reading the screen.** Slow, and wrong whenever the scoreboard is closed.
 - **Reading the game's memory.** Never. That is what cheats do.
@@ -51,3 +55,9 @@ python .claude/skills/jarvislock/live.py <match id>
 ```
 
 This prints the facts of any running match. The numbers of public matches running now are at <https://api.deadlock-api.com/v1/matches/active>, field `match_id`.
+
+```bash
+uv run --script .claude/skills/jarvislock/test_helper.py
+```
+
+This checks when a recording ends and what a tap, a second tap and holding the key do. It uses no key and no microphone.
