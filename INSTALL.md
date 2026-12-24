@@ -133,10 +133,10 @@ This session cannot become the coach. It needs a new one in the new folder. Give
 1. Was uv or Claude itself installed or updated just now? Then close Claude first. In the app: completely, also the icon next to the clock. In a terminal: open a new window.
 2. In the app: **Code** tab, new session, **Local**, then the folder control, **Open folder…**, and pick the Jarvislock folder. In a terminal: `cd` to that folder, then `claude`.
 3. Claude may ask whether they trust the folder. Say honestly what a yes means: it loads the small add-on behind the key, and an add-on can do anything on the computer that they can. This one only adds the command `/jarvis` until they use it, and its code is in `.claude/skills/jarvislock/`.
-4. Paste this there:
+4. Paste this there. Without the key, on Mac and Linux too, give them `I do not want the key.` as the second sentence:
 
 ```text
-Continue with INSTALL.md from step 8.
+Continue with INSTALL.md from step 8. I want the key.
 ```
 
 ## 8. Try it
