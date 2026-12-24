@@ -20,7 +20,7 @@ Find out which system this is. Then ask whether Jarvislock was set up here befor
 
 ## 2. Download it
 
-It is 3 MB, from GitHub. Ask where. Suggest `C:\Jarvislock` on Windows and `~/Jarvislock` on Mac and Linux. It needs a folder of its own that does not exist yet or is empty, and not in OneDrive or a folder for temporary files. On Windows also **not inside this session's folder or any other folder they use with Claude**: inside a folder that Claude already trusts, it may not ask about the new one, and then the key never loads.
+It is about 8 MB, from GitHub. Ask where. Suggest `C:\Jarvislock` on Windows and `~/Jarvislock` on Mac and Linux. It needs a folder of its own that does not exist yet or is empty, and not in OneDrive or a folder for temporary files. On Windows also **not inside this session's folder or any other folder they use with Claude**: inside a folder that Claude already trusts, it may not ask about the new one, and then the key never loads.
 
 With Git, and with the folder they chose at the end:
 
@@ -162,7 +162,7 @@ Work in the folder they have, wherever it is. Nothing here touches `knowledge/me
 1. If the key is running, let them send `/jarvis` to stop it.
 2. Is `.claude/skills/jarvislock` missing? Then they did not want the key. An update can bring it back, so delete it again at the end.
 3. Is there a `.git` folder? Then run `git pull`. If Git refuses because files were changed here, show them which ones with `git status --short` and ask. Never throw changes away on your own.
-4. No `.git` folder: ask whether they changed anything outside `knowledge/me/`, such as a main hero of their own. If so, copy the whole folder first. Then ask for a yes to 3 MB and do the download without Git from step 2 again, with their folder in the first line. This time it is meant to write over the old files.
+4. No `.git` folder: ask whether they changed anything outside `knowledge/me/`, such as a main hero of their own. If so, copy the whole folder first. Then ask for a yes to about 8 MB and do the download without Git from step 2 again, with their folder in the first line. This time it is meant to write over the old files.
 5. **Check:** the "Last updated" line in `README.md` has a new date, or it was already the newest. Let them start a new session.
 
 ## Remove

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvislock: a free Deadlock coach you can talk to</title>
+<meta name="description" content="Press a key, ask what to buy, hear the answer, keep playing. Jarvislock is a free, fan-made coach for Deadlock that runs in Claude Code.">
+<meta name="theme-color" content="#0a0d0e">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jarvislock: a free Deadlock coach you can talk to">
+<meta property="og:description" content="Press a key, ask what to buy, hear the answer, keep playing. Free and fan-made.">
+<!-- When the site has an address, put it in front of img/share.png. Some apps only show the picture with a full address. -->
+<meta property="og:image" content="img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/skranji-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="heroes.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- signs, drawn once and used everywhere. The field is 20 by 20, as in the on-screen status -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="s-mic" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M6.500 4.500a3.500 3.500 0 0 1 7 0v5a3.500 3.500 0 0 1-7 0Z" fill="currentColor" stroke="none"/><path d="M4 9.500a6 6 0 0 0 12 0M10 15.500V19M6 19h8"/></g></symbol>
+    <symbol id="s-speaker" viewBox="0 0 20 20"><path fill="currentColor" d="M0 7h4l5-5v16l-5-5H0Z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M11.500 6.500a5 5 0 0 1 0 7M14.700 3.300a9.500 9.500 0 0 1 0 13.400"/></symbol>
+    <symbol id="s-dots" viewBox="0 0 20 20"><path class="d1" fill="currentColor" d="M0 9.500h5.500V15H0Z"/><path class="d2" fill="currentColor" d="M7.200 9.500h5.500V15H7.200Z"/><path class="d3" fill="currentColor" d="M14.400 9.500h5.500V15h-5.500Z"/></symbol>
+    <symbol id="s-ring" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="3" d="M10 3a7 7 0 1 1-7 7"/></symbol>
+    <symbol id="s-check" viewBox="0 0 20 20"><path fill="currentColor" d="M1 11l3-3 4 4 8.500-9 3 3L8 18Z"/></symbol>
+    <symbol id="s-key" viewBox="0 0 20 20"><path fill="currentColor" d="M10 .5a5.500 5.500 0 0 1 3.200 10L15.500 20h-11l2.300-9.500A5.500 5.500 0 0 1 10 .5Z"/></symbol>
+    <symbol id="s-type" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 4.500 19 3.700 18.600 15.600 1.300 15.200Z"/><path fill="currentColor" d="M4 7h2v5.500H4Z"/></symbol>
+    <symbol id="s-hush" viewBox="0 0 20 20"><path fill="currentColor" d="M0 7h4l5-5v16l-5-5H0Z"/><path fill="none" stroke="currentColor" stroke-width="2.400" d="m12 7 6 6m0-6-6 6"/></symbol>
+    <symbol id="s-live" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 16a8.500 8.500 0 0 1 0-12M16 4a8.500 8.500 0 0 1 0 12M6.800 13.200a4.500 4.500 0 0 1 0-6.400M13.200 6.800a4.500 4.500 0 0 1 0 6.400"/><circle cx="10" cy="10" r="2" fill="currentColor"/></symbol>
+    <symbol id="s-star" viewBox="0 0 20 20"><path fill="currentColor" d="m10 .8 2.700 6 6.700.6-5 4.400 1.500 6.500L10 14.900l-5.900 3.400 1.500-6.500-5-4.400 6.700-.6Z"/></symbol>
+    <symbol id="s-tower" viewBox="10 6 44 58"><path fill="currentColor" fill-rule="evenodd" d="M10 64V38h6V26h6V14h8V6h4v8h8v12h6v12h6v26ZM32 24a9 9 0 0 0-4.500 16.800L23 56h18l-4.500-15.200A9 9 0 0 0 32 24Z"/></symbol>
+    <symbol id="word" viewBox="0 0 1002 252"><path fill="currentColor" fill-rule="evenodd" d="M14 10L98 0L95 208L62 252L0 236L8 196L44 207L54 190L54 44L12 52ZM120 84L190 77L207 92L208 200L170 203L168 190L146 207L112 197L107 150L122 138L168 132L167 112L122 119ZM168 152L143 160L145 179L168 170ZM222 83L260 79L263 95L288 75L314 79L308 119L265 125L267 200L226 203ZM316 83L360 77L377 146L391 78L432 82L397 205L353 200ZM442 85L482 80L485 200L444 204ZM464 16L490 42L466 69L438 45ZM499 92L516 78L573 80L570 116L536 112L536 124L571 131L583 146L579 188L563 203L497 200L500 164L543 168L543 156L506 149L495 134ZM597 9L638 0L639 200L600 205ZM674 84L730 77L757 104L759 175L732 203L677 205L650 178L649 108ZM704 106a18 18 0 0 1 9 34L721 182L687 183L695 140A18 18 0 0 1 704 106ZM794 84L846 77L863 92L858 128L822 121L810 134L812 153L824 164L860 158L865 192L848 205L794 202L770 178L769 106ZM880 9L920 0L922 116L950 77L996 80L961 136L1002 200L954 205L925 160L923 201L882 205Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="intro" id="top">
+  <div class="art" aria-hidden="true">
+    <img class="back" src="img/back.webp" srcset="img/back-small.webp 850w, img/back.webp 1700w" sizes="(max-width: 860px) 110vw, 70vw" width="1700" height="1350" alt="">
+    <img class="coach" src="img/coach.webp" srcset="img/coach-small.webp 600w, img/coach.webp 1200w" sizes="(max-width: 860px) 78vw, 50vw" width="1200" height="1350" alt="" fetchpriority="high">
+  </div>
+
+  <div class="topbar">
+    <a class="brand" href="#top" aria-label="Jarvislock, back to the top"><svg aria-hidden="true"><use href="#s-tower"/></svg><span>Fan-made. Free.</span></a>
+    <nav aria-label="On this page">
+      <a href="#try">Try it</a>
+      <a href="#install">Install</a>
+      <a href="#questions">Questions</a>
+      <a class="star" href="https://github.com/hyowonbernabe/Jarvislock"><svg aria-hidden="true"><use href="#s-star"/></svg>GitHub<b data-stars hidden></b></a>
+    </nav>
+  </div>
+
+  <div class="intro-text">
+    <svg class="circle" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="400" cy="400" r="330" stroke-width="7"/><circle cx="400" cy="400" r="312" stroke-width="2"/><circle cx="400" cy="400" r="165" stroke-width="3"/><path stroke-width="3" d="M400 70 686 565H114ZM400 730 114 235h572Z"/><path stroke-width="2" d="M400 70v660M114 235l572 330M686 235 114 565"/></g><g fill="#0a0d0e" stroke="currentColor" stroke-width="7"><circle cx="400" cy="70" r="16"/><circle cx="686" cy="235" r="16"/><circle cx="686" cy="565" r="16"/><circle cx="400" cy="730" r="16"/><circle cx="114" cy="565" r="16"/><circle cx="114" cy="235" r="16"/></g></svg>
+    <p class="joining">Joining the fight <small>as…</small></p>
+    <h1 class="word"><svg role="img" aria-label="Jarvislock"><use href="#word"/></svg></h1>
+    <p class="lead">A free coach for Deadlock. Press a key, ask what to buy, and hear the answer while you keep playing.</p>
+    <ul class="abilities" aria-label="What the one key does">
+      <li><button type="button" data-act="talk"><svg aria-hidden="true"><use href="#s-mic"/></svg><kbd>F8</kbd><span>Tap to talk</span></button></li>
+      <li><button type="button" data-act="type"><svg aria-hidden="true"><use href="#s-type"/></svg><kbd>F8</kbd><span>Hold to type</span></button></li>
+      <li><button type="button" data-act="hush"><svg aria-hidden="true"><use href="#s-hush"/></svg><kbd>F8</kbd><span>Tap to hush</span></button></li>
+      <li><button type="button" data-act="start"><svg aria-hidden="true"><use href="#s-key"/></svg><kbd>/jarvis</kbd><span>Start, stop</span></button></li>
+    </ul>
+    <p class="actions"><a class="plate" href="#install">Get Jarvislock</a><a class="quiet" href="https://github.com/hyowonbernabe/Jarvislock">Star it on GitHub</a></p>
+  </div>
+
+  <div class="hud" id="hero-hud">
+    <div class="status" data-state="speaking" role="img" aria-label="The on-screen status: Speaking"><svg viewBox="0 0 184 42" aria-hidden="true"><path class="sh" d="M4 4h47L35 40H3ZM43 6l139-2-1 32-152 1Z"/><path class="pl" d="m40 3 139-2-1 32-152 1Z"/><path class="tb" d="M1 1h47L32 37H0Z"/><use class="sg" href="#s-speaker" x="8" y="8" width="21" height="21"/><text x="50" y="24">Speaking</text></svg></div>
+    <p class="says me">What do I buy?</p>
+    <p class="says coach">Silencer, Inhibitor, Mercurial Magnum.</p>
+    <div class="box" aria-hidden="true"><svg viewBox="0 0 400 86"><path class="u" d="m30 40 336 0-14 38-318-1Z"/><path class="s" d="M1 3 394 0 374 47 0 46Z"/><path class="t" d="m1 3 55-.3L37 46H0Z"/><use href="#s-key" x="11" y="14" width="20" height="20"/><text class="q" x="62" y="31"></text><text class="h" x="50" y="67">Ask the coach. Enter sends, Escape closes.</text></svg></div>
+  </div>
+
+  <p class="matchno">Last updated <time data-updated>24 December 2026</time><br>Patch notes up to <time data-patch-date>22 December 2026</time></p>
+</header>
+
+<main id="main">
+
+<section class="try" id="try" aria-labelledby="try-h">
+  <picture class="scene" aria-hidden="true"><source media="(max-width: 700px)" srcset="img/street-small.webp"><img src="img/street.webp" width="1988" height="1108" alt="" loading="lazy"></picture>
+  <div class="wrap">
+    <div class="slab"><h2 id="try-h">What do I buy?</h2><p>Three items, in buying order, and why</p></div>
+
+    <div class="status js-only" id="try-status" data-state="ready" role="img" aria-label="The on-screen status: Ready"><svg viewBox="0 0 184 42" aria-hidden="true"><path class="sh" d="M4 4h47L35 40H3ZM43 6l139-2-1 32-152 1Z"/><path class="pl" d="m40 3 139-2-1 32-152 1Z"/><path class="tb" d="M1 1h47L32 37H0Z"/><use class="sg" href="#s-check" x="8" y="8" width="21" height="21"/><text x="50" y="24">Ready</text></svg></div>
+
+    <div class="talks" aria-live="polite">
+      <article class="talk" id="talk-haze" aria-label="Example with Haze">
+        <p class="says me">I’m Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy?</p>
+        <ol class="buys">
+          <li class="weapon"><span><img src="img/item/silencer.webp" width="144" height="144" alt="" loading="lazy"></span><b>Silencer</b></li>
+          <li class="vitality"><span><img src="img/item/inhibitor.webp" width="144" height="144" alt="" loading="lazy"></span><b>Inhibitor</b></li>
+          <li class="spirit"><span><img src="img/item/mercurial-magnum.webp" width="144" height="144" alt="" loading="lazy"></span><b>Mercurial Magnum</b></li>
+        </ol>
+        <p class="says coach">Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. Magnum is your damage, and since they stand together, Ricochet comes after it.</p>
+      </article>
+      <article class="talk" id="talk-wraith" aria-label="Example with Wraith">
+        <p class="says me">I’m Wraith. It’s ten minutes, what do I buy?</p>
+        <ol class="buys">
+          <li class="spirit"><span><img src="img/item/surge-of-power.webp" width="144" height="144" alt="" loading="lazy"></span><b>Surge of Power</b></li>
+          <li class="vitality"><span><img src="img/item/fortitude.webp" width="144" height="144" alt="" loading="lazy"></span><b>Fortitude</b></li>
+          <li class="weapon"><span><img src="img/item/tesla-bullets.webp" width="144" height="144" alt="" loading="lazy"></span><b>Tesla Bullets</b></li>
+        </ol>
+        <p class="says coach">Surge starts the killing, Fortitude keeps you alive, Tesla clears the waves. If you keep dying, buy Fortitude first.</p>
+      </article>
+      <article class="talk" id="talk-seven" aria-label="Example with Seven">
+        <p class="says me">I’m Seven. I have six thousand souls, nobody is a problem.</p>
+        <ol class="buys">
+          <li class="spirit"><span><img src="img/item/spirit-burn.webp" width="144" height="144" alt="" loading="lazy"></span><b>Spirit Burn</b></li>
+          <li class="vitality"><span><img src="img/item/indomitable.webp" width="144" height="144" alt="" loading="lazy"></span><b>Indomitable</b></li>
+          <li class="spirit"><span><img src="img/item/transcendent-cooldown.webp" width="144" height="144" alt="" loading="lazy"></span><b>Transcendent Cooldown</b></li>
+        </ol>
+        <p class="says coach">Whoever takes your shocks for five seconds burns and heals much less. Then the first stun comes off you by itself, and Power Surge should hardly ever stop. If Greater Expansion or Spirit Lifesteal is still missing, buy that first.</p>
+      </article>
+    </div>
+
+    <div class="deck js-only">
+      <div class="cards" role="group" aria-label="Pick a hero">
+        <button type="button" data-talk="haze" aria-pressed="true"><img src="img/card/haze.webp" width="280" height="380" alt="Haze" loading="lazy"></button>
+        <button type="button" data-talk="wraith" aria-pressed="false"><img src="img/card/wraith.webp" width="280" height="380" alt="Wraith" loading="lazy"></button>
+        <button type="button" data-talk="seven" aria-pressed="false"><img src="img/card/seven.webp" width="280" height="380" alt="Seven" loading="lazy"></button>
+      </div>
+      <div class="press"><button type="button" class="key" id="key" aria-describedby="key-hint">F8</button><p id="key-hint"><b>Tap</b> to talk. <b>Hold</b> to type.</p></div>
+    </div>
+    <div class="box" id="try-box" aria-hidden="true"><svg viewBox="0 0 640 86"><path class="u" d="m30 40 576 0-14 38-558-1Z"/><path class="s" d="M1 3 634 0 614 47 0 46Z"/><path class="t" d="m1 3 55-.3L37 46H0Z"/><use href="#s-key" x="11" y="14" width="20" height="20"/><text class="q" x="62" y="31"></text><text class="h" x="50" y="67">Ask the coach. Enter sends, Escape closes.</text></svg></div>
+    <p class="fine">Examples, not a recording. The items and the reasons come from the coach’s notes.</p>
+  </div>
+</section>
+
+<section class="heroes" id="heroes" aria-labelledby="heroes-h">
+  <div class="wrap">
+    <div class="pick">
+      <h2 id="heroes-h">Who is giving you trouble?</h2>
+      <p>Pick a hero to read what the coach has on them. In a match it also knows your hero, your items and both teams.</p>
+      <ul class="grid" id="grid">
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/abrams.md" data-hero="abrams" title="Abrams"><img src="img/hero/abrams.webp" width="96" height="96" alt="Abrams" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/apollo.md" data-hero="apollo" title="Apollo"><img src="img/hero/apollo.webp" width="96" height="96" alt="Apollo" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/baba.md" data-hero="baba" title="Baba"><img src="img/hero/baba.webp" width="96" height="96" alt="Baba" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/bebop.md" data-hero="bebop" title="Bebop"><img src="img/hero/bebop.webp" width="96" height="96" alt="Bebop" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/billy.md" data-hero="billy" title="Billy"><img src="img/hero/billy.webp" width="96" height="96" alt="Billy" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/calico.md" data-hero="calico" title="Calico"><img src="img/hero/calico.webp" width="96" height="96" alt="Calico" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/celeste.md" data-hero="celeste" title="Celeste"><img src="img/hero/celeste.webp" width="96" height="96" alt="Celeste" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/deadman-danny.md" data-hero="deadman-danny" title="Deadman Danny"><img src="img/hero/deadman-danny.webp" width="96" height="96" alt="Deadman Danny" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/drifter.md" data-hero="drifter" title="Drifter"><img src="img/hero/drifter.webp" width="96" height="96" alt="Drifter" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/dynamo.md" data-hero="dynamo" title="Dynamo"><img src="img/hero/dynamo.webp" width="96" height="96" alt="Dynamo" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/graves.md" data-hero="graves" title="Graves"><img src="img/hero/graves.webp" width="96" height="96" alt="Graves" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/grey-talon.md" data-hero="grey-talon" title="Grey Talon"><img src="img/hero/grey-talon.webp" width="96" height="96" alt="Grey Talon" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/haze/README.md" data-hero="haze" title="Haze"><img src="img/hero/haze.webp" width="96" height="96" alt="Haze" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/holliday.md" data-hero="holliday" title="Holliday"><img src="img/hero/holliday.webp" width="96" height="96" alt="Holliday" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/infernus.md" data-hero="infernus" title="Infernus"><img src="img/hero/infernus.webp" width="96" height="96" alt="Infernus" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/ivy.md" data-hero="ivy" title="Ivy"><img src="img/hero/ivy.webp" width="96" height="96" alt="Ivy" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/kelvin.md" data-hero="kelvin" title="Kelvin"><img src="img/hero/kelvin.webp" width="96" height="96" alt="Kelvin" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/lady-geist.md" data-hero="lady-geist" title="Lady Geist"><img src="img/hero/lady-geist.webp" width="96" height="96" alt="Lady Geist" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/lash.md" data-hero="lash" title="Lash" aria-current=true><img src="img/hero/lash.webp" width="96" height="96" alt="Lash" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/mcginnis.md" data-hero="mcginnis" title="McGinnis"><img src="img/hero/mcginnis.webp" width="96" height="96" alt="McGinnis" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/mina.md" data-hero="mina" title="Mina"><img src="img/hero/mina.webp" width="96" height="96" alt="Mina" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/mirage.md" data-hero="mirage" title="Mirage"><img src="img/hero/mirage.webp" width="96" height="96" alt="Mirage" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/mo-and-krill.md" data-hero="mo-and-krill" title="Mo &amp; Krill"><img src="img/hero/mo-and-krill.webp" width="96" height="96" alt="Mo &amp; Krill" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/nurse-harrow.md" data-hero="nurse-harrow" title="Nurse Harrow"><img src="img/hero/nurse-harrow.webp" width="96" height="96" alt="Nurse Harrow" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/paige.md" data-hero="paige" title="Paige"><img src="img/hero/paige.webp" width="96" height="96" alt="Paige" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/paradox.md" data-hero="paradox" title="Paradox"><img src="img/hero/paradox.webp" width="96" height="96" alt="Paradox" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/pocket.md" data-hero="pocket" title="Pocket"><img src="img/hero/pocket.webp" width="96" height="96" alt="Pocket" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/rat-king.md" data-hero="rat-king" title="Rat King"><img src="img/hero/rat-king.webp" width="96" height="96" alt="Rat King" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/rem.md" data-hero="rem" title="Rem"><img src="img/hero/rem.webp" width="96" height="96" alt="Rem" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/seven/README.md" data-hero="seven" title="Seven"><img src="img/hero/seven.webp" width="96" height="96" alt="Seven" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/shiv.md" data-hero="shiv" title="Shiv"><img src="img/hero/shiv.webp" width="96" height="96" alt="Shiv" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/silver.md" data-hero="silver" title="Silver"><img src="img/hero/silver.webp" width="96" height="96" alt="Silver" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/sinclair.md" data-hero="sinclair" title="Sinclair"><img src="img/hero/sinclair.webp" width="96" height="96" alt="Sinclair" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/solomon.md" data-hero="solomon" title="Solomon"><img src="img/hero/solomon.webp" width="96" height="96" alt="Solomon" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/the-doorman.md" data-hero="the-doorman" title="The Doorman"><img src="img/hero/the-doorman.webp" width="96" height="96" alt="The Doorman" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/venator.md" data-hero="venator" title="Venator"><img src="img/hero/venator.webp" width="96" height="96" alt="Venator" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/victor.md" data-hero="victor" title="Victor"><img src="img/hero/victor.webp" width="96" height="96" alt="Victor" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/vindicta.md" data-hero="vindicta" title="Vindicta"><img src="img/hero/vindicta.webp" width="96" height="96" alt="Vindicta" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/violet.md" data-hero="violet" title="Violet"><img src="img/hero/violet.webp" width="96" height="96" alt="Violet" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/viscous.md" data-hero="viscous" title="Viscous"><img src="img/hero/viscous.webp" width="96" height="96" alt="Viscous" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/vyper.md" data-hero="vyper" title="Vyper"><img src="img/hero/vyper.webp" width="96" height="96" alt="Vyper" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/warden.md" data-hero="warden" title="Warden"><img src="img/hero/warden.webp" width="96" height="96" alt="Warden" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/wraith/README.md" data-hero="wraith" title="Wraith"><img src="img/hero/wraith.webp" width="96" height="96" alt="Wraith" loading="lazy"></a></li>
+        <li><a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/yamato.md" data-hero="yamato" title="Yamato"><img src="img/hero/yamato.webp" width="96" height="96" alt="Yamato" loading="lazy"></a></li>
+      </ul>
+    </div>
+    <article class="dossier" id="dossier" aria-live="polite" style="--c:#4174BB">
+      <img class="portrait" src="img/card/lash.webp" width="280" height="380" alt="" loading="lazy">
+      <h3><img src="img/name/lash.webp" alt="Lash" loading="lazy"></h3>
+      <ul class="tags"><li>Initiator</li><li>High-Flying</li><li>Arrogant</li></ul>
+      <div class="kit" style="--kit:url(img/ability/lash.webp)" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <dl>
+        <dt>What they do</dt><dd data-f="does">Flying diver who grapples in, stomps for huge damage and slams several people at once.</dd>
+        <dt>Weak to</dt><dd data-f="weak">Being pulled out of the air, breaking line of sight while he locks on, and burst after he lands.</dd>
+        <dt>Do not</dt><dd data-f="dont">Stand in the open with teammates when he hangs in the air with whips out. Get behind a wall, he loses the lock.</dd>
+      </dl>
+      <a class="more" href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/heroes/others/lash.md">Read all the notes on Lash</a>
+      <div class="against"><h4>Buy against them</h4><ul><li><img src="img/item/slowing-hex.webp" width="144" height="144" alt="" loading="lazy">Slowing Hex</li><li><img src="img/item/spirit-resilience.webp" width="144" height="144" alt="" loading="lazy">Spirit Resilience</li><li><img src="img/item/spirit-shielding.webp" width="144" height="144" alt="" loading="lazy">Spirit Shielding</li><li><img src="img/item/spellbreaker.webp" width="144" height="144" alt="" loading="lazy">Spellbreaker</li><li><img src="img/item/unstoppable.webp" width="144" height="144" alt="" loading="lazy">Unstoppable</li></ul><p>Which one fits depends on your hero and your build. That is what you ask the coach.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="knows" aria-labelledby="knows-h">
+  <div class="shelf" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="slab"><h2 id="knows-h">It looks things up. It does not guess.</h2></div>
+    <ul class="mvp">
+      <li><b data-n="heroes">44</b> heroes</li>
+      <li class="weapon"><b data-n="items">156</b> shop items</li>
+      <li class="spirit"><b data-n="picks">67</b> free holiday picks</li>
+      <li class="vitality"><b data-n="builds">291</b> community builds</li>
+      <li class="souls"><b data-n="matches">4.9m</b> matches counted</li>
+    </ul>
+    <p>Everything it says should come from a folder of notes and numbers on your own computer, and you can open every file. It can still be wrong. If an answer looks off, ask “where did you get that?” and it can show you the file.</p>
+    <ol class="how">
+      <li><img src="img/how-1.webp" width="544" height="624" alt="" loading="lazy"><h3>You ask</h3><p>Out loud with the key, or typed in Claude Code.</p></li>
+      <li><img src="img/how-2.webp" width="544" height="624" alt="" loading="lazy"><h3>It opens the rules</h3><p>They tell Claude how to coach: item names first, a short reason, then stop.</p></li>
+      <li><img src="img/how-3.webp" width="544" height="624" alt="" loading="lazy"><h3>It looks things up</h3><p>The notes on your hero, the enemies and the items.</p></li>
+      <li><img src="img/how-4.webp" width="544" height="624" alt="" loading="lazy"><h3>It answers</h3><p>It remembers both teams and what you own for the next question.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="install" id="install" aria-labelledby="install-h">
+  <div class="wrap">
+    <div class="slab"><h2 id="install-h">Get Jarvislock</h2><p>One prompt. Claude does the rest with you</p></div>
+    <img class="brass" src="img/brass.webp" width="1056" height="372" alt="" loading="lazy">
+    <p class="ribbon">Jarvislock is free. Claude Code needs a paid Claude plan, the free one does not include it.</p>
+    <ol class="steps">
+      <li><h3>Open Claude Code</h3><p>In the <a href="https://code.claude.com/docs/en/desktop-quickstart">Claude desktop app</a>, click the <b>Code</b> tab, choose <b>Local</b> and any folder. It does not work in a normal chat.</p></li>
+      <li><h3>Paste this and press Enter</h3>
+        <div class="prompt"><pre id="prompt" tabindex="0" aria-label="The install prompt">Set up Jarvislock for me, the free Deadlock coach:
+https://github.com/hyowonbernabe/Jarvislock
+Read its INSTALL.md and follow it step by step.
+Ask me where to put it, walk me through everything,
+and ask before you download or install anything.</pre><button type="button" class="plate js-only" id="copy">Copy the prompt</button></div></li>
+      <li><h3>Answer its questions</h3><p>Claude asks where to put it, downloads it and walks you through the rest. It asks before it installs anything.</p></li>
+    </ol>
+    <div class="works">
+      <div><h3>Windows 10 or 11</h3><p>Everything: ask in Claude, the one key over the game, spoken answers, live match facts.</p></div>
+      <div><h3>Mac and Linux</h3><p>Ask in Claude Code and get the same answers. The key and the voice are Windows only.</p></div>
+      <div><h3>By hand</h3><p>Rather do it yourself, or read first what Claude will do? <a href="https://github.com/hyowonbernabe/Jarvislock#set-it-up-by-hand">Steps by hand</a>, <a href="https://github.com/hyowonbernabe/Jarvislock/blob/main/INSTALL.md">INSTALL.md</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="use" id="use" aria-labelledby="use-h">
+  <div class="wrap">
+    <div class="slab"><h2 id="use-h">One key. Hands stay on the game.</h2></div>
+    <img class="press-art" src="img/press.webp" width="900" height="880" alt="" loading="lazy">
+    <ol class="moves">
+      <li><span class="orb"><svg aria-hidden="true"><use href="#s-key"/></svg><kbd>/jarvis</kbd></span><h3>Start it</h3><p>Send it in Claude before the match. The status in the corner says Ready. Send it again to stop.</p></li>
+      <li><span class="orb"><svg aria-hidden="true"><use href="#s-mic"/></svg><kbd>F8</kbd></span><h3>Tap and talk</h3><p>It listens, and sends what you said once you go silent. A second tap sends at once. English only.</p></li>
+      <li><span class="orb"><svg aria-hidden="true"><use href="#s-type"/></svg><kbd>F8</kbd></span><h3>Hold and type</h3><p>A small text box opens over the game. Enter sends, Escape closes.</p></li>
+      <li><span class="orb"><svg aria-hidden="true"><use href="#s-hush"/></svg><kbd>F8</kbd></span><h3>Tap to hush</h3><p>Press it while the coach speaks and it goes quiet. The full answer stays in Claude.</p></li>
+    </ol>
+    <div class="passives">
+      <p><svg aria-hidden="true"><use href="#s-live"/></svg><b>Live match facts.</b> Switched on, it knows both teams, everyone’s items and your souls, so “what next” is enough.</p>
+      <p><svg aria-hidden="true"><use href="#s-speaker"/></svg><b>Pick the voice.</b> Windows’ own voice sounds like a robot. Edge Ava sounds natural, and then Microsoft gets the text of each spoken answer to turn it into sound.</p>
+      <p><svg aria-hidden="true"><use href="#s-check"/></svg><b>Pick the key.</b> F9, Caps Lock or a combination work too.</p>
+    </div>
+    <p class="fine">Windows only, with Deadlock in a borderless window. The key, the voice and the live facts are new and tested on one computer so far. <a href="https://github.com/hyowonbernabe/Jarvislock/issues/new/choose">Tell us when it does not work on yours.</a></p>
+  </div>
+</section>
+
+<section class="patch" id="patch" aria-labelledby="patch-h">
+  <div class="wrap">
+    <div class="now"><div class="slab"><h2 id="patch-h">Last updated</h2><p class="date"><time data-updated>24 December 2026</time></p></div>
+    <p>When Deadlock changes, the notes and the numbers change with it. Say “update Jarvislock” in your folder and you have the newest.</p>
+    <p class="fine" id="fresh">These dates are the copy saved with this page. <a href="https://github.com/hyowonbernabe/Jarvislock#readme">See the newest on GitHub.</a></p></div>
+    <article class="paper">
+      <p class="mast">Patch notes</p>
+      <p class="line"><span>The newest it knows</span> <time data-patch-date>22 December 2026</time></p>
+      <h3><a data-patch-link href="https://github.com/hyowonbernabe/Jarvislock/blob/main/knowledge/patches/2026-12-22.md"><span data-patch-title>The Broker arrives for the holidays</span></a></h3>
+      <div class="cols">
+        <img src="img/print.png" width="640" height="461" alt="" loading="lazy">
+        <dl>
+          <dt>Last balance patch</dt><dd><time data-balance>30 November 2026</time></dd>
+          <dt>Win rates from</dt><dd data-rates>1 December 2026 to 21 December 2026</dd>
+          <dt>Every patch since October</dt><dd><a href="https://github.com/hyowonbernabe/Jarvislock/tree/main/knowledge/patches">one page each</a></dd>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="questions" id="questions" aria-labelledby="questions-h">
+  <div class="wrap">
+    <div class="fair">
+      <div class="slab"><h2 id="questions-h">You play. It only talks.</h2></div>
+      <ul>
+        <li><b>Never</b> reads or changes the game’s memory.</li>
+        <li><b>Never</b> clicks, aims, moves or buys.</li>
+        <li><b>Never</b> passes on enemy positions, health or cooldowns.</li>
+      </ul>
+    </div>
+    <div class="faq">
+      <details open><summary>Is it allowed?</summary><p>It never touches the running game. It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard. We cannot speak for Valve. If a tournament or league has rules about outside help, ask before you use this.</p></details>
+      <details><summary>What does it cost?</summary><p>Jarvislock is free and open source, under the MIT licence. It runs in Claude Code, which needs a <a href="https://claude.com/pricing">paid Claude plan</a>: Pro, Max, Ultra, Team or Enterprise. Questions count towards that plan’s normal limits. There is nothing else to pay.</p></details>
+      <details><summary>What does it hear, and where does that go?</summary><p>The microphone goes on when you press the key and off when you go silent. Your speech becomes text on your own computer, and the recording is never saved. The text goes to Claude as your question. Live facts come through <a href="https://deadlock-api.com">deadlock-api.com</a>, which only gets the number of your match.</p></details>
+      <details><summary>Does it work on Mac or Linux?</summary><p>Asking in Claude Code works on Mac, and on Ubuntu and Debian. The one key, spoken answers and live match facts are Windows only.</p></details>
+      <details><summary>Does it know my hero?</summary><p>It knows all 44. Haze, Wraith and Seven have a full set of notes. For the others it works from that hero’s page and from what their players usually buy, so the reasons are more general. You can give your own hero the full set.</p></details>
+      <details><summary>How do I update it after a patch?</summary><p>Open your Jarvislock folder in Claude Code and say “update Jarvislock”. To take it off again, say “remove Jarvislock”. It shows you everything first and asks before it deletes.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="nice" id="star" aria-labelledby="star-h">
+  <picture class="rays" aria-hidden="true"><source media="(max-width: 700px)" srcset="img/nice-small.webp"><img src="img/nice.webp" width="1984" height="984" alt="" loading="lazy"></picture>
+  <div class="wrap">
+    <img class="thumb" src="img/thumb.webp" width="460" height="860" alt="" loading="lazy">
+    <h2 id="star-h"><span class="count" data-stars hidden></span> <span class="stamp">Nice<svg aria-hidden="true"><use href="#s-star"/></svg></span></h2>
+    <p data-stars-line>If it wins you a lane, star it. That is how other players find it.</p>
+    <p class="actions"><a class="plate" href="https://github.com/hyowonbernabe/Jarvislock">Star it to support it</a><a class="quiet" href="https://github.com/hyowonbernabe/Jarvislock/issues/new/choose">Report wrong advice</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" role="img" aria-label="Jarvislock"><use href="#word"/></svg>
+    <p><strong>This is a fan project. It is not made, approved or endorsed by Valve or Anthropic.</strong> Deadlock, its names, the drawn hero names and the pictures of heroes, items and abilities belong to Valve. The coach, the street, the posters and the Jarvislock sign were drawn for this project.</p>
+    <p>Match numbers and game pictures come from <a href="https://deadlock-api.com">deadlock-api.com</a>, which is run by the community. Fonts: Archivo, Skranji and Jost, under the <a href="fonts/LICENCES.txt">SIL Open Font License</a>.</p>
+    <p>This page sets no cookies and counts nobody. It asks GitHub for the star count, the date and the newest hero notes, so GitHub sees that request.</p>
+    <p><a href="https://github.com/hyowonbernabe/Jarvislock">GitHub</a> <a href="https://github.com/hyowonbernabe/Jarvislock#credits">Credits</a> <a href="#top">Back to the top</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

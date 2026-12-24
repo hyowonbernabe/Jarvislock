@@ -35,6 +35,8 @@ Everything on `main` is live, so it has to say how current it is. Run `python to
 
 ## Change the pictures
 
-Everything in [`assets/`](assets) is original, except the small pictures in `assets/game/`, which belong to Valve and are only for `docs/best-builds.html`. Do not add Valve's logo, art, fonts or hero portraits anywhere else. The SVG files have their letters turned into shapes because GitHub does not load fonts inside images. Each picture has a light and a dark version, so change both.
+The pictures in the README are in [`assets/readme/`](assets/readme), each in a wide and a phone version, made from [`source.html`](assets/readme/source.html) next to them. Letters are part of the picture because GitHub does not load fonts inside images, so write the same words in the `alt` text.
+
+The coach, the street and the posters are our own drawings. The small pictures of heroes, items and abilities belong to Valve: they may show what the text is about, and the README has to say whose they are. Do not add Valve's logo or font files, and nothing that could make this look like an official page.
 
 By contributing you agree that your work is shared under the [MIT licence](LICENSE).

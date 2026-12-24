@@ -1,0 +1,8 @@
+The three fonts on this website are free to use and share under the SIL Open Font License 1.1.
+
+Archivo (archivo-wide.woff2)      https://github.com/Omnibus-Type/Archivo        full licence: OFL-Archivo.txt
+  Changed: only the wide, heavy styles and the letters this site needs are in the file.
+Jost (jost.woff2)                 https://github.com/indestructible-type/Jost    full licence: OFL-Jost.txt
+  Changed: only the letters this site needs are in the file.
+Skranji (skranji-bold.woff2)      https://fonts.google.com/specimen/Skranji      full licence: OFL-Skranji.txt
+  Not changed, only packed as woff2.

@@ -1,11 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Jarvislock. What do I buy? Three items, and why. A figure in a coat and hat stands on a city street, where the full moon and the light on the road form a keyhole.">
+    <source media="(max-width: 640px)" srcset="assets/readme/top-phone.webp">
+    <img src="assets/readme/top.webp" width="100%" alt="Joining the fight as Jarvislock. A free coach for Deadlock that you talk to while you play. Fan-made. A figure in a coat and hat, with a glowing keyhole for a face, stands at a microphone in front of a full moon.">
   </picture>
 </p>
 
 **Jarvislock is a build coach for [Deadlock](https://store.steampowered.com/app/1422450/Deadlock/), Valve's hero shooter. Ask what to buy and it names three items in buying order, then tells you why.** It runs inside [Claude Code](https://code.claude.com/docs/en/overview) on your own Claude subscription, and it answers from a folder of notes about the current patch.
+
+[Install](#install-it-with-one-prompt) | [Use it in a match](#use-it-in-a-match) | [The one key](#the-one-key) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
 
 ## Install it with one prompt
 
@@ -29,8 +31,6 @@ and ask before you download or install anything.
 **Last updated: 24 December 2026.** Based on Deadlock's patch notes up to **22 December 2026** ([The Broker arrives for the holidays](knowledge/patches/2026-12-22.md)). Last balance patch: 30 November 2026. Win rates: 1 December 2026 to 21 December 2026.
 <!-- /stamp -->
 
-[Install](#install-it-with-one-prompt) | [Use it in a match](#use-it-in-a-match) | [The one key](#the-one-key) | [Make it yours](#make-it-yours) | [What works today](#what-works-today) | [Fair play](#fair-play)
-
 > [!NOTE]
 > This is a fan project. It is not made, approved or endorsed by Valve or Anthropic. Deadlock and its names belong to Valve.
 
@@ -38,8 +38,8 @@ and ask before you download or install anything.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/example-dark.svg">
-    <img src="assets/example-light.svg" width="760" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers on a theatre marquee: 1 Silencer, 2 Inhibitor, 3 Mercurial Magnum. Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. Magnum is your damage, and since they stand together, Ricochet comes after it.">
+    <source media="(max-width: 640px)" srcset="assets/readme/example-phone.webp">
+    <img src="assets/readme/example.webp" width="100%" alt="Example. The player asks: I'm Haze and my core is done. They group as five, with Seven and Lady Geist, and Geist keeps healing. What do I buy? The coach answers, with the pictures of the items: 1 Silencer, 2 Inhibitor, 3 Mercurial Magnum. Seven and Geist kill you with abilities, so silence them first. Inhibitor cuts the healing that keeps Geist alive. Magnum is your damage, and since they stand together, Ricochet comes after it.">
   </picture>
   <br>
   <sub>An example, not a screenshot. The items and the reason come from the notes in this folder on 24 December 2026.</sub>
@@ -51,8 +51,8 @@ You can keep talking after that. Tell it who is causing trouble, what you bought
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/knowledge-dark.svg">
-    <img src="assets/knowledge-light.svg" width="760" alt="The knowledge folder drawn as a filing cabinet with six drawers: heroes, items, game, patches, events and me.">
+    <source media="(max-width: 640px)" srcset="assets/readme/knowledge-phone.webp">
+    <img src="assets/readme/knowledge.webp" width="100%" alt="It looks things up. It does not guess. Every hero and every item, in files you can open. Behind it the shelves of the shop, and below it the heads of all heroes.">
   </picture>
 </p>
 
@@ -80,8 +80,8 @@ It can still be wrong. If an answer looks off, ask "where did you get that?" and
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-    <img src="assets/how-it-works-light.svg" width="760" alt="A subway map with four stops: you ask, rules, lookup, answer. A second line brings game data, match numbers, patch notes and guides into the lookup stop.">
+    <source media="(max-width: 640px)" srcset="assets/readme/how-it-works-phone.webp">
+    <img src="assets/readme/how-it-works.webp" width="100%" alt="Four posters. 1: You ask, out loud or typed, with a microphone. 2: It opens the rules, with a locked book. 3: It looks things up, with a magnifying glass over item cards. 4: It answers, three names and then why, with a gramophone.">
   </picture>
 </p>
 
@@ -185,6 +185,13 @@ On Windows, [the one key](#the-one-key) reaches the coach without leaving the ga
 
 ## The one key
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/readme/one-key-phone.webp">
+    <img src="assets/readme/one-key.webp" width="100%" alt="One key. Hands stay on the game. Tap F8 and talk, it sends when you go silent. Hold F8 and type in a small box over the game. Tap F8 to hush it. A gloved finger presses a large F8 key.">
+  </picture>
+</p>
+
 On Windows you never have to leave the game. One key does it all, and the answer is spoken. It needs Claude Code 2.1.336 or newer: type `/status` in a session to see yours, and update the Claude app if it is older.
 
 | You do | What happens |
@@ -260,6 +267,13 @@ More detail: [how the one key is built](docs/the-one-key.md).
 
 ## Make it yours
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/readme/your-hero-phone.webp">
+    <img src="assets/readme/your-hero.webp" width="100%" alt="The heads of the heroes in rows, and one tile among them with a keyhole on it: yours.">
+  </picture>
+</p>
+
 **Tell it about you.** Open the folder in Claude Code, fill in the gaps and paste:
 
 ```text
@@ -294,6 +308,13 @@ The BuildID is on the build's page in the game, see [how to find it](knowledge/m
 This needs [Python 3](https://www.python.org/downloads/), takes a while, and uses more of your plan than a question does. Read the result before you trust it.
 
 ## Keep it current after a patch
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/readme/new-patch-phone.webp">
+    <img src="assets/readme/new-patch.webp" width="100%" alt="New patch? New notes. A newspaper with the coach on the front page.">
+  </picture>
+</p>
 
 **The easy way:** once this page has been updated, open your Jarvislock folder in Claude Code and say `update Jarvislock`. By hand: run `git pull` if you used Git. If not, download the ZIP again and copy your own files from `knowledge/me/` into the new folder.
 
@@ -362,6 +383,13 @@ The Claude desktop app also has a voice call of its own, a **Talk to Claude** bu
 
 ## Fair play
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/readme/fair-play-phone.webp">
+    <img src="assets/readme/fair-play.webp" width="100%" alt="You play. It only talks. It never reads or changes the game's memory, never clicks, aims, moves or buys, and never passes on enemy positions, health or cooldowns.">
+  </picture>
+</p>
+
 - It never reads or changes the game's memory, and it never touches the running game.
 - It never clicks, aims, moves or buys. You play.
 - It knows what you tell it, public statistics about past matches, and, if you switch that on, what the public broadcast of your match shows on the scoreboard: heroes, items, souls, levels, kills and deaths. Enemy positions, health, cooldowns and other players' unspent souls are never passed on.
@@ -371,6 +399,15 @@ The Claude desktop app also has a voice call of its own, a **Talk to Claude** bu
 We cannot speak for Valve. If a tournament or league has rules about outside help, ask before you use this.
 
 ## Help improve it
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/readme/star-phone.webp">
+    <img src="assets/readme/star.webp" width="100%" alt="A gloved thumbs up in front of a rising sun over the city. Nice. If it wins you a lane, star it.">
+  </picture>
+</p>
+
+**If it wins you a lane, [star it](https://github.com/hyowonbernabe/Jarvislock).** That is how other players find it.
 
 Wrong advice is the most useful thing to report. [Open an issue](https://github.com/hyowonbernabe/Jarvislock/issues/new/choose) (needs a free GitHub account) or read [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -383,11 +420,11 @@ Wrong advice is the most useful thing to report. [Open an issue](https://github.
 - **Players** who wrote the guides and builds we learned from are named in the Sources section of the pages that use them.
 - **[Claude Code](https://code.claude.com/docs/en/overview)** by Anthropic runs the coach, and was used to write much of this project.
 
-The banners, drawings and logo here were drawn for Jarvislock. Only the small pictures of items, abilities and heroes in `assets/game/`, shown in `docs/best-builds.html`, come from the game and belong to Valve.
+The coach, the street, the posters, the lettering and the logo here were drawn for Jarvislock. The small pictures of items, abilities and heroes come from the game and belong to Valve: those in `assets/game/`, and those you see inside some of the pictures on this page.
 
 ## Licence
 
-The code, the original writing and our own artwork are under the [MIT licence](LICENSE). Game data, the pictures in `assets/game/`, hero and item names, and other Deadlock material are **not** covered by it. They belong to Valve.
+The code, the original writing and our own artwork are under the [MIT licence](LICENSE). Game data, the pictures from the game, hero and item names, and other Deadlock material are **not** covered by it. They belong to Valve.
 
 <p align="center">
   <img src="assets/logo.svg" width="72" alt="Jarvislock logo: a stepped tower with a keyhole in it">
